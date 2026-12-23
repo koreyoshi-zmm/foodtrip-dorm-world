@@ -1,0 +1,9 @@
+-Xms4G
+-Xmx10G
+-XX:+UseG1GC
+-XX:ActiveProcessorCount=8
+-Dfile.encoding=UTF-8
+-Djava.awt.headless=true
+-Duser.home=/srv/mc-foodtrip/server
+-Dforge.logging.console.level=info
+-Dchunky.maxWorkingCount=3

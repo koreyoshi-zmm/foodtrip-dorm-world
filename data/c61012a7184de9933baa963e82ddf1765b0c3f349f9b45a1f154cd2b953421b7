@@ -1,0 +1,19 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "alexscaves:dinosaur_nugget"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:primordial_egg_fried_rice"
+    },
+    {
+      "tag": "farm_and_charm:tomato"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cavescookery:dinosaur_park_kids_meal"
+  },
+  "stir_fry_count": 3,
+  "time": 200
+}

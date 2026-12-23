@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "smc:chicken_chop"
+    },
+    "2": {
+      "item": "smc:chicken_tail_feather"
+    },
+    "3": {
+      "item": "composite_material:primitive_nostrum"
+    }
+  },
+  "pattern": [
+    " 3 ",
+    "121",
+    " 1 "
+  ],
+  "result": {
+    "item": "smc:chicken_harvester_egg"
+  },
+  "show_notification": true
+}

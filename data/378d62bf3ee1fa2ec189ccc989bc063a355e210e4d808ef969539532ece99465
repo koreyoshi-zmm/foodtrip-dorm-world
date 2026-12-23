@@ -1,0 +1,7 @@
+#Legacy setting retained for config compatibility. Preview always uses the isolated renderer.
+#保留旧配置项。建筑预览现已统一使用独立渲染，无需手动切换。
+shaderCompatibleStructurePreview = false
+#Render selection and preview bounding boxes as outline only. Enable this if shader packs make filled bounding boxes render incorrectly.
+#仅使用线框渲染选择框和预览框。如果光影包导致半透明包围盒显示异常，请启用此项。
+shaderCompatibleBoundingBox = true
+

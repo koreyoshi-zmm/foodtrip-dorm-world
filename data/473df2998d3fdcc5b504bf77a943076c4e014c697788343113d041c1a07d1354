@@ -1,0 +1,32 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "collectorsreap:enabled",
+          "value": "crab_noodles"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "criteria": {
+          "has_crab": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "tag": "forge:cooked_crab_meat"
+                }
+              ]
+            }
+          }
+        },
+        "rewards": {
+          "recipes": [
+            "collectorsreap:food/crab_noodles"
+          ]
+        }
+      }
+    }
+  ]
+}

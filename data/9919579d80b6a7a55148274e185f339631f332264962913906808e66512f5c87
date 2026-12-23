@@ -1,0 +1,181 @@
+ServerEvents.recipes(event =>{
+        event.recipes.farmersdelight.cutting(
+            'kaleidoscope_cavescookery:submarine_conveyor_sushi_table',
+            '#minecraft:pickaxes', // tool
+            [ // results
+                'alexscaves:enigmatic_engine',Item.of('alexscaves:scrap_metal',2),'minecraft:copper_ingot',
+                Item.of('minecraft:copper_ingot')
+                    .withChance(0.8)
+            ],
+            // '' // sound
+        ).id('foodtrip:cutting/submarine_conveyor_sushi_table');
+        event.recipes.farmersdelight.cutting(
+            'spawn:clam',
+            '#forge:tools/knives', // tool
+            [ // results
+                'crabbersdelight:raw_clam_meat',
+                Item.of('crabbersdelight:pearl')
+                    .withChance(0.1)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:moss_block',
+            '#forge:tools/knives', // tool
+            [ // results
+                'miners_delight:moss','miners_delight:moss',
+                Item.of('miners_delight:moss')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'kaleidoscope_grilling:beef_chunks',
+            '#forge:tools/knives', // tool
+            [ // results
+                'farmersdelight:minced_beef',
+                Item.of('farmersdelight:minced_beef')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'alexscaves:azure_neodymium_ingot',
+            '#forge:tools/hammer', // tool
+            [ // results
+                'vefc:magnet_powder','vefc:magnet_powder',
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'alexscaves:scarlet_neodymium_ingot',
+            '#forge:tools/hammer', // tool
+            [ // results
+                'vefc:magnet_powder','vefc:magnet_powder',
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'alexscaves:waste_drum',
+            '#minecraft:axes', // tool
+            [ // results
+                'vefc:waste_can','vefc:waste_can',
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:potato',
+            '#forge:tools/knives', // tool
+            [ // results
+                'casualness_delight:potato_slice',
+                Item.of('casualness_delight:potato_slice')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'netherexp:soul_magma_block',
+            '#forge:tools/knives', // tool
+            [ // results
+                'minecraft:soul_soil',
+                Item.of('kaleidoscope_nether:soul_pepper')
+                    .withChance(0.2)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:podzol',
+            '#forge:tools/knives', // tool
+            [ // results
+                'minecraft:coarse_dirt',
+                Item.of('alexsmobs:maggot')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'aquamirae:spinefish',
+            'aquamirae:frozen_key', // tool
+            [ // results
+                'vefc:spinefish',
+                Item.of('aquamirae:ship_graveyard_echo')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:mushroom_stew',
+            'twilightforest:fortification_scepter', // tool
+            [ // results
+                'vefc:lichfood',
+                Item.of('terramity:spiteful_soul')
+                    .withChance(0.8)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:mushroom_stew',
+            'twilightforest:twilight_scepter', // tool
+            [ // results
+                'vefc:lichfood',
+                Item.of('terramity:lost_soul')
+                    .withChance(0.8)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:mushroom_stew',
+            'twilightforest:lifedrain_scepter', // tool
+            [ // results
+                'vefc:lichfood',
+                Item.of('terramity:spectral_soul')
+                    .withChance(0.8)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'minecraft:mushroom_stew',
+            'twilightforest:zombie_scepter', // tool
+            [ // results
+                'vefc:lichfood',
+                Item.of('terramity:accursed_soul')
+                    .withChance(0.8)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'crabbersdelight:crab',
+            '#forge:tools/knives', // tool
+            [ // results
+                'crabbersdelight:crab_claw','quark:crab_shell','quark:crab_leg',
+                Item.of('youkaisfeasts:crab_roe')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'kaleidoscope_nether:cooked_strider_meat',
+            '#forge:tools/knives', // tool
+            [ // results
+                'mynethersdelight:strider_slice','mynethersdelight:strider_slice',
+            ],
+            // '' // sound
+        );
+        event.recipes.farmersdelight.cutting(
+            'beachparty:coconut_open',
+            '#forge:tools/knives', // tool
+            [ // results
+                'crabbers_delight_expand:coconut_shell','crabbers_delight_expand:coconut_pieces',
+                Item.of('crabbers_delight_expand:coconut_pieces')
+                    .withChance(0.5)
+            ],
+            // '' // sound
+        );
+        // 生腐肉切丝改由农场与魅力绞肉机处理（原砧板配方在 remove.js 中移除）
+        event.custom({
+            type: 'farm_and_charm:mincer',
+            ingredient: { item: 'minecraft:rotten_flesh' },
+            recipe_type: 'MEAT',
+            result: { item: 'immortalers_delight:rotten_flesh_cuts', count: 2 }
+        })
+})

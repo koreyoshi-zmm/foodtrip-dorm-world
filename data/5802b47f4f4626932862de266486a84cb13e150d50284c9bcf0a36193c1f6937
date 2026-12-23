@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:ice_spikes",
+    "terralith:frozen_cliffs",
+    "terralith:glacial_chasm",
+    "regions_unexplored:spires"
+  ]
+}

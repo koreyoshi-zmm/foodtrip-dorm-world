@@ -1,0 +1,893 @@
+// ============================================================
+// crop_codex_w.js —— 作物图鉴：长按 W 预览 / 跳转任务页（客户端）
+// ------------------------------------------------------------
+// 交互参考 NSPrefab「Building Blueprints」的长按 W 预览：
+//   · 在背包/箱子等物品界面，将鼠标悬停在作物或可种植物（种子、
+//     树苗、块茎等）上时，物品提示框内显示长按提示与进度条；
+//   · 按住 W 期间进度按 tick 缓动递增：
+//       长按 W       → 打开该作物的 3D 预览（schematics/crop_*.nbt）
+//       Shift+长按 W → 打开【作物图鉴】对应任务页
+//     没有配置预览场景的作物，长按 W 仍直接跳转任务页；
+//   · 进度充满后延迟到下一 tick 执行，避免在渲染线程中途切换界面。
+//
+// 数据：CODEX_QUESTS 由 config/ftbquests/quests/chapters 下 7 个
+// 作物图鉴章节（主世界/下界/末地/深暗之园/幽邃黑暗/其它/图鉴收集）
+// 的任务 id 与任务物品 id 生成，并把种子、树苗等可种植物并入同一
+// 任务。今后若做 3D 生长预览，替换 onHoldComplete() 的实现即可。
+// 依赖：ftb-quests（dev.ftb.mods.ftbquests.client.ClientQuestFile）
+// ============================================================
+
+// 用立即执行函数包裹，避免与其他客户端脚本的顶层变量重名
+;(function () {
+
+var ClientQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.client.ClientQuestFile')
+var ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+var InputConstants = Java.loadClass('com.mojang.blaze3d.platform.InputConstants')
+var LongClass = Java.loadClass('java.lang.Long')
+
+// 任务 id -> 任务物品（作物本体 + 种子/树苗/块茎等可种植物）
+var CODEX_QUESTS = {
+    '00643077B718ED0A': ['fruitsdelight:pineapple_sapling', 'pineapple_delight:pineapple', 'pineapple_delight:pineapple_crop'],
+    '00A50458ACE845D1': ['fruitsdelight:fig', 'fruitsdelight:fig_sapling'],
+    '00EA6889563D6FEE': ['ltc2:pepper_red'],
+    '010DC68D17E1F01B': ['kaleidoscope_tavern:grape', 'kaleidoscope_tavern:grapevine', 'kaleidoscope_tavern:green_grape'],
+    '010DD1B195D8FCC2': ['natures_spirit:desert_turnip'],
+    '023525EA8765EB19': ['vinery:cherry', 'vinery:cherry_sapling', 'vinery:dark_cherry_sapling'],
+    '025A5EAA913E6E77': ['autumnity:foul_berries', 'autumnity:foul_berry_bush_pips', 'autumnity:foul_berry_pips'],
+    '02B781433DEB837B': ['twilightforest:torchberries'],
+    '03812522759C3893': ['endergetic:bolloom_fruit'],
+    '03F07B60FD2B413E': ['ars_nouveau:bombegranate_pod'],
+    '04872AED0B522035': ['ubesdelight:ginger'],
+    '0516D96BF1FEAF65': ['minecraft:beetroot', 'minecraft:beetroot_seeds'],
+    '05B98C89821D4460': ['regions_unexplored:duskmelon', 'regions_unexplored:duskmelon_slice'],
+    '06C47E8AECE82E83': ['mynethersdelight:bullet_pepper', 'mynethersdelight:powder_cannon'],
+    '07F7344B28FCC495': ['rusticdelight:bell_pepper_green', 'rusticdelight:bell_pepper_red', 'rusticdelight:bell_pepper_yellow'],
+    '087FD31D4B3529CD': ['legendary_monsters:infected_chorus_fruit'],
+    '08CFC2FB5FE6B23F': ['bountifulfares:spongekin', 'bountifulfares:spongekin_slice'],
+    '08E6E79707B87727': ['endersdelight:amberveil'],
+    '08F05EB7DB4ECA7A': ['farmersdelight:onion'],
+    '090725DCCCDCC08E': ['ltc2:pepper_bloody'],
+    '090CB8E354F522CE': ['atmospheric:ender_dragon_fruit'],
+    '09FC1ED5211201D7': ['delighto_flight:lotus_root'],
+    '0A42D600644466A8': ['minecraft:brown_mushroom', 'minecraft:red_mushroom'],
+    '0B1AF0346B6345C6': ['cosmopolitan:boilberry', 'cosmopolitan:spinalberry'],
+    '0BBAB7AE2CD63E1A': ['ltc2:pepper_complained'],
+    '0CE19B28143FBFD4': ['fruitsdelight:cranberry'],
+    '0D716658F5FDF01C': ['fruitsdelight:persimmon', 'fruitsdelight:persimmon_sapling'],
+    '0DA66881BDB1FB43': ['neapolitan:vanilla_pods'],
+    '0DD857290202D11D': ['fruitsdelight:durian', 'fruitsdelight:durian_sapling'],
+    '0E83FEF7727335A2': ['immortalers_delight:pearlip', 'immortalers_delight:pearlipearl'],
+    '0E8754614B7A2E5E': ['unusualend:gloopilon_slice'],
+    '0F9630BB0E5F8486': ['fruitsdelight:hamimelon', 'fruitsdelight:hamimelon_seeds', 'fruitsdelight:hamimelon_slice'],
+    '0FF0F70BF47380F8': ['undergarden:ditchbulb'],
+    '11219EF66C9529FF': ['kaleidoscope_nether:poisonous_fruit'],
+    '1152BFDD0F4E0FD2': ['immortalers_delight:warped_laurel', 'immortalers_delight:warped_laurel_seeds'],
+    '11A1473B66246D84': ['braziliandelight:garlic_bulb'],
+    '123A7B0E6747ACCE': ['nethers_exoticism:jaboticaba', 'nethers_exoticism:jaboticaba_sapling'],
+    '12BA13B9CAAFB3BD': ['biomeswevegone:blueberries'],
+    '12BAAEB4285F7667': ['ars_nouveau:bastion_pod'],
+    '140263053046AAC6': ['silentsdelight:sculk_sensor_tendril'],
+    '1478FDAFADCEC629': ['bountifulfares:plum', 'bountifulfares:plum_sapling'],
+    '14BA2ADFB402F93A': ['quark:ancient_fruit', 'quark:ancient_sapling'],
+    '14F7B58B8E0C9662': ['farmers_spell:amethyst_beetroot', 'farmers_spell:amethyst_beetroot_seeds'],
+    '1516F9490B3C4F0A': ['immortalers_delight:oxygrape'],
+    '155C6D39BB2419F4': ['fruitsdelight:kiwi', 'fruitsdelight:kiwi_sapling'],
+    '15BB7C6467B8CDC4': ['undergarden:mogmoss'],
+    '15E597CC0511610F': ['delightful:salmonberries', 'delightful:salmonberry_pips'],
+    '16E7401A602F037E': ['dumplings_delight:garlic_chive', 'dumplings_delight:garlic_chive_seeds'],
+    '172228414A37664F': ['atmospheric:yucca_fruit', 'atmospheric:yucca_sapling'],
+    '178E2E9E7FC97704': ['nethervinery:crimson_grape', 'nethervinery:crimson_grape_seeds', 'nethervinery:warped_grape', 'nethervinery:warped_grape_seeds'],
+    '18B7E9D8188F0A74': ['ecologics:prickly_pear', 'minecraft:cactus'],
+    '18DB7FB7E6AE64EE': ['miners_delight:cave_carrot'],
+    '18E72DAEC3A75903': ['unusualend:small_warped_squash'],
+    '19754000ADD66D79': ['bosses_delight:crystal_fruit_seeds', 'bosses_of_mass_destruction:crystal_fruit'],
+    '19B5FB51EB7ED278': ['kaleidoscope_grilling:houttuynia'],
+    '19BA6EC6947F4456': ['minecraft:torchflower', 'minecraft:torchflower_seeds'],
+    '1A47E7597C852DB6': ['galosphere:lichen_cordyceps'],
+    '1A93EE840AFF656C': ['immortalers_delight:gelpitaya', 'immortalers_delight:gelpitaya_seeds'],
+    '1A960BAF2E58FAE6': ['herbalbrews:green_tea_leaf', 'herbalbrews:rooibos_leaf', 'herbalbrews:yerba_mate_leaf'],
+    '1AC81FEFF453B294': ['braziliandelight:acai_berries'],
+    '1B3363B663F35600': ['undergardendelight:shimmerpearl'],
+    '1B7D0FFE9AD53FA3': ['kaleidoscope_tavern:gold_grape'],
+    '1C4EA20C4916D88B': ['kaleidoscope_nether:crimson_fruit', 'kaleidoscope_nether:warped_fruit'],
+    '1CBFE3CA0080E92B': ['natures_spirit:olive_sapling', 'natures_spirit:olives'],
+    '1CE19440FBE52C47': ['nethers_exoticism:bouddha_s_hand', 'nethers_exoticism:bouddha_s_hand_sapling'],
+    '1CE84F89271F6E66': ['veggiesdelight:zucchini', 'veggiesdelight:zucchini_seeds'],
+    '1D2D12637CFF017D': ['enlightened_end:frost_fruit'],
+    '1D3709993BB00B28': ['immortalers_delight:alfalfa', 'immortalers_delight:alfalfa_seeds'],
+    '1D5D252BD8341B10': ['minecraft:cocoa_beans'],
+    '1DB01B576F3CEBD6': ['cosmopolitan:wheatgrass'],
+    '1DFA06CD50598898': ['dumplings_delight:chinese_cabbage', 'dumplings_delight:chinese_cabbage_seeds'],
+    '1E031A77C153A796': ['neapolitan:mint_leaves', 'neapolitan:mint_sprout'],
+    '1F6B011F76F9D256': ['collectorsreap:lime', 'collectorsreap:lime_seeds', 'muffins_thaidelight:lime', 'muffins_thaidelight:lime_sapling'],
+    '1F89FC26D01D55EA': ['biomeswevegone:green_apple'],
+    '1FF0FDA6066C4199': ['nethers_exoticism:kiwano', 'nethers_exoticism:kiwano_sapling'],
+    '2000FAA173153633': ['delighto_flight:stardrop'],
+    '20A8D6A2F24A3D11': ['atmospheric:currant', 'atmospheric:currant_seedling'],
+    '211D815F72CB3F87': ['dungeonsdelight:rotbulb', 'dungeonsdelight:rotbulb_crop', 'dungeonsdelight:rotbulb_plant'],
+    '21BEFC9E0D1BE496': ['minecraft:pitcher_pod', 'trailandtales_delight:pitcher_plant'],
+    '229AC0860A29DF34': ['atmospheric:dragon_fruit'],
+    '233021A19318EAAF': ['minecraft:crimson_fungus', 'minecraft:warped_fungus'],
+    '23CF749DC494168A': ['ltc2:pepper_jalapeno'],
+    '240488960E37414B': ['collectorsreap:pomegranate', 'collectorsreap:pomegranate_seeds', 'collectorsreap:stygian_pomegranate'],
+    '2427B887E5C92F31': ['vinery:taiga_grape_seeds_red', 'vinery:taiga_grape_seeds_white', 'vinery:taiga_grapes_red', 'vinery:taiga_grapes_white'],
+    '245A9F49317E3FF4': ['culturaldelights:avocado', 'culturaldelights:avocado_sapling'],
+    '25928ACED1A7F2EC': ['ltc2:pepper_green'],
+    '259AEDF256491D9D': ['farm_and_charm:lettuce', 'farm_and_charm:lettuce_seeds'],
+    '25CCB0855F363001': ['immortalers_delight:travarice'],
+    '26A73655311AFEC8': ['immortalers_delight:sextlotus_root', 'immortalers_delight:sextlotus_seeds'],
+    '26AA0E0D7E968044': ['netherexp:cerebrage', 'netherexp:cerebrage_seeds'],
+    '2718A84AFC2397D3': ['delighto_flight:cloud_berries'],
+    '27D881C150C33135': ['enlightened_end:azure_berries'],
+    '27EA68B6C1798895': ['herbalbrews:coffee_beans'],
+    '28BD1A67152CE891': ['minecraft:wheat', 'minecraft:wheat_seeds'],
+    '28FDE78827AC1408': ['veggiesdelight:sweet_potato'],
+    '29328893D8DC7076': ['unusualend:chorus_fungus'],
+    '2956B9355B8E08F5': ['deeperdarker:gloomy_cactus'],
+    '2967302BC5974A1D': ['trailandtales_delight:crystal_crabapple', 'trailandtales_delight:crystal_crabapple_seeds', 'trailandtales_delight:unripe_crystal_crabapple'],
+    '297151AA610983DB': ['cosmopolitan:arbutus_berries'],
+    '297D1F2CCC589398': ['minecraft:pumpkin', 'minecraft:pumpkin_seeds'],
+    '29FCBF4E4F42960D': ['kaleidoscope_nether:soul_pepper'],
+    '2A34FBFC005D2C35': ['ars_nouveau:mendosteen_pod'],
+    '2A72B7FFEEA02262': ['dumplings_delight:fennel', 'dumplings_delight:fennel_seeds'],
+    '2B1F49C7FC013E6D': ['minecraft:chorus_fruit'],
+    '2B365A24AB7F24FA': ['ltc2:pepper_sahara'],
+    '2C89D9AE2DCF0A4A': ['midashunger:golden_beetroot', 'midashunger:golden_beetroot_seeds'],
+    '2D9A9647C163FE6C': ['ars_nouveau:magebloom', 'ars_nouveau:magebloom_crop'],
+    '2EA1BCCDDDDEAAA8': ['cosmopolitan:wildberry'],
+    '2F20A52888E6B4E6': ['bountifulfares:elderberries', 'bountifulfares:wild_elderberry_vine'],
+    '2F9AB28500087522': ['ltc2:pepper_endbond'],
+    '2FDFE4824808A7DC': ['youkaisfeasts:soybean'],
+    '3142693CD2770C1D': ['netherexp:sorrowsquash'],
+    '31B48F7D23EFB92F': ['ltc2:bitterheart_root'],
+    '32763EF1E02CD1CF': ['bountifulfares:lapisberries', 'bountifulfares:lapisberry_seeds'],
+    '327942135A5D4DD4': ['cosmopolitan:blisterberry_pips', 'undergarden:blisterberry'],
+    '338690D9724F58F1': ['bountifulfares:apple_sapling', 'fruitsdelight:apple_sapling', 'minecraft:apple', 'vinery:apple_tree_sapling'],
+    '33C5E430CEA28B95': ['kaleidoscope_end:ender_mint'],
+    '35755E943964495F': ['vintagedelight:cucumber', 'vintagedelight:cucumber_seeds'],
+    '35F6B1E0DEBC5E19': ['ramadandelight:parsley', 'ramadandelight:parsley_seeds'],
+    '365FDB5A2FBDC8F9': ['culturaldelights:eggplant', 'culturaldelights:eggplant_seeds', 'culturaldelights:eggplants'],
+    '3699B715492A7875': ['delighto_flight:thunder_fruit', 'delighto_flight:thunder_fruit_seeds'],
+    '3734790D77505A65': ['enlightened_end:closed_glow_gourd', 'enlightened_end:glow_gourd', 'enlightened_end:glow_gourd_slice'],
+    '37B05509FA688678': ['ltc2:pepper_black', 'ltc2:pepper_white'],
+    '392F3AFC079C3F13': ['makit_better:soul_berries', 'makit_better:soul_berry_seeds'],
+    '3A2654A7B9E71647': ['netherdepthsupgrade:crimson_kelp', 'netherdepthsupgrade:crimson_seagrass', 'netherdepthsupgrade:warped_kelp', 'netherdepthsupgrade:warped_seagrass'],
+    '3AE7224968464B4B': ['farm_and_charm:oat', 'farm_and_charm:oat_seeds'],
+    '3B22975140F2F244': ['enlightened_end:elevibloom', 'enlightened_end:elevibloom_seeds'],
+    '3C170432363EDC52': ['ltc2:pepper_umbrvol'],
+    '3C39C53413CA92BB': ['exquisito:midnight_berries'],
+    '3CAA996587B3E1A2': ['deeperdarker:ice_lily'],
+    '3D61F32602A26DCD': ['exquisito:starcloud_bulbs'],
+    '3E0FA7710DF7EA08': ['delighto_flight:mixing_crescent_silvermelon', 'delighto_flight:waning_crescent_silvermelon', 'delighto_flight:waning_crescent_silvermelon_slice', 'delighto_flight:waxing_crescent_silvermelon', 'delighto_flight:waxing_crescent_silvermelon_slice'],
+    '3E12156A9EE99D04': ['farmersrespite:rose_hips'],
+    '3E695EA89F7F89E1': ['deeperdarker:bloom_berries'],
+    '3F21B8D46A109DBB': ['neapolitan:adzuki_beans', 'neapolitan:adzuki_sprouts'],
+    '3F28D6B8CCBA95F6': ['farmers_spell:goodberry'],
+    '3F5333FA1961AFB0': ['delighto_flight:moon_rabbish'],
+    '41317F74990B5963': ['nethers_exoticism:pitaya', 'nethers_exoticism:pitaya_sapling'],
+    '4212B9FD8633D40B': ['farm_and_charm:corn'],
+    '42CABCE393D553CB': ['veggiesdelight:cauliflower', 'veggiesdelight:cauliflower_seeds'],
+    '42CB1DCFD333346F': ['braziliandelight:cassava_root'],
+    '42E9A5BCB7D90E0B': ['delighto_flight:astral_berries'],
+    '434E7731533B43CB': ['aquamirae:oxyhelium'],
+    '4427B896F2457408': ['netherexp:blue_scale_fungus', 'netherexp:red_scale_fungus'],
+    '44DB003C0EE91174': ['farm_and_charm:barley', 'farm_and_charm:barley_seeds'],
+    '45024EC2466BBB16': ['cosmopolitan:sprouted_underbeans', 'undergarden:underbeans'],
+    '4504EB2B41482592': ['biomeswevegone:baobab_fruit', 'biomeswevegone:baobab_sapling'],
+    '456C059CC6407044': ['vinery:savanna_grape_seeds_red', 'vinery:savanna_grape_seeds_white', 'vinery:savanna_grapes_red', 'vinery:savanna_grapes_white'],
+    '45D92589A92A6B88': ['ltc2:sculk_mint'],
+    '4689BE4E413D6B5E': ['minecraft:sugar_cane'],
+    '46D31E6C9EC6D994': ['regions_unexplored:hanging_earlight_fruit'],
+    '47CB746B7C7103A4': ['undergarden:glitterkelp'],
+    '47DB55FB47B957F6': ['trailandtales_delight:lantern_fruit', 'trailandtales_delight:lantern_fruit_seeds'],
+    '482F9E65CF8F3287': ['immortalers_delight:kwat_wheat', 'immortalers_delight:kwat_wheat_seeds'],
+    '49A544E1EFFFC7AC': ['fruitsdelight:pear', 'fruitsdelight:pear_sapling'],
+    '4A40F7E70CF57EA4': ['enigmaticlegacy:astral_fruit'],
+    '4A5B49E5C8C1B35A': ['farmers_spell:icy_egg'],
+    '4AF9DEF48C91BF17': ['farm_and_charm:strawberry', 'farm_and_charm:strawberry_seeds'],
+    '4C1618125B2D108B': ['twilightforest:mushgloom'],
+    '4C2AC761E3930216': ['ltc2:illage_lime'],
+    '4C495AAEB0CE8DDD': ['minecraft:potato'],
+    '4C5CD4AF0644C2EB': ['terramity:bomb_flower_empty', 'terramity:bomb_flower_item', 'terramity:bomb_flower_ready'],
+    '4C9E61CFE22E567B': ['unusualend:chorus_cane_flower'],
+    '4CB07B6E939A1129': ['upgrade_aquatic:mulberry'],
+    '4CCC2BF436DF44C6': ['veggiesdelight:turnip', 'veggiesdelight:turnip_seeds'],
+    '4DF0C021C4324D14': ['farmersdelight:rice', 'farmersdelight:rice_panicle'],
+    '4E88951FBB8B7C26': ['ubesdelight:lemongrass', 'ubesdelight:lemongrass_seeds'],
+    '4ED708D4E3870731': ['oceanic_delight:sea_grape', 'oceanic_delight:sea_grape_plant'],
+    '4EF78DE6C9E68726': ['minecraft:kelp', 'minecraft:seagrass'],
+    '4F27059EBE5412BF': ['farmersdelight:tomato', 'farmersdelight:tomato_seeds'],
+    '4F528530549C6DA4': ['ars_nouveau:frostaya_pod'],
+    '4FD46D6B6E5DCD7B': ['minecraft:glow_berries'],
+    '50694D2272696234': ['beachparty:coconut'],
+    '506FE1F1B56675ED': ['atmospheric:passion_fruit', 'atmospheric:passion_vine'],
+    '51F978EA63AF3B7D': ['bountifulfares:leek', 'bountifulfares:leek_seeds'],
+    '5240DBE60E86C21A': ['fruitsdelight:bayberry', 'fruitsdelight:bayberry_sapling'],
+    '53762DA1C8A5FE2E': ['rusticdelight:cotton_boll'],
+    '539C3363B8ED7CF1': ['biomeswevegone:oddion_bulb'],
+    '5493CE4E85DE3E7F': ['vintagedelight:gearo_berry'],
+    '5493D09F8FA4D2BF': ['kaleidoscope_tavern:ice_grape'],
+    '54C5681B4D04EE25': ['endersdelight:voidpepper'],
+    '575692EB4DB90814': ['undergarden:droopvine_item'],
+    '577CB10E1E066C78': ['alexscaves:pine_nuts'],
+    '577ED1C9C608B1F5': ['smc:broccoli', 'smc:broccoli_seeds'],
+    '57E0179D5C0672B7': ['unusualend:warped_moss'],
+    '58F29C1B428FDF91': ['brewery:hops', 'brewery:hops_crop', 'brewery:hops_seeds'],
+    '58FF21D9DECF19FB': ['endersdelight:ethereal_saffron'],
+    '592A0998A82FC622': ['fruitsdelight:mangosteen', 'fruitsdelight:mangosteen_sapling'],
+    '5993E28C4AFB1FA5': ['minecraft:melon', 'minecraft:melon_seeds', 'minecraft:melon_slice'],
+    '5BF5F04B75A274A3': ['nethers_exoticism:ramboutan', 'nethers_exoticism:ramboutan_sapling'],
+    '5D6E31F522BC288A': ['netherexp:lightspores', 'netherexp:nightspores'],
+    '5EBDDCAC82B08194': ['farmersdelight:cabbage', 'farmersdelight:cabbage_seeds'],
+    '5EDDB9463992AE6E': ['immortalers_delight:evolutcorn'],
+    '5F2491360F2E46CC': ['muffins_thaidelight:pepper', 'muffins_thaidelight:pepper_seeds'],
+    '5F3677F9E5CB5B33': ['ends_delight:chorus_succulent'],
+    '5FA4BF9519FA6031': ['immortalers_delight:contains_tea_leisamboo'],
+    '5FC0C6EFC6E2ACE2': ['youkaisfeasts:udumbara_flower'],
+    '5FC2344E625E07E0': ['minecraft:nether_wart', 'netherexp:warped_wart'],
+    '60BC6B9BD4EA5735': ['vintagedelight:ghost_pepper', 'vintagedelight:ghost_pepper_seeds'],
+    '614AF1F211A11ADD': ['fruitsdelight:mango', 'fruitsdelight:mango_sapling'],
+    '628E56AD31C00A71': ['collectorsreap:portobello'],
+    '62CEA8378E7BB83C': ['delighto_flight:clear_cloudshroom', 'delighto_flight:rainy_cloudshroom', 'delighto_flight:thunder_cloudshroom'],
+    '63257A9CC93F4D10': ['kaleidoscope_end:dream_berry'],
+    '633977CB3EA683C5': ['smc:frost_berries'],
+    '633E34892B107F28': ['bountifulfares:hoary_apple', 'bountifulfares:hoary_apple_sapling', 'bountifulfares:hoary_apple_sapling_crop', 'bountifulfares:hoary_seeds'],
+    '63CB61AD68CCFB37': ['collectorsreap:lucuma', 'collectorsreap:lucuma_sapling'],
+    '645EDD066231DBD3': ['ltc2:pepper_jolokia'],
+    '656A28944B4A291F': ['unusualend:warped_berries'],
+    '65B94253D19F48E2': ['alexscaves:fiddlehead'],
+    '670CA3F730779FF1': ['braziliandelight:black_beans', 'braziliandelight:carioca_beans'],
+    '67F67CF032471206': ['vinery:jungle_grape_seeds_red', 'vinery:jungle_grape_seeds_white', 'vinery:jungle_grapes_red', 'vinery:jungle_grapes_white'],
+    '687FED7BE2EDAB2B': ['kaleidoscope_grilling:pepper_sapling', 'kaleidoscope_grilling:sichuan_pepper'],
+    '6883FD7F8AD14FDA': ['more_critters:bounceberry'],
+    '694809798E4AD8F1': ['bountifulfares:walnut', 'bountifulfares:walnut_sapling'],
+    '69504151768F71A4': ['delighto_flight:moonshade'],
+    '69CB89370872ABD1': ['kaleidoscope_cavescookery:bonito_flower'],
+    '6A775E774E751EA8': ['immortalers_delight:a_bush'],
+    '6AA2A5B84293EB5C': ['ubesdelight:ube'],
+    '6AA77CBAD17BC38D': ['fruitsdelight:hawberry', 'fruitsdelight:hawberry_sapling'],
+    '6AE0FC1D281EF80D': ['jellyfishing:seanut'],
+    '6B29BE2FA58C46CF': ['muffins_thaidelight:papaya', 'muffins_thaidelight:papaya_sapling', 'muffins_thaidelight:papaya_seeds'],
+    '6B76596D0123B4DD': ['smc:pea'],
+    '6BAD304C0FE60C9D': ['spawn:date_sapling', 'spawn:date_seed', 'spawn:dates'],
+    '6C9C9AFD5BA15873': ['crockpot:asparagus', 'crockpot:asparagus_seeds'],
+    '6D63E4645DE21AB6': ['legendary_delicacies:life_fruit', 'legendary_delicacies:life_fruit_seeds'],
+    '6D88E710EAE748E7': ['immortalers_delight:himekaido', 'immortalers_delight:himekaido_seed'],
+    '6EA44CE7045D8E1A': ['braziliandelight:guarana_fruit'],
+    '6F1EE4C76314BCC5': ['alexscaves:tree_star'],
+    '6F4FB0749B9F7728': ['ltc2:volcanic_mustard'],
+    '6FDE005E38557EA0': ['fruitsdelight:orange', 'fruitsdelight:orange_sapling'],
+    '70AAA44615E92BDE': ['delightful:cantaloupe', 'delightful:cantaloupe_seeds'],
+    '716B3F518BCE0853': ['exquisito:elmond'],
+    '72C3232050ED3F88': ['alexsmobs:banana'],
+    '72D743BFFD2414F5': ['enigmaticdelicacy:enigmatic_fruit'],
+    '73A1342739C0590C': ['atmospheric:aloe_kernels', 'atmospheric:aloe_leaves'],
+    '7593A40262B438C3': ['fruitsdelight:lychee', 'fruitsdelight:lychee_sapling'],
+    '75F4E1FCE4FCBFAA': ['bountifulfares:lemon', 'bountifulfares:lemon_sapling'],
+    '764CF2EFC436FB54': ['bountifulfares:passion_fruit', 'bountifulfares:wild_passion_fruit_vine'],
+    '76A0ED27CCC11A12': ['farmersrespite:coffee_beans'],
+    '771ED21A7796C9CA': ['undergarden:blood_mushroom', 'undergarden:indigo_mushroom', 'undergarden:ink_mushroom', 'undergarden:veil_mushroom'],
+    '7743C35B42620E5A': ['vintagedelight:peanut'],
+    '79063D8B1F4445C5': ['immortalers_delight:obsidian_walnut'],
+    '79442016A5679007': ['netherexp:soul_torchflower'],
+    '79CCD6367D2ACBEA': ['minecraft:carrot'],
+    '79DB1B27896C25B3': ['ltc2:pepper_sweet'],
+    '7AB24D6ADF27E7FA': ['dumplings_delight:greenonion'],
+    '7B329687C73665A2': ['bountifulfares:orange', 'bountifulfares:orange_sapling'],
+    '7BE9F9D2473C17ED': ['undergarden:gloomgourd', 'undergarden:gloomgourd_seeds', 'undergardendelight:gloomgourd', 'undergardendelight:gloomgourd_slice'],
+    '7C20A9C1340C35F6': ['atmospheric:blood_orange', 'atmospheric:orange'],
+    '7CB26B2A9540D4E2': ['ltc2:pepper_frost'],
+    '7CED2EFCD740D171': ['fruitsdelight:peach', 'fruitsdelight:peach_sapling'],
+    '7D2BA7B953698D04': ['braziliandelight:collard_greens', 'braziliandelight:collard_greens_seeds'],
+    '7D6A411A35983DF0': ['bosses_delight:obsidian_onion'],
+    '7E7B43EA14F8ACC0': ['minecraft:sweet_berries'],
+    '7EA6AC3FDE984A04': ['ars_nouveau:sourceberry_bush'],
+    '7FA1D02405975209': ['ltc2:pepper_wither']
+}
+
+// 作物 3D 预览场景：任务物品 -> schematics/<场景名>.nbt（不含后缀）
+// 场景按任务书描述区分种植环境（水田/深水/沙地/格架/原木侧面/菌床/
+// 避光/仙人掌顶端/基岩等），命名规则 crop_<命名空间>_<用途>。
+// 未配置的物品长按 W 仍跳任务页；新增场景时在此补充映射即可。
+var PREVIEW_SCENES = {
+    'minecraft:wheat': 'crop_minecraft_wheat',
+    'minecraft:wheat_seeds': 'crop_minecraft_wheat',
+    'minecraft:carrot': 'crop_minecraft_carrot',
+    'minecraft:melon': 'crop_minecraft_melon',
+    'minecraft:melon_slice': 'crop_minecraft_melon',
+    'minecraft:melon_seeds': 'crop_minecraft_melon',
+    'minecraft:sweet_berries': 'crop_minecraft_sweet_berries',
+    'minecraft:torchflower': 'crop_minecraft_torchflower',
+    'minecraft:torchflower_seeds': 'crop_minecraft_torchflower',
+    'minecraft:crimson_fungus': 'crop_minecraft_crimson_fungus',
+    'minecraft:warped_fungus': 'crop_minecraft_crimson_fungus',
+    'minecraft:chorus_fruit': 'crop_minecraft_chorus_fruit',
+    'minecraft:sugar_cane': 'crop_minecraft_sugar_cane',
+    'minecraft:nether_wart': 'crop_netherexp_warped_wart',
+    'minecraft:cocoa_beans': 'crop_minecraft_cocoa_beans',
+    'farmersdelight:cabbage': 'crop_farmersdelight_cabbage',
+    'farmersdelight:cabbage_seeds': 'crop_farmersdelight_cabbage',
+    'farmersdelight:rice_panicle': 'crop_farmersdelight_rice',
+    'farmersdelight:rice': 'crop_farmersdelight_rice',
+
+    // —— 批次 1：按种植环境区分 ——
+    'farmersdelight:tomato': 'crop_farmersdelight_tomato',
+    'bountifulfares:spongekin_slice': 'crop_bountifulfares_spongekin',
+    'jellyfishing:seanut': 'crop_jellyfishing_seanut',
+    'oceanic_delight:sea_grape': 'crop_oceanic_delight_sea_grape',
+    'delighto_flight:lotus_root': 'crop_delighto_flight_lotus',
+    'minecraft:kelp': 'crop_minecraft_kelp',
+    'ltc2:pepper_sahara': 'crop_ltc2_pepper_sahara',
+    'atmospheric:aloe_leaves': 'crop_atmospheric_aloe',
+    'minecraft:cactus': 'crop_minecraft_cactus',
+    'ecologics:prickly_pear': 'crop_minecraft_cactus',
+    'beachparty:coconut': 'crop_beachparty_coconut',
+    'bountifulfares:lapisberries': 'crop_bountifulfares_lapisberries',
+    'bountifulfares:elderberries': 'crop_bountifulfares_elderberries',
+    'bountifulfares:passion_fruit': 'crop_bountifulfares_passion_fruit',
+    'kaleidoscope_tavern:grape': 'crop_kaleidoscope_tavern_grape',
+    'kaleidoscope_tavern:green_grape': 'crop_kaleidoscope_tavern_grape',
+    'ars_nouveau:bastion_pod': 'crop_ars_nouveau_pods',
+    'ars_nouveau:bombegranate_pod': 'crop_ars_nouveau_pods',
+    'ars_nouveau:frostaya_pod': 'crop_ars_nouveau_pods',
+    'ars_nouveau:mendosteen_pod': 'crop_ars_nouveau_pods',
+    'atmospheric:passion_fruit': 'crop_atmospheric_passion_fruit',
+    'collectorsreap:portobello': 'crop_collectorsreap_portobello',
+    'minecraft:brown_mushroom': 'crop_minecraft_mushrooms',
+    'minecraft:red_mushroom': 'crop_minecraft_mushrooms',
+    'delighto_flight:clear_cloudshroom': 'crop_delighto_flight_cloudshrooms',
+    'delighto_flight:rainy_cloudshroom': 'crop_delighto_flight_cloudshrooms',
+    'delighto_flight:thunder_cloudshroom': 'crop_delighto_flight_cloudshrooms',
+    'dungeonsdelight:rotbulb': 'crop_dungeonsdelight_rotbulb',
+    'immortalers_delight:gelpitaya': 'crop_immortalers_delight_gelpitaya',
+    'bosses_of_mass_destruction:crystal_fruit': 'crop_bosses_of_mass_destruction_crystal_fruit',
+    'galosphere:lichen_cordyceps': 'crop_galosphere_lichen',
+    'natures_spirit:desert_turnip': 'crop_natures_spirit_desert_turnip',
+    'farm_and_charm:corn': 'crop_farm_and_charm_corn',
+    'vinery:jungle_grapes_red': 'crop_vinery_jungle_grapes',
+    'vinery:jungle_grapes_white': 'crop_vinery_jungle_grapes',
+    'vinery:savanna_grapes_red': 'crop_vinery_savanna_grapes',
+    'vinery:savanna_grapes_white': 'crop_vinery_savanna_grapes',
+    'vinery:taiga_grapes_red': 'crop_vinery_taiga_grapes',
+    'vinery:taiga_grapes_white': 'crop_vinery_taiga_grapes',
+    'neapolitan:adzuki_beans': 'crop_neapolitan_adzuki',
+
+    // —— 批次 3：常规耕地作物 ——
+    'farmersdelight:onion': 'crop_farmersdelight_onion',
+    'farm_and_charm:barley': 'crop_farm_and_charm_barley',
+    'farm_and_charm:oat': 'crop_farm_and_charm_oat',
+    'farm_and_charm:lettuce': 'crop_farm_and_charm_lettuce',
+    'farm_and_charm:strawberry': 'crop_farm_and_charm_strawberry',
+    'vintagedelight:cucumber': 'crop_vintagedelight_cucumber',
+    'vintagedelight:peanut': 'crop_vintagedelight_peanut',
+    'culturaldelights:eggplant': 'crop_culturaldelights_eggplant',
+    'dumplings_delight:fennel': 'crop_dumplings_delight_fennel',
+    'dumplings_delight:garlic_chive': 'crop_dumplings_delight_garlic_chive',
+    'dumplings_delight:chinese_cabbage': 'crop_dumplings_delight_chinese_cabbage',
+    'dumplings_delight:greenonion': 'crop_dumplings_delight_greenonion',
+    'rusticdelight:cotton_boll': 'crop_rusticdelight_cotton',
+    'rusticdelight:bell_pepper_green': 'crop_rusticdelight_bell_peppers',
+    'rusticdelight:bell_pepper_yellow': 'crop_rusticdelight_bell_peppers',
+    'rusticdelight:bell_pepper_red': 'crop_rusticdelight_bell_peppers',
+    'crockpot:asparagus': 'crop_crockpot_asparagus',
+    'herbalbrews:coffee_beans': 'crop_herbalbrews_coffee',
+    'muffins_thaidelight:pepper': 'crop_muffins_thaidelight_pepper',
+    'ubesdelight:lemongrass': 'crop_ubesdelight_lemongrass',
+    'ubesdelight:ube': 'crop_ubesdelight_ube',
+    'ubesdelight:ginger': 'crop_ubesdelight_ginger',
+    'bountifulfares:leek': 'crop_bountifulfares_leek',
+    'braziliandelight:garlic_bulb': 'crop_braziliandelight_garlic',
+    'braziliandelight:black_beans': 'crop_braziliandelight_beans',
+    'braziliandelight:carioca_beans': 'crop_braziliandelight_beans',
+    'braziliandelight:collard_greens': 'crop_braziliandelight_collard_greens',
+    'braziliandelight:guarana_fruit': 'crop_braziliandelight_guarana',
+    'trailandtales_delight:lantern_fruit': 'crop_trailandtales_lantern_fruit',
+    'ramadandelight:parsley': 'crop_ramadandelight_parsley',
+    'immortalers_delight:evolutcorn': 'crop_immortalers_delight_evolutcorn',
+    'immortalers_delight:himekaido': 'crop_immortalers_delight_himekaido',
+    'immortalers_delight:alfalfa': 'crop_immortalers_delight_alfalfa',
+    'midashunger:golden_beetroot': 'crop_midashunger_golden_beetroot',
+    'youkaisfeasts:soybean': 'crop_youkaishomecoming_soybean',
+    'youkaisfeasts:udumbara_flower': 'crop_youkaishomecoming_udumbara',
+    'veggiesdelight:zucchini': 'crop_veggiesdelight_zucchini',
+    'veggiesdelight:cauliflower': 'crop_veggiesdelight_cauliflower',
+    'veggiesdelight:turnip': 'crop_veggiesdelight_turnip',
+    'veggiesdelight:sweet_potato': 'crop_veggiesdelight_sweet_potato',
+    'miners_delight:cave_carrot': 'crop_miners_delight_cave_carrot',
+    'ars_nouveau:magebloom': 'crop_ars_nouveau_magebloom',
+    'smc:pea': 'crop_smc_pea',
+    'smc:broccoli': 'crop_smc_broccoli',
+    'cosmopolitan:wheatgrass': 'crop_cosmopolitan_wheatgrass',
+    'farmers_spell:amethyst_beetroot': 'crop_farmers_spell_amethyst_beetroot',
+    'kaleidoscope_grilling:houttuynia': 'crop_kaleidoscope_grilling_houttuynia',
+    'neapolitan:mint_leaves': 'crop_neapolitan_mint',
+    'ltc2:pepper_sweet': 'crop_ltc2_pepper_sweet',
+    'ltc2:pepper_green': 'crop_ltc2_pepper_green',
+    'ltc2:pepper_red': 'crop_ltc2_pepper_red',
+    'ltc2:pepper_frost': 'crop_ltc2_pepper_frost',
+    'ltc2:pepper_black': 'crop_ltc2_pepper_white',
+    'ltc2:pepper_white': 'crop_ltc2_pepper_white',
+
+    // —— 批次 4：剩余耕地 / 水生 / 垂挂作物 ——
+    'minecraft:beetroot': 'crop_minecraft_beetroot',
+    'minecraft:beetroot_seeds': 'crop_minecraft_beetroot',
+    'minecraft:potato': 'crop_minecraft_potato',
+    'minecraft:pumpkin': 'crop_minecraft_pumpkin',
+    'minecraft:pumpkin_seeds': 'crop_minecraft_pumpkin',
+    'brewery:hops': 'crop_brewery_hops',
+    'brewery:hops_crop': 'crop_brewery_hops',
+    'brewery:hops_seeds': 'crop_brewery_hops',
+    'fruitsdelight:hamimelon': 'crop_fruitsdelight_hamimelon',
+    'fruitsdelight:hamimelon_seeds': 'crop_fruitsdelight_hamimelon',
+    'fruitsdelight:hamimelon_slice': 'crop_fruitsdelight_hamimelon',
+    'pineapple_delight:pineapple': 'crop_pineapple_delight_pineapple',
+    'pineapple_delight:pineapple_crop': 'crop_pineapple_delight_pineapple',
+    'biomeswevegone:oddion_bulb': 'crop_biomeswevegone_oddion',
+    'braziliandelight:cassava_root': 'crop_braziliandelight_cassava',
+    'regions_unexplored:duskmelon': 'crop_regions_unexplored_duskmelon',
+    'regions_unexplored:duskmelon_slice': 'crop_regions_unexplored_duskmelon',
+    'immortalers_delight:sextlotus_root': 'crop_immortalers_delight_sextlotus',
+    'immortalers_delight:sextlotus_seeds': 'crop_immortalers_delight_sextlotus',
+    'immortalers_delight:obsidian_walnut': 'crop_immortalers_delight_obsidian_walnut',
+    'delighto_flight:moon_rabbish': 'crop_delighto_flight_moon_rabbish',
+    'farmers_spell:icy_egg': 'crop_farmers_spell_icy_egg',
+    'delightful:cantaloupe': 'crop_delightful_cantaloupe',
+    'delightful:cantaloupe_seeds': 'crop_delightful_cantaloupe',
+    'smc:frost_berries': 'crop_smc_frost_berries',
+    'minecraft:glow_berries': 'crop_minecraft_glow_berries',
+    'legendary_delicacies:life_fruit': 'crop_legendary_delicacies_life_fruit',
+    'legendary_delicacies:life_fruit_seeds': 'crop_legendary_delicacies_life_fruit',
+    'delighto_flight:astral_berries': 'crop_delighto_flight_astral_berries',
+    'delighto_flight:moonshade': 'crop_delighto_flight_moonshade',
+    'aquamirae:oxyhelium': 'crop_aquamirae_oxyhelium',
+    'kaleidoscope_cavescookery:bonito_flower': 'crop_kaleidoscope_cavescookery_bonito',
+    'minecraft:seagrass': 'crop_minecraft_kelp',
+
+    // —— 批次 5：浆果灌木 / 藤本 / 水生 / 茶田 ——
+    'biomeswevegone:blueberries': 'crop_biomeswevegone_blueberries',
+    'delightful:salmonberries': 'crop_delightful_salmonberries',
+    'delightful:salmonberry_pips': 'crop_delightful_salmonberries',
+    'fruitsdelight:cranberry': 'crop_fruitsdelight_cranberry',
+    'autumnity:foul_berries': 'crop_autumnity_foul_berries',
+    'autumnity:foul_berry_pips': 'crop_autumnity_foul_berries',
+    'autumnity:foul_berry_bush_pips': 'crop_autumnity_foul_berries',
+    'vintagedelight:gearo_berry': 'crop_vintagedelight_gearo_berry',
+    'more_critters:bounceberry': 'crop_more_critters_bounceberry',
+    'ars_nouveau:sourceberry_bush': 'crop_ars_nouveau_sourceberry',
+    'farmersrespite:rose_hips': 'crop_farmersrespite_rose_hips',
+    'neapolitan:vanilla_pods': 'crop_neapolitan_vanilla',
+    'alexscaves:fiddlehead': 'crop_alexscaves_fiddlehead',
+    'delighto_flight:cloud_berries': 'crop_delighto_flight_cloud_berries',
+    'herbalbrews:green_tea_leaf': 'crop_herbalbrews_tea',
+    'herbalbrews:rooibos_leaf': 'crop_herbalbrews_tea',
+    'herbalbrews:yerba_mate_leaf': 'crop_herbalbrews_tea',
+    'trailandtales_delight:pitcher_plant': 'crop_trailandtales_pitcher_plant',
+    'immortalers_delight:contains_tea_leisamboo': 'crop_immortalers_delight_leisamboo',
+    'kaleidoscope_tavern:ice_grape': 'crop_kaleidoscope_tavern_ice_grape',
+    'kaleidoscope_tavern:gold_grape': 'crop_kaleidoscope_tavern_gold_grape',
+
+    // —— 批次 6：果树（Bountiful Fares / Fruits Delight / Vinery / Quark） ——
+    'minecraft:apple': 'crop_apple_tree',
+    'bountifulfares:apple_sapling': 'crop_apple_tree',
+    'fruitsdelight:apple_sapling': 'crop_apple_tree',
+    'vinery:apple_tree_sapling': 'crop_apple_tree',
+    'bountifulfares:orange': 'crop_bountifulfares_orange',
+    'bountifulfares:orange_sapling': 'crop_bountifulfares_orange',
+    'bountifulfares:lemon': 'crop_bountifulfares_lemon',
+    'bountifulfares:lemon_sapling': 'crop_bountifulfares_lemon',
+    'bountifulfares:plum': 'crop_bountifulfares_plum',
+    'bountifulfares:plum_sapling': 'crop_bountifulfares_plum',
+    'bountifulfares:walnut': 'crop_bountifulfares_walnut',
+    'bountifulfares:walnut_sapling': 'crop_bountifulfares_walnut',
+    'bountifulfares:hoary_apple': 'crop_bountifulfares_hoary_apple',
+    'bountifulfares:hoary_apple_sapling': 'crop_bountifulfares_hoary_apple',
+    'bountifulfares:hoary_apple_sapling_crop': 'crop_bountifulfares_hoary_apple',
+    'bountifulfares:hoary_seeds': 'crop_bountifulfares_hoary_apple',
+    'fruitsdelight:persimmon': 'crop_fruitsdelight_persimmon',
+    'fruitsdelight:persimmon_sapling': 'crop_fruitsdelight_persimmon',
+    'fruitsdelight:lychee': 'crop_fruitsdelight_lychee',
+    'fruitsdelight:lychee_sapling': 'crop_fruitsdelight_lychee',
+    'fruitsdelight:pear': 'crop_fruitsdelight_pear',
+    'fruitsdelight:pear_sapling': 'crop_fruitsdelight_pear',
+    'fruitsdelight:orange': 'crop_fruitsdelight_orange',
+    'fruitsdelight:orange_sapling': 'crop_fruitsdelight_orange',
+    'fruitsdelight:mangosteen': 'crop_fruitsdelight_mangosteen',
+    'fruitsdelight:mangosteen_sapling': 'crop_fruitsdelight_mangosteen',
+    'fruitsdelight:bayberry': 'crop_fruitsdelight_bayberry',
+    'fruitsdelight:bayberry_sapling': 'crop_fruitsdelight_bayberry',
+    'fruitsdelight:kiwi': 'crop_fruitsdelight_kiwi',
+    'fruitsdelight:kiwi_sapling': 'crop_fruitsdelight_kiwi',
+    'fruitsdelight:fig': 'crop_fruitsdelight_fig',
+    'fruitsdelight:fig_sapling': 'crop_fruitsdelight_fig',
+    'fruitsdelight:durian': 'crop_fruitsdelight_durian',
+    'fruitsdelight:durian_sapling': 'crop_fruitsdelight_durian',
+    'fruitsdelight:peach': 'crop_fruitsdelight_peach',
+    'fruitsdelight:peach_sapling': 'crop_fruitsdelight_peach',
+    'fruitsdelight:mango': 'crop_fruitsdelight_mango',
+    'fruitsdelight:mango_sapling': 'crop_fruitsdelight_mango',
+    'fruitsdelight:hawberry': 'crop_fruitsdelight_hawberry',
+    'fruitsdelight:hawberry_sapling': 'crop_fruitsdelight_hawberry',
+    'vinery:cherry': 'crop_vinery_cherry',
+    'vinery:cherry_sapling': 'crop_vinery_cherry',
+    'vinery:dark_cherry_sapling': 'crop_vinery_cherry',
+    'quark:ancient_fruit': 'crop_quark_ancient_fruit',
+    'quark:ancient_sapling': 'crop_quark_ancient_fruit',
+
+    // —— 批次 7：剩余果树与特殊作物 ——
+    'biomeswevegone:green_apple': 'crop_biomeswevegone_green_apple',
+    'biomeswevegone:skyris_sapling': 'crop_biomeswevegone_green_apple',
+    'biomeswevegone:baobab_fruit': 'crop_biomeswevegone_baobab',
+    'biomeswevegone:baobab_sapling': 'crop_biomeswevegone_baobab',
+    'collectorsreap:lucuma': 'crop_collectorsreap_lucuma',
+    'collectorsreap:lucuma_sapling': 'crop_collectorsreap_lucuma',
+    'culturaldelights:avocado': 'crop_culturaldelights_avocado',
+    'culturaldelights:avocado_sapling': 'crop_culturaldelights_avocado',
+    'natures_spirit:olives': 'crop_natures_spirit_olives',
+    'natures_spirit:olive_sapling': 'crop_natures_spirit_olives',
+    'atmospheric:yucca_fruit': 'crop_atmospheric_yucca',
+    'atmospheric:yucca_sapling': 'crop_atmospheric_yucca',
+    'atmospheric:orange': 'crop_atmospheric_orange',
+    'atmospheric:blood_orange': 'crop_atmospheric_blood_orange',
+    'enigmaticlegacy:astral_fruit': 'crop_enigmaticdelicacy_astral_fruit',
+    'kaleidoscope_grilling:sichuan_pepper': 'crop_kaleidoscope_grilling_sichuan_pepper',
+    'kaleidoscope_grilling:pepper_sapling': 'crop_kaleidoscope_grilling_sichuan_pepper',
+    'trailandtales_delight:crystal_crabapple': 'crop_trailandtales_crystal_crabapple',
+    'trailandtales_delight:unripe_crystal_crabapple': 'crop_trailandtales_crystal_crabapple',
+    'trailandtales_delight:crystal_sapling': 'crop_trailandtales_crystal_crabapple',
+    'immortalers_delight:travarice': 'crop_immortalers_delight_travarice',
+    'terramity:bomb_flower_item': 'crop_terramity_bomb_flower',
+    'terramity:bomb_flower_empty': 'crop_terramity_bomb_flower',
+    'terramity:bomb_flower_ready': 'crop_terramity_bomb_flower',
+    'enigmaticdelicacy:enigmatic_fruit': 'crop_enigmaticdelicacy_enigmatic_fruit',
+    'immortalers_delight:pearlip': 'crop_immortalers_delight_pearlip',
+    'immortalers_delight:pearlipearl': 'crop_immortalers_delight_pearlip',
+    'immortalers_delight:oxygrape': 'crop_immortalers_delight_oxygrape',
+
+    // —— 批次 8：收尾（棕榈 / 果树 / 特殊） ——
+    'braziliandelight:acai_berries': 'crop_braziliandelight_acai',
+    'braziliandelight:acai_palm_sapling': 'crop_braziliandelight_acai',
+    'muffins_thaidelight:papaya': 'crop_muffins_thaidelight_papaya',
+    'muffins_thaidelight:papaya_sapling': 'crop_muffins_thaidelight_papaya',
+    'muffins_thaidelight:papaya_seeds': 'crop_muffins_thaidelight_papaya',
+    'muffins_thaidelight:lime': 'crop_muffins_thaidelight_lime',
+    'muffins_thaidelight:lime_sapling': 'crop_muffins_thaidelight_lime',
+    'collectorsreap:lime': 'crop_collectorsreap_lime',
+    'collectorsreap:lime_seeds': 'crop_collectorsreap_lime',
+    'atmospheric:currant': 'crop_atmospheric_currant',
+    'atmospheric:currant_seedling': 'crop_atmospheric_currant',
+    'upgrade_aquatic:mulberry': 'crop_upgrade_aquatic_mulberry',
+    'upgrade_aquatic:river_sapling': 'crop_upgrade_aquatic_mulberry',
+    'spawn:dates': 'crop_spawn_dates',
+    'spawn:date_seed': 'crop_spawn_dates',
+    'spawn:date_sapling': 'crop_spawn_dates',
+    'atmospheric:dragon_fruit': 'crop_atmospheric_dragon_fruit',
+    'alexscaves:tree_star': 'crop_alexscaves_tree_star',
+    'alexscaves:ancient_sapling': 'crop_alexscaves_tree_star',
+    'alexscaves:pine_nuts': 'crop_alexscaves_pine_nuts',
+    'alexscaves:pewen_sapling': 'crop_alexscaves_pine_nuts',
+    'delighto_flight:thunder_fruit': 'crop_delighto_flight_thunder_fruit',
+    'delighto_flight:thunder_fruit_seeds': 'crop_delighto_flight_thunder_fruit',
+    'delighto_flight:waxing_crescent_silvermelon': 'crop_delighto_flight_silvermelon',
+    'delighto_flight:mixing_crescent_silvermelon': 'crop_delighto_flight_silvermelon',
+    'delighto_flight:waning_crescent_silvermelon': 'crop_delighto_flight_silvermelon',
+    'delighto_flight:waxing_crescent_silvermelon_slice': 'crop_delighto_flight_silvermelon',
+    'delighto_flight:waning_crescent_silvermelon_slice': 'crop_delighto_flight_silvermelon',
+    'ltc2:pepper_wither': 'crop_ltc2_wild_pepper_wither',
+    'ltc2:pepper_jalapeno': 'crop_ltc2_wild_pepper_red',
+    'alexsmobs:banana': 'crop_alexsmobs_banana',
+    'cosmopolitan:arbutus_berries': 'crop_cosmopolitan_arbutus',
+
+    // —— 下界作物（下界主题环境） ——
+    'netherdepthsupgrade:crimson_kelp': 'crop_netherdepthsupgrade_lava_kelp',
+    'netherdepthsupgrade:crimson_seagrass': 'crop_netherdepthsupgrade_lava_kelp',
+    'netherdepthsupgrade:warped_kelp': 'crop_netherdepthsupgrade_lava_kelp',
+    'netherdepthsupgrade:warped_seagrass': 'crop_netherdepthsupgrade_lava_kelp',
+    'netherexp:lightspores': 'crop_netherexp_spores',
+    'netherexp:nightspores': 'crop_netherexp_spores',
+    'collectorsreap:pomegranate': 'crop_collectorsreap_pomegranate',
+    'collectorsreap:pomegranate_seeds': 'crop_collectorsreap_pomegranate',
+    'collectorsreap:stygian_pomegranate': 'crop_collectorsreap_pomegranate',
+    'netherexp:warped_wart': 'crop_netherexp_warped_wart',
+    'mynethersdelight:bullet_pepper': 'crop_mynethersdelight_bullet_pepper',
+    'mynethersdelight:powder_cannon': 'crop_mynethersdelight_bullet_pepper',
+    'netherexp:red_scale_fungus': 'crop_netherexp_scale_fungus',
+    'netherexp:blue_scale_fungus': 'crop_netherexp_scale_fungus',
+    'nethervinery:crimson_grape': 'crop_nethervinery_grapes',
+    'nethervinery:crimson_grape_seeds': 'crop_nethervinery_grapes',
+    'nethervinery:warped_grape': 'crop_nethervinery_grapes',
+    'nethervinery:warped_grape_seeds': 'crop_nethervinery_grapes',
+    'farmersrespite:coffee_beans': 'crop_farmersrespite_hell_coffee',
+    'immortalers_delight:warped_laurel': 'crop_immortalers_delight_warped_laurel',
+    'immortalers_delight:warped_laurel_seeds': 'crop_immortalers_delight_warped_laurel',
+    'kaleidoscope_nether:crimson_fruit': 'crop_kaleidoscope_nether_crimson_fruit',
+    'kaleidoscope_nether:warped_fruit': 'crop_kaleidoscope_nether_warped_fruit',
+    'kaleidoscope_nether:poisonous_fruit': 'crop_kaleidoscope_nether_poisonous_fruit',
+    'immortalers_delight:a_bush': 'crop_immortalers_delight_a_bush',
+    'netherexp:soul_torchflower': 'crop_netherexp_soul_torchflower',
+
+    // —— 末地作物（末地石/紫颂/紫珀主题） ——
+    'endersdelight:amberveil': 'crop_endersdelight_flowers',
+    'endersdelight:ethereal_saffron': 'crop_endersdelight_flowers',
+    'endersdelight:voidpepper': 'crop_endersdelight_voidpepper',
+    'ends_delight:chorus_succulent': 'crop_ends_delight_chorus_succulent',
+    'unusualend:chorus_fungus': 'crop_unusualend_chorus_fungus',
+    'unusualend:chorus_cane_flower': 'crop_unusualend_chorus_cane_flower',
+    'enlightened_end:elevibloom': 'crop_enlightened_end_elevibloom',
+    'enlightened_end:elevibloom_seeds': 'crop_enlightened_end_elevibloom',
+    'unusualend:warped_moss': 'crop_unusualend_warped_reef',
+    'unusualend:warped_berries': 'crop_unusualend_warped_reef',
+    'unusualend:small_warped_squash': 'crop_unusualend_warped_reef',
+    'unusualend:gloopilon_slice': 'crop_unusualend_gloopilon',
+    'endergetic:bolloom_fruit': 'crop_endergetic_bolloom',
+    'enlightened_end:azure_berries': 'crop_enlightened_end_azure_berries',
+    'enlightened_end:glow_gourd_slice': 'crop_enlightened_end_glow_gourd',
+    'enlightened_end:closed_glow_gourd': 'crop_enlightened_end_glow_gourd',
+    'enlightened_end:glow_gourd': 'crop_enlightened_end_glow_gourd',
+    'enlightened_end:frost_fruit': 'crop_enlightened_end_frost_fruit',
+    'exquisito:elmond': 'crop_exquisito_elmond',
+    'exquisito:starcloud_bulbs': 'crop_exquisito_imaginal_capsules',
+    'exquisito:midnight_berries': 'crop_exquisito_imaginal_capsules',
+    'ltc2:pepper_umbrvol': 'crop_ltc2_end_peppers',
+    'ltc2:pepper_endbond': 'crop_ltc2_end_peppers',
+    'bosses_delight:obsidian_onion': 'crop_bosses_delight_obsidian_onion',
+    'kaleidoscope_end:ender_mint': 'crop_kaleidoscope_end_ender_mint',
+    'kaleidoscope_end:dream_berry': 'crop_kaleidoscope_end_dream_berry',
+    'atmospheric:ender_dragon_fruit': 'crop_atmospheric_ender_dragon_fruit',
+
+    // —— 深暗之园 / 幽邃黑暗 / 其它作物 ——
+    'undergarden:ditchbulb': 'crop_undergarden_ditchbulb',
+    'undergarden:underbeans': 'crop_undergarden_underbeans',
+    'undergardendelight:gloomgourd_slice': 'crop_undergarden_gloomgourd',
+    'undergardendelight:gloomgourd_seeds': 'crop_undergarden_gloomgourd',
+    'undergarden:droopvine_item': 'crop_undergarden_droopvine',
+    'undergarden:blisterberry': 'crop_undergarden_blisterberry',
+    'undergarden:glitterkelp': 'crop_undergarden_glitterkelp',
+    'undergardendelight:shimmerpearl': 'crop_undergardendelight_shimmerpearl',
+    'deeperdarker:bloom_berries': 'crop_deeperdarker_bloom_berries',
+    'deeperdarker:ice_lily': 'crop_deeperdarker_ice_lily',
+    'deeperdarker:gloomy_cactus': 'crop_deeperdarker_gloomy_cactus',
+    'twilightforest:mushgloom': 'crop_twilightforest_mushgloom',
+    'twilightforest:torchberries': 'crop_twilightforest_torchberries',
+
+    // —— 下界补全批次 ——
+    'immortalers_delight:kwat_wheat': 'crop_immortalers_delight_kwat_wheat',
+    'immortalers_delight:kwat_wheat_seeds': 'crop_immortalers_delight_kwat_wheat',
+    'nethers_exoticism:pitaya': 'crop_nethers_exoticism_pitaya',
+    'nethers_exoticism:pitaya_sapling': 'crop_nethers_exoticism_pitaya',
+    'nethers_exoticism:ramboutan': 'crop_nethers_exoticism_ramboutan',
+    'nethers_exoticism:ramboutan_sapling': 'crop_nethers_exoticism_ramboutan',
+    'nethers_exoticism:bouddha_s_hand': 'crop_nethers_exoticism_bouddha',
+    'nethers_exoticism:bouddha_s_hand_sapling': 'crop_nethers_exoticism_bouddha',
+    'nethers_exoticism:kiwano': 'crop_nethers_exoticism_kiwano',
+    'nethers_exoticism:kiwano_sapling': 'crop_nethers_exoticism_kiwano',
+    'nethers_exoticism:jaboticaba': 'crop_nethers_exoticism_jaboticaba',
+    'nethers_exoticism:jaboticaba_sapling': 'crop_nethers_exoticism_jaboticaba',
+    'vintagedelight:ghost_pepper': 'crop_vintagedelight_ghost_pepper',
+    'vintagedelight:ghost_pepper_seeds': 'crop_vintagedelight_ghost_pepper',
+    'ltc2:pepper_jolokia': 'crop_ltc2_pepper_jolokia',
+    'ltc2:pepper_bloody': 'crop_ltc2_pepper_bloody',
+    'ltc2:pepper_complained': 'crop_ltc2_pepper_complained',
+    'netherexp:sorrowsquash': 'crop_netherexp_sorrowsquash',
+    'makit_better:soul_berries': 'crop_makit_better_soul_berries',
+    'makit_better:soul_berry_seeds': 'crop_makit_better_soul_berries',
+    'netherexp:cerebrage': 'crop_netherexp_cerebrage',
+    'regions_unexplored:hanging_earlight_fruit': 'crop_regions_unexplored_hanging_earlight'
+}
+
+// 任务物品 -> 任务 id
+var CODEX_INDEX = {}
+Object.keys(CODEX_QUESTS).forEach(function (questId) {
+    CODEX_QUESTS[questId].forEach(function (itemId) {
+        CODEX_INDEX[itemId] = questId
+    })
+})
+
+var BAR_LENGTH = 12
+var COOLDOWN_TICKS = 40
+
+var ScreenClass = Java.loadClass('net.minecraft.client.gui.screens.Screen')
+
+var trackingItem = null      // 当前悬停的作物物品 id
+var holdProgress = 0         // 0~1
+var hoveredSinceTick = false // 自上一 tick 后是否出现过该物品的 tooltip
+var pendingItem = null       // 进度满后待处理的物品 id（下一 tick 执行）
+var pendingQuest = null      // 进度满后待打开的任务 id（下一 tick 执行）
+var cooldown = 0
+var triggered = false        // 本次按住已触发过，需松开 W 后才可再次触发
+
+function itemKeyOf(stack) {
+    try {
+        var key = ForgeRegistries.ITEMS.getKey(stack.getItem())
+        return key == null ? null : String(key)
+    } catch (e) {
+        return null
+    }
+}
+
+function holdKeyName() {
+    try {
+        return Client.options.keyUp.getTranslatedKeyMessage()
+    } catch (e) {
+        return Component.literal('W')
+    }
+}
+
+function isShiftDown() {
+    try {
+        return ScreenClass.hasShiftDown()
+    } catch (e) {
+        try {
+            return Client.player.isShiftKeyDown()
+        } catch (e2) {
+            return false
+        }
+    }
+}
+
+// 与 NSPrefab 相同的缓动：越接近满进度增长越快
+function advanceProgress() {
+    holdProgress = Math.min(1, holdProgress + Math.max(0.25, holdProgress) * 0.25)
+}
+
+function isHoldKeyDown() {
+    try {
+        var code = Client.options.keyUp.getKey().getValue()
+        return InputConstants.isKeyDown(Client.getWindow().getWindow(), code)
+    } catch (e) {
+        try {
+            return Client.options.keyUp.isDown()
+        } catch (e2) {
+            return false
+        }
+    }
+}
+
+// 提示行：长按提示 + | 进度条
+function progressLine(progress, hasPreview) {
+    var filled = Math.floor(progress * BAR_LENGTH)
+    var filledText = ''
+    var emptyText = ''
+    for (var i = 0; i < BAR_LENGTH; i++) {
+        if (i < filled) filledText += '|'
+        else emptyText += '|'
+    }
+    var hint
+    if (hasPreview) {
+        hint = Text.darkGray('长按 ').append(Text.gray(holdKeyName()))
+            .append(Text.darkGray(' 预览作物 · Shift+长按 ')).append(Text.gray(holdKeyName()))
+            .append(Text.darkGray(' 图鉴 '))
+    } else {
+        hint = Text.darkGray('长按 ').append(Text.gray(holdKeyName()))
+            .append(Text.darkGray(' 查看作物图鉴 '))
+    }
+    return hint.append(Text.gray(filledText)).append(Text.darkGray(emptyText))
+}
+
+function resetHold() {
+    trackingItem = null
+    holdProgress = 0
+    hoveredSinceTick = false
+}
+
+function currentLevel() {
+    try {
+        var level = Client.level
+        if (level != null) return level
+    } catch (e) {
+        // 忽略，走下面的回退
+    }
+    try {
+        return Client.player.level()
+    } catch (e2) {
+        return null
+    }
+}
+
+function canPreviewScene(scene) {
+    var level = currentLevel()
+    if (level == null) return false
+    try {
+        var StructureUtils = Java.loadClass('com.night.star.nsprefab.utils.StructureUtils')
+        return StructureUtils.isStructureAvailable(level, scene) === true
+    } catch (e) {
+        return false
+    }
+}
+
+function openPreviewScene(scene) {
+    var level = currentLevel()
+    if (level == null) return false
+    try {
+        var PreviewScreen = Java.loadClass('com.night.star.nsprefab.gui.BlueprintPreviewScreen')
+        PreviewScreen.open(level, scene)
+        return true
+    } catch (e) {
+        console.error('[crop-codex] 打开作物预览失败 ' + scene + ': ' + e)
+        return false
+    }
+}
+
+function openCodexQuest(questId) {
+    try {
+        if (!ClientQuestFile.exists()) return
+        ClientQuestFile.openBookToQuestObject(LongClass.parseLong(questId, 16))
+    } catch (e) {
+        console.error('[crop-codex] 打开任务页失败 ' + questId + ': ' + e)
+    }
+}
+
+// 长按完成后的动作：
+//   长按 W        → 优先打开作物 3D 预览（无场景/文件缺失时回退任务页）
+//   Shift+长按 W  → 直接打开作物图鉴任务页
+function onHoldComplete(itemId, questId) {
+    if (!isShiftDown()) {
+        var scene = itemId == null ? null : PREVIEW_SCENES[itemId]
+        if (scene != null && canPreviewScene(scene) && openPreviewScene(scene)) {
+            return
+        }
+    }
+    openCodexQuest(questId)
+}
+
+ItemEvents.tooltip(function (event) {
+    event.addAdvancedToAll(function (stack, advanced, text) {
+        if (!stack || stack.isEmpty()) return
+        var itemId = itemKeyOf(stack)
+        var questId = itemId == null ? null : CODEX_INDEX[itemId]
+        if (questId == null) {
+            if (trackingItem != null) {
+                trackingItem = null
+                holdProgress = 0
+            }
+            return
+        }
+        if (trackingItem != itemId) {
+            trackingItem = itemId
+            holdProgress = 0
+        }
+        hoveredSinceTick = true
+        text.add(text.size() < 2 ? text.size() : 1, progressLine(holdProgress, PREVIEW_SCENES[itemId] != null))
+    })
+})
+
+ClientEvents.tick(function (event) {
+    if (cooldown > 0) cooldown--
+
+    if (pendingQuest != null) {
+        var questId = pendingQuest
+        var itemId = pendingItem
+        pendingQuest = null
+        pendingItem = null
+        resetHold()
+        cooldown = COOLDOWN_TICKS
+        onHoldComplete(itemId, questId)
+        return
+    }
+
+    if (Client.player == null || Client.screen == null) {
+        resetHold()
+        return
+    }
+
+    if (!isHoldKeyDown()) {
+        holdProgress = 0
+        triggered = false
+        return
+    }
+
+    if (triggered) return
+
+    // 只有本 tick 内仍检测到悬停（即渲染时出现过 tooltip）才推进进度，
+    // 避免鼠标移开后进度继续累积
+    if (hoveredSinceTick && trackingItem != null) {
+        hoveredSinceTick = false
+        advanceProgress()
+        if (holdProgress >= 1) {
+            pendingItem = trackingItem
+            pendingQuest = CODEX_INDEX[trackingItem]
+            triggered = true
+        }
+    }
+})
+
+})()

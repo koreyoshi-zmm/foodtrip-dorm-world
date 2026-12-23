@@ -1,0 +1,329 @@
+
+#侧边面板
+[sidePanel]
+	#侧边面板水平位置
+	#侧边面板左边缘的水平屏幕坐标，单位为像素。
+	#Range: 0 ~ 4000
+	x = 100
+	#侧边面板垂直位置
+	#侧边面板上边缘的垂直屏幕坐标，单位为像素。
+	#Range: 0 ~ 4000
+	y = 100
+	#侧边面板宽度（0 为默认）
+	#侧边面板宽度，单位为像素；0 使用 RS 默认宽度 247。
+	#Range: 0 ~ 600
+	width = 0
+	#侧边面板高度（0 为自动）
+	#侧边面板高度，单位为像素；0 按网格行数自动计算。
+	#Range: 0 ~ 600
+	height = 0
+	#折叠侧边面板
+	#将侧边面板折叠为窄条。
+	hidden = false
+	#远程界面返回等待（毫秒）
+	#从远程机器界面返回 RS 网格的最长等待时间；超时丢弃旧导航状态。
+	#Range: 1000 ~ 30000
+	navigationTimeoutMs = 5000
+
+#自动进食
+[autoEat]
+	#展开自动进食菜单
+	#记住自动进食菜单是否展开。
+	menuExpanded = false
+
+#JEI 标记
+[jeiOverlay]
+	#JEI 网络库存字号比例
+	#JEI 物品槽右下角白色网络库存数字的缩放比例，只影响本地显示。
+	#Range: 0.4 ~ 1.0
+	networkCountScale = 0.7
+	#JEI 合成缺料字号比例
+	#JEI 物品槽左上角红色缺料数字的最大缩放比例；过长数字仍会自动缩小。
+	#Range: 0.4 ~ 1.0
+	craftingShortageScale = 0.75
+
+#网格搜索
+[gridSearch]
+	#后台预热预算（微秒 / tick）
+	#RS 网格未执行特殊搜索时，每个客户端 tick 用于后台预热搜索索引的时间预算。
+	#范围：100-10000 微秒。
+	#Range: 100 ~ 10000
+	idleBudgetMicros = 1000
+	#搜索计算预算（微秒 / tick）
+	#正在等待 @、# 或 $ 搜索时，每个客户端 tick 用于索引和匹配的时间预算。
+	#范围：500-10000 微秒。
+	#Range: 500 ~ 10000
+	activeBudgetMicros = 3000
+	#输入防抖等待（毫秒）
+	#输入停止后开始执行特殊搜索的等待时间，避免每输入一个字符都重复扫描。
+	#范围：0-500 毫秒。
+	#Range: 0 ~ 500
+	debounceMs = 80
+	#部分结果刷新间隔（毫秒）
+	## 搜索索引尚未完成时，部分结果刷新到网格的最小间隔。
+	#较小的值响应更快，较大的值可减少网格重排。范围：16-500 毫秒。
+	#Range: 16 ~ 500
+	partialRefreshMs = 50
+	#搜索结果缓存条数
+	#保留的 @、#、$ 单项搜索结果数量，用于重复搜索和继续输入时复用结果。
+	#范围：8-128。
+	#Range: 8 ~ 128
+	queryCacheEntries = 16
+	#空快照保留等待（毫秒）
+	#RS 重建网格视图时，保留上一份非空搜索快照的等待时间。
+	#用于忽略短暂的空列表，避免清空并重建全部索引。范围：0-2000 毫秒。
+	#Range: 0 ~ 2000
+	emptySnapshotGraceMs = 250
+	#倒排候选占比上限（%）
+	#倒排索引候选占当前可搜索条目的比例上限。
+	#超过该比例时直接分片扫描，避免为接近全集的候选额外复制和求交。范围：10-100。
+	#Range: 10 ~ 100
+	candidateIndexMaxPercent = 60
+	#候选索引重建间隔（毫秒）
+	#搜索文本开始成批就绪后，按多长间隔在后台重建倒排索引。
+	#连续预热期间会合并更新，同时保留动态结果，避免为每个物品重复发布。范围：0-2000 毫秒。
+	#Range: 0 ~ 2000
+	candidateRebuildDelayMs = 100
+	#拼音索引后台线程数
+	#用于生成 # 搜索拼音索引的后台线程数。
+	#Minecraft tooltip 本身仍在客户端线程采集；只有纯文本转拼音在后台运行。
+	#范围：1-4。
+	#Range: 1 ~ 4
+	pinyinWorkers = 2
+	#启用磁盘搜索缓存
+	#将已经完成的 RS tooltip 与拼音搜索文本保存到本地磁盘。
+	#再次启动客户端时可直接复用，避免每次进入世界都重新冷预热。
+	#缓存位于游戏目录 rs_integration/cache/grid_search，不写入配置文件。
+	diskCacheEnabled = true
+	#磁盘搜索缓存条目上限
+	#磁盘搜索缓存最多保留的物品/流体变体数量。
+	#缓存键包含类型、注册名和 NBT，不包含数量。范围：1000-100000。
+	#Range: 1000 ~ 100000
+	diskCacheEntries = 20000
+	#磁盘搜索缓存容量（MiB）
+	#压缩搜索缓存允许使用的最大磁盘空间。范围：4-256 MiB。
+	#Range: 4 ~ 256
+	diskCacheMaxMiB = 32
+	#磁盘搜索缓存保存等待（毫秒）
+	#最后一次补全 tooltip 后延迟多久异步写回磁盘。
+	#较长的延迟可以合并连续写入。范围：500-30000 毫秒。
+	#Range: 500 ~ 30000
+	diskCacheSaveDelayMs = 2000
+	#轻量显示拔刀剑图标
+	#在 RS 网格和 JEI 物品列表中使用轻量的 SlashBlade 图标渲染。
+	#保留刀身与纹理，但省略发光、3D 耐久装饰和附魔的重复模型绘制。
+	lightweightSlashBladeRendering = false
+	#预热整个 JEI 物品目录的搜索缓存
+	#默认关闭，避免为未出现在 RS 网格中的物品采集 tooltip 和生成拼音。
+	#RS 网格内的物品仍会补全全部搜索数据，并复用磁盘缓存。
+	jeiCataloguePrewarm = false
+
+#搜索历史
+[recentSearch]
+	#显示最近搜索记录
+	#在 RS 网格搜索框下方显示按世界或服务器隔离的最近搜索记录。
+	enabled = true
+	#搜索记录显示条数
+	#搜索浮层最多显示的历史记录数量。范围：1-20。
+	#Range: 1 ~ 20
+	maxVisibleEntries = 8
+	#搜索记录保存条数
+	#每个玩家在每个世界或服务器最多保存的搜索记录数量。范围：10-1000。
+	#达到上限时优先删除最旧的非收藏记录。
+	#Range: 10 ~ 1000
+	maxStoredEntries = 100
+	#允许收藏搜索记录
+	#允许收藏搜索记录并将收藏项显示在普通记录之前。
+	favoritesEnabled = true
+	#显示搜索记录删除按钮
+	#在搜索历史浮层中显示单条删除和清空按钮。
+	deleteButtonsEnabled = true
+
+#遥远世界
+[distantWorlds]
+	#显示祭坛状态
+	#看向核心时显示祭坛状态。
+	enableHud = true
+
+#Tetra 预览
+[tetra]
+	#保留 JEI 材料悬停预览
+	#鼠标离开 JEI 材料后保留最近的悬停预览；目标、槽位、蓝图或工作台变化时清除。
+	keepJeiMaterialPreview = true
+
+#版本更新
+[updates]
+	#检测 Modrinth 更新
+	#启用后每次启动异步检查一次已发布的 Forge 版本，进入世界后最多提示一次。
+	#只提示正式版和 beta 版，不自动下载；关闭后不发起新的检测请求，也不显示提示。
+	enabled = false
+
+#物品提示框
+#仅影响本地客户端，重新加载配置后生效。兼容开关仅作用于启用了 RSI 自定义底板的物品。
+[tooltips]
+	#启用 RSI 自定义提示框底板
+	#为共振盘、归墟盘、经验杖、点餐终端和次元升级等特殊物品绘制主题底板。
+	#关闭后不绘制 RSI 底板，也不阻止其他提示框模组接管这些物品。
+	customBackgrounds = true
+	#防止 Obscure Tooltips 覆盖 RSI 底板
+	#开启后，拥有 RSI 自定义底板的物品跳过 Obscure Tooltips 的整套提示框渲染。
+	#关闭后允许 Obscure Tooltips 接管；其他物品始终遵循该模组的原有设置。
+	obscureTooltipsCompat = true
+	#防止 Modern UI 圆角提示框覆盖 RSI 底板
+	#开启后，拥有 RSI 自定义底板的物品跳过 Modern UI 的提示框绘制和取消事件。
+	#关闭后允许 Modern UI 接管；不影响其他物品的圆角、字体和界面效果。
+	modernUiCompat = true
+
+#合成界面配色
+#计划列表、计划材料格、合成监控器和共用控件的本地配色。
+#使用引号包围的 #RRGGBB 或 #AARRGGBB；AA 为透明度，FF 不透明，00 全透明。
+#配置重新加载后生效；可在游戏内客户端配置界面修改并应用。
+#theme 为 CUSTOM 时使用以下颜色，所有合成与控制中心界面共用同一套主题。
+[craftingUi]
+	#面板背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#D0CFD6
+	panel = "#D0CFD6"
+	#内容区域背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#A1A5BB
+	canvas = "#A1A5BB"
+	#边框
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#666B82
+	border = "#666B82"
+	#正文文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#292832
+	text = "#292832"
+	#次要文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#464550
+	muted = "#464550"
+	#提示文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#83869B
+	hint = "#83869B"
+	#强调色与主按钮
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#706E88
+	accent = "#706E88"
+	#成功文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#29795D
+	success = "#29795D"
+	#警告文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#9A6725
+	warning = "#9A6725"
+	#错误与取消文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#A44D53
+	danger = "#A44D53"
+	#高亮边缘
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#F0F0F5
+	highlight = "#F0F0F5"
+	#网格分隔线
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#CFD0DC
+	gridLine = "#CFD0DC"
+	#面板投影
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#50000000
+	panelShadow = "#50000000"
+	#面板顶部亮边
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#F1F1F5
+	panelTopEdge = "#F1F1F5"
+	#面板左侧亮边
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#E5E6ED
+	panelLeftEdge = "#E5E6ED"
+	#按钮底部与右侧暗边
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#9294A5
+	edgeShadow = "#9294A5"
+	#计划图标底色
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#F6FAFC
+	iconPaper = "#F6FAFC"
+	#监控器计划图标底色
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#ECEAF1
+	monitorIconPaper = "#ECEAF1"
+	#普通按钮背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#A6ABC0
+	button = "#A6ABC0"
+	#普通按钮悬停背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#B8BDCF
+	buttonHover = "#B8BDCF"
+	#主按钮悬停背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#777E9C
+	buttonPrimaryHover = "#777E9C"
+	#禁用按钮背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#B9BCCB
+	buttonDisabled = "#B9BCCB"
+	#按钮文字
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#F7F7FA
+	buttonText = "#F7F7FA"
+	#侧栏按钮悬停背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#E4E2EB
+	sideButtonHover = "#E4E2EB"
+	#列表卡片与输入框背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#FFFFFF
+	row = "#FFFFFF"
+	#计划卡片悬停背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#E6F3F8
+	rowHover = "#E6F3F8"
+	#监控器选中任务背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#B8DCF2
+	selectedRow = "#B8DCF2"
+	#监控器搜索框背景
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#DFE1EA
+	input = "#DFE1EA"
+	#滚动条滑块
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#9CA1BA
+	scrollbar = "#9CA1BA"
+	#滚动条滑块悬停
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#BBC0D5
+	scrollbarHover = "#BBC0D5"
+	#无滚动内容时的滑块
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#B3B5C4
+	scrollbarDisabled = "#B3B5C4"
+	#禁用滑块边框
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#858798
+	scrollbarDisabledBorder = "#858798"
+	#滑块握柄
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#5E6279
+	scrollbarGrip = "#5E6279"
+	#禁用滑块握柄
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#8D90A2
+	scrollbarDisabledGrip = "#8D90A2"
+	#材料状态：已有库存
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#A1A5BB
+	materialStored = "#A1A5BB"
+	#材料状态：正在合成
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#88B0AD
+	materialRunning = "#88B0AD"
+	#材料状态：等待合成
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#C3B887
+	materialScheduled = "#C3B887"
+	#材料状态：缺料或阻塞
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#C6929B
+	materialBlocked = "#C6929B"
+	#材料状态：正在停止
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#B3A0C4
+	materialStopping = "#B3A0C4"
+	#材料状态：已完成
+	#格式：#RRGGBB 或 #AARRGGBB。默认：#A4B89A
+	materialCompleted = "#A4B89A"
+	#界面主题（默认 QUARTZ：石英终端）
+	#统一应用于合成计划、合成树、计划列表、运行监控与绑定机器界面，无需重启。
+	#明亮与经典：QUARTZ（石英终端·默认）、VANILLA（原版石板）、PARCHMENT（羊皮卷轴）、
+	#  ARCTIC_BLUEPRINT（极地蓝图）、CELADON（青瓷工坊）、SAKURA_PORCELAIN（绯樱瓷韵）、
+	#  FROSTED_GLASS（霜雾玻璃）、CUSTOM（自定义配色，使用下方颜色和 plan_ui.toml）。
+	#深色与氛围：OBSIDIAN（黑曜终端）、MIDNIGHT_CAD（深海蓝图）、EMERALD_PINE（幽林翠松）、
+	#  BRASS_WORKS（机械黄铜）、FORGE_BASALT（熔炉玄武）、ARCANE_CODEX（星月秘典）、
+	#  DEEP_COSMOS（沉星深空）、SMOKED_GLASS（熏黑玻璃）。
+	#预设模式下暂不使用自定义颜色；切回 CUSTOM 即可恢复，布局不受影响。
+	#Allowed Values: QUARTZ, VANILLA, PARCHMENT, ARCTIC_BLUEPRINT, CELADON, SAKURA_PORCELAIN, FROSTED_GLASS, CUSTOM, OBSIDIAN, MIDNIGHT_CAD, EMERALD_PINE, BRASS_WORKS, FORGE_BASALT, ARCANE_CODEX, DEEP_COSMOS, SMOKED_GLASS
+	theme = "CUSTOM"
+
+#计算任务提示；默认屏幕右侧居中，打开界面时隐藏。
+[planningHud]
+	#位置配置迁移版本，由模组自动维护。
+	#Range: > 0
+	layoutVersion = 1
+	#显示计算状态和打开计划的快捷键提示。
+	visible = true
+	#提示在可用区域内的水平位置：0 左侧，1 右侧。
+	#Range: 0.0 ~ 1.0
+	horizontalPosition = 1.0
+	#提示在可用区域内的垂直位置：0 顶部，1 底部。
+	#默认右侧居中；可按其他 HUD 的位置调整。
+	#Range: 0.0 ~ 1.0
+	verticalPosition = 0.5
+

@@ -1,0 +1,4 @@
+// Forge CommandEvent runs before Brigadier executes the parse result.
+ForgeEvents.onEvent('net.minecraftforge.event.CommandEvent', event => {
+    if (global.dormHandleCommand) global.dormHandleCommand(event)
+})

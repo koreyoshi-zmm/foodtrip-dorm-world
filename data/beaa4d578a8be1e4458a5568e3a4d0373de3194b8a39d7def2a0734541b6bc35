@@ -1,0 +1,41 @@
+// Iron's Spellbooks 卷轴：tooltip 补充等级与稀有度说明
+// 卷轴在 JEI 中只保留最高等级，由 hotai 的 ScrollJeiInterpreter（合并 UID）
+// 与 CreativeTabRegistry（创造标签降序）配合完成
+
+var SPELL_CONTAINER = Java.loadClass('io.redspace.ironsspellbooks.api.spells.ISpellContainer')
+
+var RARITY_ZH = {
+    common: '普通',
+    uncommon: '卓越',
+    rare: '稀有',
+    epic: '史诗',
+    legendary: '传说',
+    mythic: '神话',
+    ancient: '远古'
+}
+
+function rarityZh(rarity) {
+    var key = String(rarity.name()).toLowerCase()
+    return RARITY_ZH[key] || String(rarity.name())
+}
+
+ItemEvents.tooltip(function (event) {
+    event.addAdvanced('irons_spellbooks:scroll', function (item, advanced, text) {
+        try {
+            var container = SPELL_CONTAINER.get(item)
+            if (!container) return
+            var data = container.getSpellAtIndex(0)
+            if (!data) return
+            var spell = data.getSpell()
+            if (!spell) return
+
+            var minLevel = spell.getMinLevel()
+            var maxLevel = spell.getMaxLevel()
+            text.add('§7最低等级：§f' + minLevel + ' §7（稀有度：' + rarityZh(spell.getRarity(minLevel)) + '）')
+            text.add('§7最高等级：§f' + maxLevel + ' §7（稀有度：' + rarityZh(spell.getRarity(maxLevel)) + '）')
+            text.add('§8此JEI条目仅展示该法术卷轴的核心获取途径')
+        } catch (e) {
+            console.error('卷轴 tooltip 失败: ' + e)
+        }
+    })
+})

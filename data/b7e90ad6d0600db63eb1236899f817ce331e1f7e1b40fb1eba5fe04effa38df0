@@ -1,0 +1,1418 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "end"
+	group: "5D0E5C1B9C47EF62"
+	icon: "minecraft:chorus_fruit"
+	id: "3D3829693937F672"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f末地食材树·潜影贝"
+				"&7获取：在&b末地&r击杀&f潜影贝&r掉落潜影贝肉。"
+			]
+			id: "5C3BAE1DF6A81E0B"
+			rewards: [{
+				id: "0C67DBDC2D2D167D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·潜影贝"
+			tasks: [{
+				id: "0FFB9EF219B64AC2"
+				item: "ends_delight:shulker_meat"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C3BAE1DF6A81E0B"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f潜影贝&r获得。"]
+			id: "45DBDC775E763147"
+			rewards: [{
+				id: "7F36FE0DDFC92850"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "3B42A037C4FA2F69"
+				item: "ends_delight:shulker_meat_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C3BAE1DF6A81E0B"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "4F71BB9EA9503067"
+			rewards: [
+				{
+					id: "65CCB0A0A4D658B6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A8994B98DBF0B9C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "1C753F6666E2317B"
+				item: "ends_delight:shulker_soup"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C3BAE1DF6A81E0B"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "54D71FB88EF166D5"
+			rewards: [
+				{
+					id: "2BE57E51413B6DE8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "53FE5D5E9DCAF6ED"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "爆炒"
+			tasks: [{
+				id: "2761D587F735F4C2"
+				item: "ends_delight:stir_fried_shulker_meat"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f末地食材树·紫颂果"
+				"&7获取：在&b末地外岛&r采集&f紫颂果&r植株。"
+			]
+			id: "00F000000000001D"
+			rewards: [{
+				id: "7DF0BBA4347E2F51"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·紫颂果"
+			tasks: [{
+				id: "00F300000000001F"
+				item: "minecraft:chorus_fruit"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00F000000000001D"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f紫颂果&r获得。"]
+			id: "00F0000000000020"
+			rewards: [{
+				id: "0641A14A30D8143B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "00F3000000000022"
+				item: "ends_delight:chorus_fruit_grain"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00F000000000001D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F0000000000026"
+			rewards: [
+				{
+					id: "51DEB85A60723C13"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "35D4E3A7CCC49BEA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·甜点"
+			tasks: [{
+				id: "00F3000000000029"
+				item: "ends_delight:chorus_cookie"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00F000000000001D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F0000000000032"
+			rewards: [
+				{
+					id: "02DBDC6DA1D3813D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1440B46E5F7A3EE5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冷饮·甜品"
+			tasks: [{
+				id: "00F3000000000035"
+				item: "ends_delight:chorus_fruit_popsicle"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00F000000000001D"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F000000000002E"
+			rewards: [
+				{
+					id: "7B989DDDD7613AF0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "228348DBFC4C895F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿造·果酒"
+			tasks: [{
+				id: "00F3000000000031"
+				item: "ends_delight:chorus_fruit_wine"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f末地食材树·末影螨"
+				"&7获取：击杀&f末影螨&r掉落生螨肉。"
+			]
+			id: "00F0000000000036"
+			rewards: [{
+				id: "79B03B97977A6559"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·末影螨"
+			tasks: [{
+				id: "00F3000000000038"
+				item: "ends_delight:raw_ender_mite_meat"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00F0000000000036"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F0000000000040"
+			rewards: [
+				{
+					id: "4BCCABAF612A3E60"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1BBCEA5B21C96801"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·粥"
+			tasks: [{
+				id: "00F3000000000043"
+				item: "ends_delight:ender_congee"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00F0000000000036"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F0000000000044"
+			rewards: [
+				{
+					id: "41F2AA1EA5731F9E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "05EDA3831D1DBDFB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·面"
+			tasks: [{
+				id: "00F3000000000047"
+				item: "ends_delight:ender_noodle"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f末地食材树·末影人"
+				"&7获取：击杀&f末影人&r掉落脆骨。"
+			]
+			id: "00F0000000000048"
+			rewards: [{
+				id: "3CC983C8B0AC23E3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·末影人"
+			tasks: [{
+				id: "00F300000000004A"
+				item: "ends_delight:enderman_gristle"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00F0000000000048"]
+			description: ["&7获取：&f工作台&7无序合成&f龙肉&7+&f脆骨&7+&f紫颂酱&r获得。"]
+			id: "00F000000000004F"
+			rewards: [{
+				id: "408EF8DE16D45E11"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "00F3000000000051"
+				item: "ends_delight:raw_ender_sausage"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00F0000000000048"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F000000000004B"
+			rewards: [
+				{
+					id: "00BDD6588D43C51A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1688D41B7934F16A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "00F300000000004E"
+				item: "ends_delight:enderman_gristle_stew"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00F0000000000048"]
+			description: ["&f烹饪方式：&b熔炉/营火/烟熏炉&r烤制。"]
+			id: "61D42F3490D0BE69"
+			rewards: [
+				{
+					id: "6C394DF55FFE7B6F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "242B0EDE569A45AA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "熏制"
+			tasks: [{
+				id: "28687795AC9F2358"
+				item: "ends_delight:ender_sausage"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f末地食材树·龙蛋"
+				"&7获取：&f砧板&7+&f小刀&7敲开&f无法孵化的龙蛋&r取得蛋液。"
+			]
+			id: "00F0000000000056"
+			rewards: [{
+				id: "55BC004A05F1A668"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·龙蛋"
+			tasks: [{
+				id: "00F3000000000058"
+				item: "ends_delight:liquid_dragon_egg"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00F0000000000056"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F0000000000061"
+			rewards: [
+				{
+					id: "161F971809EEA337"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7E1687166FEC6275"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤·大餐"
+			tasks: [{
+				id: "00F3000000000064"
+				item: "ends_delight:dragon_breath_and_chorus_soup"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["00F0000000000056"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F000000000005D"
+			rewards: [
+				{
+					id: "254721E04C683EB1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5A6D78534EB3147F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "00F3000000000060"
+				item: "ends_delight:dragon_breath_soda"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f末地食材树·龙腿"
+				"&7获取：击杀&b末影龙&r掉落龙腿。"
+			]
+			id: "00F0000000000065"
+			rewards: [{
+				id: "1800887E04D45024"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·龙腿"
+			tasks: [{
+				id: "00F3000000000067"
+				item: "ends_delight:dragon_leg"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00F0000000000065"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f龙腿&r获得。"]
+			id: "0ED8E0F27BD3B0B5"
+			rewards: [{
+				id: "435FC69A4A062FBC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "0DB36D0F21257B91"
+				item: "ends_delight:raw_dragon_meat_cuts"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["00F0000000000065"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f龙腿&r获得。"]
+			id: "0556532E6ED3930D"
+			rewards: [{
+				id: "0850919524907625"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6671085ACAED9A7F"
+				item: "ends_delight:raw_dragon_meat"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["00F0000000000065"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F000000000006B"
+			rewards: [
+				{
+					id: "3AF2878746FE18EC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6BF02264BB70B90A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·大餐"
+			tasks: [{
+				id: "00F300000000006E"
+				item: "ends_delight:dragon_leg_with_sauce_block"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["00F0000000000065"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "680D4C4BCDBBDCFA"
+			rewards: [
+				{
+					id: "797F2FF3972A3203"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4C3B7F72BD72CF71"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "280D68D436FC8EA6"
+				item: "ends_delight:dragon_meat_stew"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["00F0000000000065"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5B2DFD35E0C5E4A5"
+			rewards: [
+				{
+					id: "2BF24AB61AE1D22E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28E93195B399A0FC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烤"
+			tasks: [{
+				id: "476785C53908D730"
+				item: "ends_delight:roasted_dragon_steak"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f末地食材树·紫颂竹花"
+				"&7获取：在&b末地&r采集&f紫颂竹&r开花获得。"
+			]
+			id: "3724CF250A2629F5"
+			rewards: [{
+				id: "0B7114B8EC094F48"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·紫颂竹花"
+			tasks: [{
+				id: "0838533EE1575CFB"
+				item: "unusualend:chorus_cane_flower"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3724CF250A2629F5"]
+			description: ["&7获取：&f营火&r烘烤&f紫颂竹花&r获得。"]
+			id: "00F0000000000023"
+			rewards: [{
+				id: "0AB82DFD84CC17D6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "00F3000000000025"
+				item: "ends_delight:dried_chorus_flower"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["00F0000000000023"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "37D8C13E99315309"
+			rewards: [
+				{
+					id: "2A3132BEE31DBB13"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "736F02958F4468E5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·花饼"
+			tasks: [{
+				id: "100D006F7AD3AED0"
+				item: "ends_delight:chorus_flower_pie"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00F0000000000023"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "05D6366BAACC67DE"
+			rewards: [
+				{
+					id: "2212EA39B0087B95"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "70CAA378C94621CF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品·花茶"
+			tasks: [{
+				id: "031180DA8DC8AA84"
+				item: "ends_delight:chorus_flower_tea"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3724CF250A2629F5"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f紫颂竹花&r获得。"]
+			id: "665ACF8DD607128B"
+			rewards: [{
+				id: "2676652B63B72E5C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5EFBF57E2539A445"
+				item: "unusualend:chorus_petal"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["665ACF8DD607128B"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "0DE73A897C4F7F33"
+			rewards: [
+				{
+					id: "795E4447FF2FAA6D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5CCA270478061A38"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "茶饮"
+			tasks: [{
+				id: "348E28FF1F305260"
+				item: "unusualend:chorus_tea"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["665ACF8DD607128B"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "1C914A3A685926C5"
+			rewards: [{
+				id: "4A9C0FD2955DF85E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "00F2A908DA64F659"
+				item: "unusualend:chorus_pie"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f末地食材树·煜光瓜片"
+				"&7获取：&f砧板&7+&f小刀&7切&f煜光瓜&r获得。"
+			]
+			id: "1E5D2F05C1D25A61"
+			rewards: [{
+				id: "61810E596F993C46"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·煜光瓜片"
+			tasks: [
+				{
+					id: "345ACD6069508F52"
+					item: "endersdelight:ethereal_saffron"
+					type: "item"
+				}
+				{
+					id: "72EDC12BB99BEF90"
+					item: "endersdelight:voidpepper"
+					type: "item"
+				}
+				{
+					id: "409C2D98B4C77739"
+					item: "endersdelight:chorusflame"
+					type: "item"
+				}
+				{
+					id: "63C40D60BB1E178F"
+					item: "endersdelight:amberveil"
+					type: "item"
+				}
+				{
+					id: "0D7B2941D6D27EDA"
+					item: "ends_delight:chorus_succulent"
+					type: "item"
+				}
+				{
+					id: "36CFBC10D78314E4"
+					item: "enlightened_end:glow_gourd_slice"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1E5D2F05C1D25A61"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "7D8202E0DC0D4B2B"
+			rewards: [
+				{
+					id: "5CDC4FCF1B930F51"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2AADB02CF871AA89"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "777A0FC0AE6E770C"
+				item: "endersdelight:amberveil_stew"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1E5D2F05C1D25A61"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "0A1CE77CDEEEE270"
+			rewards: [
+				{
+					id: "00EFC1318141AC30"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "307B8423FDC94887"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "咖喱"
+			tasks: [{
+				id: "56CFDFE535A44936"
+				item: "endersdelight:chicken_curry"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1E5D2F05C1D25A61"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "5D599EDD1699164D"
+			rewards: [
+				{
+					id: "1F4C5CF1FF596C1E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1268CD4C9E5D3BF6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烩饭"
+			tasks: [{
+				id: "427567258542D827"
+				item: "endersdelight:veil_of_flames_risotto"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f末地食材树·末影珍珠"
+				"&7获取：击杀&f末影人&r掉落；也可与&f猪灵&7交易。"
+			]
+			id: "121CA14D5A8E33B7"
+			rewards: [{
+				id: "39AD8A325E6A0E8A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·末影珍珠"
+			tasks: [{
+				id: "77C87B54C1BBE947"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["121CA14D5A8E33B7"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f末影珍珠&r获得。"]
+			id: "5A744311C94970FD"
+			rewards: [{
+				id: "19369D38BA6149B0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "37CFCFD9220B47A3"
+				item: "ends_delight:ender_pearl_grain"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5A744311C94970FD"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "26D91A294CC0AADC"
+			rewards: [{
+				id: "11BDC49824C57883"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品·奶茶"
+			tasks: [{
+				id: "43CD07B87283C4E8"
+				item: "ends_delight:bubble_tea"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["121CA14D5A8E33B7"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f末影珍珠&r获得。"]
+			id: "5AF02051C242F3A6"
+			rewards: [{
+				id: "238FA28D0A53F592"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "514127A8C7E7D50B"
+				item: "endersdelight:ender_shard"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5AF02051C242F3A6"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "30ACF72BC8A30BE0"
+			rewards: [
+				{
+					id: "055B2D48154ACD92"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "17D779D54BC7E4F6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面"
+			tasks: [{
+				id: "4F2AE36C02E24F7D"
+				item: "endersdelight:pearl_pasta"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["121CA14D5A8E33B7"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "25BE5555DF7C7347"
+			rewards: [
+				{
+					id: "7C7D92608D406B30"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2EE6C2BE97735089"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖菜"
+			tasks: [{
+				id: "7D95EBAB9C16413D"
+				item: "endersdelight:endermite_stew"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f末地食材树·跳跳贝"
+				"&7获取：击杀&b末地&r的&f跳跳贝&r掉落。"
+			]
+			id: "007DCBC117D4F2B1"
+			rewards: [{
+				id: "118D454D0A16E941"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·跳跳贝"
+			tasks: [
+				{
+					id: "2E8D5671AD0B1A9A"
+					item: "unusualend:gloopilon_slice"
+					type: "item"
+				}
+				{
+					id: "4E0B00521ED04AD1"
+					item: "enlightened_end:azure_berries"
+					type: "item"
+				}
+				{
+					id: "1E1624FA0111ED79"
+					item: "enlightened_end:elevibloom"
+					type: "item"
+				}
+				{
+					id: "560ADFCD27104DAB"
+					item: "unusualend:warped_berries"
+					type: "item"
+				}
+				{
+					id: "685BAF67074C0CEA"
+					item: "enlightened_end:squished_bouncer"
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["007DCBC117D4F2B1"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "3FDC04487432B8FD"
+			rewards: [
+				{
+					id: "68C53427FE1EC0BD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6383E7A9FA0AF5EF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜品·果冻"
+			tasks: [{
+				id: "32DAC56D1C1B6F3D"
+				item: "exquisito:jelly_ring"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f末地食材树·末影人眼球"
+				"&7获取：击杀&f末影人&r掉落眼球。"
+			]
+			id: "4A9AB44366791986"
+			rewards: [{
+				id: "07906731EE3C772C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·末影人眼球"
+			tasks: [{
+				id: "022B814EBF558410"
+				item: "endersdelight:enderman_sight"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4A9AB44366791986"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f末影人眼球&r获得。"]
+			id: "7A7655577E458C02"
+			rewards: [{
+				id: "3D047F1E9D149045"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "2858FF14CD4BF021"
+				item: "endersdelight:sight_fragment"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4A9AB44366791986"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "0CF0C566ED97AF41"
+			rewards: [
+				{
+					id: "054E2C2E97994222"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "027F221D69A598E9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "海鲜饭"
+			tasks: [{
+				id: "68C254D4C99C1F92"
+				item: "endersdelight:ender_paella"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4A9AB44366791986"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "2DFB0B6F8FCAE065"
+			rewards: [
+				{
+					id: "26544C5B7BC7A178"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "77C67728B77B01F0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冲调·麦片"
+			tasks: [{
+				id: "6631227320BDFC9B"
+				item: "endersdelight:twisted_cereal"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f末地食材树·潜影贝贝柱"
+				"&7获取：击杀&f潜影贝&r掉落贝柱。"
+			]
+			id: "168B452CF9F6C1BC"
+			rewards: [{
+				id: "010AEC45AB476BEA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·潜影贝贝柱"
+			tasks: [{
+				id: "6DDF5C3962FFFB5D"
+				item: "endersdelight:shulker_mollusk"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["168B452CF9F6C1BC"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f潜影贝贝柱&r获得。"]
+			id: "7251FFD0D72841C1"
+			rewards: [{
+				id: "7626C4670EA8FC31"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "595E7ACED2E40830"
+				item: "endersdelight:shulker_filet"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["168B452CF9F6C1BC"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "5C54699BECB7228D"
+			rewards: [
+				{
+					id: "2F59EA039AAD8C1D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4E7BFF07728EC32C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "填馅"
+			tasks: [{
+				id: "52A8FD59B21C3BE4"
+				item: "endersdelight:stuffed_shulker"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f末地食材树·抨棘贝软泥"
+				"&7获取：击杀&b末地&r的&f抨棘贝&r掉落。"
+			]
+			id: "14D0A6770941390D"
+			rewards: [{
+				id: "1D04C7804C5F3300"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·抨棘贝软泥"
+			tasks: [{
+				id: "141A0B8B533069F4"
+				item: "unusualend:lurker_sludge"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["14D0A6770941390D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "22DCCC7C79514497"
+			rewards: [
+				{
+					id: "1FEDECC8522261F6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "35E3100385399696"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "三明治"
+			tasks: [{
+				id: "205DE14F80DED16E"
+				item: "endersdelight:crawling_sandwich"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f末地食材树·鲌络克鳍"
+				"&7获取：与&f鲌络克&r交易或击杀获得鳍。"
+			]
+			id: "4C346B67BFA7466D"
+			rewards: [{
+				id: "00D25A003D28C67C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鲌络克鳍"
+			tasks: [{
+				id: "017D069D56768E47"
+				item: "unusualend:bolok_fin"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4C346B67BFA7466D"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "37F8BAC58F434B28"
+			rewards: [
+				{
+					id: "1526F02A1B7315C8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "46600E734812D3D3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "2848257A7A4E4101"
+				item: "farmersdelight:dog_food"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f末地食材树·诡异倭瓜"
+				"&7获取：在&b末地&r采集&f诡异倭瓜&r。"
+			]
+			id: "4A6A7ABC157F1C81"
+			rewards: [{
+				id: "2E8CE73C3350536E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·诡异倭瓜"
+			tasks: [{
+				id: "5A74D3CDC00EF654"
+				item: "unusualend:warped_squash"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4A6A7ABC157F1C81"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f诡异倭瓜&r获得。"]
+			id: "35E865AD7908DB9A"
+			rewards: [{
+				id: "74611087CEEBD736"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "4D890B2E4021E1AC"
+				item: "unusualend:warped_squash_wedge"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f末地食材树·循迹兽肉"
+				"&7获取：击杀&b末地&r的&f循迹兽&r掉落。"
+			]
+			id: "741A901D477DA0D5"
+			rewards: [{
+				id: "05FB9DFEAB8665D6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·循迹兽肉"
+			tasks: [{
+				id: "0D730326A3724994"
+				item: "enlightened_end:raw_stalker"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["741A901D477DA0D5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "10EE8DF051584BDD"
+			rewards: [
+				{
+					id: "52E730FD26BE7152"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3D593BEE2C715D29"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤串"
+			tasks: [{
+				id: "2850218E13EF9FB3"
+				item: "exquisito:raw_stalker_skewer"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+	]
+	title: "末地珍宴"
+}

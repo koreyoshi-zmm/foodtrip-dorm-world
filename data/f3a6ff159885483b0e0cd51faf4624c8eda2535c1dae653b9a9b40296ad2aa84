@@ -1,0 +1,15 @@
+
+[night_gloves]
+	#Range in blocks for highlighting sculk shriekers while Night Gloves are equipped.
+	#Range: 0 ~ 96
+	sculkShriekerHighlightRange = 24
+
+[rippleheart_rings]
+	#Maximum opacity of the active Rippleheart Ring glow at the bottom of the screen. 0 disables the glow.
+	#Range: 0 ~ 255
+	maxBottomAlpha = 50
+
+[jei]
+	#Whether JEI shows Relic Repair Table recipes.
+	showRelicRepairRecipes = true
+

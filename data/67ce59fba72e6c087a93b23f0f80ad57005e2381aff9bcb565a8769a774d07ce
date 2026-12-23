@@ -1,0 +1,359 @@
+
+{
+	"content": {
+
+        "mapper_rew_map": {
+            "type": "item",
+            "content": "minecraft:map",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 800
+        },
+
+        "mapper_rew_item_frame": {
+            "type": "item",
+            "content": "minecraft:item_frame",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 300.0
+        },
+
+        "mapper_rew_black_dye": {
+            "type": "item",
+            "content": "supplementaries:blackboard",
+            "amount": {
+                "min": 1,
+                "max": 16
+            },
+            "unitWorth": 300.0
+        },
+        "mapper_rew_recovery_compass": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "minecraft:recovery_compass",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4500
+        },
+        "mapper_rew_globe": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "supplementaries:globe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "mapper_rew_globe_sepia": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "supplementaries:globe_sepia",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "mapper_rew_vintage_globe": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "whimsy_deco:vintage_globe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "mapper_rew_antique_vintage_globe": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "whimsy_deco:antique_vintage_globe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "mapper_rew_steampunk_globe": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "cluttered:steampunk_globe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "mapper_rew_lunar_observatory_globe": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "cluttered:lunar_observatory_globe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6500
+        },
+        "metal_obj_reflection_pottery_sherd": {
+  "type": "item",
+  "content": "neapolitan:reflection_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_sun_pottery_sherd": {
+  "type": "item",
+  "content": "atmospheric:sun_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_succulent_pottery_sherd": {
+  "type": "item",
+  "content": "atmospheric:succulent_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_spider_pottery_sherd": {
+  "type": "item",
+  "content": "neapolitan:spider_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_snort_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:snort_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_snack_pottery_sherd": {
+  "type": "item",
+  "content": "neapolitan:snack_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_skull_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:skull_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_shelter_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:shelter_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_sheaf_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:sheaf_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_scythe_pottery_sherd": {
+  "type": "item",
+  "content": "atmospheric:scythe_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_burn_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:burn_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_danger_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:danger_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_explorer_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:explorer_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_friend_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:friend_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_heart_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:heart_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_heartbreak_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:heartbreak_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_howl_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:howl_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_arms_up_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:arms_up_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_archer_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:archer_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_angler_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:angler_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_scream_pottery_sherd": {
+  "type": "item",
+  "content": "neapolitan:scream_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_brewer_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:brewer_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_blade_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:blade_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_miner_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:miner_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_mourner_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:mourner_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_plenty_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:plenty_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_predator_pottery_sherd": {
+  "type": "item",
+  "content": "upgrade_aquatic:predator_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+},
+"metal_obj_prize_pottery_sherd": {
+  "type": "item",
+  "content": "minecraft:prize_pottery_sherd",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 2000
+}
+
+	}
+
+}

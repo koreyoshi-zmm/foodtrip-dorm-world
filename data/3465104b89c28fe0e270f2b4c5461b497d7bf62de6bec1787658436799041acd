@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:veil_mushroom"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:brown_dye",
+      "count": 2
+    },
+	{
+      "item": "minecraft:white_dye",
+      "count": 1
+    }
+  ],
+  "tool":
+    {
+      "tag": "forge:tools/knives"
+    }
+}

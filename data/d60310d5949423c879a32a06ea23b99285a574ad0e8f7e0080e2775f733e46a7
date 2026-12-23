@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "cac",
+        " d ",
+        " s "
+    ],
+    "key": {
+        "c": {
+            "item": "cataclysm:amethyst_crab_shell"
+        },
+        "s": {
+            "item": "minecraft:stone"
+        },
+        "d": {
+            "item": "terramity:iridium"
+        },
+        "a": {
+            "tag": "forge:gems/amethyst"
+        }
+    },
+    "result": {
+        "item": "cataclysm_spellbooks:bloom_stone_staff",
+        "count": 1
+    }
+}

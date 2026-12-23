@@ -1,0 +1,39 @@
+[Unit]
+Description=Food Trip Beta 2.8.0 Forge 1.20.1 (StarBridge)
+After=network-online.target starbridge-v2-agent.service
+Wants=network-online.target
+StartLimitIntervalSec=900
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=mcfood
+Group=mcfood
+WorkingDirectory=/srv/mc-foodtrip/server
+Environment=HOME=/srv/mc-foodtrip/server
+Environment=LANG=C.UTF-8
+RuntimeDirectory=mc-foodtrip
+RuntimeDirectoryMode=0700
+ExecStart=/srv/mc-foodtrip/start.sh
+TimeoutStopSec=240
+Restart=on-failure
+RestartSec=25
+UMask=0027
+MemoryMax=14G
+CPUQuota=800%
+CPUQuotaPeriodSec=20ms
+Nice=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+ReadWritePaths=/srv/mc-foodtrip/server
+InaccessiblePaths=/srv/mc-foodtrip/staging /srv/mc-foodtrip/backups
+
+[Install]
+WantedBy=multi-user.target

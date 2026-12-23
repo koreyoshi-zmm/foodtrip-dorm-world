@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:ice",
+    "minecraft:packed_ice",
+    "minecraft:barrier",
+    "netherexp:basaltic_geyser",
+    "netherexp:souled_geyser",
+    "netherexp:blackstonic_geyser",
+    "netherexp:ashen_geyser",
+    "#biomeswevegone:black_ice",
+    "#biomeswevegone:borealis_ice",
+    "ecologics:thin_ice"
+  ]
+}

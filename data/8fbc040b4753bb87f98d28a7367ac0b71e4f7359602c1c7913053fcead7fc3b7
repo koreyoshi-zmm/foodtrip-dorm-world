@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:sediment"
+    }
+  ],
+  "result": [
+    {
+      "chance": 0.25,
+      "count": 1,
+      "item": "minecraft:flint"
+    },
+    {
+      "chance": 0.25,
+      "count": 1,
+      "item": "minecraft:clay_ball"
+    }
+  ],
+  "sound": "minecraft:item.shovel.flatten",
+  "tool":
+    {
+      "tag": "minecraft:shovels"
+    }
+  
+}

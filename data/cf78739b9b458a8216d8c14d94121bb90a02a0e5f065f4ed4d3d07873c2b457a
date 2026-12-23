@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6B5749329CAA1A5D"
+	group: "3E080546E785CD75"
+	icon: {
+		Count: 1
+		id: "farm_and_charm:pitchfork"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "6B5749329CAA1A5D"
+	order_index: 3
+	quest_links: [{
+		id: "3DE28A7141FB1E3C"
+		linked_quest: "5C8AD4A7F6100F69"
+		shape: "netheritetier"
+		x: -0.5d
+		y: 2.0d
+	}]
+	quests: [
+		{
+			description: ["&l对普通耕地与各类沃土耕地均有效&r&l"]
+			id: "7B2A5DC059B2C665"
+			rewards: [{
+				id: "1D9DFD89286B4B19"
+				item: "terra_curio:water_walking_boots"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "滋润周围的耕地（含各类沃土耕地），作用半径是水源的2倍"
+			tasks: [{
+				id: "0FFEAB4237EE0898"
+				item: "farm_and_charm:water_sprinkler"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"    将多个筒仓竖直摆放，放入小麦，大麦，玉米或燕麦，等待即可。"
+				"    底部可以只有一个筒仓，也可以3*3摆放，筒仓越大越高，一次可以容纳的作物越多。"
+				"    关闭筒仓门可以让物品存储在内部而不是直接弹出。"
+			]
+			id: "17D5C42809D2E00A"
+			rewards: [{
+				id: "579C343D4B2CB685"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "irontier"
+			subtitle: "用于风干作物来得到酿造站的原材料"
+			tasks: [{
+				id: "428C6C5BA1064DDA"
+				item: "farm_and_charm:silo_wood"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			description: ["    用于绞肉或将小麦磨成面粉，另外，还可以用于回收马铠，粉碎原矿，原木去皮。"]
+			id: "64AD88E071A13B2A"
+			rewards: [{
+				id: "19C9753A1A671FF5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "16E7A1B7C94E500E"
+				item: "farm_and_charm:mincer"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"    搭建祭坛，召唤女仆，并用蛋糕驯服，多个好帮手！"
+				"    祭坛搭建参阅&c《记忆中的幻想乡》"
+				"    注意：女仆使用的坐垫必须是原模组的【坐垫】（点击可以查看配方）"
+			]
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:hakurei_gohei"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6C213D18A16A2150"
+			rewards: [
+				{
+					id: "21400375B98EDE77"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					id: "0C6ACCAD58539419"
+					item: "touhou_little_maid:smart_slab_empty"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "53FF11F6845B177F"
+					item: {
+						Count: 1
+						id: "touhou_little_maid:hakurei_gohei"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2BEA71D8B85FFF34"
+					item: {
+						Count: 1
+						id: "touhou_little_maid:chair"
+						tag: {
+							ModelId: "touhou_little_maid:cushion"
+							MountedHeight: 0b
+							TameableCanRide: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "种地女仆"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["095969F71941C652"]
+			description: ["通过有机肥料自然降解获得，也可以使用&d棱彩解药制作（棱彩解药桶不消耗）&r。将有机肥料放置于世界中，一段时间后有机肥料将会自然降解为沃土。"]
+			id: "3888D18B7F8627A2"
+			rewards: [{
+				id: "6CF021956BB1DADD"
+				item: "farmersdelight:rice_bale"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "将其上种植的作物生长过程随机加速"
+			tasks: [{
+				id: "301FC519CE28892C"
+				item: "farmersdelight:rich_soil"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"在堡垒遗迹开箱获取"
+				"或由忘魂肥料在下界静置转化获得"
+			]
+			id: "076264A191986083"
+			shape: "diamondtier"
+			subtitle: "让某些植物蔓延"
+			tasks: [{
+				id: "58601BB72B0A2ECA"
+				item: "mynethersdelight:resurgent_soil"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68283F317A9343AE"]
+			description: [
+				"    基本功能和沃土基本一致，但催熟降解效率都更高。其上方收获的作物有 20% 的概率双倍掉落。放置后有概率将周围的沃土转化为无尽沃土。"
+				"    通过合成获得。"
+			]
+			id: "41C1A349E7D72B59"
+			rewards: [{
+				id: "5E09E76991CD9B22"
+				item: "vefc:the_ash"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>狂野生长"
+			tasks: [{
+				id: "3B10927835133A49"
+				item: "enigmaticdelicacy:infinisoil"
+				type: "item"
+			}]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>无尽沃土"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			description: ["    由神秘凝胶驱动的苔藓傀儡具有让身下作物疯长的能力。"]
+			id: "3B09EC72C954E89A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A10405F56744E0D"
+				table_id: 6490794429142742517L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "加速作物生长"
+			tasks: [{
+				id: "72BFC23E656643E7"
+				item: "legendary_monsters:totem_of_moss"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"功能与沃土一致，但效率更高"
+				"破坏暮色树木底部的活根方块获得活根，与沃土合成而来"
+			]
+			id: "1D1D9E3CE888E99F"
+			shape: "goldtier"
+			subtitle: "暮色森林的滋养"
+			tasks: [{
+				id: "554A8EC67B14B3C5"
+				item: "twilightdelight:twilight_rich_soil"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"使用沃土和云块合成，还可通过雷击方式转化沃土为气象沃土"
+				"气象沃土上方种植的的蘑菇会被转化为云蘑菇菌落"
+			]
+			id: "2D20A246042858C7"
+			shape: "goldtier"
+			subtitle: "为某些作物供应能量"
+			tasks: [{
+				id: "1D3AE253C62C97B4"
+				item: "delighto_flight:weather_soil"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"海雪：使用黏土球喂食海猪获得，也可以在渊海陷窟的战利品箱中找到。"
+				"淤泥：在渊海陷窟底部挖掘获得"
+				"放置在水中，用于种植木鱼花"
+			]
+			id: "38A2D49E36BDD915"
+			shape: "netheritetier"
+			subtitle: "渊海陷窟的富养精华"
+			tasks: [{
+				id: "37CB4380C676AFF8"
+				item: "kaleidoscope_cavescookery:fertile_sea_soil"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+	]
+	title: "刀耕火种"
+}

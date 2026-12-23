@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "state=idle": {
+      "model": "immortalers_delight:block/rotating_roast_meat"
+    },
+    "state=finish": {
+      "model": "immortalers_delight:block/rotating_roast_meat"
+    },
+    "state=lit": {
+      "model": "immortalers_delight:block/rotating_roast_meat"
+    }
+  }
+}

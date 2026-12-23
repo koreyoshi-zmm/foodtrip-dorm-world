@@ -1,0 +1,25 @@
+
+[gameplay]
+	#是否按打单机等级解锁自动化功能（false=全部功能直接开启）
+	levelBasedProgression = true
+	#订单优先级：PRESTIGE=报酬优先, FIFO=先到先得
+	#Allowed Values: PRESTIGE, FIFO
+	priorityMode = "PRESTIGE"
+	#最大同时处理订单数
+	#Range: 1 ~ 10
+	maxPendingOrders = 3
+	#自动接单延迟（tick，20tick=1秒，默认200=10秒）
+	#Range: 0 ~ 1200
+	acceptDelay = 200
+	#自动洗碗的脏盘子数量上限阈值（1-10，默认10）。
+	#实际洗碗阈值以排班表设定为准（排班表默认3）；本配置作为上限，
+	#排班表阈值不超过该值时按排班表生效，因此默认给到10，避免玩家调高排班表后仍被旧默认值3卡住。
+	#Range: 1 ~ 10
+	minPlatesToWash = 10
+	#女仆好感度每级的收益加成比例（0-1.0，默认0.1=10%，0级无加成，1级+10%，2级+20%，3级+30%）
+	#Range: 0.0 ~ 1.0
+	favorabilityBonus = 0.1
+	#女仆对话气泡冷却时间（tick，20tick=1秒，默认200=10秒，0=无冷却）
+	#Range: 0 ~ 1200
+	bubbleCooldown = 200
+

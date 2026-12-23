@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:ditchbulb"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergarden:ditchbulb_paste",
+      "count": 2
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

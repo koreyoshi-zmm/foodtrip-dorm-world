@@ -1,0 +1,26 @@
+// 为所有带有 XXXX 标签的物品添加工具提示
+ItemEvents.tooltip(event => {
+    event.add('#create:upright_on_belt', [
+        Text.of('受欢迎的食物，可在悬赏板提交').green().italic(true).bold()
+    ])
+    event.add('#kaleidoscope_cookery:meals', [
+        Text.of('森罗菜肴，可在悬赏板提交').green().italic(true).bold()
+    ])
+    
+    event.add('#vefc:sea_crops', [
+        Text.of('海洋作物').aqua().bold(),
+        Text.of('查阅作物图鉴以了解购买条件').green().italic(true)
+    ])
+    event.add('#vefc:advanced_crops', [
+        Text.of('高级作物').lightPurple().bold(),
+        Text.of('查阅作物图鉴以了解购买条件').green().italic(true)
+    ])
+    event.add('#vefc:ancient_crops', [
+        Text.of('远古作物').gold().bold(),
+        Text.of('查阅作物图鉴以了解购买条件').green().italic(true)
+    ])
+    event.add('#vefc:vip_crops', [
+        Text.of('至臻作物').red().bold(),
+        Text.of('查阅作物图鉴以了解购买条件').green().italic(true)
+    ])
+})

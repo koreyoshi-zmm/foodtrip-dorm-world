@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:indigo_mushroom_colony"
+    }
+  ],
+  "result": [
+    {
+      "count": 5,
+      "item": "undergarden:indigo_mushroom"
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

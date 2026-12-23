@@ -1,0 +1,106 @@
+{
+	"content": {
+
+		"gardening_rew_stone_shovel": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "additionaladditions:rose_gold_shovel",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 700,
+			"nbt": "{Damage:0}"
+		},
+
+		"gardening_rew_stone_hoe": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "nethers_exoticism:kiwano_hoe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 700,
+			"nbt": "{Damage:0}"
+		},
+		"gardening_smc_hoe": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "smc:broccoli_hoe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1500,
+			"nbt": "{Damage:0}"
+		},
+		"gardening_rew_rotbulb_crate": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "dungeonsdelight:rotbulb_crate",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1000
+		},
+		"gardening_rew_magebloom": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "ars_nouveau:magebloom",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 400
+		},
+		"gardening_rew_ethereal_saffron": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "endersdelight:ethereal_saffron",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 300
+		},
+		"gardening_rew_torchflower": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:torchflower",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 100
+		},
+		"gardening_rew_years_amber": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "dream_relics:years_amber",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 7000
+		},
+		"gardening_rew_pitcher_pod": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:pitcher_pod",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 100
+		}
+
+
+		
+		
+
+	}
+
+
+}

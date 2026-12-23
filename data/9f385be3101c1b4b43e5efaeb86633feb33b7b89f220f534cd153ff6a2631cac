@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "enigmaticlegacy:astral_breaker" },
+  "base": { "item": "enigmaticlegacy:abyssal_heart" },
+  "addition": { "item": "enigmaticaddons:primeval_cube" },
+  "result": { "item": "toward_deeper_abyss:abyss_fragment", "count": 2 }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:is_beach",
+    "minecraft:plains",
+    "#structure_layout:extra_beach"
+  ]
+}

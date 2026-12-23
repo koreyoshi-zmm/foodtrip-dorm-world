@@ -1,0 +1,1555 @@
+{
+	autofocus_id: "6861B619C33A1EAF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2E2B0AB1FEE68EEF"
+	group: "7D11BAB60131C034"
+	icon: {
+		Count: 1
+		id: "minecraft:player_head"
+		tag: {
+			SkullOwner: {
+				Id: [I;
+					-1314121683
+					1345146099
+					-1888498677
+					1299865154
+				]
+				Name: "Daphne3510"
+				Properties: {
+					CustomSkinLoaderInfo: [
+						{
+							Value: "http://textures.minecraft.net/texture/61cc84f9741e271f3625a1542f9bb0aa0edcb35287929678bfbfe7e720d2fafb"
+						}
+						{
+							Value: "slim"
+						}
+						{
+							Value: "http://textures.minecraft.net/texture/28de4a81688ad18b49e735a273e086c18f1e3966956123ccb574034c06f5d336"
+						}
+						{
+							Value: "null"
+						}
+					]
+					textures: [{
+						Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NDE4ODM4OCwKICAicHJvZmlsZUlkIiA6ICJiMWFjMTgyZDUwMmQ0Y2YzOGY2ZmNjMGI0ZDdhNWU0MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYXBobmUzNTEwIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYxY2M4NGY5NzQxZTI3MWYzNjI1YTE1NDJmOWJiMGFhMGVkY2IzNTI4NzkyOTY3OGJmYmZlN2U3MjBkMmZhZmIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOGRlNGE4MTY4OGFkMThiNDllNzM1YTI3M2UwODZjMThmMWUzOTY2OTU2MTIzY2NiNTc0MDM0YzA2ZjVkMzM2IgogICAgfQogIH0KfQ=="
+					}]
+				}
+			}
+		}
+	}
+	id: "2E2B0AB1FEE68EEF"
+	images: [
+		{
+			height: 4.0d
+			image: "upgrade_aquatic:textures/particle/sonar.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: -10.5d
+			y: -7.5d
+		}
+		{
+			height: 2.0d
+			image: "quark:textures/emote/yes.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.0d
+			x: -8.5d
+			y: -6.0d
+		}
+		{
+			height: 20.0d
+			image: "ftb:textures/ftb8.png"
+			order: 1
+			rotation: 0.0d
+			width: 32.6d
+			x: -10.5d
+			y: -7.5d
+		}
+		{
+			height: 1.0d
+			image: "lethality:item/flowey"
+			order: 2
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			height: 1.0d
+			image: "lethality:textures/mob_effect/bmmode.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.0d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			image: "simplehats:item/hats/floatingstar"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: -6.0d
+		}
+		{
+			height: 22.0d
+			image: "unusualend:painting/starry_void"
+			rotation: 0.0d
+			width: 34.0d
+			x: -10.55d
+			y: -7.5d
+		}
+		{
+			height: 4.0d
+			image: "ftb:textures/title.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: -10.5d
+			y: -3.5d
+		}
+		{
+			height: 5.0d
+			image: "ftb:textures/title.png"
+			order: 5
+			rotation: 0.0d
+			width: 20.0d
+			x: -10.5d
+			y: -12.5d
+		}
+		{
+			height: 1.0d
+			image: "smc:textures/mob_effect/star_light.png"
+			order: 5
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.0d
+			y: -9.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "vefc:immortal_heart"
+			id: "6861B619C33A1EAF"
+			rewards: [
+				{
+					id: "1791140C7E587FEB"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									726469649
+									-2061351616
+									-1875013423
+									1025499442
+								]
+								Name: "Liyi_123"
+								Properties: {
+									textures: [{
+										Signature: "aYkZTtFh8GQ2ps2EYqj9bm+tJU/rVP3reoZK8+uPSLE04nKvJuamerdfxbvYQb89SVVABQr6fgWFxSsfN9Ysm290LpzGwbjv/HWadlHMCWHHDpIuyc1qfS1Z3mSLuIBcRsNAHMguZm6t1dsnleu+voIhyQIy/heMI0IDss3e7vx/jSH/HXJUDx4LVSTZnQ+ToAfiLQesvdGuGIPXBBF8zMej3CtyYrYHGJAK1IyCHtMpIXw5UhihZXfhscePpgUFe18mdopbGM275f7HzIXNxUam7Qb05UBpzWTCB63fFK5DVv1i1zhG1Km9nneImSClp5OoqXLOagGc9a3h80LiqhsOVNBYO4o45VHyNaFOwLEiixIxRrmdFhgueTSoQujaBgMdBzZh/Iao5Mj40BX2eDk+Qj1ZOwEH0RjmggvJjM7tng03kk7FZuBYxwbwUyhdUYwyNF7H45faVPK7bZWsLmdcz+7zM82TGoLQN6IMoXcRrimJRRI6vQKdd72Z7hOElWjfhGUqDunDgk22AUIpR95+8U6PUniZJf2t+2QvDEYvL/RrUsDPPu8Z7Q6KynkecjKDANRKXyqrxzVyzWbSN7ZBG3Gio/+zGE+T0fKHfj27wzZGjGfcrsqLN5GY+GupaEVEUcCoUn4/vYQkbBMOPvaUucakJvgXXI1UIThDw+k="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzMzMjc4MiwKICAicHJvZmlsZUlkIiA6ICIyYjRkMGMxMTg1MjI0NTQwOTAzZDkwZDEzZDFmZTEzMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMaXlpXzEyMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mYTVkNjcwZjAzNTBlMmIyOTg3MWQ2M2I0ODg4NjgzYWZlNDg0N2ZiZThkNzIzYjkzM2MyY2NmNWZlYWMxMGNhIgogICAgfQogIH0KfQ=="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37F6F9F8B5B44458"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									-2057630523
+									-56603908
+									-1268129032
+									-1727540972
+								]
+								Name: "Nyamu_Yutenji486"
+								Properties: {
+									textures: [{
+										Signature: "RqeEAfNN6DOjy4+XdwwGVY4YqmUmYjHwN0h8XwTsFit8Tc7KRSANBuhEeSsM17l5USgsQ3hOi5tgI7ec5psCpT9zQjRxkH5yjexNvKF16oQxsnFAZoLiGi6GX8THjw4JieOy0Rw5A0VAKVa2Hobq+hhdCAZd60c1q3iYVTm4WhWAg+ZKPFfocP7jmHDgungg6wmT5aTLb83kbe/4EpOMGNuOMNSUtRPnX2XZ7oISZ2NHWP6TuNC2PZPfN6AHDnqaSL33XfFhSMFEuGUpNNIUB5iXIHGMGKmrgU7inp0HVscMIQ/HkGgTYKVJxRmJDEW8nUsCFtbQe90TuN23UsnHkORXXOLj5sF1KM4Y1jaia+AehW/OGuk085Pyujhs1aRacC6obq7AZmFNmpu/XsyU1gTsxB4G7pFWGiJL+ta2q6Tjt0k68OEiT5n3XQFTgkivncnH55D9Mzx6d1X9HGAVzG75F3KrbQhnnE5EFQ9hx1XB8MT+aBZ82+6IxG4vbrKJTlyHwxiZuGeTn67nviwW9A5IoxDXQMUqkcxt431VonFO6fWJOwo/XlZsC4z1egcuRPKKQjq8hQcVk5sOioFmYzTLGEWyojyOs5DBc43VP88mVHVtrrSjkiVdrViHqMiX5JgTrsDFVYFMa6A9a3v9WB7N+mH2bgTL+19pSzBozUE="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzM2MjkxMSwKICAicHJvZmlsZUlkIiA6ICI4NTViMGNjNWZjYTA0YWZjYjQ2OWUyZjg5OTA3ZDExNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJOeWFtdV9ZdXRlbmppNDg2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhhNmNhZTM5YTYyYmQzMWU0ZjAzOTEwZDM1MTJiMTQ2ZmY2ZTE1MzY0ZGE0ZGEwZmNmMzUxYjE4YTFiMTA0MDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOGRlNGE4MTY4OGFkMThiNDllNzM1YTI3M2UwODZjMThmMWUzOTY2OTU2MTIzY2NiNTc0MDM0YzA2ZjVkMzM2IgogICAgfQogIH0KfQ=="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "087D4188E70D36D5"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									-778715901
+									678904699
+									-1498975490
+									-114213334
+								]
+								Name: "Wu_Tong2333"
+								Properties: {
+									textures: [{
+										Signature: "hBhOgn0urijycQq+CRMtR+83qc22YS6L6Go8SdJlovRjqTajp450BWv0OL3roR09Y+l0xxde1YLE7/jJemzQdaYlKEJj2zBFWuvGUcAhebfmhWRWmg2cOUv/QVi14YuKonfawy5LHLxrgeQLOeyIUe9CQ/ysOho8pkfE57ADbz7QM9wqlvv3xhWks9XbUNbbCks4V2UwcJAxeQ0h5p+h+Kw3bfb4XX67dZnp2F8h3k7nxBfgdcSfUZwtiKPj/zSfX9170lV+UOXOUIo6ezV48/3Z4bXKvbknrjYPbGmXOU+VgtG76ZHKozOCmlBvDuBk9Fowbhuje2zlpAK5/9pGh9B+ScbaOwWPGL+JaXlx9TKfSJhSaQaJwbpC3GQZRFVWeUD/bNzMtMPMrl5kGT1o46QGqBwvl9FDCJJRpctuNTQ9mo5xuO30+sFEfRQ5JTD8JgTWpZDJAgFHbXEHhXA2IGBeVORTaV4QV8tDomwS27qzvckieOtPsGvUNtk7HifYAsUA+y6rxSks0F+AEPnsM6/xlQKNeIa858HHX+Iu3c3cruA+zfR77nzmp5q8LmlpH+Va5FJ68ceoMLQVZf/MfiL6MObOrrbkZmcdurTcYLGaY4ZSHjCc5ir634UZ8WjfSJfPwitgUkjo8Bo9empg5+iMj3n5XT093QAhCx2a0I4="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5Njg4MTM5NywKICAicHJvZmlsZUlkIiA6ICJkMTk1YmQwMzI4Nzc0MzdiYTZhNzcyZmVmOTMxM2UyYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJXdV9Ub25nMjMzMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xNmM4N2JlODgwYTJhYmYyODFlOWI1M2RjYTFlMjA3YzJjMzkzZDY4MWE3MTg0NmYzZjA2MmZhMzFmODc2YzA0IgogICAgfQogIH0KfQ=="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56353BA51CB7369E"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									31550512
+									-341160207
+									-2069827213
+									-1498120582
+								]
+								Name: "jiangwangnian222"
+								Properties: {
+									textures: [{
+										Signature: "aQqImisdIYSnl6rXrDmn4Py77WDcQt+3qJixsNvwz2KBXoVPAsJxeyCNRxxP/gROLs6tHThky26cdf6/bXwDRsl1aEgeKKhE1fnI5CjFLLnQK61JrYBttVaEX+TGoHAnrqSAuB7lmL5dWcq1r9u+ygMnpVC6o8Z5o/MJ9wwPX1b/L+LUNi0cJ9jGXRfFFE2KGSBq+DsrPMJ2aMNCZlVyAyZ52JfJjerd45sCr4KbvDERSvWkxJewgejKRTVRUzSAPT1OIGoGmJwuzvuLhcwXZw3hiaYynLP9LVFpa8og5Y9x3jD5BYLzHsF8jZ+rwTL6ggoV6UG9Cknd48OfxVOXczNfoSHzdg45zuB2devUxR67KTbhCYfLiVY6TW5cyM9/RbXc+w+B+Ju+bHrtsBOge81d9pOrf7LFsKxaMKVGlEFq5clYGXr5/to75W/ASqyhW+DVI+ZvX6z3xuBi4/ytq4pclX58821ExmlNqSgXd14YiKB+4RuXqnr2zO5V37bb/s7hi7c85blFJ+v+BPp1HbaSYXFBVs+kEff8FxBEozn+kTIJBdZSvVHK76aleg9jfIQGJLOn7vpW/9hNj4SsaRxoB09SLXQI14kFEm3OvxuhbshQD9fla6p0gRJBz8ytxspMLCaT+a8vTG5pl0PS9Y3S2XQV5G1CruTyPa2jVTQ="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDAzNzgyMzI5OCwKICAicHJvZmlsZUlkIiA6ICIwMWUxNmMzMGViYWE0ZWYxODRhMGYxNzNhNmI0N2U3YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJqaWFuZ3dhbmduaWFuMjIyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNWI1ZmJlMWMxYjIwNDA2NjU4NmRiODU1YmZmZGU0ZGNiYjRkZWMyZjhjNDI1MTliNzg2OTE3YTA0OWI1MmYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NjliN2YyYTFkMDBkMjZmMzBlZmUzZjlhYjlhYzgxN2IxZTZkMzVmNGYzY2ZiMDMyNGVmMmQzMjgyMjNkMzUwIgogICAgfQogIH0KfQ=="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7788D94E9E6F6C35"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									1803879667
+									-287094244
+									-1902526023
+									-382875778
+								]
+								Name: "ZhenFengOwO"
+								Properties: {
+									textures: [{
+										Signature: "uIjg6m3saYN2nJUL2nEs22/UAucCljHdNdUsy1mYl8QOkVZ8emcYOS1HUOag6fe9H7BVvyOf9rdL9FmWmTShcsSGfUyX/jZkrveSbpPab6r1jVCt596hlyuMhnDb1/R3IPuLATnCI0ctjmPyh2W8kR1Z7xxn2uNtu14SoMgqecYQtHJWSXGZ7KTTmYmFraG24xy8bk69O5JbCUZfAq1TC4rRAden64sX5vnJY64yvoiw9EWNmtuHHgnIL7M8hfN4cXzfmmBvym1W8qO+VipMGlb0szXQXIEY/IFLYUPZEXmS0f/+GvYjznScE0ywze+nEKum+naRS/v6VAV8VvBgUQlNMLmgZ6g7SeKVXPSoO64eaZBHeXOVIk1tSvBBp8fsYSSAzhNrzaTrLT8eXM8By3NZr/VW53x72QtortaY5+jKn39OjEKX0TL7hH9/SWkL8wTfT4Rfi4R4g/EXFRnlErHNTYuE/Jjasxy5KJBRH9mPNCtVCeg4tzNAd70M5wp4/YnxDcJpHSZ9Jvp5c93j7zxgC4uaJIFhry0Xp8Cql4OJiIISCNKdX6ts68Thgtq4eEJalKvNVtbsfia5xbJbiDtoew1/JL/wwmsK//gB5YaNHyVbK4qkf8/JCADJmw11G4xMivpEXTZXN8B2pg2wqKZhNCtLRejhH1XtbJsJz6k="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5Njk2MTg0OCwKICAicHJvZmlsZUlkIiA6ICI2Yjg1MDRmM2VlZTM0YTFjOGU5OWMxYjllOTJkYzc3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaaGVuRmVuZ093TyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80NzQzNThkMTJiMzZjNjIyNWYzMTkyOGQwNGI4MWQ0MmNhYjBiZDY2ODg1YmY2ZjRlOWMyNTgwMjI0MzkyMGNhIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDlkODJhYjE3ZmQ5MjAyMmRiZDRhODZjZGU0YzM4MmE3NTQwZTExN2ZhZTdiOWEyODUzNjU4NTA1YTgwNjI1IgogICAgfQogIH0KfQ=="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1D1F9BBFD6CC70A9"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									8145045
+									1350714555
+									-1941715216
+									1392253223
+								]
+								Name: "Wrays"
+								Properties: {
+									textures: [{
+										Signature: "STbBFIRDkaQ1MJitSGtVu2Bc1qOx8RRGjJUpFEWeoIFEKxCIjrGmdXI/hflZtI3ksEaj75ZF3WnE1O5gURt3pX0qs8KP50iyHgxmMlU4UQlr1U4tZFwbX802LxjQrwJvgGYH3jmR0qsRa1YSzYSS1eNdjV3xRCMf6j0tQ8bpINdgaDC9agfU+BLWLGbcRb30t//6x2HE1QfmotB3rQNI+VXQ3cqN8HP3b1OA0fJZjIlmmxAW1awkKUufKO8fcfa9AYhePZVsSrbGJsNR1fmxUSA8purUaKZQMDjalGfnuk6qlAaxVXWBjnxgPB6zgrcssllOflxPcKtnxtSpC6/3Oc6DGGBAjvmPdD0pij4KJr3jNceLX8z6yVne4rR44sZHAKawLVhkD00q0f4pHjnyGfkTVpRt/d+Tv0TTPV4zBUNdCqRrUarqzQtkzUdnitxfSQPlBUXoNctu9+9tNWZF/kgjiHF9pU8CySpsSOes5jpd97npUd0PnpDVvkZ52IYRsVaCAwFoLzEq003i9Cu15lgE08GzivPjwIko/PC9MjbtvOsQbfayXbCcvld2eVA6ZMxu8nWwOIN60vn86l1QbPzw6MQaxhuk0/pZe126hiXah47dUWBcd2fWTwTF2kmIHYBfGN4+rShdqkPRdeuRhR2gMoLFl3lNEBuTtv5ukB4="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzIyNTY1OCwKICAicHJvZmlsZUlkIiA6ICIwMDdjNDg5NTUwODI0NGJiOGM0M2M2ZjA1MmZjMTkyNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXcmF5cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMjZjNjE3ZmRlNWIxYmE1NjlhYTA4YmQyY2I2ZmQ4NGM5MzMzNzUzMmE4NzJiM2ViN2JmNjZiZGQ1YjM5NWY4IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "28F72338A0076F07"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									618807668
+									-337955901
+									-1718009492
+									-774363736
+								]
+								Name: "lukiyoo"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "76F5257B63F5F316"
+					item: "smc:easter_bunny_egg"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 3.0d
+			subtitle: "&d同样感谢QQ群、Bilibili的其它小伙伴们！香草纪元：食旅纪行因为有你而变得更好"
+			tasks: [{
+				id: "1C3B40CB3C281997"
+				item: "vefc:immortal_heart"
+				title: "&6&l特别鸣谢"
+				type: "item"
+			}]
+			title: "&l&a感谢ta们和广大玩家对于香草纪元：食旅纪行的支持和贡献！！"
+			x: -10.5d
+			y: -7.5d
+		}
+		{
+			icon: "kaleidoscope_doll:computer"
+			id: "28204FE30D08223D"
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "352B1ED6D569BE20"
+				type: "checkmark"
+			}]
+			title: "&6程序、技术支持"
+			x: -19.0d
+			y: -4.0d
+		}
+		{
+			icon: "cluttered:bee_lamp"
+			id: "68DB21E502C7A7F0"
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "7471A77AD4572C4B"
+				type: "checkmark"
+			}]
+			title: "&a建筑支持"
+			x: -10.5d
+			y: -3.0d
+		}
+		{
+			icon: "smc:rainbow_cookie"
+			id: "00C81ADD1A1E8326"
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "67A4FC0FF829543D"
+				type: "checkmark"
+			}]
+			title: "&d美术、资源包支持"
+			x: -19.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "lethality:skysplitter_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "565BD3EFBFD65971"
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "0CF63B6F4A3A9E9C"
+				type: "checkmark"
+			}]
+			title: "&3任务、攻略支持"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			icon: "terramity:crystal_heart"
+			id: "771D894BF9C9663E"
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "70153036347DCFC3"
+				type: "checkmark"
+			}]
+			title: "&b社区支持"
+			x: -2.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-269091665
+							-2048241831
+							-1981704986
+							570835199
+						]
+						Name: "CALLKLAS"
+						Properties: {
+							textures: [{
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMCwKICAicHJvZmlsZUlkIiA6ICJlZmY1ZmNhZjg1ZWE0ZjU5ODllMTk0ZTYyMjA2NDBmZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDQUxMS0xBUyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xZDE2NjE0ZGI0MDgxMjFiYjJjZTVjMmY5OGE5NDQyMGViNGU1Y2MyYTFjZTIyMzFjYWRkMGZmYzZmN2E2MmEzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+					display: {
+						Name: "{\"text\":\"CALLKLAS's Head\"}"
+					}
+				}
+			}
+			id: "106030279160EB70"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "222C159241A0D1D0"
+				type: "checkmark"
+			}]
+			title: "CALLKLAS"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							43779598
+							825510610
+							-1377021813
+							-1185145707
+						]
+						Name: "tantantana"
+						Properties: {
+							textures: [{
+								Signature: "GxJaX5NOv2Iu+dJAQv6UyszWWiLoyfxtYGAfOk24XzQysgPR1XTwbJxddlenxznD/f44lTlG4LqXiIxR84pytadyoAs/8NCCZqehycQXBxE35+Dkm72GZjAIupZ7U5Rg/8B9nqpGRZ3gGD2IGj13pmxRloZcphMRHS/yGiEycBhiYJ8E+K7raEcTvrfiNVGHokWSoisxrdAVsWRbwcl7apO5rdUaRb7YON5GpQmoeiLdeD7V4gA8VcRQEZHjnq1uo4j8zLQ4J2s86qXBex/Ze+PZNZzJkjjpJNsIpEReVdKrLJCVDwdh3IlmY8yH+oPkcH8hXZdYN2d3JZjcHswuuYOIZWW+9IZ9GOB9j9uN9cZD6Xot3EbCdgJx6qc58Z9MfhSVoqqG6xMwIrb1smjjfG5Wp5gg1iy1ZMLR3yn98Rwax1C1L2NNBxAndlUa5lf1VGoIryZzoQMgb/sLGTZYiKtxSjrDRhhPmI+F4ysQtbflz48xdkUo8UrgLvbnnQ1ofcRqyNQQsTzMXa6C+tmZQCYYXpArD5lP/vB+npuo0FSO3c99egSix+VEi/N9VR7qhbzuwEOYRrdqqBgXIa3QBKHJpJEZxwcYxVn84DQSzOxJmgWOUnpBQVKlo1b7j7eYYOIXue0guJQ8r0Qegk+BaUlveiws9UwB51mfIHOsuFM="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5ODQ4MjExMCwKICAicHJvZmlsZUlkIiA6ICIwMjljMDYwZTMxMzQ0YWQyYWRlYzUwOGJiOTVjMWM5NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0YW50YW50YW5hIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRmM2EzOWFlZmRlYmMwMDc5Mjg1OThhN2E1ZmRlYjkyMWNlMjIwYTQ3MTMxOGI3OTI4YzAyNTQ0NjljNjJiZDciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "62D6B186035C1B20"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "4FD3A06F8F75E59F"
+				type: "checkmark"
+			}]
+			title: "tantantana"
+			x: -13.5d
+			y: -2.25d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-911975464
+							1941653550
+							-1135627293
+							259011332
+						]
+						Name: "FN5577"
+						Properties: {
+							textures: [{
+								Signature: "H3FtNVn5LWMf3Zdrc4jdS63Hy3K2Hulg5+x+21ZOwgezt9IAWgPtwH6VWfLGCXdukZWjhrZweuQZcHoCCrr4kcVYeoAmrSrzzG6Sq2VgS3Zn1jGbAuzniaLEJp/d73QjSw3cJATGu2B0dte+jcz/9z8NeVid/6HbjvguIApX/XKkRk7L+WGPBDo+rNSrS3tSdfZC0+VuId055bYyppaWU1KsZIh3b1JqHAc9UO10Jxbt4/DfJCTjd19KEHCBBrAOtc+rUFIaqVhaU/34htSLd5ZXqv/6ttv1ux6xxYa5Ex5ZsVwCM1m9j00ZheP3ChY36nB41tIEDJ40NgjMaVAj1DdllrKBx0xVRt51CfS3BbxRjNhbJ55Zl9ZRk52BhstW5fa/wuYx58ATc4WD5NVVzjVCmNcWjnMsuJPDqZe9IKAhP+WCFC4Q07jcRj8xc1cYOBy8NbThx52WZfYTvNA1+GzwKUhv5ZhtOucIx9OnNygQk/xs/c0mwUmtdvoxMOzjctNuhZtcw7l7hDtEl4ylzr5UMLAxQ72tJ4CwLD554jnghRRLI3Kk9FUcBwxy8PEjlLCxd5i97N6xkkGplxd/qunY72LdFuJhw2NO//in/p04Owx5wCWYEHDyoCNqTpKXITjVUAC4r5zFr9pvv4vRQjhlOM1b/PA1crEJDR999aI="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyNTI2NzQ1OSwKICAicHJvZmlsZUlkIiA6ICJjOWE0NWJkODczYmI0ODJlYmM0ZmIzZTMwZjcwMzMwNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGTjU1NzciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjNmNjU4Y2FhYTJiOWVlNDcwODg2OTY1M2I0MWJlZjNiODFmN2M2MGM2MGI5MjFjYzdiNzc0ODVkNTM2OTAxIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkZTRhODE2ODhhZDE4YjQ5ZTczNWEyNzNlMDg2YzE4ZjFlMzk2Njk1NjEyM2NjYjU3NDAzNGMwNmY1ZDMzNiIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "0EA94D176A03D14D"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "2EAE2F0476F81627"
+				type: "checkmark"
+			}]
+			title: "FN5577"
+			x: -13.5d
+			y: -0.75d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1170721819
+							703614101
+							-2016328579
+							1057883103
+						]
+						Name: "MoriMorii_"
+						Properties: {
+							textures: [{
+								Signature: "HPMUWbSMONGf7z1ff5c4hSjgSbOLRB8F5SdUn6SXeN8bsYCb6nRGverH3S4j9owuKEVPBxcMxCV7qd7uuB2yO7Sye/VWJpPTREnZQHnVY5YEqmpAkRkQ4MGNw8vuiQoAHfIOQghCoOSlr1CKtL3FTKKP3s8ML6ZvqhLZ49Upuf/j0FD1n2+tW3oMMJ3bufjc3wn4tK17aAhEh/HnyYQBCEgjDY89MUa+OsJ+LSuN3TE313r2qaLCfN4f2w/GsTHujYNn4LrOHko7PMFchSixTfY60/zwTjBSu3v0CNcJKNWgaWHMisN/EGp3Ti6j8VKkIovKOwuLKMEKyrQb/tz99lHQnZtdqjaDUVcwjkMngNgow3eKOgbon+oVdxubTMl7sfqGg7t3M3IYPCNPrn1x/LD1YrqveI1r43jsaknCzCtsQ4ahoCUbpAku8ITnlZHExQeDudvR2YEN2MpmbkscnawNo66CetJKce/NQu+9eqgrqrkinHPKkm6fUQ0bEhrFrS/rXRMc3ZZc3UwJkVQyqmih8othDte5rn4Q5y3MWRuMhenMaxcHeCWAODjHr0nakyGkteBrYeheysHOLy6lwnVObyRNrbLCJFw+IpnbZm2AoXnV8L+0DCGgQyLIwTmPST2SCXZI1hBPhTUkhAUhh43Pgia8xhcuR/3aa077oDw="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEwMzkzODk4NCwKICAicHJvZmlsZUlkIiA6ICI0NWM3Y2MxYjI5ZjA0Yzk1ODdkMTQ0N2QzZjBlMDNkZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNb3JpTW9yaWlfIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRiOTNiZmQ3ODE4MTQ2ODQ2MjJhMjg2ZGU1MmE4NWRjYjRhN2QxNWFiMDg4YWViODI5NTM2MzU4MzQ4NTM4OWEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "6A936B561D0183F2"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "7FA814CD88604AED"
+				type: "checkmark"
+			}]
+			title: "森川集Mori"
+			x: 2.0d
+			y: -13.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-165752891
+							-1078965770
+							-1357411782
+							-829179645
+						]
+						Name: "Yv328"
+						Properties: {
+							textures: [{
+								Signature: "twZ4m/KUFU1kWVZGQuIK5plVBxZ7S939+1YrPc5PNsQvdaOWEmkaugRoM3ZUcrnMzRKQf4mx0+nLljdxNzVFHO3J3EZtLSeJG4YspodGS5DEVOymQkG/taCp/+eRDgBDsopYYlncvIFFlRfQSrkVaQow/rT2Dtw8T4pacCpu17yTULLtYrAgscUL8qnHfyEqqt3CMAjUA6th5wSEJL+hUmvHpFM6svjh0DehVgwSFiKRlr4MDht9tNwtP9Xo/r/1TSJoRSxq+4I7l/LgDuzGyCzjhOP5LH+e4JSjAqtSzsp/Pd8Hhwds8GyIjw/XABdcAp6T+hQvxSihwPEQ3VhX+IJ4lQuaR5o9N+/tMCkg86Boet3/bY2LyVASwxzidOusjveq0/TOk3KszdsMixXdsaZ/U9AgaqHf+nVILN6W4d1R/hMZMEBplbKwvYpdmsWXEG6cSmgxbqCIpL/wLmjrijl95UCTx+dP8oDcF0u5zDGXy9SFwkB5QNbGojItULGr2lElP6nPcz1M2nUWtuhEINzYh1uay1IFLyhCehR5RRUYMbSMTlZFxLaO8MTSFz6BXncoTw3PIZJamoFXZ9xYZUfD5YmaIR1Th3doIoCStxpd95k+vIUZihaUfUKKXL/NGLAuwIah6YFy8aLuSR187INXM3i5wd214VSkArMGt8U="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyNTMwOTQyNywKICAicHJvZmlsZUlkIiA6ICJmNjFlY2ZjNWJmYjA0OWY2YWYxNzhhM2FjZTkzYjkwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJZdjMyOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNTYzZmI3MjQyNmQ0ZTFmMzgzOWQ3N2JkYzk4ZDhjNmMyODliNDAwNGY3NTliNGJlMDIyNDdhNzY4MDY0YmVhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "23B083E93ADC6B45"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "39B3D0D09856736E"
+				type: "checkmark"
+			}]
+			title: "Yv328"
+			x: -9.0d
+			y: -2.25d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1287646528
+							-1878839173
+							-1504490868
+							-1832944861
+						]
+						Name: "alikeshelf3137"
+					}
+				}
+			}
+			id: "6B51E6F2E4F5C22B"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "5CAA106830BEDA6B"
+				type: "checkmark"
+			}]
+			title: "alikeshelf3137"
+			x: -12.0d
+			y: -2.25d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1725856922
+							-1393997161
+							-1088887095
+							-1475838801
+						]
+						Name: "ko_yo_ri"
+						Properties: {
+							textures: [{
+								Signature: "ZF4OGUKpsF8lwuXLPMjP523qYqSX8avN8HYgNFkCa+Hf6Y4/PrHA62QaRt4xB6QYryGzmxdDjcijhQMfYy8XUsfgJD8WlSO34tMvNjZ9fuvSKpwBnf9J6c/pgVRitwZBdXiRcmziqfMSwzxDcXryBNuT3/Bb78SzYzGSlw8jkWo4I2U4lX7d7uhQWtwbYNBwymD2YfJg+F4vBEW1OxdP4nPUELFKqsTMcC8EhSzZ8BIqV7mjG2jPjZ31Z3ZwMCVpH+BfcJKJ0AzPH+aLZp78kIvxQQVK5nfYMHlZUlULMShNpCGnMpWl3Phiw73rWKnOJG8n4oojgeDpGvD80PeypngTAP0B8QNCOBhRqmq5clIP5UZq+z9T8+OcxjOrmIYBrP+ehV+FMfkIrN+vBeUiobApVH/5f0ehuvhhmf27t7rim2qN22Thk6+OkUOeMgB31Qlp/E1dQbEzcIid06UncrUX2Imw0ND42O/XjhAnHOLtTCSqV4rhoUMX74Xfjt+1HvYMonUsafmbxlMAofouo9jm3+AM8mNRX0CwnO1eTMnRvePT4R7ooMDVRvB8HWPKvpnm2R8mJRSZ0Sz2Jkgzs2GpA4rs9RMlaUMabbnOYsGr1fwHPkajVr3KjtclrQWQHY8FVUSDM0T9tp4u6zbHfMhlCk+V5hQVFRC4JWeDMq4="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc2OTUxNzIzMjc5NywKICAicHJvZmlsZUlkIiA6ICI2NmRlN2M5YWFjZTk0YTk3YmYxOGU2YzlhODA4N2NhZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJrb195b19yaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NjExMjQ3ZjFjN2Q0NjRhYWQzZWIwYjI2YmM3NjBiNTA5OTk0ZTI4MTM3NGJhZGNiZmVhY2ZiYTI2Y2QwMDQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zMDhiMzJhOWUzMDMxNTVhMGI0MjYyZjllNTQ4M2FkNGEyMmUzNDEyZTg0ZmU4Mzg1YTBiZGQ3M2RjNDFmYTg5IgogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "4CC0D4404F739B98"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "0BFC34A220B96853"
+				type: "checkmark"
+			}]
+			title: "ko_yo_ri"
+			x: -7.5d
+			y: -2.25d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-298691498
+							-954184328
+							-1859505170
+							1658206886
+						]
+						Name: "CLOTLIU"
+						Properties: {
+							textures: [{
+								Signature: "agkt61LbJcPlZrK6nk+MNVuBBLbrVU4KYUGkxAJRonijeUwidnCj2Xy7h77Po6zVeIL/Dy41SXt2Exej/oPPaf0BoGxObztpGAdls7/UUrDujUvks8WrgOTsicsuGhyjazFW3Xsa73IBTG+1lcvNVKF47edm0AYhwzQ2X8TQKFGlZG797bQ6uoT3J1xT14SNbflDEJYyJ+5PubCdQGkiXbACIiKSen7JZhtBhAg50EvW1EZq2zQ+sUUSH4cqESow39/8dkzTbULd09qhYKcQDgg5Xs9QBkebQ7D0bAUCBx5AXN8+SjrglvJ1SG8mBHbFQ2H43KBOdz+dfczBLozewG0Kk6DK5+WNeZmKvvSDEOt0ken4LihboN6ZnyIZYYeRZ2AzoBiBmDwFbo1yA1CcxXVTgJMyz41YsmMr96VkUg6rogSeSoof9+dcjU0zPI/efezaA1hlJbWKv9W2OQaC8lXTV43YVIutMXBG+hUOPPzVWgWstJfqFp9Rd6ZWLmq93ijAA3ONYbCTARdkURlvwUffvLpEaZDZ/8GEDvD2OI+YjlOQFfpbU9WHDuDO7Flo8QtyJxDgzTfhs6ajZZ5FUCwARnzVOVECM1Ht9Pa3kvAFZexh/lzXJiCiaZu4tIllqCijsO7LroXjrr5tVvaCkCceGLpyZFtWIm4EgLMgln4="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzAwMDM4OSwKICAicHJvZmlsZUlkIiA6ICJlZTMyNTQ1NmM3MjA0ZDc4OTEyYTMzZWU2MmQ2M2FhNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDTE9UTElVIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FhNzE0NWNlMmY0YjNiN2I0M2E0MjBlNzM0MGRmNTgzYmEyMmVjN2M5YjY3YzI2ZjVjM2VlMzE5Y2YxODM2ZTEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mOWE3NjUzNzY0Nzk4OWY5YTBiNmQwMDFlMzIwZGFjNTkxYzM1OWU5ZTYxYTMxZjRjZTExYzg4ZjIwN2YwYWQ0IgogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "0D220ED214A32ACD"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "3DC6556246205582"
+				type: "checkmark"
+			}]
+			title: "CLOTLIU"
+			x: -21.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1379265199
+							1662404653
+							-1216854682
+							-520762912
+						]
+						Name: "Yi_kpbF"
+						Properties: {
+							textures: [{
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMCwKICAicHJvZmlsZUlkIiA6ICI1MjM1ZWFhZjYzMTY0ODJkYjc3ODQ1NjZlMGY1YzllMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZaV9rcGJGIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VhZjZiMzYzMjdkZWJhMmFkNmNkYTMyZjUzNmRjMThkOTc1MTllMTcxN2VhYjIyY2YwNzY4YjA2YTFhMTg1YzMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+					display: {
+						Name: "{\"text\":\"Yi_kpbF's Head\"}"
+					}
+				}
+			}
+			id: "1B41330BBFF159D2"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "0EDD158E54AF6583"
+				type: "checkmark"
+			}]
+			title: "Yi_kpbF"
+			x: -23.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1246631583
+							-18594894
+							-1307843679
+							-2042072094
+						]
+						Name: "ThinOdin"
+						Properties: {
+							textures: [{
+								Signature: "hsm2hL0R2fs15o5BSuptOz4bx6bOC1mpYiSy6wlbjEOSTQNhxmwkgfTN2Y6BcJFgnvgGQXxpsNbLEqDlEk9mm166DnQmUfH8O6Rz+1KY50uZLuW18buH2Tz0VP2ag5e7xWvWmluduay6C4co2RELHF5xyuQmGN4FGNIVM1HL3NandNNTPm/Lb8873iX4+mywWnyyEZLG/RE1A2ee1NPWf9Fqc+jK/P00maodKb0mjnnz6O9TDU4qjBjYmKhZQBV/xjKgeLHFNwwEEHJkyV6/y9hG0/Nn96A29aTcmnQ8GT5q3Z5/NRMsy+TN+akB7TnaAsNS/jCqsD7Yz+OTN+2yTN5bpEi5lNYuwKzFOoceJP80+NKJTtrV1I6vobBD2Wfo3+HyTlbJG3oGyi+P4H+eyksaRsfztQId8T1xxz5gFP3+A3qhyniCO6xBgcClJWf/W0rs5LarbozzTff9NDV34dVh0R2O6TFuYdvrJcGF9uph98DHC/PaRFmH4GKOSMLnHlvWbciX0iYypeHl9iwYsjTtfN/odi/BH9NpgeFomtS47Efrk5crYEecP4DN9uQ4CPNZtGg7a713my0bhJGuAi+vyx+spalDZfbQezPBajPiz64Eo78P1lGqSpvNebaoaNaJR9dHnCFoZn/0VEhhfP8PaakbIxA6UdLc6UyLWP8="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc5MDc3MDU5NzA2NiwKICAicHJvZmlsZUlkIiA6ICI0YTRlMTY5ZmZlZTQ0M2IyYjIwYmUzYTE4NjQ4NzNlMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGluT2RpbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYWUyNTViNWMyNzJhNjZkYmVjYWVjMmFkNDgxMmExYzFiNzBlNGU4OTdkM2EzMzEwMGM5NDYzN2VhOTc5ODRlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "56B41324FFA8ABE9"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "13B30D532103E84B"
+				type: "checkmark"
+			}]
+			title: "ThinOdin"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-626841449
+							1587693030
+							-1275569946
+							-573970510
+						]
+						Name: "muchangge"
+						Properties: {
+							textures: [{
+								Signature: "XUKGuxCfmBi6WvknkmcKKJnps51AJAfRXW1uit3Tt9YQHL0ksSuqfWd3fAkdeK70JDhKQOJiKT7d2mvMbkvFzmFT/QsZbc6sv1QZPh5x52ZD87Dywl5snEUQBFm6fkTA8SdI5bEafZmf6lfOl4Zv41sggOEb6jHR79v0Yl7/dY7IQOQ5qT6FLrc9kQtZIYCJZlEPwCCbeeW2oUpX/mJUHkKzpjc5bZZ5JSlPFx5rGe1TSL9KAztkIHUuztS24Sc406v1AG9Rzbfx0HvoJHfGC7sPdFBdNBU8vBSKlyz0LIcpOQEtc+fV4nIo+2qkA8mirW3A6AnRunh2SEJLTHdjelSJvTeS9hTv/FXMKcjp1eaPekIMvW5FJbb+t1ySgkWVIKm2LPVEi4QKuGpv6IwIpYGkeHZcUMzbJUB4hIsv84e/zE11uk/cvV7H55jlfL/laurxSnKxXVO0CEQZvpGfIi9FfMgJI6xUwO9ovsZ7FYPHdXBUAvrfeWEA4KKMLS04A7UeV+zELgkJIMHATKWfnUV8DSQT08bvnWkHsUZirWInpglYfi/mNRyzdqGwd/4ULVBnktdx7Xrq1D/AmzvZCai5wAdqjIjKqUZwIsl50cxvwogtmR9xw+lcyinYIlkuQG70SZdXhqNg0UWHY1wNsjbmVLxpaKjGUGxPAxyA9LM="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc2OTc4OTcyNDI4NSwKICAicHJvZmlsZUlkIiA6ICJkYWEzMjg5NzVlYTI0NWU2YjNmODU4ZTZkZGM5ZTdiMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJtdWNoYW5nZ2UiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5M2NmODBhMjFmMzA4YTM4ODE3ZDNiZDViNTU3ODk2ZmFkYWE4NTNkZDg4OGViNWQ5NDBjZGJkMTdjNDBlMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "1B15C9ECD42BA24F"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "0010304930A78F8D"
+				type: "checkmark"
+			}]
+			title: "muchangge"
+			x: -23.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							414087358
+							349520880
+							-1085962171
+							-1359292242
+						]
+						Name: "starless_night87"
+						Properties: {
+							textures: [{
+								Signature: "OIyrZ6ruvGsqD6bYpcfNyRJMdNH722T3cL7dyZjFr9Uc75xH8D50T1o2k0mz0NtkEGmVEQKBknvscRBh6+bCh3anNpZO5uafqR793/sT2S4LNnjv2w0MgEpZSkAv5V3W2H4rYkt3g4vhG/zBnFc3s7IOA+8x5VCm+acVer3QaI/AOKX/zq318yXjKzggrmIUt9WayHsKH5dfIoL2qhBkeAJkcvAr+VN8sLMMAxcQIFhGt0iMXuxXrmgJe8se05/0PwYytJJRzP2e6PMWyIs1eDWlQOKnfGo1l/EEqutKnTf1bBAIKu93QvPZ2BAQd4Nnv/LFx97BWChlVVqs6iVI9iE2/dKNDThzlb6hMiyOikOHGkgVMk5CZqrTNKMM9VUwBtBNSnFxIWY3rI2tnjiGGnUUXhFVGrjktZMEfVbG46YM8CpkkXCHmmSWLu4tC0MyDVaMN+dWBmqfAhy1Ua5090drFZhvpxjBj9mf+CgxPga9Bbg2oLk///PsxFp4Rhi5n7acwVP3TpnxrtbkNANa1ON3RfuV8fkdgDEW2t2WdUBDbZVrig4TD2D/z238lJw3nprW2XKUKyEQFaef0J6ulwuI0Bg6vuQf6utjIGseVzQjPWmj0LFmoS8OkNqXyFZavD1v3ExBG8aqYYISuk42BEwVCaZKugCtLKavL/g9PBQ="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjUyOTQzNywKICAicHJvZmlsZUlkIiA6ICIxOGFlNzhiZTE0ZDU0M2YwYmY0NTg4NDVhZWZhZDhhZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdGFybGVzc19uaWdodDg3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZjMTYwZmJkMTZhZGJjNGJmZjI0MDllNzAxODBkOTExMDAyYWViY2ZhODExZWI2ZWMzZDEwNDA3NjFhZWE2ZGQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "1B231AA7E7C89DE6"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "2356F1D50662C54C"
+				type: "checkmark"
+			}]
+			title: "starless_night87"
+			x: -23.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1919497832
+							-1750253170
+							-1291528689
+							1216807299
+						]
+						Name: "dIT8Zv"
+						Properties: {
+							textures: [{
+								Signature: "De019bkxWp0/BrdJvo7vbfbYrjthUNxRfH49sqwTb0l5skqfORQINpKaLSNCmAiKD6uevRYTpfTztVs/GhoNBTRg9iVX0L0S9G+V5iXtauYlKkk56msXe1wOAcf4MIDE6cmBZ7tShIsnkRpDTa3ma/cI+zCpcc15utJIaHa3IR8Quazqir4jwuZ5S/p7JAO00Z/01OsZkSSEuBhyVH5l1aBts/3nmraqU0VTpsSrRFDJmzIWufAlErQfYh1Xszx3fKJbyZsl7prrk2afWKDY3dkYVVy3EqFlSJ77xAyUKYnURrxi86Yj+Cjdsly8O27QXVTtCQ5FTAjp92su2pP/LKydcnU0qYqpXLcPwSMK/SL/nypGz4E9JaBVIG4D/1AuFc+4XiS+crNu2/lcrVF8X+MkMHBrhPshoRHq9VNWpt+lwtgJQRHJBZ+F3Sz067fkocIQ3X3sF+rthbF4ijS7qkwiorfFihaXN418oizziKQZu5fycsx6VuqX31oXrxAeWJzPHt+krxIN0ejUBNpZyy1AJV+CqXRFoJGGrErTWZG2NplnnxwDZwOrdHaavEWFlxo+TbA37xqRjR4qbi/wXaPdSBMsp5FxhqYy0ky90q8NE++q15nVuB6f9owhk4FxuqPPvh+m4yfhV9HHR7GwbMZvHLQMbPQgu2aGHYRPlYo="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzI3MzIzNCwKICAicHJvZmlsZUlkIiA6ICI3MjY5MzY2ODk3YWQ0MThlYjMwNGQ2MGY0ODg3MDE4MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJkSVQ4WnYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZlN2I3MWI1NjE2ZWFkM2MwMmU3MDYwN2UwNGQzYTI1NDk1MGJmYzNkN2ZlNWQ0ZDIxYzIwYjEyMzMxYWQzYyIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "21ACA98978ED661C"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "0ECCCBCF6F4557B1"
+				type: "checkmark"
+			}]
+			title: "dIT8Zv"
+			x: -21.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1835249402
+							-1102099135
+							-1518008128
+							-655856506
+						]
+						Name: "BF_Meow_"
+						Properties: {
+							textures: [{
+								Signature: "PEFzWEsmsiVOvwbU/FhdJQG6ULZQgjdxCdS4GsSE5G02l3WH1wuIYhaSo1oJuD49DBxPAaOZISK+jA1i+AmVZ6ruynVt8HMMvEtjNHeNR83BpAeNW+ztVe0GPZShntE6uvMC+s/YTWnl5JjeINwaaCCbPmaVFiDcvXWizhV+VV/2UJn+a46SSkEYPsUOYoItx/8kKE3K6Usgphv6mVOLKjeIMvvxrXD3O1Ge6DR4URKe95vTA2TDw/+rKUsndFhBix1txutPIbgqfNeLDthYRoTCvCmuGuoDHjspp2qeGrkAgBE0/pA/NNtd+xtgdiDhoPeWiHyFWAmB/bglNx+vZ8s073xHeCe44MilGNmQMi14wBJV0xWapBKl1TnjXG5ZMpyKgdFg2iUikLu3cmnjn3TvMyIcEjq0lf+6PU/Ngt0AsdJ1bMqI6X/TbBLpSMhx/9vy2lh/DP9moRM9bVsmq5qLKtn37uJP3Ytpf0OYu56rZEog8Rcd5HrMP1ECKb63VPLWkngNtg2921E3/1WQ6iC0k3lbS5op7uYZ2Srm4TExHLYFPg1glOFK37SKIeLi9lxH1K7u+3VLCgpnDOAq9RpU6TjG2zlgy76LpnZ19lSrklBdl0nIxK4jFInSGTIxf/auvjkDn/TObjB/BN9gpATUZKVODSWCG+l9fGMekyw="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc2OTk1NTc3OTMyNSwKICAicHJvZmlsZUlkIiA6ICI2ZDYzYWVmYWJlNGY0ZDQxYTU4NTA4YzBkOGU4NmM4NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCRl9NZW93XyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82YTYyODg3Y2U0NDExZTNlMDM1YzM0NDc5NjhmZWNjOGU5MzgxYjIyMGZhMTM0MWU0MmRmYTg0MjAwY2I2YTE0IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "4B215C6AC582A1F9"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "156DF49C139271E2"
+				type: "checkmark"
+			}]
+			title: "BF_Meow_"
+			x: -23.0d
+			y: -13.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-1253989446
+							1665091299
+							-1976836010
+							-400352490
+						]
+						Name: "starjumpXY2334"
+						Properties: {
+							textures: [{
+								Signature: "jeMbLEaBcD0BW8ElIIPGqqnXXdKLn5DYIubwcvg71GyQXGKpGMnO9wKEWW/yI0vhYiiIFPY3XuR/V/qAHsmvLin0/JSjtrH2Vo/+NrFVf+sjU6KjTJRrq0npLFiI0Gjy12JFBUH+P/B2G3WWsxOkjsEFMRqDqu0WFboB3w+WAo3z6QWAF75xm22Nm1HEvo1xXo+ObM+Ue51BWx8iOumndXTUcrpV39YiNnPMFDRp74dxlQeomwA3heHYRB8oLuJD22ysx4ForSKoUG72Fme3JElPEsOpgOT4VxZa5V9+hY2fxDuaMyoYe6l2TSk7QBSaCO3ukI3oQlefa9wOVK+vecYXopGYxS4c0frv4d0YsiediwjLZADcsOT/WLzssz6giI98GtHTbR6Su7NTXElVk7ywiTRCPpCXiNSKRk/qgOwlkUufeLKoVTJFfc/bVxhi8gX5bg5naHHdw0ZyCy/OYKNsnYbS1A4Wdp1u2Vw/oHeJ3Q2XFlVMybyytwLxX/wAFWZWvNSML+mFmVxgu3pLw0tKQ+6gJ0q3kq6oSDZUjW1WOON3xh6nxzm3who507qqLIyqXuvPzhFg+rwQJfmfK7Ilbt6kNcBO5Id5XxZ3hgVQ8rMvs66RutVfO6U6liuLiPL/yujOdI+jtOW/dm97HZRzyPzt4p/g05ewfgLBHZo="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjYxMDkxNiwKICAicHJvZmlsZUlkIiA6ICJiNTQxYTNiYTYzM2Y0NmUzOGEyYmUwNTZlODIzMWIxNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdGFyanVtcFhZMjMzNCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xZjAwYTBmMDM1MDI0Njc1MDI4YThkYzRiZDFmNzdjOWMzZmE0ZjU0ZTM3NTdlMWQxZGNiNDBiZDQ5OGZhN2ExIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkZTRhODE2ODhhZDE4YjQ5ZTczNWEyNzNlMDg2YzE4ZjFlMzk2Njk1NjEyM2NjYjU3NDAzNGMwNmY1ZDMzNiIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "054A26092C94ED7E"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "424F083B8582FB82"
+				type: "checkmark"
+			}]
+			title: "starjumpXY2334"
+			x: -21.0d
+			y: -13.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							734778039
+							-63091450
+							-1841516738
+							478372626
+						]
+						Name: "raw_chicken__"
+						Properties: {
+							textures: [{
+								Signature: "A3OWIMHyhYh4zbKZYAXfAH+jPaBJj7vf9FcvQ2evjjg2hfcAz9hOugPtLp76efmK9WzANwdRM4/84F1WI1Z3rmEOHfK3jfmChNzVqUZNXqQ+egNtdcOPvPMOHKOxL3sd/gNg8h6urn1d8sSPKKjElfNWwWHxoEGVGo23/Z3JvPrTMycFow4Fb3Wq12w9nAM120P44MOKY6WvtSOj25gy8LqAu5ZHazdOXmEr7fskvim7NideryiasVtaZX8nS1NaJtdgoBfYUDMmJ0RtlUsI2QmiXuUp0uM0AoKfdn1nj9+2xppEyAb5iI3tmrmaBGsG1LkG5jEdX5C3fEyBG3P2eSXQUDGYMrz/MFwDsOCtgoNC6IFtLmfZ/JSdFxOpiqMAcSG9UtslKJv7Bg8r/uSAs/h8PoDl3lNq8tO8yE7PJqmfZRuelfIk4+bRlv5YMnFZVo1vXFKA5LLk3MqThmr7bOpkTh6fs7Jf4K8e8DVnJQ2EXuaYF94omWNgJZWNFh5OGv4LNgM4MOqJxUUlSf0CtW659jnuODbHKkFw9/FVVxz7Bk4oi/kJUckDpAUQ97OKDs7IXbRU3wQsVaXUK1uNBQ8JQjfx6/tpg5zetVtn0QP/ZzpedegFYKQvdDLIcxSVueH/8RsZOxp9IROEd7HMBsZnLPkyW8ni+IRdH1QnTJ4="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjUwNDM2MiwKICAicHJvZmlsZUlkIiA6ICIyYmNiZDJiN2ZjM2Q0ZDA2OTIzY2FmM2UxYzgzNjMxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJyYXdfY2hpY2tlbl9fIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3ZTgyYjdmZDZjNjUxNDJjYTc2ZmM3YTNjMzQ1YzdhMjM0ZGM2OGJkODY5NmZkNTA4MWQzZWQ2ZmZlNTYxYjUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZTZmMzE5M2U3NGNkMTZjZGQ2NjM3ZDliYWU1NDg0ZTNhMzdmZjJhMTRjMmQxNTdjNjU5YTA3ODEwYjFiZGNhIgogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "3C02F43EC19399E4"
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "1A5B29DD895BA1EF"
+				type: "checkmark"
+			}]
+			title: "raw_chicken__"
+			x: -21.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-485515360
+							-1124971872
+							-1947742163
+							1027287251
+						]
+						Name: "HUACAI114"
+						Properties: {
+							textures: [{
+								Signature: "C+ux3VkHyGfTbXbclejjYsRq1wNHXZ64kujA+JAuJljKd6PtwU4+5dlIeSxROQYZIYefZ5rDHyJYQIi4GYjixibcqcItfhqdysbYDSbk+UUrvywyGcnogPBEfbaopxYvNttK2LTQgVfZZ4/KjLHQZ3M/3cdh784+kCApwepk2qJZQO7vRBC0KXZgdbirlkqbP5gxqK8pgPPuhN97FPP5FNumDqMZFnsLA7593WDjxn0/9IINTOY4CmNCXlysjmSL8hYLs8EpqqutF9q8bNCGkx2zFOppXjuQsva8nFuTlvQACJQVVVOqc5+3pDzXvhUltXcejbH2GeB+7co6eDfAkO9AJf1Ms1CcNxgCxgCPo/DlsVhhdNsSmXY0av3Rm2VCOXYieKdEsR3hGy2+uecUUyUWvMoT7xXqXgHOo4DouVEEYPJMNAmjmnSABkoMrCzvXN0xDSfGbMu5sf8sKZHKhnYaOUitS9FTyKVf8pLPp7tcvWEXd58wfP1jBtMwPY2CFhNsQdfvVX4FCHs+4k4x3FH4/S5N/dOLC8QeSfx6Lcq7ctSVqtiGaHMMqcscQmhJVl0zWzjrR8du0wXgaHJrMH+3LdiWNMnQqrbJhxkLT2OEwdr9hPFF/HUwD6+eih0KQ6dRITzbhewGII8MNJzOFD2cL4qwB3B8jhvy7XudFQc="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc2OTk2MzU3MjI3NywKICAicHJvZmlsZUlkIiA6ICJlMzBmOWZhMGJjZjI0YWEwOGJlN2QwMmQzZDNiMjhkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJIVUFDQUkxMTQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjk1YjY2YmI1ZTA5NWRiNDFiOTNlYzM1YTY5YWI0NDY1NzFlZWY1Mzg0MTljNTQzMDNlYTUxYWY4ZjdjYjM0ZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2EzZjZlNGYxNDgwMWYzZWE1NWUzZDk1YjliNGVmM2I1ZTg4MDJkOTQ3ZjY2OWRlOTNkNmVjNGI5MzU0YTQzNmIiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "762BBC6664D3F596"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "3B845F528A973B69"
+				type: "checkmark"
+			}]
+			title: "HUACAI114"
+			x: -23.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-1328287967
+							-611434286
+							-1796117277
+							-810576550
+						]
+						Name: "Nan2uu"
+						Properties: {
+							textures: [{
+								Signature: "SUzO7Vjr0SNEY3+fmwRgSGsX7ApWhydjax0n+mPzg55swpx5XqiPDaZvP66Emi+64THSuwnfLK3mCMav31qtMpCq1blsQO2uSwMBLCNAqC1zySkh+FBc0dtMX0W4LaMRylxfKNxXTcUfCJNgPE1ExbOAROmCFlXhE6vdwld3767T3tue58dtcr2UeZsaSRtTtsTNddsU0D2OEcs/6rl9SqtIHYg14HDMpySBw8abrEn9jn1vUnBDWNFy2/nQPi53KI/cmbDOaLW3Npfw+jBPwqFK0G5XsizaW9FGAqZF5q7/jMj7Xqr0JB6wK6zsbUNBjYD7d8hjAEGNIZ4SIyr2Ysija+U+9GimfrKamZITORt6lHSSBqPLQHUvSYLqjoSejLxjnGT3x7gF2Mcf3JOculo0QH9FkcSGJ4jxL79PrE/6Com1MBbMQ4OdzSAfIPCnZ6pSncDNgRSi/JTe3gV2Gk/uLqwj/jMtNVatpcryh76YPJRbVgM1edaVEyA2qHbiC1z82JPe8S/wxKcS2Hqudpl23kFqzvWPAFtLSm7Rc3DVFBmf/EfWcaBQ20+zyoL+/oC5Y1Cy0CC7rq4Mb3b4uols//6T4oq3G+2cePJRW8iBqKz/RXbmNy7MjlPeZRjWriLDZi53/wsA6UEQoQLyGO+JVK7gepG9knXW7fWPqyg="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEwMDIyMzc0MywKICAicHJvZmlsZUlkIiA6ICJiMGQzZWYyMWRiOGU0MGQyOTRmMTZjZTNjZmFmOTU1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOYW4ydXUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGE3ZDE0NDQyNmExZWJmNDA0MGU4ZDkwNTBjNTIwNzU5ZDkzNGU4Mzg3YjA2YmJjMzgwMjI2ODkwZGRlNzIwNSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU2ZjMxOTNlNzRjZDE2Y2RkNjYzN2Q5YmFlNTQ4NGUzYTM3ZmYyYTE0YzJkMTU3YzY1OWEwNzgxMGIxYmRjYSIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "0AD5517801251EEF"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "0CE3ED08D665BBFF"
+				type: "checkmark"
+			}]
+			title: "Nan2uu"
+			x: -23.0d
+			y: -9.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-816755013
+							-2030746493
+							-1661611680
+							1023858510
+						]
+						Name: "SyzjoO"
+						Properties: {
+							textures: [{
+								Signature: "hWf/shl00g7w0IO/Vt7RPlPlQKkDchcy5LGfYbTmYOE7PpluQAKdPafzN5zzrOQc++XaCdqFR6ltIsl2YK/LE2InoOLKMifkNVi3/UawMGPeMdiuM/mP4UcN+jr8JlWg8O/t8MYCfIJjgFjaXDzdYhFGEZoVRauVIHgbyfzizsKdiut/WcLOV+l6T4aQwPn4H2n3I8PBtq9OUQhQ01gEgjRuAlLTUO9y2dlF7JM35hGyViFoRTl/ZlPevsslL97bSvulzHOZoPA5CJmPxD7tKKoKEoT1G50337uoG2STyTPZBbiPZBiNsnbYRikljMlLKO2KeWAqIcy+T+o4dH3WQpZgIcwve5+mINoReqCKLd89StrxJf2lQCb1WzbVryREURmfG0pnDoRX74AheDBHSP6KmqUpTzDnvUa0kSAi8xVsuZYrVyct3BoPObBMBlO/XcrTtXKoj5i2seA1ExLy4fieO9LSx+a9pcSdmFTx5PC8ek4Y5R0jePV8hW4bL2RqbHE2xSx0FkoNK99Pnlmg+G7ju+ZVQUOqpzmpacHRmw0XaEBKm4n3uydcwC8T6+OFkGPCKplosndp4p01/S4zvM8rn73jq8uZBWogSARcDvLh2uZitoJLy7rmw0ooo+eSEbiAkAoKS894qXfDnks56kD/nXgdQl3eibOdbs3NJZc="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzY0NzY0NSwKICAicHJvZmlsZUlkIiA6ICJjZjUxNGViYjg2ZjU0NDgzOWNmNWQxNjAzZDA2ZDc0ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTeXpqb08iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM0Y2FiZjc2OTJkM2Y4ZGJiMzIxZjY0MTIwZDZmZDVmZTc0YTFhOTdhMmQ3MGYwMzg3YjEzMmFlOGZkMDA1YiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "6DEF32ED91641B0A"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "6297B4F9A96B611F"
+				type: "checkmark"
+			}]
+			title: "诗与炸鸡"
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-1444813115
+							-104707456
+							-1463089014
+							-1343466534
+						]
+						Name: "Teng_YT"
+						Properties: {
+							textures: [{
+								Signature: "nXD8WrYT7FCF2uWAJ9XkXeRzTBoxo3IlTP0o+qZQiXXKUdO1LNhMJblH6++Zu/QNAEUhWffJ0vuw5HmsANZIWYZhp8Sta76FnCNm/Db9MBuzl7ZTbEMAvh0cRfjrqdpcGzwx9iffpUO02w8SHJvliQjMcQu7qw1Vu8peiqQpz/A00oL96+ufhZlwjr+3SXVHUWvl2rbddW0wz5f1y7bw8ppLheYWl1VG5VNOl4rI+xk/SPbWLf4gQjuTRx39d4PDR/Kz53o0kYEqQ+cMx+pSMSDj3SUo5JROJqVOKYhYo8nv7OnMXU1kvuQBMTVXuixByqaGAKeLKARNk61EkRxXE1Krr4gj15g5CuqZJWl0NMk4QO/7XYS8MjuuEvolHQM3fJcdQpF3uiyvZDY/MKPsJfT08TRlm+Hl8pceoszqi2RoLGLyi84GsnVLBv9TZkwyzRmgKqYEO7lUTvX+R3WdiOXLi8JKTfJbooOpegh1RTDSU7zlH8qjqwSYqGxXBoOOvweeggPR0MsbtT36sc5CdS5dThRCx6czNh9cY83xjbo3zlV/PRRBEmmu/4k9R4DOkpAY0EzPQJ8jg4DVg4ygFgkC9UYJufUh16gRPPblR2sgMU4Nf6vr+TYQHv9uQagolVu33NEl/1N/jS8MuWz4uSwUKXzjJNogICopkQBQiE8="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjU3MDI2MCwKICAicHJvZmlsZUlkIiA6ICJhOWUxZTZjNWY5YzI0YTgwYThjYjA4OGFhZmVjNTNkYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUZW5nX1lUIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRkOGZlZmFkMjU1ZDZlNWM5ZjgyNDVjNTE2ZjBkOWJiZmY0ZjA1NTJkYjhiMWFmYzNkY2Y3ZDFkZDViZTIzZmQiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "760B449CAFC55AF5"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "1C055D0D0305E226"
+				type: "checkmark"
+			}]
+			title: "腾迎天"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							729836783
+							1636583058
+							-1989198096
+							-1513402356
+						]
+						Name: "BOBOboluo"
+						Properties: {
+							textures: [{
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMCwKICAicHJvZmlsZUlkIiA6ICIyYjgwNmNlZjYxOGM0NjkyODk2ZjNlZjBhNWNiNTAwYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJCT0JPYm9sdW8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWVlOGQ3YzFlNTg3NmU2Y2UxMzliNzc4ZDFkNjg4MjliYTg1NTI1NDRlMjhjOGZjNzkyNDM3MGE5OGEwNjg4OCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NkOWQ4MmFiMTdmZDkyMDIyZGJkNGE4NmNkZTRjMzgyYTc1NDBlMTE3ZmFlN2I5YTI4NTM2NTg1MDVhODA2MjUiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+					display: {
+						Name: "{\"text\":\"BOBOboluo's Head\"}"
+					}
+				}
+			}
+			id: "4D176E39E9545A34"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "3D88ED0982295CB3"
+				type: "checkmark"
+			}]
+			title: "BOBOboluo"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-904762963
+							380129125
+							-1725575636
+							1213021330
+						]
+						Name: "LemonMaKoTo"
+						Properties: {
+							textures: [{
+								Signature: "LdvCUJktBLEUhm6w4nRwmauU1dov1PkbX1kol0/2uSDPyT6qBI8XbWYjMue0EjtD7RJIbe3+wz8kkGDztKe+WKGVJnmfOnWE4TVswgujdFiYDA6IOSknERFOaOkf08LgmhSVuw4zD+ePsfpBN0QHHFP+bVlBS0ZLtPjjIjlCg2xASbdMgRVpuSVAmdWP78y8uCvJya3voQWcsSmlzn5kQbw3wxzFwLVqh6n/bWaJHkXLr5G4dcUZcPO4HIMhBU4EPduWIwPNBf7v8hjXy0v4+5QyqZJi5v9Z06PeRI0ncCTJr1mRfZxUqkwAYO6MnTWpwjVkFRxIPdbakMjolg3GUojAwlCvo/cftFT/dFqJLxXJ/0FLmefANy0i4W9PFhgg50mBiSpqbuFrF5/wwZm/3w8gyTo4ds5j4/pkm1FpKwSqBp5wXdYVs6+YUmysnw+URZ5czjwoUTwqDyJG2U/93OU4cH2RwEDRrWnhUsQqJajua7/pD1efrCQywA6XREHIdUh3n1tPUjuOSwfWehF+3k1RW8un5xJyXoDsZO2rKc9mVo+/28u/g1JNMAKcq4exgO/RU6GmohIDnZB+b9o/yExsFkROj5W5xMDarixK2MFNXjIaTa8lFXINFvNxITkqtb0Lae+T9KRBxVginGl9iVw0z7hEBIcZrbBYFuexRB0="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjkwNTM5MywKICAicHJvZmlsZUlkIiA6ICJjYTEyNjlhZDE2YTg0ZjY1OTkyNWNlMmM0ODRkM2M5MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMZW1vbk1hS29UbyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zOWE2YTI5ODc5OThhMGFmZTIxNzcwMmU4Yzg2M2IyZTI4M2NmZDkzNjU1Y2RjZDhkZmY5MmI3YThhOWVkN2EiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFkZTIxNDE5MDA5ZGI0ODM5MDBkYTYyOThhMWU2Y2JmOWYxYmMxNTIzYTBkY2RjMTYyNjNmYWIxNTA2OTNlZGQiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "712E7CCBC28AF3E8"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "5F13AEBA36C4756E"
+				type: "checkmark"
+			}]
+			title: "LemonMaKoTo"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-588680111
+							-1153613677
+							-1103842466
+							-1602422673
+						]
+						Name: "LastSunney"
+						Properties: {
+							textures: [{
+								Signature: "BTp5CtBlwVuRnGEtvvMMKfG0z+akQgpzM3stmxxwAPGUiJW0qjyowrYSroShfJtW7SLg+CrPDyhl7a50HMPaZsDFbGUombIG4l83GyOi+JB3MqSPfjCgTpjDnaTlzQ6UpRarAq71bBwvEDUoCDkZmqahbdDS3A1Lodyf2fqxbBqLc7Zb3pTLIsPZ9GOw/7f+bt95Mrk4wUrxQ0yCnsc19i2ia80Wl4r0L6T6qR+RlfcpblAwvVSfdLeiJBBwccF6BOhe9kAx7AeblMICS0Mafj+R2SoDnsfXouRt0J0Yc/mjgxXy5apI9uCaB7giH7tTDdqUxFupbuBIdq0p0qcMT86Da/LseIKv4TX5jtqsNZ7Bhwh5Z/hGXTkA3N4ZSm9Fj4S/A5ba91Qg1nSoe9/9mjvC5sH5v++1JfeGFBIpyM/T13Iz3hl9u59+mNnCb1Qk1uAhgHlz4QCqh4swujBzMAoPGq8qfcJSoqN+qvXsFE40cVFskGv+jPsHFrKgCE1EmfW8bvvQ2etDxaAnst/ZZFroM4CK8dcya4TO3ShVS0OeQWAakQI1MuqUFz1OP6uXRqj0aJAeVvZOhXEowL4rxlJWVGyHC1Mw6umTJKzowe8xTVfHXOEq90BfyAmaEg6Q2FW9RGvLiCS2HX6RLnVuSa6wjbd8uKht7i7znCUDH9I="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5Njg2MTgxOSwKICAicHJvZmlsZUlkIiA6ICJkY2U5NzQ1MWJiM2Q0MDkzYmUzNGIzNWVhMDdjZjg2ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMYXN0U3VubmV5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E5YWU0NjM4ZmMzNGI4YWU1MDU3MjYyOTBmZjRmMTVmZDg2MjUzYjkxNmViZTcxZWU5ODQ1YWE4NmIxNGI3MDAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "7F52ACB683B60927"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "7F6D0ECCB6545A10"
+				type: "checkmark"
+			}]
+			title: "LastSunney"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-151378725
+							-2092874989
+							-1309719312
+							-891773214
+						]
+						Name: "WoodFeather_VI"
+						Properties: {
+							textures: [{
+								Signature: "M/t7w8eQ/47txoUdVvR35+554XApi81SL0MStPQxH98FZfJT9BoCKh70d8YofPrVR1qqOEwzDNfT0SNn1BUWltxrvK16Lm9+BNyy5mfbIjENcHg/Y9JUi8tQC4M77rfCxe/h/gZdFIMXFx/l8c+HxD1oIEYPRM6+Zn7F2wbYf2QLCMgczmhJnt32rJvs/U94rdvyJ9Yp8QasYBmWkTtTKHGkt4s0YUP/Se4VijJfxk/RvEKSdme3GqjYdaALilWeEnMpgrvGBF3d8o52X15Riw9dTFpXKGPSd6l41CdMWc/EQA45WH/aKnxFI/N94bNVYW0jSvR3Q9t5jKgDLFMnfPmC9W1TpbdcuZxhd81ca1kVxiBZc5MpoiGVJp2aks1T+7b9slIZs2Iiolds4074hQdCL3ky/i3UQLCSSDA82Jsnk0LDbvKOV+y1mThjTzJGoga0yuHm0CJUIJc8Y1k35iDKibhl7pxKVFG4j0Ub2aLoHUCm2PbvdhPvpvuM5JmkkkT+92ORjRX4xb4pp+dUJuA7OCzKoU13dlbY/YTfcLPWNYDSgTqESYe7tCyF42JKcuYRwNHJQrBqwl7g+R6X+P9us0NN9OTHww/8zYLbJxLGQ3kgWMQRFfkxAXHuZdUCC2aUrh3sUruQt0vPK64vA+ScKH82S++T0G3lEp5RSKQ="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NzE5Njk1MywKICAicHJvZmlsZUlkIiA6ICJmNmZhMjRkYjgzNDE0MzEzYjFlZjQ0ZjBjYWQ4OWVlMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJXb29kRmVhdGhlcl9WSSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NDZiNmZjNjM2ZjliM2Q4YTFiZGEzMzFkMjRmYzFmYTBjM2Q4NmYwNWJjODRlYjA0YWJhNGNmOGI4YzhhOGZjIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDlkODJhYjE3ZmQ5MjAyMmRiZDRhODZjZGU0YzM4MmE3NTQwZTExN2ZhZTdiOWEyODUzNjU4NTA1YTgwNjI1IgogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "202F649C674FDC5F"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "63BB1915DB269518"
+				type: "checkmark"
+			}]
+			title: "WoodFeather_VI"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							512222975
+							702038274
+							-2000854522
+							-1845195350
+						]
+						Name: "XHeYa_3u3"
+						Properties: {
+							textures: [{
+								Signature: "bAdq1RfMncz6a9evqp5E0pzRbnKJU+N3bWVcgd7jkwXhVh4lUNYPR2F9R5YMYYDywB6ETnuPbI4e+jDdpLqGRxX2DqAtPar0uEIw+ALyacmzvio4TB274FXC7JtyC3ZHHAW2tH5Ss8iFw8G/Jxb+shvuVM8azMSzO7UP1TCvjpEjA95bA4thlfZGoIhA8L1/9/zZNh+EM2xOdWOBiPboI06IzHIY9krsry2YBOwi53v0YqTlu3tckx+rup+wAldEiKHdwQh7W27qJhHD88qUwRo36faO4A9HyYM2h/50/toaH7y69oQJBsYAp7VpQXjCP0TLdlFaSweK0MrqH/QySLviIQhy2dfqNCV5ohJcO5RKtmrQkgOcrWaBYz2BTiZuV9JW5Fr5GDNU5Dop49RJjyTI9MbAxvcZpQTxiWXG4w7X8hwZp8jhIRmEAe+q2OPd7Yllnu3UmfmH2e4iM4GTAAssZko7uUaAqPjZU4JNk7VegpaIzF9xOdw2Ge+hQ2LBUvGOkGHiXZDpBedhGBFbnO25IfxQd+c6d9PCZHiL89y3LVvYe+fTeOrLkKKeS7xtBMQ4qwWRLKbmcJiiJaMslN6HY91MvmXuQ2nAATLvcGVCVC98qGdfygNMIcXRupzNiBedP6hJGU4XhONgUoQgXSUIej/3MpKbI0TNw7HLul4="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyNTM4MDY4OSwKICAicHJvZmlsZUlkIiA6ICIxZTg3ZTZmZjI5ZDg0MTAyODhiZDYyMDY5MjA0OGRhYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJYSGVZYV8zdTMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc1OGVlYTQ1YWIxZGQ0OWVlZmZkNDdiM2VjNmQ4OTIyODIxYTIyNjFjOTI2MjE3ODlmNjgwYTk3YTkyMDllZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "23A3FAC8C80B3576"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "13A76C1A4EBD86A3"
+				type: "checkmark"
+			}]
+			title: "在掐饭的小禾"
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-396096011
+							560809381
+							-1215265821
+							1009306986
+						]
+						Name: "HCl_Cat"
+						Properties: {
+							textures: [{
+								Signature: "Kt+Us3VXEe8HvUsfuxdriSiDVRKD5LIj41XzJtTrtJ2WYhI1UnIVEBPgERckDMo9/F+Y4cE4ItUsKn2klOHYuqHJQbN/MLR36QU7JPY0kF8Lt0yKHTHObTbULoGP8YPapO92qEE+Mc7gjNNHnrvFMav3RS2QQpnhi67Npnx1sfG4lmzTqyB1ZIvf6JLEJqpUvxiE6c0H7bHBSJ6Q3z3Uhb0Eps2WDHKLqw48rB++KW20yZIRDJkF4vAu7rx2iaH0bfQMXXj9QilHIfTo4fjjC0ekZ638dJa5NaRGq3oByH2YZQ+9964hKYOCxZ1GT2Q7YCipNUQ1qsHOyF9Gh/NEegBLft3cm0Eoy/LPseavac2r5wj3bq09GUwodeRfnD8VbA8y7YBY/B1LhD2pel7ZY61vevcGvRkLmMYssP4oM5lWI9vfvaq8JjyrXTC9Crgu8FCMOifpOl3ZTDLrq12sxCm1IzqYFSa7BhAcjM/og2l5Le3kvqxaSdCWFZz6scUQocD5D6UHhVK7+iEDdJAl5oqHf0RxDRrmzo9esfpbliKcOp7THVX+p1XV8G3DUUVwO0oEDJqOd/AOmF+F/YhPkG3+I1q9T+UQyn4MwAOcfhiokgv23I/9qDm9h7oSyl3KXcgKPlWZ9O4K5sPPI0lMiXvVAOXltiydkWuIIUPYB8o="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5NjczNzU2MCwKICAicHJvZmlsZUlkIiA6ICJlODY0MGRmNTIxNmQ0NWE1Yjc5MDgzZTMzYzI4Y2Q2YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJIQ2xfQ2F0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M2YTM1NWNjMGZiZmM5ODBlYzAzMTA4ZWY3NmY2NDExZWYxMWZhMGI3MGEyODg3Y2NlYmFjNWRiNjliMTQwN2QiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "7B5B81B3BF22350D"
+			optional: true
+			rewards: [{
+				id: "577FFA7517654B3B"
+				item: "ftbquests:book"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "3E80D5E08586D8BA"
+				type: "checkmark"
+			}]
+			title: "HCl_Cat"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1428222399
+							-683396060
+							-1307891971
+							1685032603
+						]
+						Name: "china_wejen"
+					}
+				}
+			}
+			id: "57E580DB2D9237DB"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "52E59D9E46FCF976"
+				type: "checkmark"
+			}]
+			title: "china_wejen"
+			x: -21.0d
+			y: -9.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-13728671
+							-862565561
+							-1825579608
+							-625569350
+						]
+						Name: "lIlOvOlIl"
+						Properties: {
+							textures: [{
+								Signature: "F6jDsQaDwTO3hbIU0Q3cJWbwZr8V0p3pTFqPey1UkGFnqFQ48G7wRycn8xnrKCYAhTcTuXCaoY/p2D7yy34TB2hqAe/Qw3jjeZKuqqqi6t3oz5HH+bTDsNBYlDtehINmFOKQVpjqdBv2J93BmzikK7JvXAJ0AZ30+gfmPBObuP1kFh6WevzDI5b4rcsRmstHd9g8N9A3liDP9wbax0F0lZj+R1diCCX0prapdnwgKb9OiP5dI7zXMZEgGnIHs1GipIAZ7hFO0HK98DFLuVYm7mkNr91fYjlhhpsyXjfclsHfwy9e0nO8+LiJW7TJlTlNU3WRq4XQ2LNeOxG3zvDs4TSu6y66M9sOCnQTAobL0MQkDJb/qSLmZ5815BE6OEiM1E6tXh0PMGMbPSrNVwAq9OBThaW9Jmh44Me5DkQuzN6jHKPMPqR1UV6wiQetgZO1JwgoCS+anY4pXZO1/Og8SLCKPC8Aq6OXkzpQtvQfX8qzIUgcUP3BG4NBOsuEu4Hb5nasobTAOBctKJXEb6US2va3LWqGalBNCVODk9kWthrQ1DrulYle1NsXTOGo4I2Vq1xpkbbVahLXv4v6tSEBEq3rJiWflf4I12M/CvSUKI9+1AsZu/uF5w/+C7SYjYxc8IsSFyd7uAYRGMGWiZVbJXBeGVedmxMew4wqCuILmHw="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyMjAzOTYyOSwKICAicHJvZmlsZUlkIiA6ICJmZjJlODQ2MWNjOTY0YjQ3OTMyZmRkYThkYWI2OTFiYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJsSWxPdk9sSWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFiZTg3OTg1MDBmZGQzNGMzMDc1NDZmMDFhM2VjOGYzYzZmYjMxYTQ2ZTQyOWU4NGRlNTE4MWYxMmE2MGMzNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "336C6347B6D7373A"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "35BC71D2DD5A0DF8"
+				type: "checkmark"
+			}]
+			title: "lIlOvOlIl"
+			x: -9.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							765145646
+							-247379058
+							-1413893042
+							-413570070
+						]
+						Name: "DanTa_YQY"
+						Properties: {
+							textures: [{
+								Signature: "wcXwlzBh9730VHZ/orE3Y+f33mZDQIxp5pca/hdcvfDKU8LB0yI42lXQe+O2UjGNNpWFmv5617GJVm0a3IURN8gX7/Z1e85DpuNM5KdkWREhvvBJb2QjEauBhru/j1zYS6dDGRdzS3WyINrWj7dIlKrBszETxxyM82kgNbXN2a6zhPyoHHBqTR0bhyIY/9s6RNRGDGznGo/dIARtBsVo71HlF7qlUJUABYDHExFVvZGNjiw3SGZbXqq/c0V+ijTwbpOWXftMPBiAsWsuTji2cyLMW7qIo9BM6/25CpfYr+7JOsFNC7aIcffq0rGuTQnSZAfBTLL3yp+ycxRe1CEsVRDIb0jufGPBGM9KC3CkaOtZzG41/UToQzWJBIA5j8D38McQmxcyH6bVZMZh/7jemIXDQqUMhPSgA6XEcJw8Xij7cBUrpGXzGXnOyFY9k+TwS8alsBb3//ggd5Z2dFVrcAV4W5v7Ym+5WKNoXiHJzFzhAE0riltU8gqOtWY/LwgP0lFTPgBzHzWNmh1LdWtmlnKLBxxcScgfMPrQ7YdfFDCkXrO+5hbF4LoKcpTx+BEN0IMBU3pF5I6rgm3F+CTmK8/uDeCMIsjrzvQb2dy5cuiztvyhiP5ZDhyQkc8sUawau1Z0Fxoz1TVGmJ0wFX36TVSrtXYYdp9nVke8qy/W/zs="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5Njc3MTYwMCwKICAicHJvZmlsZUlkIiA6ICIyZDliMzIyZWYxNDE0YjhlYWJiOWI0NGVlNzU5NmJlYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5UYV9ZUVkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDkyOTQ2ZjY3NjBhMGJlYmViYWE1ODRmMWY3NDc4MTIxMzdjM2U1MWIxMTJhMzM4N2I0NGVlY2VlMmE0NmJhNCIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "3785D9DBFB8DF202"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "4897BA1447256768"
+				type: "checkmark"
+			}]
+			title: "蛋挞"
+			x: 2.0d
+			y: -11.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-1549115644
+							-620740137
+							-1975673841
+							-1200104652
+						]
+						Name: "xiaoyi1117"
+						Properties: {
+							textures: [{
+								Signature: "l4wupMfzyaHGoZ+nAo0hr3+UiT7dx1AODERIV28eCiLxIfukPcBzHmuAOEacFqiisFfwDqad0vuuoOkcEA+bvHCz0UYoyXiFccc20QlAVc0PlXO0EsINycdWGTZnompiwWwbQ1PxmukDmsVjeHbOR0pSa2W6Gm9I5tb5/5CO61Q1Ixno0oEw2mq2CQUg6YXYYwVfec6RQBWz3nVrdRVYgrkWd4VcVL5LOb0FncRW2ojMi4EDTD4+6X66yu0JkSYKuwBxrXtpkP7vl/Vdp1/5/1QreoqDPUGmHR2//kTjhSOeq9NhIgPmL76CeMAEE0PS2zn7/+L0w7Vm4gnDEL2DulKCmmJtWLtfUnwkGa9J45mSb3v9x0Ibg3l24G4lcxG1ECdBuGPXKqYnL7FQlbw5eFDkotN8lkUiRarFyEtJLkqVSRZAhzuUqDU0x89xoBxXR55f8uW3dI+fzgncKP6pIgUZ8NsJaBVK7rxhULrXc32Q+7EvfVAlywrF7H+wnUoJOAAwVlf1qX2dxU/eYX4PjD0VsRCl+Fzk1DE1EKQ2mFCCFlAcAeVr7U2Euf9SM77dXwyb/PgT/Cy8LAiv+p6b0GZZdNiZwS2UWfnOvCVk9SpysEFB/9+WV65WPRrHNKEMoYOTKsTvDW6FluWzuE7Y43NDYwWcUn1MiPKCpEJh/sk="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyNzIxOTM4NCwKICAicHJvZmlsZUlkIiA6ICJhM2FhNWYwNGRiMDA0MWQ3OGEzZDljMGZiODc3ZGIzNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4aWFveWkxMTE3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhlNzQ1YjRjZWVkMmNmZGVlNTcxMjBiMDFmOTAxZWM4MTFjNTU1ZjU0MzZiZGQ3OTU4NDM4MWU0Zjk0ODVjMDEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "16CD0C44AF01A56E"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "74F71EE49E1745C5"
+				type: "checkmark"
+			}]
+			title: "xiaoyi1117"
+			x: -12.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1209018647
+							-477871514
+							-1242981578
+							1982652439
+						]
+						Name: "Wymhhswdhmod"
+						Properties: {
+							textures: [{
+								Signature: "iY6XcHl9Xa+CYIooDhvmgLo1uWGwDpTqeY0opNtUJtJ6D0N0cP3beACOaBJI22iU+LeOWl+Wcq6P2KRj/6985B4myELQaeUc/nyfm8jJc21XnjEf19YgNnhS/70uqR+uIH8xwan31xchx7RjC8JMyW7BOKxIhO4VjkaS3Rw7wxzwxHw19cSTnrOhnuDb/XBPxiQGMi6uLUrSfJBOySRnqtk4TS2DjpDnADIj2Pup9B3bMY96HVkfOoCFVm97YY1Dtc/uyfZCUH7ER7feP/2biR75CCjqUwAk8HX6lSB4m7e9BWHNHIHOf/SxvDGyYYXptqve5BRHV8qjAjttFOE3h3xJT3+yD35rXzukwN7VHC7OF3HXQXmOR5V7fIkQEhKeMJtbtdHrWg2oW9AMiZIqAkzD/AWRbrfMZW7ODv4+DiSaxlx768SEKerJF93uecbQPA7rfXU61crZvuea83avZ40DoLejSWary5Nd6hJPrZGz8zwl9IdiIII+iSMkhRXORvzFgcCxnFu5jSy+/yjz3CuPqeOQExqFn2C/BJCG8uxXlb5NnyMewPI8TKsGlyyqfj5IUDZRShqa2TPKdRwzqqcOeW9PikVeFur/mhJE7TPdFKkN3Vk5eWi4FOCH+FrrPAQ129gqpiUSPQ+i8DfyDcCPM4KoMsgqOaZPlI68xAg="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDEyNzM4OTU1NiwKICAicHJvZmlsZUlkIiA6ICI0ODEwMjkxN2UzODQ0MjY2YjVlOTliMzY3NjJjZTAxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXeW1oaHN3ZGhtb2QiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2NjZWRjYzJhOWUyZTRiMWJhNTYxMDY1MTJmMjIxMjFmY2M1NGU3MmQ4ZDBhNTZjY2I1YmE3MGYzNGJiMTQxYiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "7D3028B62AF9D614"
+			optional: true
+			shape: "netheritetier"
+			size: 1.5d
+			tasks: [{
+				id: "2065D9AE5349C83C"
+				type: "checkmark"
+			}]
+			title: "Wymhhswdhmod"
+			x: -7.5d
+			y: -0.75d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-714448268
+							-1979431872
+							-1924830835
+							-1581154583
+						]
+						Name: "Ling_Yi_aaa"
+						Properties: {
+							textures: [{
+								Signature: "sMVwfLPmQWiJw8tLeoxCbMgeJvNpHcLP82pEuv36uCdB7/odlFHgdiLOpfzCy4jCsWvf/CIDLSZYii/UJGWQCuQManIhqoGzbleB/FOvkrnmFLtpE+aQmkjjZAF8qhFObOlum/UY64JRrpzdGoh/Ox+8YTkZ+sxNGRwUI113q1yCZiehFdA5fgeVIXFFD4VfXsvZ+c+oILL/HmomWZOwMCpPoLt1D/YZ/cn96hWEMJtRWOLZTqji+TXZ2DvSABxaejlfC8NTPzzNoN8sH8lN2Fsq59qIZcjT//iqDzlNTPuaMK1lVXycFsN8L5wHh43RZyf8LKI+d7ekWWmrWUgiwzzJm10WWJeVYMzi5yAALWah8iJKwvuKtQ1MRmbKEneKIxZdMBZ16A0cSOe8NEvI64BohvZsQwURYlkjETQvgtC5L29fCTGHElAj6diELKxeNTNh2bjWN7Qmd4WxRT+2QHFmrg2w/PNrw4OUvc93M1ykyNbkNe1ZJ0VmyBiq3jR3VUi9CXMBheDGXG2hRfFWF2dtSSOyUD93Nlhrg3QtZGPmI462d76jdgJprMbG7E9bg6tUxHsZdVrnOVkzUrKVmHz3FgeW8Zd09+xnsKP/UwFDTr3s6Rqr3osSiDhq67H9thkR1GAZtZRyIsiOEQb4GHfNuh6YD/FvzGEyeMWNC/w="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5ODYzNTk4NiwKICAicHJvZmlsZUlkIiA6ICJkNTZhNjI3NDhhMDQ0NDQwOGQ0NTY5OGRhMWMxN2VlOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMaW5nX1lpX2FhYSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xMzU0MDc0NzZlNzhkNWU4Mzg4ZjZiZjUwMTc3Y2I0Mzk5NGE1OTM3YzVmNzliM2M1ZGM5YTE1ZjVhMjZkMDBkIgogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "2FCB224388EDA582"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "57E3DCA20ECE1543"
+				type: "checkmark"
+			}]
+			title: "Ling_Yi_aaa"
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-1592410938
+							199902376
+							-1254612095
+							1531845044
+						]
+						Name: "Kotori0629"
+						Properties: {
+							textures: [{
+								Signature: "kFefhPY9GQClSxyB2CymDWogfRglo9VwNDcRCuSUpTFkCe+fEERzqWD4fSfS6gC7dKBvCpEsNn5DJAVSYebZxn/HRb21LzYms0W1XKWklSv1qW/2+yrHFJshw4OisQrSKwsYE29FZCprUA0W7risfdMggEQwcHqr93DMTLVxSxEFLox0tOixyKN3/9UdbKOhB1ZFi9VIPBcDghAcbNWA1CFgugVUC57ITSPO1atbsHU6RQApzfzv6bdJ/FHvXC9HzHDfcPzx/1kBmvLYFjkBaPHOSmDMSii0zU5fxmNWPec7cEgi/aMSb5LPBpq5Lp566esvV80AW5CXSNt4OGwggm7pem/h8ocgOMwoqRzNT5rbeGwL3xu5vppLRoy6ddU640MRwL0eCkTjMDMVa5Fa7uEk4ZGIJNwPAlQ9JZaynmarjBQERUtQxE6xXlzmvxndUkwh5w1flJrL6pl/JipmK6K4YKZ08WEBt6jqhToP9ss++O24YYotK6JLIfNRa7csZq02yTubWa1/hEXANaJmFtaADdJfD6W0yZxhb6vpFVsF1LWaCxKughYOD6n2o4EnPuGh7ay4XT1Kv1CbcKvjLYSjFflVcV1PO0+nU+FnfEzjQ/RkU2senBZXaJJODD2kHXmzSnf/1+uoN2sb30a6HycdkXRDVm3sJhoxCfHzlLk="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc3MDA5OTU4MDA2NSwKICAicHJvZmlsZUlkIiA6ICJhMTE1YmNjNjBiZWE0NGE4YjUzODIzODE1YjRlMTliNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJLb3RvcmkwNjI5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg2YjJkMjc1OTlmYTZhZDFjMzU1ZDY2NTM4MDNkYmRjMjQ3OGRkY2UwZDU4YWRmYTI1OWJmNjk3MWNiOTk5YmUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+							}]
+						}
+					}
+				}
+			}
+			id: "020721B01146073E"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "2BF0946D8A6513BE"
+				type: "checkmark"
+			}]
+			title: "Kotori0629"
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							-114742138
+							-578009955
+							-1976504352
+							1582412473
+						]
+						Name: "niumadadi520"
+						Properties: {
+							textures: [{
+								Signature: "X5jA/o3IwyoF4GboJtXuwPdqoWnBC1OOIduPcrLvA7Vct/E9cGeqdS+XKFzQRYuVPBUf5t92YQcFxmEsloKOWvhW9jCucE/4GJs0ZdzVxG3aBAQiR1AnBfvRulZh5RCqkPK/dJigw0/3lprmKeL7VuI8Tu/cVER4VmL6WtXWfKosur4FlIFCevTPB2VNzM4XpCjs5BKsBEFFJMaWlSuljGX9NFsuib2C5Mz+Abu1WZmGyZR81s/Np41VtBOOuKVkO6paQ4cr42cu7BwGyqsRzQ7B76UfJIxLmmIYNP0kohz8MjQktiNdVqcvy+NYh7QW5uzY5NdAR0wD84oiOKZxUyA8XoYDBCrhQXbJtUGNCnm6TWRnA9mIN/vf+Gc7I/cqUilSIXlNyAb2RX2VQ+SW1Xov/G3RYh1hJrp0T1S6iWg5TiAuVC5CeBg2KQI4czPfr41OAZAau8F3K/inBBffOXE4dTZvdLJyck82r1+im35LED8EOnFqDlEDVxKgYDksiCwlkhl59TNJVEmQZyDkQogZcVhWP6F4TZrxmRwkgqmmgER3Xk6kngpQTpVWcCVnv26Tdh+vTp8gjq8jBxszGPPyPVX9Q+/McEWA68mLeespQXSVBJrDXFdhBqYnNW5TIaj8knrN1gFLspxf2S5TzUaFIvm0JhkVUi0TPHcXWBs="
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc5MDc3MDU4NTEzOSwKICAicHJvZmlsZUlkIiA6ICJmOTI5MmM4NmRkOGM0NDlkOGEzMGVmZTA1ZTUxYjJiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJuaXVtYWRhZGk1MjAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdmYjlhZmZkYzg0MWM0ZGJkZThhMDlhMGQ5ZWIxYTBlYWFiZGRkZDkwOTA5YmUxZDk3MTdlZjNkYjY3YTA2ZSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU2ZjMxOTNlNzRjZDE2Y2RkNjYzN2Q5YmFlNTQ4NGUzYTM3ZmYyYTE0YzJkMTU3YzY1OWEwNzgxMGIxYmRjYSIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "577D51161B7E49FA"
+			optional: true
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "4BFD1585CCD5EDB3"
+				type: "checkmark"
+			}]
+			title: "niumadadi520"
+			x: -19.0d
+			y: -2.0d
+		}
+	]
+	subtitle: ["（可能需要稍等片刻以加载皮肤）"]
+	title: "致谢名单"
+}

@@ -1,0 +1,8 @@
+add table ip foodtrip_campus
+flush table ip foodtrip_campus
+table ip foodtrip_campus {
+  chain campus {
+    type nat hook prerouting priority dstnat - 5; policy accept;
+    iifname "ens18" ip saddr { 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16 } ip daddr 172.23.217.180 tcp dport 25565 counter dnat to 100.64.0.1:25565
+  }
+}

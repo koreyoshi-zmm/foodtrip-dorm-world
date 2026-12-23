@@ -1,0 +1,203 @@
+// ============================================================
+// cf_spawn_gate.js —— Creature Feature 自然刷怪前置拦截
+// ------------------------------------------------------------
+// 为什么不用 EntityEvents.checkSpawn：
+//   KubeJS 的 checkSpawn 接的是 Architectury 的 LIVING_CHECK_SPAWN，
+//   Forge 47.3.33 里只有 BaseSpawner（刷怪笼）生成生物时会 post
+//   MobSpawnEvent.FinalizeSpawn；自然刷怪 / 区块生成根本不触发，
+//   所以 server_scripts 里写的概率门槛对剥离怪没有任何效果。
+//
+// 正确位置是 MobSpawnEvent.PositionCheck（ForgeEvents 只能在 startup 注册）：
+//   NaturalSpawner 每次自然生成都会调用 ForgeEventFactory.checkSpawnPosition，
+//   这里 setResult(DENY) 即可拒绝生成，且不影响刷怪蛋 / summon / 刷怪笼
+//   （它们不是 NATURAL / CHUNK_GENERATION）。
+//
+// 规则：
+//   · 龙前：附近 160 格内有玩家且该玩家没有 killed_ender_dragon → 拒绝
+//   · 剥离怪：98.5% 拒绝；64 格内已有 1 只再拒绝
+//   · 花力怕：85% 拒绝；48 格内已有 2 只再拒绝
+//   · 织梦蛛：90% 拒绝；48 格内已有 1 只再拒绝
+//   · 鱼眼怪：90% 拒绝；48 格内已有 1 只再拒绝
+//   · 末地四只（花力怕/织梦蛛/剥离怪/鱼眼怪）：严格龙后，刷新范围仅限
+//     距中心 512–4096 格的外岛环带，主岛与近岛空域禁止
+//   · Friend：99% 拒绝；128 格内已有 1 只再拒绝
+// ============================================================
+
+var CFBox = Java.loadClass('net.minecraft.world.phys.AABB')
+var CFResult = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
+var CF_UNLOCK_STAGE = 'killed_ender_dragon'
+
+// GameStages 延迟到事件触发时再加载，避免 startup 阶段提前初始化模组类
+var CFStageHelperClass = null
+function cfStageHelper() {
+    if (CFStageHelperClass == null) {
+        CFStageHelperClass = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+    }
+    return CFStageHelperClass
+}
+
+function cfStageData(player) {
+    try {
+        return cfStageHelper().getPlayerData(player)
+    } catch (e) {
+        return null
+    }
+}
+
+function cfHasStage(data, stage) {
+    if (!data) return false
+    try {
+        return data.hasStage(stage)
+    } catch (e) {
+        return false
+    }
+}
+
+var CF_GATED = {
+    'creaturefeature:minds': true,
+    'creaturefeature:machination': true,
+    'creaturefeature:sinister': true,
+    'creaturefeature:detritus': true,
+    'creaturefeature:beauty': true,
+    'creaturefeature:fiend': true,
+    'creaturefeature:fend': true,
+    'creaturefeature:friend': true,
+    'creaturefeature:blitz': true,
+    'creaturefeature:eeper': true,
+    'creaturefeature:nothing': true,
+    'creaturefeature:canary': true,
+    'creaturefeature:vertigo': true,
+    'creaturefeature:coat_of_arms': true,
+    'creaturefeature:minedflayer': true,
+    'creaturefeature:mockingbird': true,
+    'creaturefeature:pathogen': true,
+    'creaturefeature:blossom': true,
+    'creaturefeature:saint_solis': true,
+    'creaturefeature:stained_glass': true,
+    'creaturefeature:dreamweaver': true,
+    'creaturefeature:cannonball_crab': true,
+    'creaturefeature:fisheye': true,
+    'creaturefeature:trichael': true,
+    'creaturefeature:wraith': true
+}
+
+// 龙后「极稀有」规则：概率拒绝 + 附近同类数量上限
+var CF_RARE = {
+    'creaturefeature:minedflayer': { chance: 0.985, radius: 64, dy: 16, max: 1 },
+    'creaturefeature:eeper': { chance: 0.85, radius: 48, dy: 16, max: 2 },
+    'creaturefeature:dreamweaver': { chance: 0.9, radius: 48, dy: 16, max: 1 },
+    'creaturefeature:fisheye': { chance: 0.9, radius: 48, dy: 16, max: 1 },
+    'creaturefeature:friend': { chance: 0.99, radius: 128, dy: 32, max: 1 }
+}
+
+// 末地四只（花力怕 / 织梦蛛 / 剥离怪 / 鱼眼怪）额外严格规则：
+//   · 刷新范围限定为外岛环带：距中心 512–4096 格，主岛与近岛空域一律拒绝
+//   · 严格龙后：取不到玩家或取不到阶段数据时也拒绝，不放开
+var CF_END_STRICT = {
+    'creaturefeature:eeper': true,
+    'creaturefeature:dreamweaver': true,
+    'creaturefeature:minedflayer': true,
+    'creaturefeature:fisheye': true
+}
+var CF_END_MAIN_ISLAND_RADIUS = 512
+var CF_END_MAX_SPAWN_RADIUS = 4096
+var cfCountBroken = {}
+var cfRareLogged = {}
+var cfPlayerLookupBroken = false
+
+function logRareHit(id) {
+    if (cfRareLogged[id]) return
+    cfRareLogged[id] = true
+    console.info('[cf-gate] 极稀有拦截已生效: ' + id)
+}
+
+function countNearbySame(level, id, x, y, z, radius, dy) {
+    if (cfCountBroken[id]) return -1
+    try {
+        var box = new CFBox(x - radius, y - dy, z - radius, x + radius, y + dy, z + radius)
+        var list = level.getEntitiesWithin(box)
+        var n = 0
+        for (var i = 0; i < list.size(); i++) {
+            if (String(list.get(i).type) === id) n++
+        }
+        return n
+    } catch (e) {
+        cfCountBroken[id] = true
+        console.error('[cf-gate] 附近数量统计失败(' + id + ')，仅保留概率限制: ' + e)
+        return -1
+    }
+}
+
+ForgeEvents.onEvent('net.minecraftforge.event.entity.living.MobSpawnEvent$PositionCheck', event => {
+    try {
+        var entity = event.entity
+        if (entity == null) return
+        var id = String(entity.type)
+        if (CF_GATED[id] !== true) return
+        if (event.spawner != null) return
+        var spawnType = String(event.spawnType)
+        if (spawnType !== 'NATURAL' && spawnType !== 'CHUNK_GENERATION') return
+
+        var level = entity.level
+        var strict = CF_END_STRICT[id] === true
+
+        // 刷新范围：末地主岛（0,0 半径 512 格）与过远区域（4096 格外）一律拒绝
+        if (strict) {
+            var dim = String(level.dimension)
+            if (dim.indexOf('the_end') >= 0) {
+                var d2 = entity.x * entity.x + entity.z * entity.z
+                if (d2 < CF_END_MAIN_ISLAND_RADIUS * CF_END_MAIN_ISLAND_RADIUS) {
+                    event.setResult(CFResult.DENY)
+                    return
+                }
+                if (d2 > CF_END_MAX_SPAWN_RADIUS * CF_END_MAX_SPAWN_RADIUS) {
+                    event.setResult(CFResult.DENY)
+                    return
+                }
+            }
+        }
+
+        if (!cfPlayerLookupBroken) {
+            try {
+                var player = level.getNearestPlayer(entity, 160.0)
+                if (player == null) {
+                    // 严格模式：附近没有可判定的玩家时直接拒绝
+                    if (strict) {
+                        event.setResult(CFResult.DENY)
+                        return
+                    }
+                } else {
+                    var data = cfStageData(player)
+                    if (data == null) {
+                        if (strict) {
+                            event.setResult(CFResult.DENY)
+                            return
+                        }
+                    } else if (!cfHasStage(data, CF_UNLOCK_STAGE)) {
+                        event.setResult(CFResult.DENY)
+                        return
+                    }
+                }
+            } catch (e2) {
+                // 区块生成线程里查玩家可能失败，关掉阶段判定只保留概率/数量限制
+                cfPlayerLookupBroken = true
+                console.error('[cf-gate] 玩家阶段判定不可用，仅保留概率限制: ' + e2)
+            }
+        }
+
+        var rare = CF_RARE[id]
+        if (rare == null) return
+        if (Math.random() < rare.chance) {
+            logRareHit(id)
+            event.setResult(CFResult.DENY)
+            return
+        }
+        var near = countNearbySame(level, id, entity.x, entity.y, entity.z, rare.radius, rare.dy)
+        if (near >= rare.max) {
+            logRareHit(id)
+            event.setResult(CFResult.DENY)
+        }
+    } catch (e) {
+        console.error('[cf-gate] PositionCheck 拦截异常: ' + e)
+    }
+})

@@ -1,0 +1,6 @@
+// Enigmatic Legacy 的 zh_cn.json 把 curios.identifier.charm 覆盖成了「饰品」
+// 这里只把槽位名改回 Curios 本体译名，不覆盖该模组的其它翻译
+ClientEvents.lang('zh_cn', (event) => {
+    event.add('curios.identifier.charm', '护符')
+    event.add('enigmaticlegacy.curiotype.charm', '护符')
+})

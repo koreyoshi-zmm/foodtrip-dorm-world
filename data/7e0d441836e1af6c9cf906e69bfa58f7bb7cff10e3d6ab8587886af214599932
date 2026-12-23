@@ -1,0 +1,64 @@
+// ============================================================
+// spawn_mod_spawn_gate.js —— Spawn 模组自然刷怪前置拦截
+// ------------------------------------------------------------
+// 与 creaturefeature/cf_spawn_gate.js 同样的原因：
+// EntityEvents.checkSpawn 在 Forge 47.3.33 只对刷怪笼生效，
+// 自然刷怪不会触发，必须用 MobSpawnEvent.PositionCheck。
+//
+// 蛤蜊是 Spawn 自建类别 WATER_DECORATION（唯一成员），weight 只表示
+// 类别内占比，改权重对实际数量没有意义；真正决定痛感的是每组数量
+// 与聚集密度，所以这里做：
+//   · 50% 直接拒绝
+//   · 附近 24 格内已有 2 只再拒绝
+// 数据包那边（server_scripts/src/mob/spawn_mod_tweaks.js）把每组压到 1–2 只。
+// 只拦自然生成，刷怪蛋 / summon / 刷怪笼不受影响。
+// ============================================================
+
+var CLAM_ID = 'spawn:clam'
+var ClamBox = Java.loadClass('net.minecraft.world.phys.AABB')
+var ClamResult = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
+var clamGateLogged = false
+var clamCountBroken = false
+
+function countNearbyClams(level, x, y, z) {
+    if (clamCountBroken) return -1
+    try {
+        var box = new ClamBox(x - 24, y - 12, z - 24, x + 24, y + 12, z + 24)
+        var list = level.getEntitiesWithin(box)
+        var count = 0
+        for (var i = 0; i < list.size(); i++) {
+            if (String(list.get(i).type) === CLAM_ID) count++
+        }
+        return count
+    } catch (e) {
+        clamCountBroken = true
+        console.error('[spawn-tweaks] 附近蛤蜊计数失败，仅保留概率限制: ' + e)
+        return -1
+    }
+}
+
+ForgeEvents.onEvent('net.minecraftforge.event.entity.living.MobSpawnEvent$PositionCheck', event => {
+    try {
+        var entity = event.entity
+        if (entity == null) return
+        if (String(entity.type) !== CLAM_ID) return
+        var spawnType = String(event.spawnType)
+        if (spawnType !== 'NATURAL' && spawnType !== 'CHUNK_GENERATION') return
+
+        if (!clamGateLogged) {
+            clamGateLogged = true
+            console.info('[spawn-tweaks] spawn:clam 位置拦截已生效')
+        }
+
+        if (Math.random() < 0.5) {
+            event.setResult(ClamResult.DENY)
+            return
+        }
+        var level = entity.level
+        if (countNearbyClams(level, entity.x, entity.y, entity.z) >= 2) {
+            event.setResult(ClamResult.DENY)
+        }
+    } catch (e) {
+        console.error('[spawn-tweaks] PositionCheck 拦截异常: ' + e)
+    }
+})

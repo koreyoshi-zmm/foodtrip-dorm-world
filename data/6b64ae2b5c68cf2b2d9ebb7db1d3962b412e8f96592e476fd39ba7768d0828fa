@@ -1,0 +1,137 @@
+
+#| Zi Tan Hua spear | 紫昙花 |
+[zi_tan_hua]
+
+	#| Basic attributes | 基础属性 |
+	[zi_tan_hua.basic]
+		#| Attack damage bonus | 攻击伤害加成 |
+		#Range: 0.0 ~ 1024.0
+		attack_damage = 15.0
+		#| Attack speed bonus | 攻击速度加成 |
+		#Range: -10.0 ~ 10.0
+		attack_speed = -2.5
+		#| Entity reach bonus | 攻击距离加成 |
+		#Range: 0.0 ~ 16.0
+		reach = 3.0
+		#| Durability | 耐久 |
+		#Range: 1 ~ 100000
+		durability = 3000
+
+	#| Combat | 战斗 |
+	[zi_tan_hua.combat]
+		#| Combo window in ticks | 连招时间窗（tick） |
+		#Range: 1 ~ 200
+		combo_window_ticks = 30
+		#| Attack cooldown in ticks | 攻击冷却（tick） |
+		#Range: 1 ~ 200
+		attack_cooldown_ticks = 10
+		#| Spear tip damage multiplier | 枪尖伤害倍率 |
+		#Range: 1.0 ~ 10.0
+		spear_tip_bonus = 1.5
+		#| Spear tip minimum distance | 枪尖最小距离 |
+		#Range: 0.0 ~ 16.0
+		spear_tip_min_range = 3.5
+		#| Spear tip maximum distance | 枪尖最大距离 |
+		#Range: 0.0 ~ 16.0
+		spear_tip_max_range = 5.0
+
+	#| Throwing | 投掷 |
+	[zi_tan_hua.throw]
+		#| Throw cooldown in ticks | 投掷冷却（tick） |
+		#Range: 1 ~ 400
+		cooldown_ticks = 20
+		#| Phantom lifetime in ticks | 虚影存在时间（tick） |
+		#Range: 1 ~ 400
+		phantom_lifetime_ticks = 100
+		#| Cooldown reduction per Loyalty level | 每级忠诚冷却减免 |
+		#Range: 0.0 ~ 1.0
+		loyalty_discount = 0.15
+
+	#| Sneak dash | 潜行突刺 |
+	[zi_tan_hua.dash]
+		#| Enable sneak dash | 是否启用 |
+		enabled = true
+		#| Dash distance | 突刺距离 |
+		#Range: 0.0 ~ 32.0
+		distance = 6.0
+		#| Dash damage | 突刺伤害 |
+		#Range: 0.0 ~ 1024.0
+		damage = 8.0
+		#| Dash cooldown in ticks | 冷却（tick） |
+		#Range: 1 ~ 1200
+		cooldown_ticks = 60
+
+	#| Spear rain | 枪雨 |
+	[zi_tan_hua.rain]
+		#| Enable spear rain | 是否启用 |
+		enabled = true
+		#| Spear rain cooldown in ticks | 冷却（tick） |
+		#Range: 1 ~ 24000
+		cooldown_ticks = 500
+
+	#| Zi Tan Hua effect | 紫昙花效果 |
+	[zi_tan_hua.effect]
+		#| Apply chance | 施加概率 |
+		#Range: 0.0 ~ 1.0
+		apply_chance = 0.15
+		#| Effect duration in ticks | 持续时间（tick） |
+		#Range: 1 ~ 24000
+		duration_ticks = 300
+		#| Fake blood base amount | 假血基数 |
+		#Range: 0.0 ~ 1000.0
+		fake_blood_base = 5.0
+		#| Fake blood multiplier per level | 每级假血倍率 |
+		#Range: 1.0 ~ 10.0
+		fake_blood_growth = 1.5
+		#| Internal cooldown in ticks | 内置冷却（tick） |
+		#Range: 1 ~ 2400
+		internal_cooldown_ticks = 80
+
+#| Shi Jin knife | 蚀槿 |
+[shi_jin]
+	#| Kills/butcheries required to unlock Blade Intent | 解锁刀意所需击杀/分解数 |
+	#Range: 1 ~ 1000000
+	unlock_threshold = 1000
+	#| Max health fraction removed by the first strike | 首刀扣除的最大生命比例 |
+	#Range: 0.0 ~ 10.0
+	first_strike_penalty = 0.2
+	#| Damage multiplier with abyss boost | 深渊加成下的伤害倍率 |
+	#Range: 1.0 ~ 100.0
+	abyss_boost_multiplier = 1.5
+	#| Hunger restored on kill | 击杀恢复饥饿值 |
+	#Range: 0 ~ 20
+	kill_hunger = 1
+	#| Saturation restored on kill | 击杀恢复饱和度 |
+	#Range: 0 ~ 20
+	kill_saturation = 2
+
+#| Du Zhi knife | 渡芷 |
+[du_zhi]
+	#| Kills/butcheries required to unlock Blade Soul | 解锁刀魂所需击杀/分解数 |
+	#Range: 1 ~ 1000000
+	unlock_threshold = 1000
+	#| Maximum consecutive hit stacks | 连击层数上限 |
+	#Range: 1 ~ 100
+	max_hits = 5
+	#| Extra loot chance per stack | 每层额外掉落概率 |
+	#Range: 0.0 ~ 1.0
+	drop_chance_per_hit = 0.05
+	#| Boss loot cooldown in ticks | Boss 战利品冷却（tick） |
+	#Range: 1 ~ 24000
+	boss_loot_cooldown_ticks = 600
+
+#| Zhu Hong bow | 逐虹 |
+[zhu_hong]
+	#| Durability | 耐久 |
+	#Range: 1 ~ 100000
+	durability = 1500
+
+#| Abyss Fragment | 渊源碎块 |
+[abyss_fragment]
+	#| Kills required to complete | 补全所需击杀数 |
+	#Range: 1 ~ 100000
+	kills_required = 100
+	#| Progress granted by dragon kills | 击杀龙类提供的进度 |
+	#Range: 1 ~ 100000
+	dragon_progress = 50
+

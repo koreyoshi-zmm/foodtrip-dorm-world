@@ -1,0 +1,30 @@
+
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern":
+  [
+    "CPP",
+    "SPP",
+    "CPP"
+  ],
+  "key":
+  {
+    "C":
+    {
+      "item": "galosphere:silver_ingot"
+    },
+    "S":
+    {
+      "item": "minecraft:leather"
+    },
+    "P":
+    {
+      "item": "minecraft:paper"
+    }
+  },
+  "result":
+  {
+    "item": "galosphere_spellbooks:sterling_spell_book",
+    "count": 1
+  }
+}

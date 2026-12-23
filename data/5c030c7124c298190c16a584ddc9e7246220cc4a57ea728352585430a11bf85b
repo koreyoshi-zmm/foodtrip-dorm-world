@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:ink_mushroom"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:black_dye",
+      "count": 2
+    },
+	{
+      "item": "minecraft:light_gray_dye",
+      "count": 1
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

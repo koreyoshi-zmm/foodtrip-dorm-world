@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:catalyst"
+    }
+  ],
+  "result": [
+    {
+        "item": "minecraft:diamond"
+    },
+    {
+        "count": 2,
+        "item": "minecraft:iron_ingot"
+    },
+    {
+        "count": 2,
+        "item": "minecraft:gold_ingot"
+    }
+  ],
+  "sound": "minecraft:block.amethyst_cluster.break",
+  "tool": 
+    {
+      "tag": "minecraft:pickaxes"
+    }
+  
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "1": {
+      "item": "composite_material:abyss_fang"
+    },
+    "2": {
+      "item": "composite_material:prismarine_alloy_ingot"
+    },
+    "3": {
+      "item": "makit_better:elder_prismarine_keratin"
+    }
+  },
+  "pattern": [
+    " 11",
+    " 31",
+    "2  "
+  ],
+  "result": {
+    "item": "minecraft:trident"
+  }
+}

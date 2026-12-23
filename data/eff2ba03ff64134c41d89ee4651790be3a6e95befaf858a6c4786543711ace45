@@ -1,0 +1,789 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5F9751BD533B9BFE"
+	group: "35073D240BEA65B2"
+	icon: "sophisticatedbackpacks:diamond_backpack"
+	id: "5F9751BD533B9BFE"
+	images: [{
+		height: 12.0d
+		image: "ultramarine:block/gilded_dark_oak_pillar_head_variant_2_end"
+		rotation: 0.0d
+		width: 15.0d
+		x: -6.0d
+		y: -0.5d
+	}]
+	order_index: 0
+	quest_links: [
+		{
+			id: "3B2A50C560BDF697"
+			linked_quest: "1DB867131D1054C0"
+			shape: "gear"
+			x: -11.0d
+			y: 2.0d
+		}
+		{
+			id: "22CC477B63AC7963"
+			linked_quest: "0EBEA88A20FDCC8D"
+			shape: "gear"
+			x: -11.0d
+			y: -2.5d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"    背包可以放置在&e物品栏&r、&e胸甲位&r、&e饰品-背饰栏位&r正常生效，默认打开按键为B，也可以手持右键打开。如放置在了装饰盔甲（E键人物右下角的小按钮）的胸甲位，则快捷键&c不生效&r。"
+				"    背包具有原版矿物的各种升级款，对应原版的铜、铁、金、钻石、下界合金，背包等级越高，基础容量越高，同时。铜制及以上等级的背包会拥有升级槽（见后续任务介绍）。"
+				"    背包可以手持并Shift右键放置与拿起（要空手），可作为一个容器方块存在，部分背包升级依然会生效。"
+				""
+				""
+				"    &l&b更多实用工具详见章节【冒险之旅-必备工具】"
+				"    点击左上角链接按钮即可跳转至该章节"
+				"{@pagebreak}"
+				"    如果背包因各种原因丢失，除了通用的回档之外，如果有命令权限，可以如此操作："
+				""
+				"1.执行/sophisticatedbackpacks list，列出此存档曾经存在过的所有背包的信息，点击背包名称可得uuid（每个背包的uuid是随机且唯一的，此uuid可以通过F3+H打开高级提示框，鼠标悬停在背包上查看，已经丢了也没关系，列表会大致列出一些信息可供猜测）"
+				"2.执行/sophisticatedbackpacks give [玩家名称]  [背包uuid]"
+			]
+			icon: "sophisticatedbackpacks:netherite_backpack"
+			id: "34BCC1B9D84498DB"
+			rewards: [{
+				id: "1C9520CA8950BF61"
+				item: "enigmaticlegacy:enigmatic_eye"
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "还在担心物品栏不够用？"
+			tasks: [
+				{
+					id: "2984FFD8A69A5ABC"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
+				}
+				{
+					id: "581B9807C43E5DDE"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "精妙背包"
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["34BCC1B9D84498DB"]
+			description: [
+				"装配到背包的升级槽后，可通过升级组件左侧的一个按钮进行此组件的&a启用&r与&c停用&r（类似老式电灯拨动开关）"
+				""
+				"除了以上介绍的升级组件之外，有部分较为冷门的可自行探索"
+			]
+			id: "013564BF09A119F6"
+			subtitle: "背包等级到铜制以上才可以用"
+			tasks: [{
+				id: "67FDC12A43D6A6C4"
+				title: "介绍最常用的背包升级组件"
+				type: "checkmark"
+			}]
+			title: "升级组件"
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"储罐升级可以把背包的一部分容量改为流体存储区域，一个背包最多装2个，容量可乘以堆叠升级倍数"
+				"多数整合包中，液体的基础单位为B（Bucket），1B也即是1桶，1000mB=1B（此处的m必须小写，意为毫）"
+				""
+				"液泵升级用于设置此背包和流体的互动行为，如释放或抽取"
+				""
+				"经验泵需要配合储罐升级使用，会把“经验”存储起来，可设置其存储方式"
+			]
+			id: "60305966DB925CAC"
+			tasks: [
+				{
+					id: "5542F48A5E23AB3D"
+					item: "sophisticatedbackpacks:tank_upgrade"
+					type: "item"
+				}
+				{
+					id: "7CBF6632A05A748A"
+					item: "sophisticatedbackpacks:advanced_pump_upgrade"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "11FC7F8A3E4F03C4"
+					item: "sophisticatedbackpacks:xp_pump_upgrade"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			id: "2D65F80AA8154301"
+			tasks: [{
+				id: "3BEBF8665E790EE9"
+				item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"装配上后，按按钮调整为在GUI中工作（意为随时工作）"
+				""
+				"当模式为&a允许&r时"
+				"在其下方16格标记格内的东西会在设置模式&c后&r进入背包（用鼠标拿起再放下也算）时被销毁"
+				"当模式为&c阻止&r时"
+				"不在其标记格内的东西会在设置模式&c后&r进入背包时被销毁，若标记格为空，则销毁所有设置后跑进来的东西"
+				"（小心别把你心爱的道具亲手销毁）"
+			]
+			id: "4319343D6252FCD5"
+			subtitle: "用于销毁一些不需要的东西"
+			tasks: [{
+				id: "6F9C307A1E53EE1C"
+				item: "sophisticatedbackpacks:advanced_void_upgrade"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"需要设置为在GUI中之后才会随时生效"
+				"需要把想要压缩的东西放入格子中，并把背包中对应物品拿起放下（相当于变成“设置后”才进入的物品），才会生效"
+				"例：想自动把金甜菜种子压缩成金粒"
+				"设置为“压缩任意配方”、设置为在GUI中工作、在下方标记格放入金甜菜种子、将背包中的金甜菜种子拿起，再放入。即可启动"
+				""
+				"压制升级不会自行执行后续压缩配方（如上文例，金粒不会自动变金锭），需要按需自行设置"
+			]
+			id: "04A8172961DC1C06"
+			tasks: [{
+				id: "546DB4A403568EA2"
+				item: "sophisticatedbackpacks:advanced_compacting_upgrade"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"部分无法堆叠的物品原因是存在独特的NBT标签（可简单理解为有细微区别的物品）"
+				"最终堆叠数量与物品本身基础堆叠上限有关"
+			]
+			id: "6AA2EB489F15888C"
+			rewards: [{
+				id: "7EED2908BB37812D"
+				item: "sophisticatedbackpacks:stack_upgrade_tier_3"
+				type: "item"
+			}]
+			subtitle: "将背包里每一格的物品堆叠量×对应倍数"
+			tasks: [
+				{
+					id: "513A5DDE81C441C8"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					type: "item"
+				}
+				{
+					id: "5FA40A6AEE4D22AE"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4EC280D12956BB57"
+					item: "sophisticatedbackpacks:stack_upgrade_omega_tier"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"可以设置物品与经验值的吸收与否"
+				"可以设置黑（&c阻止&r）白（&a允许&r）名单（但不能同时生效，一个磁铁升级只能认一个名单）"
+			]
+			id: "15F699A2E7A487CA"
+			subtitle: "范围为以背包位置为球心，半径为4格的球体范围"
+			tasks: [{
+				id: "2C5F8499B69419D0"
+				item: "sophisticatedbackpacks:advanced_magnet_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"装配有卸货升级的背包可以完成如下操作："
+				""
+				"手持此背包，Shift右键其它容器（无法直接卸入终端）方块，可以把不在黑名单里的东西放置进去"
+				""
+				""
+				"取货升级与卸货升级操作相同，作用相反，两者同时装配且启用时，优先执行卸货升级"
+				"（取货升级个人觉得不太好用，了解有这么个东西即可）"
+			]
+			id: "2015538FB69CF1F6"
+			tasks: [
+				{
+					id: "2521906CC91316F2"
+					item: "sophisticatedbackpacks:advanced_deposit_upgrade"
+					type: "item"
+				}
+				{
+					id: "3B516E1586E24A15"
+					item: "sophisticatedbackpacks:advanced_restock_upgrade"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "卸货取货"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"需要设置黑/白名单（只能生效一个）以及食用条件（具体界面自行查看）"
+				"若处于黑名单模式且未设置任何黑名单食物，则会按背包排列顺序喂食所有食物给玩家吃"
+				""
+				"喂食升级喂给玩家吃的食物同样被食物手册认可，认定为“已食用过”。会跳过食用动画，故可以用来吃某些食用速度较慢的食物"
+				""
+				"喂食永恒牛排时，不会消耗掉"
+			]
+			id: "237481B861E37DD3"
+			subtitle: "可以用来吃某些事多的食物"
+			tasks: [{
+				id: "3D5962C7648B981F"
+				item: "sophisticatedbackpacks:advanced_feeding_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["013564BF09A119F6"]
+			description: [
+				"仍然有某些模组的摧毁行为可以压制此背包升级，但本整合包没有（至少还没发现，因为没有人会琢磨如何毁掉背包）"
+				""
+				"此背包升级相对鸡肋，因为背包一般不会以掉落物形态被丢出来，除非手欠（"
+			]
+			id: "4AE7BCC2A297E145"
+			subtitle: "使得掉落物状态的背包无敌"
+			tasks: [{
+				id: "1A5261CA7221D78B"
+				item: "sophisticatedbackpacks:everlasting_upgrade"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			description: [
+				"探险者指南针可用于搜索整合包内的&l&d结构&r与&a生物群系&r（包含旧版本&a自然指南针&r的功能）"
+				""
+				"如在多个万格范围内多次搜索均不存在的&d结构&r/&a群系&r，则可能是已禁止生成。"
+				""
+				"&b&o&l注意：Alex洞穴模组的六个洞穴（原始洞穴、渊海陷窟、糖果龋洞、磁场洞穴、异寂空谷、毒化洞穴）已维度化，&c均不在主世界生成&r"
+				""
+				"详情下方跳转查阅Alex的洞穴任务"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2E0DB5456C891F84\" } }"
+			]
+			id: "057CC5D0B9856411"
+			rewards: [{
+				id: "0383A3353C8E5648"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "584B5C912FE4E941"
+				item: "explorerscompass:explorerscompass"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"一种用竹子制作的物品。可以召唤玩家64格范围（可通过配置文件修改）所有没有坐着的宠物到玩家身边。"
+				""
+				"手持竹笛右击或左击某一个宠物与之绑定。绑定的笛子将只召唤与之绑定的宠物，并且无论是否坐着都会召唤。"
+			]
+			id: "1C3ADE91211C156B"
+			shape: "gear"
+			tasks: [{
+				id: "7755E979A5CBBE1A"
+				item: {
+					Count: 1
+					id: "supplementaries:flute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			id: "118B5F94C45E3AE7"
+			shape: "gear"
+			tasks: [{
+				id: "7688CFBE69437016"
+				item: "supplementaries:wind_vane"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["32E12C75EDFDF04D"]
+			description: [
+				"    这是一个特殊的维度，由不可破坏的地面和一望无际的空间组成，在里面可以随意建造、实验或是做你想做的一切（&c除了睡觉！！！&r）。"
+				"    默认按&dAlt+C&r退出维度。"
+				"    无法在地狱、末地等维度使用。"
+			]
+			hide_until_deps_complete: false
+			id: "6A3AA8503E204FB6"
+			shape: "gear"
+			subtitle: "专属于你的赛博空间"
+			tasks: [{
+				id: "5DC829316111F7EF"
+				item: "cyberspace:terminal"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"{ \"text\": \"点击跳转-灵魂水晶\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1188002A7884C97A\" } }"
+				"请不要在赛博空间睡觉，否则......"
+			]
+			id: "32E12C75EDFDF04D"
+			shape: "gear"
+			subtitle: "移动私人空间"
+			tasks: [{
+				id: "28F4B9E11C53F457"
+				item: "cyberspace:mobile_terminal"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.0d
+		}
+		{
+			id: "7BBC9A946F65D88D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DAD44B36C375FBB"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "0FC3013E52F55E49"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:warship"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			id: "2055993C87B1BB29"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C8DBEFA05EF98F3"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "543AC132BFE40B46"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:cargo_airship"
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			id: "4CA0357B36F8DC67"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23A09E7CBCF5651E"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "24DC0E97435A7778"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:airship"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			id: "35FEAFEA62A33240"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26FAD89C011E8BAB"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "19333D7BFC1016D5"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:biplane"
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			id: "51276F288AEAD371"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "343DEC7DDC3C9EC8"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2245818B9AB9A691"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:quadrocopter"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			id: "0B26BC1AC1D0C4B7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00D05C64E98FAF09"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "3FF9A484685E52EB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immersive_aircraft:gyrodyne"
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "5B70527E87D91434"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B8EA935ED774CEF"
+					table_id: 9070763710272896822L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D08B50832A21385"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "使用基础部件即可打造可升级的飞行器！"
+			tasks: [
+				{
+					id: "75BD3C995E2A0370"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "immersive_aircraft:hull"
+					}
+					type: "item"
+				}
+				{
+					id: "27FC20AF2FFB5F21"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "immersive_aircraft:engine"
+					}
+					type: "item"
+				}
+				{
+					id: "3758AA527BCAF782"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "immersive_aircraft:sail"
+					}
+					type: "item"
+				}
+				{
+					id: "7DFA0ADF8D7D7A21"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "immersive_aircraft:propeller"
+					}
+					type: "item"
+				}
+				{
+					id: "34D0355760CF6BB5"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "immersive_aircraft:boiler"
+					}
+					type: "item"
+				}
+			]
+			title: "基础部件"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			description: ["    放入任意饲料的效果相同，可以喂养任何可繁殖的生物。"]
+			id: "03069FD6D120081A"
+			rewards: [
+				{
+					id: "07F6AFC51B8CA2B1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "24FF8ED7D86BFF3E"
+					item: "terra_curio:vitamins"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "可以连接起来的自动喂食装置！"
+			tasks: [{
+				id: "14A56B2DD9C4C60F"
+				item: "farm_and_charm:feeding_trough"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			description: ["      把它们带回家！"]
+			id: "6116B9FCDF9BC5C8"
+			rewards: [
+				{
+					ftb_money: 2000L
+					id: "22AF70B414ADF2B6"
+					type: "sdmshop:money"
+				}
+				{
+					id: "0EA205686C65723B"
+					item: "kaleidoscope_cookery:caterpillar"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "7D010841F1DAC89C"
+				item: "moblassos:diamond_lasso"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.5d
+		}
+		{
+			description: ["    可以与漏斗配合使用！"]
+			id: "2DAECFC3B5FBF0E7"
+			rewards: [{
+				id: "450E394844952443"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "小鸡会将蛋产在窝中"
+			tasks: [{
+				id: "1A1368E368283A48"
+				item: "incubation:hay_nest"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			id: "43CDB9C7DC8BBAEC"
+			shape: "gear"
+			subtitle: "盛装一切！"
+			tasks: [{
+				id: "653C0834083AB7B9"
+				item: "trailandtales_delight:big_wooden_spoon"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6DF1D42A289CD2F9"]
+			description: [
+				"&e请确认打开了视频设置-质量-粒子效果，不能是“最少”"
+				"将寻宝仪&c放在副手&r，即可显示周围的目标方块"
+			]
+			id: "5C71E14C04458329"
+			rewards: [{
+				id: "7F3788C8CBAF53CF"
+				item: {
+					Count: 1
+					id: "smc:spear_gun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "655A10C6CB030414"
+				item: "smc:treasure_detector"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			icon: "immersive_aircraft:industrial_gears"
+			id: "23A13480AE82B72D"
+			rewards: [{
+				id: "7A17BBB953ABDD96"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "本章介绍了旅程中非常实用的工具和载具"
+			tasks: [{
+				id: "1C673AEA53DF8EBD"
+				type: "checkmark"
+			}]
+			title: "实用工具"
+			x: -13.5d
+			y: -0.25d
+		}
+		{
+			description: [
+				"    打开地图（默认按M），鼠标指向的区域（白色方块）即为一个&b区块&r，大小固定为&b16×16&r。在Minecraft中，玩家附近的区块才会被&a加载&r，未加载的区块会处于&b“冻结”&r状态，此处&d女仆不会工作、存储终端无法访问、农作物不会生长、自动化设施不会运行……&r。世界出生点是一个强加载区域。"
+				""
+				"    整合包中可以对区块进行&d强加载&r，来保证玩家远离时，农田等设施也会正常运作，下面介绍使用小地图来进行区块强加载。"
+				""
+				"    打开地图（默认按M），右键选定范围，点击【已选择认领的】对区块进行&a认领&r，再次右键选定范围，点击【已选择强加载的】对区块进行&d强加载&r。    鼠标悬停在地图区块上，若下方显示为“XX的认领（可强制加载）”即为正在强加载中。"
+				""
+				"    在小地图进行&a区块认领&r和&d强加载&r都有数量限制，使用&l&d【土豆服务器】&r可打破此限制。"
+			]
+			icon: "smc:potato_server"
+			id: "259298CBC0DD8B73"
+			rewards: [{
+				id: "1E6AA848AACB05D9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "区块加载有关知识"
+			tasks: [
+				{
+					id: "46673B9B095FF4D1"
+					type: "checkmark"
+				}
+				{
+					id: "6661D341C2D3E2E6"
+					item: "smc:potato_server"
+					type: "item"
+				}
+			]
+			title: "区块与强加载"
+			x: -6.75d
+			y: 2.25d
+		}
+	]
+	title: "必备工具"
+}

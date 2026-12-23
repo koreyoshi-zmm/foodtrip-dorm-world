@@ -1,0 +1,202 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Food Trip 2.8 Beta 3 - server data compatibility"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/block/black_tea_ice_cream_bricks\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/block/green_tea_ice_cream_bricks\\.json$"
+      },
+      {
+        "namespace": "^lethality$",
+        "path": "^recipes/broken_biome_blade\\.json$"
+      },
+      {
+        "namespace": "^galospheric_delight$",
+        "path": "^recipes/cooking/salted_caramel_sp_recipe\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/block/coffee_ice_cream_bricks\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/block/yellow_tea_ice_cream_bricks\\.json$"
+      },
+      {
+        "namespace": "^galospheric_delight$",
+        "path": "^recipes/salted_caramel_ac_sp_recipe\\.json$"
+      },
+      {
+        "namespace": "^galospheric_delight$",
+        "path": "^recipes/cooking/salted_fish_recipe_spelunkery\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/yellow_tea_ice_cream_conefrom_ice_cream\\.json$"
+      },
+      {
+        "namespace": "^galospheric_delight$",
+        "path": "^recipes/membranburger_sp_recipe\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/coffee_ice_cream_conefrom_ice_cream\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/black_tea_ice_cream_conefrom_ice_cream\\.json$"
+      },
+      {
+        "namespace": "^untameddelight$",
+        "path": "^recipes/cutting/reed\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/green_tea_ice_cream_conefrom_ice_cream\\.json$"
+      },
+      {
+        "namespace": "^nethersdelight$",
+        "path": "^recipes/cutting/hoglin_sausage_alt\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^recipes/rabbit_stew_from_red_mushroom\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^recipes/rabbit_stew_from_brown_mushroom\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^recipes/beetroot_soup\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^recipes/mushroom_stew\\.json$"
+      },
+      {
+        "namespace": "^ecologics$",
+        "path": "^recipes/rabbit_stew_from_red_mushroom_and_coconut_husk\\.json$"
+      },
+      {
+        "namespace": "^ecologics$",
+        "path": "^recipes/beetroot_soup_from_coconut_husk\\.json$"
+      },
+      {
+        "namespace": "^ecologics$",
+        "path": "^recipes/mushroom_stew_from_coconut_husk\\.json$"
+      },
+      {
+        "namespace": "^ecologics$",
+        "path": "^recipes/rabbit_stew_from_brown_mushroom_and_coconut_husk\\.json$"
+      },
+      {
+        "namespace": "^bielgg_spells$",
+        "path": "^loot_tables/blocks/doors_aloe_plant\\.json$"
+      },
+      {
+        "namespace": "^bielgg_spells$",
+        "path": "^loot_tables/blocks/doors_lotus\\.json$"
+      },
+      {
+        "namespace": "^legionary$",
+        "path": "^advancements/recipes/misc/golden_cupric_lantern\\.json$"
+      },
+      {
+        "namespace": "^cataclysm$",
+        "path": "^recipes/stonecutting/azure_seastone_brick_stair_from_stonecutting\\.json$"
+      },
+      {
+        "namespace": "^galospheric_delight$",
+        "path": "^recipes/salted_caramel_brick_wall_stonecutting_recipe\\.json$"
+      },
+      {
+        "namespace": "^legendary_monsters$",
+        "path": "^recipes/bottle_of_annihilation\\.json$"
+      },
+      {
+        "namespace": "^crabbersdelight$",
+        "path": "^recipes/lanternfish_barrel\\.json$"
+      },
+      {
+        "namespace": "^kitchenkarrot$",
+        "path": "^recipes/enchanted_cheese\\.json$"
+      },
+      {
+        "namespace": "^dumplings_delight$",
+        "path": "^recipes/dumpling/pork_celery_boiled_dumpling_recipe\\.json$"
+      },
+      {
+        "namespace": "^meadow$",
+        "path": "^recipes/limestone_bricks_stairs\\.json$"
+      },
+      {
+        "namespace": "^cataclysm$",
+        "path": "^recipes/pot/magma_sweet_and_sour_pork\\.json$"
+      },
+      {
+        "namespace": "^seasonals$",
+        "path": "^recipes/crafting/pumpkin_adzuki_stew\\.json$"
+      },
+      {
+        "namespace": "^ubesdelight$",
+        "path": "^recipes/farmersdelight/cooking/condensed_milk_bottle_from_milk_bucket_from_cooking_pot\\.json$"
+      },
+      {
+        "namespace": "^crabbersdelight$",
+        "path": "^recipes/lanternfish_from_barrel\\.json$"
+      },
+      {
+        "namespace": "^ubesdelight$",
+        "path": "^recipes/farmersdelight/cooking/condensed_milk_bottle_from_milk_bottle_from_cooking_pot\\.json$"
+      },
+      {
+        "namespace": "^legionary$",
+        "path": "^recipes/golden_cupric_lantern\\.json$"
+      },
+      {
+        "namespace": "^cataclysm$",
+        "path": "^recipes/pot/giant_beast_croissant\\.json$"
+      },
+      {
+        "namespace": "^enlightened_end$",
+        "path": "^recipes/smithing/adamantite_knife\\.json$"
+      },
+      {
+        "namespace": "^farmers_spell$",
+        "path": "^recipes/lava_chicken\\.json$"
+      },
+      {
+        "namespace": "^cavedelight$",
+        "path": "^recipes/dino_nugget_platter\\.json$"
+      },
+      {
+        "namespace": "^cosmopolitan$",
+        "path": "^recipes/neapolitan/xundergarden/blisterberry_double_popsicle\\.json$"
+      },
+      {
+        "namespace": "^netherexp$",
+        "path": "^recipes/stonecutting/from_pale_soul_slate/indented\\.json$"
+      },
+      {
+        "namespace": "^legionary$",
+        "path": "^remolders/advancement/adventure/kill_a_mob\\.json$"
+      },
+      {
+        "namespace": "^legionary$",
+        "path": "^remolders/advancement/adventure/kill_all_mobs\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^tags/worldgen/structure/void_tracker_located\\.json$"
+      }
+    ]
+  }
+}

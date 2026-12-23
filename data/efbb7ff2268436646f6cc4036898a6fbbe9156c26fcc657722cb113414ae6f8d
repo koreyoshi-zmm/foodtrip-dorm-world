@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "terramity:dimlite_pickaxe",
+    "terramity:cosmilite_pickaxe",
+    "terramity:hellspec_pickaxe",
+    "terramity:iridium_pickaxe",
+    "terramity:void_pickaxe",
+    "terramity:nyxium_pickaxe",
+    "terramity:reverium_pickaxe",
+    "terramity:exodium_pickaxe",
+    "terramity:conductite_pickaxe",
+    "terramity:virentium_pickaxe",
+    "terramity:devastation",
+    "minecraft:netherite_pickaxe",
+    "terramity:hellrok_gigaton_hammer",
+    "additionaladditions:gilded_netherite_pickaxe",
+    "aquaculture:neptunium_pickaxe",
+    "deeperdarker:warden_pickaxe",
+    "dragonloot:dragon_pickaxe",
+    "ltc2:hotaurum_pickaxe",
+    "enigmaticlegacy:etherium_pickaxe",
+    "enigmaticlegacy:astral_breaker",
+    "composite_material:primitive_pickaxe",
+    "composite_material:echoium_pickaxe",
+    "smc:netherite_swiss_army_knife",
+    "smc:god_pickaxe",
+    "composite_material:etherite_pickaxe",
+    "composite_material:vanitatium_pickaxe"
+  ]
+}

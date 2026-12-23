@@ -1,0 +1,520 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cooking_methods"
+	group: "5D0E5C1B9C47EF62"
+	icon: "farmersdelight:cooking_pot"
+	id: "2E6A76787CD18579"
+	order_index: 0
+	quest_links: [
+		{
+			id: "427FD3F2928967F5"
+			linked_quest: "30994808C7A1FB9D"
+			shape: "irontier"
+			size: 2.0d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "76DE481BEA793B0D"
+			linked_quest: "60D299B4F4EBECD1"
+			shape: "irontier"
+			size: 2.0d
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "221522154258A13F"
+			linked_quest: "6E19A4759B14FF16"
+			shape: "irontier"
+			size: 2.0d
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "5F8DB37C1C02B6ED"
+			linked_quest: "029703D6FCB0A1AF"
+			shape: "irontier"
+			size: 2.0d
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			id: "2BB024D81A467349"
+			linked_quest: "30994808C7A1FB9D"
+			shape: "irontier"
+			size: 2.0d
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "6240046BEEAE1BB5"
+			linked_quest: "56874E891E44440B"
+			shape: "irontier"
+			size: 2.0d
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			id: "469EFE5408511F62"
+			linked_quest: "57690B7F1979DD33"
+			shape: "irontier"
+			size: 2.0d
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			id: "30FF2FF0DF292494"
+			linked_quest: "475ADA3CEE47E7FD"
+			shape: "irontier"
+			size: 2.0d
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			id: "416478E7B32371AD"
+			linked_quest: "6D44D9D59DD912BB"
+			shape: "irontier"
+			size: 2.0d
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "4B368A158C28FB5F"
+			linked_quest: "52845BEC1A8F5831"
+			shape: "irontier"
+			size: 2.0d
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			id: "4BCEBF60810E7788"
+			linked_quest: "1E998CD32B142009"
+			shape: "irontier"
+			size: 2.0d
+			x: 15.0d
+			y: 7.5d
+		}
+		{
+			id: "11EC2CDBE2F353ED"
+			linked_quest: "135998EAB59FEE19"
+			shape: "irontier"
+			size: 2.0d
+			x: 15.0d
+			y: 2.5d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"&f本章列举整合包中主要的&e烹饪方式&r。"
+				"&f每种方式给出&b所需厨具&r（点击右侧链接跳转到【沉浸厨艺】章节）以及&b3种实例菜&r。"
+				"&7完成实例菜对应的物品即可推进任务。"
+			]
+			id: "6C878239776B444F"
+			shape: "woodtier"
+			tasks: [{
+				id: "54D16824D0EE0691"
+				title: "选择一种烹饪方式开始"
+				type: "checkmark"
+			}]
+			title: "烹饪方式总览"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			description: ["&f把食材投入&b熔炉/熏炉/营火&r烧炼成熟食；手持&b煎锅&r对准热源长按右键，可便捷烧炼副手持有的食物。"]
+			id: "5491F463508542BE"
+			rewards: [{
+				id: "49D25ED5614F821E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "可直接或配合煎锅"
+			tasks: [
+				{
+					id: "131529E42FA5DE4D"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "332FD0CCB7F0B643"
+					item: "cornexpansion:popcorn"
+					type: "item"
+				}
+				{
+					id: "5B1F9D910F39398D"
+					item: "farmersdelight:cooked_cod_slice"
+					type: "item"
+				}
+			]
+			title: "烧炼（熔炉/熏炉/营火）"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&f直接在工作台内按配方摆放材料合成食物，无需任何炊具。"
+				"&7可配合【沉浸厨艺】的厨房烹饪台集中查看与合成。"
+			]
+			id: "365488C70213D80F"
+			rewards: [{
+				id: "61C3973749D4DE60"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "无需炊具，最基础"
+			tasks: [
+				{
+					id: "7D91F7DDC4999188"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+				{
+					id: "5BC370A5B2DF7628"
+					item: "farmersdelight:steak_and_potatoes"
+					type: "item"
+				}
+				{
+					id: "00C8087F569782C7"
+					item: "farmersdelight:bacon_and_eggs"
+					type: "item"
+				}
+			]
+			title: "合成（工作台）"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&f将食材右键放在&b砧板&r上，用&b刀&r切割，把基础食材处理成进阶食材（肉馅、鱼片、玉米粒等）。"
+				"&7切割产物是许多菜肴的中间材料。"
+			]
+			id: "51FB508B13031539"
+			rewards: [{
+				id: "4F770326A7B08B8D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "处理食材成进阶食材"
+			tasks: [
+				{
+					id: "56725BD0D2142AEB"
+					item: "farmersdelight:cod_slice"
+					type: "item"
+				}
+				{
+					id: "12E1E9F8744D2132"
+					item: "farmersdelight:minced_beef"
+					type: "item"
+				}
+				{
+					id: "0D7A211DA355E9A9"
+					item: "farm_and_charm:kernels"
+					type: "item"
+				}
+			]
+			title: "切割处理（砧板+刀）"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f把食材投入&b烹饪锅&r，配合&b热源&r（炉灶/营火/岩浆块等）炖煮成菜。"
+				"&e空手右键&r进入&b沉浸式动画烹饪&r：不搅动勺子时进度条不会增长；手持勺子&e朝同一方向匀速画大圈&r搅动，进度条与星级条同时上涨，烧满出菜并按星级结算奖励（星级越高出品越多）；来回晃或小圈搅拌不计星"
+				"&e手持物品右键&r进入原版GUI烹饪：进度自动增长，关闭界面后后台继续；再次空手打开动画界面会清零进度重新开始"
+				"&7其它厨锅（铜锅/怪物锅/灵魂锅/龙心锅/合成锅/远古大锅/炽铁锅/奥术厨锅）同样支持这套双模式，细节见【沉浸厨艺】章节。"
+			]
+			id: "56D35C4C7562ECE1"
+			rewards: [{
+				id: "10789F72D911C193"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需热源"
+			tasks: [
+				{
+					id: "456616F608AD32EA"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					id: "596F547A8E433E8D"
+					item: "farmersdelight:fish_stew"
+					type: "item"
+				}
+				{
+					id: "3E7C1D801E2614A0"
+					item: "farmersdelight:fried_rice"
+					type: "item"
+				}
+			]
+			title: "炖煮（烹饪锅）"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			description: ["&f&b煎锅&r既可手持便捷烧炼，也可放置在热源上，容纳最多一组可烧炼食物进行煎烤。"]
+			id: "24078A9806E62084"
+			rewards: [{
+				id: "0795CC12C94B4CA4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "便携加热"
+			tasks: [
+				{
+					id: "43978EA8518D5456"
+					item: "farmersdelight:fried_egg"
+					type: "item"
+				}
+				{
+					id: "50D62BEBEF42E5F1"
+					item: "farmersdelight:beef_patty"
+					type: "item"
+				}
+				{
+					id: "08DE27D60CA42603"
+					item: "farmersdelight:cooked_bacon"
+					type: "item"
+				}
+			]
+			title: "煎烤（煎锅）"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&f底部放&b蒸锅&r（加水），中层&b蒸笼&r放食物，顶部&b蒸笼盖&r，配合热源蒸制而成。"
+				"&7蒸锅支持沉浸式动画界面：对着它进入即可查看蒸制进度。"
+			]
+			id: "5DBD05311273072E"
+			rewards: [{
+				id: "5D6F61F1569944F5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需热源+加水"
+			tasks: [
+				{
+					id: "27EDF986FB1B0A0C"
+					item: "youkaisfeasts:steamed_crab"
+					type: "item"
+				}
+				{
+					id: "61D1623430659155"
+					item: "farmersdelight:cooked_cod_slice"
+					type: "item"
+				}
+				{
+					id: "7AA0F9DAD740BACE"
+					item: "kaleidoscope_cookery:mantou"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "蒸制（蒸锅）"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			description: ["&f&b火炉&r以煤为燃料，用于烘烤 Lets Do 系列菜品，配方见其内置配方书。"]
+			id: "22B97385E4190AA8"
+			rewards: [{
+				id: "2789971407E51628"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需煤燃料"
+			tasks: [
+				{
+					id: "37CCA0354EDC57C3"
+					item: "farm_and_charm:roasted_corn"
+					type: "item"
+				}
+				{
+					id: "2C9DE0650841C668"
+					item: "farm_and_charm:farmers_bread"
+					type: "item"
+				}
+				{
+					id: "72F03B017782CA7D"
+					item: "farm_and_charm:roasted_chicken"
+					type: "item"
+				}
+			]
+			title: "烘烤（火炉）"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			description: ["&f&b烘焙炉&r放置后右键打开配方书，配合热源烘焙 Lets Do 系列菜品。"]
+			id: "767475DE25943E4B"
+			rewards: [{
+				id: "4EA9BCF02703BCCC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需热源"
+			tasks: [
+				{
+					id: "3B8D85D16AA12AF4"
+					item: "farm_and_charm:lamb_with_corn"
+					type: "item"
+				}
+				{
+					id: "21D4EB64DA5B8498"
+					item: "farm_and_charm:bacon_with_eggs"
+					type: "item"
+				}
+				{
+					id: "7099A4AB93CC56E7"
+					item: "farm_and_charm:cooked_cod"
+					type: "item"
+				}
+			]
+			title: "烘焙（烘焙炉）"
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			description: ["&f&b宴会锅/铜汤锅/小烹饪锅&r用于烹饪 Lets Do 系列的汤、炖菜与果酱。"]
+			id: "0C446C7C997B7423"
+			rewards: [{
+				id: "1C3D89CE833DD29B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需热源"
+			tasks: [
+				{
+					id: "37E1206E921904F4"
+					item: "farm_and_charm:corn_grits"
+					type: "item"
+				}
+				{
+					id: "7005AD537C291428"
+					item: "farm_and_charm:goulash"
+					type: "item"
+				}
+				{
+					id: "280E531CA2CEF5C1"
+					item: "farm_and_charm:barley_soup"
+					type: "item"
+				}
+			]
+			title: "煮汤·果酱（宴会锅）"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&f&b混合碗&r（farm_and_charm:crafting_bowl）用于揉制面团、打发黄油与拌沙拉，含手动操作步骤。"
+				"&7该厨具在【沉浸厨艺】中暂无专属任务。"
+			]
+			id: "7E9A0284E528EDA3"
+			rewards: [{
+				id: "6209CF8559F14C98"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "揉捏面团与拌料"
+			tasks: [
+				{
+					id: "338404FFC852F5E0"
+					item: "farm_and_charm:dough"
+					type: "item"
+				}
+				{
+					id: "740ABEEE4EF3640A"
+					item: "farm_and_charm:butter"
+					type: "item"
+				}
+				{
+					id: "627107738BE68272"
+					item: "farm_and_charm:farmer_salad"
+					type: "item"
+				}
+			]
+			title: "揉面·拌料（面团碗）"
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&f手持水瓶右键&b发酵罐&r注水，再放入待发酵物，约5分钟完成发酵。"
+				"&8产物如纳豆、酱油、红酒等。"
+			]
+			id: "7A9FB5529DB1F51E"
+			rewards: [{
+				id: "099EA90F56AB5B01"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "发酵约5分钟"
+			tasks: [
+				{
+					id: "13C765727020CDA3"
+					item: "youkaisfeasts:nattou"
+					type: "item"
+				}
+				{
+					id: "0613C6D1CE0F4650"
+					item: "youkaisfeasts:soy_sauce_bottle"
+					type: "item"
+				}
+				{
+					id: "718DF440C06613C0"
+					item: "youkaisfeasts:red_wine"
+					type: "item"
+				}
+			]
+			title: "发酵"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			description: ["&f将食物右击放入&b油炸锅&r即可油炸，最多可放一组食材，配合热源使用。"]
+			id: "4CFCEF68B2F9A946"
+			rewards: [{
+				id: "690A00F8F450382C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "需热源"
+			tasks: [
+				{
+					id: "1F1B5BC90643D0AD"
+					item: "casualness_delight:tonkatsu"
+					type: "item"
+				}
+				{
+					id: "5440FDFC164B3976"
+					item: "casualness_delight:potato_chip"
+					type: "item"
+				}
+				{
+					id: "5D7197B0C8302096"
+					item: "casualness_delight:spring_roll"
+					type: "item"
+				}
+			]
+			title: "油炸"
+			x: 12.0d
+			y: 7.5d
+		}
+	]
+	title: "烹饪方式"
+}

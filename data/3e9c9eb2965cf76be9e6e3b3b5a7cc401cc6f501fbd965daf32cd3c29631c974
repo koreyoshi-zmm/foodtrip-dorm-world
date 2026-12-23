@@ -1,0 +1,97 @@
+#version 330
+
+uniform mat4 ModelViewMat;
+uniform mat4 ProjMat;
+uniform vec2 size;
+uniform vec2 scrollOffset;
+uniform vec2 scrollSize;
+uniform float time;
+uniform float zoom;
+
+in vec2 texCoord0;
+out vec4 fragColor;
+
+// 二维哈希，返回 [0,1)
+float hash21(vec2 p) {
+    p = fract(p * vec2(127.1, 311.7));
+    p += dot(p, p + 269.5);
+    return fract(p.x * p.y);
+}
+
+// 2D 值噪声
+float noise2(vec2 p) {
+    vec2 i = floor(p);
+    vec2 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+    float a = hash21(i);
+    float b = hash21(i + vec2(1.0, 0.0));
+    float c = hash21(i + vec2(0.0, 1.0));
+    float d = hash21(i + vec2(1.0, 1.0));
+    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+// 4 阶分形布朗运动
+float fbm(vec2 p) {
+    float v = 0.0;
+    float amp = 0.5;
+    for (int i = 0; i < 4; i++) {
+        v += amp * noise2(p);
+        p = p * 2.03 + vec2(13.7, 7.1);
+        amp *= 0.5;
+    }
+    return v;
+}
+
+void main() {
+    float aspect = size.x / size.y;
+
+    // 屏幕中心为原点、保持宽高比的坐标
+    vec2 p = texCoord0 - 0.5;
+    p.x *= aspect;
+
+    // 缩放（zoom 基准为 16）
+    float scale = max(zoom, 0.001) / 16.0;
+    p /= scale;
+
+    // 视差：随滚动轻微漂移
+    vec2 parallax = vec2(0.0);
+    if (scrollSize.x > 0.0) parallax.x = scrollOffset.x / scrollSize.x;
+    if (scrollSize.y > 0.0) parallax.y = scrollOffset.y / scrollSize.y;
+    vec2 drift = vec2(time * 0.02, -time * 0.008) + parallax * 8.0;
+
+    // 渐变夜空：上深蓝紫 -> 近黑
+    vec3 top = vec3(0.10, 0.13, 0.30);
+    vec3 mid = vec3(0.05, 0.07, 0.18);
+    vec3 bot = vec3(0.02, 0.03, 0.09);
+    float t = clamp(texCoord0.y, 0.0, 1.0);
+    vec3 col = mix(mid, top, smoothstep(0.5, 1.0, t));
+    col = mix(col, bot, smoothstep(0.0, 0.5, t));
+
+    // 漂移的微光星云
+    float neb = fbm(p * 1.6 + drift * 0.5);
+    vec3 nebColor = mix(vec3(0.38, 0.22, 0.58), vec3(0.10, 0.32, 0.58), neb);
+    col += nebColor * neb * 0.16;
+
+    // 三层星光
+    for (int layer = 0; layer < 3; layer++) {
+        float lf = float(layer);
+        float cells = 14.0 + lf * 9.0;
+        vec2 gp = p * cells + vec2(lf * 13.7, lf * 7.3) + parallax * (2.0 + lf);
+        vec2 cell = floor(gp);
+        vec2 luv = fract(gp) - 0.5;
+        float seed = hash21(cell);
+        vec2 sp = vec2(hash21(cell + 11.1), hash21(cell + 3.3)) - 0.5;
+        float d = length(luv - sp);
+        float size2 = mix(0.05, 0.20, seed) * (1.0 + lf * 0.35);
+        float tw = 0.55 + 0.45 * sin(time * (0.8 + lf * 0.6) + seed * 40.0);
+        float star = smoothstep(size2, 0.0, d);
+        float bright = mix(0.35, 1.0, seed);
+        col += vec3(0.82, 0.90, 1.0) * star * tw * bright * 0.9;
+    }
+
+    // 柔和暗角
+    float vig = smoothstep(1.35, 0.40, length(p));
+    col *= mix(0.70, 1.0, vig);
+
+    fragColor = vec4(col, 1.0);
+}

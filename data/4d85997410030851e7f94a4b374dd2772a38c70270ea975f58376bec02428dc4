@@ -1,0 +1,10 @@
+
+["Storm Soul Adapter"]
+	#Absorbed blocks required per growth phase. Five phases maximum; progress survives unequipping and death.
+	#Range: 1 ~ 4096
+	blocksPerPhase = 64
+
+["Dangerous Options"]
+	#The upgraded monster soul adapter makes you high as fuck, and unleashes it's true power! (please don't use it)
+	High = false
+

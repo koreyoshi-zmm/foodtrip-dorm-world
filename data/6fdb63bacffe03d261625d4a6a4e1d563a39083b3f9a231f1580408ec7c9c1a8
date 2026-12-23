@@ -1,0 +1,50 @@
+// ============================================================
+// dragon_devour_fix.js —— 修复「击杀末影龙后 DoG 吞龙演出与战利品不触发」
+// ------------------------------------------------------------
+// 现象：击杀末影龙后，Dog（Devourer of Gods）本应
+//   · 播放吞龙过场（DevourerHeadEntity）
+//   · 约 200 tick 后在末地喷泉上方掉落 dog:gameplay/dragon_devour
+//   但两者都不发生，latest.log 里是：
+//     [DoG-dragon] <uuid> died; matches the fight's dragon
+//     [DoG-dragon] <uuid> is above 0 health again; that death was not final
+//
+// 根因（原版 EnderDragon 的受击逻辑，反编译已确认）：
+//   super.hurt(...) 内触发死亡事件（Dog 在这里登记 watch），返回后若龙
+//   当时不处于「坐地」相位，原版会立刻：
+//       this.setHealth(1.0F);                    // 血量从 0 抬回 1
+//       this.getPhaseManager().setPhase(DYING);  // 进入死亡飞行相位
+//   随后由 DYING 相位把龙引导到喷泉上方，靠近喷泉（<10 格）才重新把
+//   血量归零、开始 200 tick 死亡动画。
+//   Dog 的 tickWatches 只认「血量 <= 0」：下一 tick 看到血量 > 0 就判定
+//   「这次死亡不是最终的」，移除 watch —— 既不播过场也不发奖励。
+//
+// 修复方式（不改模组本体）：
+//   在末影龙的 death 事件里，把「非坐地」的相位切成 SITTING_ATTACKING。
+//   原版补血分支的条件是「已死亡 && 当前相位不是坐地」；切成坐地相位后
+//   条件不成立，血量保持 0，等同于玩家直接击杀坐地龙的既有流程：
+//   死亡动画照常播放，Dog 的 tickWatches 也可正常结算并触发吞龙。
+// ============================================================
+
+var EnderDragonClass = Java.loadClass('net.minecraft.world.entity.boss.enderdragon.EnderDragon')
+var EnderDragonPhase = Java.loadClass('net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhase')
+
+EntityEvents.death(event => {
+    try {
+        var dragon = event.getEntity()
+        if (!(dragon instanceof EnderDragonClass)) return
+
+        var phaseManager = dragon.getPhaseManager()
+
+        // 已经是坐地相位：原版本就不会回血，无需干预
+        try {
+            if (phaseManager.getCurrentPhase().isSitting()) return
+        } catch (ignored) {
+            // 相位查询失败也继续强制切换，保证修复生效
+        }
+
+        phaseManager.setPhase(EnderDragonPhase.SITTING_ATTACKING)
+        console.info('[dog-dragon-fix] 末影龙非坐地死亡，已切换为 SITTING_ATTACKING 以阻止原版回血')
+    } catch (e) {
+        console.error('[dog-dragon-fix] 处理末影龙死亡失败: ' + e)
+    }
+})

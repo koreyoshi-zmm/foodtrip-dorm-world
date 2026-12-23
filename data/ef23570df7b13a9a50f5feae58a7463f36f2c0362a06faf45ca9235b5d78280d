@@ -1,0 +1,82 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "68863314B61809FD"
+	group: "7C56FDB4A248D3E3"
+	id: "68863314B61809FD"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "582571D46A00E959"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D795888FAC36EBB"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "232A6A29198B8500"
+					item: "terra_curio:shoe_spikes"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5103B7C6A5F97E27"
+				item: "kaleidoscope_doll:doll_machine"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "080227C9AE272849"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53F8B9CB63D0CA4D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "453209166D8E4A14"
+					item: "terra_curio:black_belt"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E1C16A8C6F943CF"
+				item: "kaleidoscope_doll:computer"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "1A57481A81CA4FB9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74479A31EA2A2A86"
+					table_id: 831433076015914236L
+					type: "random"
+				}
+				{
+					id: "4D1D05835E3373CF"
+					item: "terra_curio:climbing_claws"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "0D009F81D3CDC563"
+				item: "kaleidoscope_doll:tweaks_tool"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+	title: "毛绒玩偶"
+}

@@ -1,0 +1,35 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "vefc:coin_fish",
+    "count": {
+      "type": "constant",
+      "count": 30
+    }
+  },
+  "output": [
+    {
+      "item": "constructionwand:diamond_wand",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "smc:cat_paw",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:azure_crystal_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:obsidian_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

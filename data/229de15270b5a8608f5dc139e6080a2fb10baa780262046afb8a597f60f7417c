@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cavescookery:volcanic_lava_chicken"
+    },
+    {
+      "item": "alexscaves:fiddlehead"
+    },
+    {
+      "item": "alexscaves:fiddlehead"
+    },
+    {
+      "tag": "farm_and_charm:tomato"
+    },
+    {
+      "item": "alexscaves:smooth_limestone"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cavescookery:lava_chicken_combo"
+  }
+}

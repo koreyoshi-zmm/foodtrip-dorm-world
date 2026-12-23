@@ -1,0 +1,2406 @@
+{
+    "settings": {
+        "WOOD": {
+            "updateDelayTicks": 2000,
+            "inventoryRows": 1
+        },
+        "REDSTONE": {
+            "updateDelayTicks": 200,
+            "inventoryRows": 6
+        },
+        "IRON": {
+            "updateDelayTicks": 500,
+            "inventoryRows": 2
+        },
+        "DIAMOND": {
+            "updateDelayTicks": 200,
+            "inventoryRows": 5
+        },
+        "NETHERITE": {
+            "updateDelayTicks": 200,
+            "inventoryRows": 6
+        }
+    },
+    "trades": [
+        {
+            "input": {
+                "filter": "minecraft:apple",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "cosmopolitan:tuber",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "kaleidoscope_nether:poisonous_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "kaleidoscope_nether:warped_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "kaleidoscope_nether:crimson_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "sniffer:s_12",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "trailandtales_delight:pitcher_taro",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:tea_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "sunflowerdelight:sunflower_seed",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:contains_tea_leisamboo",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "neapolitan:adzuki_beans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "jellyfishing:seanut",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "vintagedelight:peanut",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "culturaldelights:white_eggplant",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "culturaldelights:avocado",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "collectorsreap:lucuma",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "enlightened_end:frost_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "enlightened_end:elevibloom",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersrespite:rose_hips",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "pasterdream:dyedream_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "pasterdream:fig",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "aquamirae_delight:oxygeliumbulbs",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "undergardendelight:shimmerpearl",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:cherry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "netherexp:lightspores",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "netherexp:nightspores",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "regions_unexplored:hanging_earlight_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:volcanic_mustard",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:pepper_complained",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "kaleidoscope_nether:soul_pepper",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:pepper_bloody",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:pepper_jolokia",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "bosses_of_mass_destruction:crystal_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bosses_delight:obsidian_onion",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "deeperdarker:ice_lily",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:sculk_mint",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ecologics:walnut",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "enlightened_end:glow_gourd_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "vintagedelight:ghost_pepper",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "vintagedelight:oat",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "muffins_thaidelight:lime",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "youkaisfeasts:soybean",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "collectorsreap:lunar_pearl",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersdelight:rice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:pear",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:lychee",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:fig",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:bayberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:cranberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:persimmon",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:illage_lime",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:hawthorn",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:peach",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:orange",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:orange",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:kiwi",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:kiwifruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:pear",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:mango",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:olive_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:cherries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:mangosteen",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "beachparty:coconut_open",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "biomeswevegone:baobab_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:walnut",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:pineapple",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:musang_king_durian",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:dragon_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "fruitsdelight:durian",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:chorus_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:banana",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:avocado",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:starfruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:alfalfa",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "nethers_exoticism:pitaya",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "nethers_exoticism:kiwano",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "nethers_exoticism:jaboticaba",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "nethers_exoticism:ramboutan",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "nethers_exoticism:bouddha_s_hand",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "endergetic:bolloom_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "netherexp:sorrowsquash",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:maize",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:aloe_leaves",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "neapolitan:mint_leaves",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersrespite:coffee_beans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "vintagedelight:gearo_berry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "habitat:kabloom_pulp",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "habitat:kabloom_pulp",
+                "count": 1
+            },
+            "output": {
+                "item": "ecologics:prickly_pear",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "delightful:cactus_flesh",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "vanillacookbook:cactus_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "twilightforest:torchberries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "enlightened_end:azure_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "deeperdarker:bloom_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "exquisito:elmond",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:plum",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:hoary_apple",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:lemon",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:orange",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:elderberries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:passion_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "miners_delight:moss",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "miners_delight:cave_carrot",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "rusticdelight:bell_pepper_red",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "rusticdelight:bell_pepper_yellow",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "rusticdelight:bell_pepper_green",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:blood_orange",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:currant",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:passion_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "autumnity:foul_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "upgrade_aquatic:mulberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:acai_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:green_coconut",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "muffins_thaidelight:raw_papaya",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "muffins_thaidelight:papaya",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:cassava_root",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:yucca_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "quark:ancient_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:wheat",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:potato",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:carrot",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:beetroot",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:melon_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:hamimelon_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersdelight:cabbage",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersdelight:tomato",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "farm_and_charm:oat",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farm_and_charm:lettuce",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farm_and_charm:barley",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "farm_and_charm:strawberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "farm_and_charm:corn",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "farmersdelight:onion",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "culturaldelights:eggplant",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "smc:broccoli",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "smc:pea",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "cosmopolitan:wildberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "cosmopolitan:wheatgrass",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "vintagedelight:cucumber",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "brewery:hops",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "rusticdelight:cotton_boll",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "delightful:cantaloupe",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "crockpot:asparagus",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "dumplings_delight:fennel",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "dumplings_delight:garlic_chive",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "dumplings_delight:chinese_cabbage",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:hamimelon",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "herbalbrews:coffee_beans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:black_beans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:carioca_beans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "oceanic_delight:sea_grape",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:sweet_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "biomeswevegone:blueberries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "delighto_flight:cloud_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "delighto_flight:thunder_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:pepper_endbond",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "ltc2:pepper_umbrvol",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "delightful:salmonberries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:cranberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "nethervinery:warped_grape",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 15
+            }
+        },
+        {
+            "input": {
+                "filter": "nethervinery:crimson_grape",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 15
+            }
+        },
+        {
+            "input": {
+                "filter": "muffins_thaidelight:pepper",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "ubesdelight:lemongrass",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "ubesdelight:ube",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "ubesdelight:ginger",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "dumplings_delight:greenonion",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "atmospheric:orange",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:leek",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:garlic_bulb",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:glow_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "collectorsreap:lime",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:collard_greens",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 7
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:spongekin_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "bountifulfares:lapisberries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "ramadandelight:parsley",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:torchflower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "braziliandelight:guarana_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "trailandtales_delight:lantern_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "netherexp:soul_torchflower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "galosphere:lichen_cordyceps",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "festive_delight:cinnamon_sticks",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "neapolitan:vanilla_pods",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:red_grape",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:yuzumelo",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:gold_kiwifruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:black_olive_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "manors_bounty:grapefruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:white_grape",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:jungle_grapes_red",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:jungle_grapes_white",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:savanna_grapes_red",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:savanna_grapes_white",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:taiga_grapes_red",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "vinery:taiga_grapes_white",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "collectorsreap:pomegranate",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "undergardendelight:gloomgourd_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "makit_better:soul_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "netherexp:cerebrage",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "mynethersdelight:bullet_pepper",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "endersdelight:voidpepper",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "undergarden:ditchbulb",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "undergarden:blisterberry",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "undergarden:underbeans",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "collectorsreap:stygian_pomegranate",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "undergarden:droopvine_item",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:pitcher_pod",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "terramity:bomb_flower_item",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "dungeonsdelight:rotbulb",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "unusualend:small_warped_squash",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:travarice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:gelpitaya",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:a_bush",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:evolutcorn",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:kwat_wheat",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:alfalfa",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:himekaido",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:pearlip",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "regions_unexplored:duskmelon_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "alexscaves:fiddlehead",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 3
+            }
+        },
+        {
+            "input": {
+                "filter": "midashunger:golden_beetroot",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "exquisito:starcloud_bulbs",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "exquisito:midnight_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "immortalers_delight:warped_laurel",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "youkaisfeasts:udumbara_flower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "enigmaticlegacy:astral_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "enigmaticdelicacy:enigmatic_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "legendary_monsters:infected_chorus_fruit",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "endersdelight:ethereal_saffron",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 6
+            }
+        },
+        {
+            "input": {
+                "filter": "endersdelight:amberveil",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 4
+            }
+        },
+        {
+            "input": {
+                "filter": "ends_delight:chorus_succulent",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "unusualend:warped_berries",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "unusualend:crystal_flower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "unusualend:gloopilon_slice",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_emerald",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "unusualend:chorus_cane_flower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_gold",
+                "count": 2
+            }
+        },
+        {
+            "input": {
+                "filter": "kitchenkarrot:gem_carrot",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 8
+            }
+        },
+        {
+            "input": {
+                "filter": "minecraft:pumpkin",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "veggiesdelight:sweet_potato",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "veggiesdelight:cauliflower",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_iron",
+                "count": 1
+            }
+        },
+        {
+            "input": {
+                "filter": "veggiesdelight:turnip",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        },
+        {
+            "input": {
+                "filter": "veggiesdelight:zucchini",
+                "count": 1
+            },
+            "output": {
+                "item": "lightmanscurrency:coin_copper",
+                "count": 5
+            }
+        }
+    ]
+}

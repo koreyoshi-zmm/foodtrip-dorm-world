@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:gloomgourd_pie"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:gloomgourd_pie_slice",
+      "count": 4
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

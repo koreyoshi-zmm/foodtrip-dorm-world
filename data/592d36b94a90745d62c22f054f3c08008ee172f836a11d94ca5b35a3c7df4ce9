@@ -1,0 +1,7 @@
+[Unit]
+Description=FoodTrip pregen Beijing
+[Timer]
+OnCalendar=*-*-* 05:35:00 Asia/Shanghai
+AccuracySec=1s
+[Install]
+WantedBy=timers.target

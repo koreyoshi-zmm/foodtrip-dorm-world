@@ -1,0 +1,2022 @@
+{
+	autofocus_id: "2165EB1CEE06F9F5"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "79638350760E01BA"
+	group: "1A12ABFBCF549D23"
+	icon: "vefc:gqkj_char_siu_pork_knuckle_rice"
+	id: "79638350760E01BA"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -1.5d
+		y: 1.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    天使之翼：获取自厨神真谛-半步厨神"
+				"{ \"text\": \"点击跳转-半步厨神\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0399934300B5D2AB\" } }"
+				"    沙漠蛛蜂残翼可在野猎商店购买"
+			]
+			id: "45BDF0C3384AA428"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "440643ED7CD6EDD8"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "377AE59E45920F8B"
+					item: "terramity:kuiper_belt"
+					type: "item"
+				}
+				{
+					id: "231DDDE06292AFBE"
+					item: "terramity:neutron_star"
+					type: "item"
+				}
+				{
+					id: "6B24A08BCB23F1CA"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐全部鞘翅！"
+			tasks: [
+				{
+					id: "35932EE6AF14F9B2"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "325D935E2E07E20C"
+					item: {
+						Count: 1
+						id: "alexsmobs:tarantula_hawk_elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01B8D3F55032DCBB"
+					item: {
+						Count: 1
+						id: "deeperdarker:soul_elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "62672CAAABE6DAF3"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:enigmatic_elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59A7690EE816BDB8"
+					item: {
+						Count: 1
+						id: "enigmaticaddons:chaos_elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "507EC1E7BDA2BB03"
+					item: {
+						Count: 1
+						id: "smc:divine_wing"
+						tag: {
+							SMCWingAbility: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&b<wave a=0.5 f=1.2>天空即是起点</wave>"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"完成任务章节&6【其它-更多异兽】&r可获取&a封口的异宠袋&r，有几率开出随机异宠"
+				""
+				"翻阅&a异兽图鉴&r以查看已经获取的异宠，以及其它异宠的具体获取方式"
+				"{image:ftb:textures/ftb7.png width:180 height:110 align:center}"
+				"抽取到的异宠稀有度随机，此任务需要最高等级（史诗）的异宠，翻阅&a异兽图鉴&r以查看进化异宠的方法"
+				""
+				"{ \"text\": \"点击跳转-异兽图鉴\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3782B23CBF8D17EB\" } }"
+			]
+			id: "6B37A43856A9B642"
+			optional: true
+			rewards: [
+				{
+					id: "06BF11F903329B76"
+					item: "terramity:nyxium_block"
+					type: "item"
+				}
+				{
+					id: "086B0955FECA2D4F"
+					item: "alexsmobs:mimicream"
+					type: "item"
+				}
+				{
+					id: "2828FBB5069E2413"
+					item: "terramity:shadowflame_stone"
+					type: "item"
+				}
+				{
+					id: "78D6927A09C496F5"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐盆装生物和珍奇异宠！"
+			tasks: [
+				{
+					id: "75AB0513838E4D35"
+					item: "alexsmobs:potted_flutter"
+					type: "item"
+				}
+				{
+					id: "1B90F731A38098F3"
+					item: "more_critters:critterling_sack_plainswyrm_epic"
+					type: "item"
+				}
+				{
+					id: "3002537A7647F352"
+					item: "more_critters:critterling_sack_cubefrog_epic"
+					type: "item"
+				}
+				{
+					id: "2A90D2D5C2D070C1"
+					item: "more_critters:critterling_sack_dunger_epic"
+					type: "item"
+				}
+				{
+					id: "2DB8F5B26D294367"
+					item: "more_critters:critterling_sack_snek_epic"
+					type: "item"
+				}
+				{
+					id: "7A7273E1472955CA"
+					item: "more_critters:critterling_sack_expy_epic"
+					type: "item"
+				}
+				{
+					id: "7DF75A4786D0FB48"
+					item: "more_critters:critterling_sack_scowl_epic"
+					type: "item"
+				}
+				{
+					id: "3DF6D8BB6A7BA9EB"
+					item: "more_critters:critterling_sack_rollball_epic"
+					type: "item"
+				}
+				{
+					id: "1746066695E00C9A"
+					item: "more_critters:critterling_sack_opalcrab_epic"
+					type: "item"
+				}
+				{
+					id: "3CF98581150AD4BB"
+					item: "more_critters:critterling_sack_mothkid_epic"
+					type: "item"
+				}
+				{
+					id: "0CFFED160E7830E8"
+					item: "more_critters:critterling_sack_fresnoid_epic"
+					type: "item"
+				}
+				{
+					id: "5C72F03974905562"
+					item: "more_critters:critterling_sack_mangotrice_epic"
+					type: "item"
+				}
+				{
+					id: "5A1BA03A43AA431E"
+					item: "more_critters:critterling_sack_piranheed_epic"
+					type: "item"
+				}
+				{
+					id: "3CF4D5EFD4F14775"
+					item: "more_critters:critterling_sack_flarg_epic"
+					type: "item"
+				}
+				{
+					id: "3ED4BD591605CB28"
+					item: "more_critters:critterling_sack_olmer_epic"
+					type: "item"
+				}
+				{
+					id: "75B86B08AF240098"
+					item: "more_critters:critterling_sack_dominic_epic"
+					type: "item"
+				}
+				{
+					id: "755C4770F98E410B"
+					item: "more_critters:critterling_sack_stalk_epic"
+					type: "item"
+				}
+				{
+					id: "5A1C3377626D8CB6"
+					item: "more_critters:critterling_sack_gillmunch_epic"
+					type: "item"
+				}
+				{
+					id: "1F1052AAE5756FC6"
+					item: "more_critters:evolite"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "119261B65441CE61"
+					item: "more_critters:critter_atlas"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&a<pulse a=0.6 f=1.5>“微”生物学家（可选）</pulse>"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    借助浩劫余烬的力量，将食物能量注入六大术石合成。"
+				"    六大术石可通过&a探索开箱子&r/&b击败对应Boss&r获取。"
+				"{ \"text\": \"点击跳转 浩劫余烬获取说明\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"64B4013049DDF05B\" } }"
+			]
+			id: "1C9789720DC6CE1C"
+			rewards: [
+				{
+					id: "3B5C0B65B8DE31EE"
+					item: "alexsmobs:mimicream"
+					type: "item"
+				}
+				{
+					id: "406D7C31F1BF24FD"
+					item: "terramity:fragile_divinity"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6AF57CAAA0F125C2"
+					item: "alexscaves:radiant_essence"
+					type: "item"
+				}
+				{
+					id: "532D1D78C2EC01A0"
+					item: "touhou_little_maid:kappa_compass"
+					type: "item"
+				}
+				{
+					id: "74FD301C06A82848"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "获取非欧立方"
+			tasks: [{
+				id: "0E91ADCD6A83D6DE"
+				item: "enigmaticlegacy:the_cube"
+				type: "item"
+			}]
+			title: "<grad from=#9B59B6 to=#3498DB>逾越时空</grad>"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&b猫猫汉堡：合成获取"
+				""
+				"&a果冻兔兔：合成获取"
+				""
+				"&e死尸鹦鹉：寻找幽灵船（探险者指南针搜索Ghost ship，后缀单词代表船只大小，哪个都可以去），击杀死尸船员们掉落鱼骨，击杀船长获取钥匙，打开船长室的宝箱后获取船长之心，合成即可（船长之心也可以在野猎商店购买）"
+				""
+				"&6末影蝾螈：在JEI查看"
+			]
+			id: "753DF429D55800AE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B1379C59ECAB7FB"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "6E5342CB38AFEFE4"
+					item: "terramity:ethereal_eclipse_emblem"
+					type: "item"
+				}
+				{
+					id: "766BF018C6E1BE35"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+				{
+					id: "7E79802B89876440"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 1.5d
+			subtitle: "让旅途不再孤独"
+			tasks: [
+				{
+					id: "1EE999E59A4872E6"
+					item: "catburger:cat_burger"
+					type: "item"
+				}
+				{
+					id: "3F5EA15B14DA224A"
+					item: "catburger:blub"
+					type: "item"
+				}
+				{
+					id: "22D28A689B758C06"
+					item: "more_critters:corpse_parrot_item"
+					type: "item"
+				}
+				{
+					id: "77E32FCA5CD478FC"
+					item: "dracolotl:bucket_of_dracolotl"
+					type: "item"
+				}
+			]
+			title: "<rainb f=0.8>异界伙伴</rainb>"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			id: "549131D5A2CDBFFD"
+			rewards: [
+				{
+					count: 16
+					id: "067D232D1424B284"
+					item: "alexsmobs:lobster_tail"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D5155621DBA2185"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					count: 16
+					id: "430BF3CF49B2938D"
+					item: "enigmaticdelicacy:stuffed_astral_potato"
+					type: "item"
+				}
+				{
+					id: "715DD4A0CC974B2B"
+					item: "terramity:magma_stone"
+					type: "item"
+				}
+				{
+					id: "36AE1B307B83434C"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐所有可放置的填馅盛宴！"
+			tasks: [
+				{
+					id: "6F350FEF1586B1CA"
+					item: "farm_and_charm:stuffed_chicken"
+					type: "item"
+				}
+				{
+					id: "2F67566FE5239397"
+					item: "farm_and_charm:stuffed_rabbit"
+					type: "item"
+				}
+				{
+					id: "36A17A92FFBF4C38"
+					item: "mynethersdelight:roast_stuffed_hoglin"
+					type: "item"
+				}
+				{
+					id: "74B34AAA629FC4E7"
+					item: "oceanic_delight:stuffed_pufferfish"
+					type: "item"
+				}
+				{
+					id: "3A05836365D9C52D"
+					item: "trailandtales_delight:stuffed_sniffer_egg_block"
+					type: "item"
+				}
+				{
+					id: "5AB13B6C17C06CBF"
+					item: "miners_delight:stuffed_squid"
+					type: "item"
+				}
+				{
+					id: "0DC67F711961518E"
+					item: "farmersdelight:stuffed_pumpkin_block"
+					type: "item"
+				}
+				{
+					id: "6E094D465EF42DD6"
+					item: "endersdelight:stuffed_shulker"
+					type: "item"
+				}
+				{
+					id: "3A4122DBCAF39C1F"
+					item: "delightful:stuffed_cantaloupe_block"
+					type: "item"
+				}
+				{
+					id: "236EE26CA70DE1DA"
+					item: "veggiesdelight:stuffed_bellpeppers_block"
+					type: "item"
+				}
+				{
+					id: "5FA23F2B0A913864"
+					item: "alexsmobsdelight:steamed_stuffed_crocodile"
+					type: "item"
+				}
+				{
+					id: "7CBD9D0147EFB5F5"
+					item: "alexsmobsdelight:stuffed_grilled_anaconda"
+					type: "item"
+				}
+				{
+					id: "2AB058FCDB47FDC9"
+					item: "legendary_delicacies:stuffed_skeletosaurus_egg"
+					type: "item"
+				}
+			]
+			title: "&6<bounce a=1 f=1>填坑高手</bounce>"
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				"（害带的生成请参照异兽手册）"
+			]
+			id: "1E7DF028ACD1D624"
+			rewards: [
+				{
+					count: 16
+					id: "65986A82F3AF6A42"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "662071506DD9F8E3"
+					item: "terramity:sharpening_stone"
+					type: "item"
+				}
+				{
+					id: "1A8ABFD3F679296E"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "3D038816098C4C1F"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐所有可放置的拼盘盛宴！"
+			tasks: [
+				{
+					id: "6F5F6FA9568BA249"
+					item: "culturaldelights:exotic_roll_medley"
+					type: "item"
+				}
+				{
+					id: "7423A20C4839E699"
+					item: "farmersdelight:rice_roll_medley_block"
+					type: "item"
+				}
+				{
+					id: "345737EC5C601E1D"
+					item: "netherdepthsupgrade:nether_rice_roll_medley_block"
+					type: "item"
+				}
+				{
+					id: "38F566C78003DA28"
+					item: "rusticdelight:rice_roll_royale"
+					type: "item"
+				}
+				{
+					id: "2900FA8312762A39"
+					item: "aquamirae_delight:aquatic_feast"
+					type: "item"
+				}
+				{
+					id: "42E221690E6E7A90"
+					item: "dumplings_delight:dumpling_medley"
+					type: "item"
+				}
+				{
+					id: "6908DB3E4B7B5C79"
+					item: "casualness_delight:spring_roll_medley"
+					type: "item"
+				}
+				{
+					id: "6CA07D99422AB140"
+					item: "cavedelight:roasted_grottoceratops"
+					type: "item"
+				}
+				{
+					id: "69F0C55F0F9B92E0"
+					item: "aquaculturedelight:fish_roll_medley"
+					type: "item"
+				}
+				{
+					id: "4D6C72ED47943465"
+					item: "more_critters:kelpire_rolls"
+					type: "item"
+				}
+				{
+					id: "221E51F478CF184E"
+					item: "alexsmobsdelight:lobster_roll_medley"
+					type: "item"
+				}
+				{
+					id: "6F2391D93B8F2CFE"
+					item: "alexsmobsdelight:alexs_rice_roll_medley"
+					type: "item"
+				}
+			]
+			title: "<grad from=#F7DC6F to=#E67E22>拼盘大师</grad>"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			description: ["&l&d（Alex洞穴相关需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"]
+			id: "0CDBC2AF768D833B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4271DF2703B6E426"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					count: 16
+					id: "4CF917F6A1D17BFA"
+					item: "kitchenkarrot:fried_chicken_combo"
+					type: "item"
+				}
+				{
+					id: "27BBEF354C5768E4"
+					item: "cataclysm:the_baby_leviathan_bucket"
+					type: "item"
+				}
+				{
+					id: "02A5CBAB93F2BDAF"
+					item: "cataclysm:netherite_ministrosity_bucket"
+					type: "item"
+				}
+				{
+					id: "00ECF438E2A0B265"
+					item: "cataclysm:modern_remnant_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D4C29885A2D63CC"
+					table_id: 2107285713759116670L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44A7AD8664DC950C"
+					table_id: 6812814211155876172L
+					type: "choice"
+				}
+				{
+					id: "7208A4C8F4AB5BED"
+					item: "terramity:hover_charm_plus_plus"
+					type: "item"
+				}
+				{
+					id: "4BC3453D13C27FA2"
+					item: "the_bumblezone:royal_jelly_bucket"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐所有奇异的桶装生物！"
+			tasks: [
+				{
+					id: "5E437141FD4DA56C"
+					item: "alexscaves:sea_pig_bucket"
+					type: "item"
+				}
+				{
+					id: "27D357217A9FE8AA"
+					item: "alexscaves:gossamer_worm_bucket"
+					type: "item"
+				}
+				{
+					id: "67D6E7864D07D506"
+					item: "alexsmobs:blobfish_bucket"
+					type: "item"
+				}
+				{
+					id: "5968B66AD7395FC6"
+					item: "alexsmobs:mimic_octopus_bucket"
+					type: "item"
+				}
+				{
+					id: "5C0B9E3F7AF83F82"
+					item: "alexsmobs:comb_jelly_bucket"
+					type: "item"
+				}
+				{
+					id: "13EA44F5C7200A70"
+					item: "alexsmobs:cosmic_cod_bucket"
+					type: "item"
+				}
+				{
+					id: "62490EDE07ED14CF"
+					item: "alexsmobs:flying_fish_bucket"
+					type: "item"
+				}
+				{
+					id: "0BA9B392EF376640"
+					item: "alexscaves:lanternfish_bucket"
+					type: "item"
+				}
+				{
+					id: "55B30C5941329BB4"
+					item: "alexscaves:radgill_bucket"
+					type: "item"
+				}
+				{
+					id: "626A62D3C3807D9B"
+					item: "alexscaves:trilocaris_bucket"
+					type: "item"
+				}
+				{
+					id: "5B14A839C1FEAAF3"
+					item: "nethers_exoticism:moloch_in_a_bucket"
+					type: "item"
+				}
+				{
+					id: "3F32ECD12532F5AE"
+					item: "muffins_thaidelight:flower_crab_bucket"
+					type: "item"
+				}
+			]
+			title: "<grad>全家桶（可选）"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["78CB32205F586C7C"]
+			description: [
+				"    烈焰永恒牛排配方中的烈焰珍珠可通过小刀击杀烈焰人获取"
+				"    永恒鸥排：通过击杀食用过永恒食物的海鸥获取"
+				"    附魔永恒鸥排：在海鸥食用过永恒食物的基础上食用任意带有效果的食物后击杀即可获得"
+			]
+			icon: "artifacts:eternal_steak"
+			id: "7042A0FB2A87CE50"
+			rewards: [
+				{
+					id: "60C62AF7C5B75F8C"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1336D4A4285446C7"
+					item: "terramity:daemonium"
+					type: "item"
+				}
+				{
+					id: "23FF39E1FBB7996D"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+				{
+					id: "7FE3A9F97C79D564"
+					item: {
+						Count: 1
+						id: "alexsmobsdelight:seagull_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63A802AFA66907AD"
+					item: "alexsmobsdelight:roast_seagull"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 2.0d
+			subtitle: "永恒的秘密！"
+			tasks: [
+				{
+					id: "2FD87CEDD6DE9DF9"
+					item: "artifacts:eternal_steak"
+					type: "item"
+				}
+				{
+					id: "264D8E845E5F4386"
+					item: "kaleidoscope_nether:everlasting_flame_steak"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "14686E34D62337B1"
+					item: "alexsmobsdelight:eternal_cooked_seagull"
+					type: "item"
+				}
+				{
+					id: "28E3031455C30E85"
+					item: "alexsmobsdelight:enchanted_eternal_cooked_seagull"
+					type: "item"
+				}
+			]
+			title: "&d<swing a=0.5 f=1.6>小心海鸥</swing>"
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			id: "1C73E6A98724A621"
+			rewards: [
+				{
+					id: "4D1C13E53FFB59DC"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5FF16A4463F206DB"
+					item: "enigmaticlegacy:etherium_ore"
+					type: "item"
+				}
+				{
+					id: "2C3FAB655D9836AD"
+					item: "composite_material:etherite_block"
+					type: "item"
+				}
+				{
+					id: "1D0D829A572F64A4"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 2.0d
+			subtitle: "打造审判者和虚妄"
+			tasks: [
+				{
+					id: "18AD9030E1A986BA"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_sword_reinforced"
+						tag: {
+							Damage: 0
+							Unbreakable: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FA67A9AB70DC6F3"
+					item: {
+						Count: 1
+						id: "composite_material:vanitatium_sword_reinforced"
+						tag: {
+							Damage: 0
+							VanitatiumAddition: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "<grad from=#E74C3C to=#8E44AD>斩断一切羁绊</grad>"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			icon: "terramity:angel_feather"
+			id: "392B399B67F9A043"
+			rewards: [
+				{
+					id: "64C25C0C071F7F4A"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2219618D0CB04B70"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					id: "199A7D6A1B198E72"
+					item: "terra_curio:hermes_boots"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 2.0d
+			subtitle: "奔跑3000格！"
+			tasks: [{
+				icon: "terramity:angel_feather"
+				id: "48EA1EC89EB61626"
+				stat: "minecraft:sprint_one_cm"
+				title: "旅者之息"
+				type: "stat"
+				value: 300000
+			}]
+			title: "<grad from=#5FF0FF to=#2FA8FF>旅者之息</grad>"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"    你可以将食物放入次元之胃，会根据食物的饱食度进行对应的属性加成，次元之胃内食物的&d饱食度越高，加成的属性就越多。"
+				"    每种食物的饱食度仅可被计算一次，将同一个食物摆满次元之胃只能计算一次属性加成！"
+				"    默认&c按G打开&r次元之胃(按ESC关闭)，可以切换三种不同的胃，它们互相独立，加成的属性各不相同。"
+				"    中间一排高亮格子为&6共鸣中枢&r，在此槽位的食物加成的属性更多，放入Boss料理，并装备对应饰品可以触发&6【共鸣】&r效果！"
+				"{image:ftb:textures/ftb9.png width:200 height:120 align:center}"
+				"    左侧显示总加成以及基础属性加成；右侧显示当前触发的共鸣种类以及各自的加成。"
+				"{@pagebreak}"
+				"    每道Boss料理均对应一件Boss饰品（有文本提示），触发共鸣后左下角会出现提示，并获得相应的法术加成！"
+			]
+			id: "523094283D269673"
+			rewards: [
+				{
+					id: "54A89F9FECDF02F6"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					id: "7656DB2AE5C8850D"
+					item: "simplehats:hatbag_festive"
+					type: "item"
+				}
+				{
+					id: "4B7964C80FCAE71C"
+					item: "terra_curio:sailfish_boots"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 2.0d
+			subtitle: "将次元之胃升至满级！"
+			tasks: [
+				{
+					id: "5C744D8314E70CAF"
+					item: "dimensional_stomach:stomach_upgrade_1_to_2"
+					type: "item"
+				}
+				{
+					id: "1D2FF4325D55EAFA"
+					item: "dimensional_stomach:stomach_upgrade_2_to_3"
+					type: "item"
+				}
+				{
+					id: "534B7A13F5FAC4C9"
+					item: "dimensional_stomach:stomach_upgrade_3_to_4"
+					type: "item"
+				}
+			]
+			title: "&b<fade a=0.25 f=1.2>次元之胃</fade>"
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			description: ["&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"]
+			id: "715B18BB75D0A27E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "474CD26720E162B2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "06BB781332C93072"
+					item: "enigmaticlegacy:forbidden_fruit"
+					type: "item"
+				}
+				{
+					id: "52F4C5A7DD41F183"
+					item: "alexsmobs:mimicream"
+					type: "item"
+				}
+				{
+					id: "386422FC93A2BC78"
+					item: "simplehats:apple"
+					type: "item"
+				}
+				{
+					id: "469FCC7EC8198F1E"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐每一种苹果！"
+			tasks: [
+				{
+					id: "2C42285CA8C4A7A7"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "517F6D26FCEA3D77"
+					item: "biomeswevegone:green_apple"
+					type: "item"
+				}
+				{
+					id: "697C72A7FAC1D98B"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "68A39B08FF136094"
+					item: "terramity:bomb_apple"
+					type: "item"
+				}
+				{
+					id: "23D6411EF580CB24"
+					item: "bountifulfares:candied_apple"
+					type: "item"
+				}
+				{
+					id: "006C06509726051D"
+					item: "vanillacookbook:baked_apple"
+					type: "item"
+				}
+				{
+					id: "21E8B52B0A419EC9"
+					item: "vanillacookbook:netherite_apple"
+					type: "item"
+				}
+				{
+					id: "23FE8A76F2CEB5A7"
+					item: "collectorsreap:shimmering_apple"
+					type: "item"
+				}
+				{
+					id: "4EA4456CD34176A6"
+					item: "smc:astera_apple"
+					type: "item"
+				}
+				{
+					id: "08D8A824714507BA"
+					item: "bountifulfares:hoary_apple"
+					type: "item"
+				}
+				{
+					id: "1CEAF34FC0AE1BF1"
+					item: "makit_better:sugar_steel_apple"
+					type: "item"
+				}
+				{
+					id: "30056B39751BDA24"
+					item: "buzzier_bees:honey_apple"
+					type: "item"
+				}
+				{
+					id: "064E6548BA1B3583"
+					item: "alexscaves:caramel_apple"
+					type: "item"
+				}
+				{
+					id: "5FEC0E750113482F"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "6E2BE5846D35BEC7"
+					item: "alexscaves:darkened_apple"
+					type: "item"
+				}
+				{
+					id: "15AF921094990F7B"
+					item: "dungeonsdelight:sculk_apple"
+					type: "item"
+				}
+				{
+					id: "5E1AB3F0CB7906B1"
+					item: "smc:bad_apple"
+					type: "item"
+				}
+				{
+					id: "101BA6B66CD0AD3A"
+					item: "terramity:forbidden_fruit"
+					type: "item"
+				}
+				{
+					id: "4C87C61F5899EC04"
+					item: "enigmaticlegacy:astral_fruit"
+					type: "item"
+				}
+				{
+					id: "64FD656682E2C838"
+					item: "cosmopolitan:occult_apple"
+					type: "item"
+				}
+				{
+					id: "2413F2EEC1435CFF"
+					item: "braziliandelight:sweet_love_apple"
+					type: "item"
+				}
+				{
+					id: "78A36081F5E84CEC"
+					item: "cosmopolitan:toffee_apple"
+					type: "item"
+				}
+				{
+					id: "316FA994A728DEE3"
+					item: "twilightdelight:glacier_apple"
+					type: "item"
+				}
+			]
+			title: "&c<wave a=1 f=1>苹果大王！</wave>"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				"    活化图腾刷怪蛋可在【商店-变异物品】购买"
+			]
+			id: "57A42C56BCB5795F"
+			rewards: [
+				{
+					id: "30DD4C3DA0297D93"
+					item: "enigmaticaddons:totem_of_malice"
+					type: "item"
+				}
+				{
+					id: "0C2B9392499BC812"
+					item: "alexsmobs:mimicream"
+					type: "item"
+				}
+				{
+					id: "616FF5C82B7F3603"
+					item: "terramity:eternal_shadowflame"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5DDB2DA53E78618D"
+					item: "enigmaticlegacy:etherium_ore"
+					type: "item"
+				}
+				{
+					id: "78F3C4B1DFA12C48"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "6BCAC832E1B4F4A7"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐所有图腾！"
+			tasks: [
+				{
+					id: "1546BEC0577EE56F"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "258244A84344ABDE"
+					item: "legendary_monsters:totem_of_moss"
+					type: "item"
+				}
+				{
+					id: "7EEF0A0EC32A923E"
+					item: {
+						Count: 1
+						id: "alexscaves:totem_of_possession"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A81BB73D6557B15"
+					item: "artifacts:chorus_totem"
+					type: "item"
+				}
+				{
+					id: "67CE95509C9C6E0D"
+					item: "friendsandfoes:totem_of_freezing"
+					type: "item"
+				}
+				{
+					id: "5D3ACB563D396709"
+					item: "friendsandfoes:totem_of_illusion"
+					type: "item"
+				}
+				{
+					id: "407A69EFD9543986"
+					item: "makit_better:sugar_totem"
+					type: "item"
+				}
+				{
+					id: "2708779B708DEEC9"
+					item: "unusualend:void_totem"
+					type: "item"
+				}
+				{
+					id: "460130204E1F642D"
+					item: "composite_material:primitive_totem"
+					type: "item"
+				}
+				{
+					id: "024541473666AF65"
+					item: "dream_relics:dream_totem"
+					type: "item"
+				}
+				{
+					id: "0EDA8DFF2DF36AE3"
+					item: "composite_material:enlightened_totem"
+					type: "item"
+				}
+				{
+					id: "65B25FFAD914B117"
+					item: "composite_material:etherite_totem"
+					type: "item"
+				}
+				{
+					id: "3B08CE9CF2D3BA21"
+					item: "composite_material:vanitatium_totem"
+					type: "item"
+				}
+				{
+					id: "37827A5ADF20BA73"
+					item: "composite_material:echoium_totem"
+					type: "item"
+				}
+				{
+					id: "56716326303A1BE3"
+					item: {
+						Count: 1
+						id: "composite_material:allay_totem"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E36456D8FE5CB2D"
+					item: "composite_material:obsidian_totem"
+					type: "item"
+				}
+			]
+			title: "<grad from=#F39C12 to=#D35400>图腾魔术师</grad>"
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			id: "49C79D2758957F72"
+			rewards: [
+				{
+					id: "0EF4BF44344F2F5E"
+					item: "touhou_little_maid:kappa_compass"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "084AF04D9A64FB74"
+					item: "enigmaticlegacy:etherium_ore"
+					type: "item"
+				}
+				{
+					id: "61D437BD428151A5"
+					item: "vintagedelight:golden_egg"
+					type: "item"
+				}
+				{
+					id: "1669BD067A1663E8"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "集齐所有金食物！"
+			tasks: [
+				{
+					id: "38F2E33549828CAF"
+					item: "midashunger:cooked_golden_cod"
+					type: "item"
+				}
+				{
+					id: "149AF2C77F3153DC"
+					item: "midashunger:cooked_golden_salmon"
+					type: "item"
+				}
+				{
+					id: "6A86601AB61D2D6C"
+					item: "slime_delight:golden_slime_ball"
+					type: "item"
+				}
+				{
+					id: "6D0F63C926622996"
+					item: "galosphere:golden_lichen_cordyceps"
+					type: "item"
+				}
+				{
+					id: "72276BE18000F967"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "2339D248EBD23197"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "2AC20BAAE57FDF0B"
+					item: "midashunger:dried_golden_kelp"
+					type: "item"
+				}
+				{
+					id: "4DC6EC5742EE6832"
+					item: "midashunger:cooked_golden_beef"
+					type: "item"
+				}
+				{
+					id: "51670E8C722196C7"
+					item: "midashunger:golden_pumpkin_pie"
+					type: "item"
+				}
+				{
+					id: "4047B3B437E49D03"
+					item: "midashunger:poisonous_golden_potato"
+					type: "item"
+				}
+				{
+					id: "266875ED936A2029"
+					item: "immortalers_delight:golden_himekaido"
+					type: "item"
+				}
+				{
+					id: "78109C1F467588A8"
+					item: "trailandtales_delight:golden_lantern_fruit"
+					type: "item"
+				}
+				{
+					id: "7ABEE7238ADC9AA9"
+					item: "midashunger:golden_turtle_egg"
+					type: "item"
+				}
+				{
+					id: "5E58BBE9593A36C4"
+					item: "midashunger:cooked_golden_chicken"
+					type: "item"
+				}
+				{
+					id: "219891926BC403FD"
+					item: "midashunger:golden_beetroot"
+					type: "item"
+				}
+				{
+					id: "77309D4C7582A40D"
+					item: "midashunger:sweet_golden_berries"
+					type: "item"
+				}
+				{
+					id: "2BDBC5ACAE51FCA9"
+					item: "midashunger:golden_chorus_fruit"
+					type: "item"
+				}
+				{
+					id: "595CE3FC1963F8EC"
+					item: "midashunger:baked_golden_potato"
+					type: "item"
+				}
+				{
+					id: "1F81D72F046849D0"
+					item: "midashunger:cooked_golden_mutton"
+					type: "item"
+				}
+				{
+					id: "045FE90C08D50C22"
+					item: "midashunger:cooked_golden_rabbit"
+					type: "item"
+				}
+				{
+					id: "26B88849BD2E9314"
+					item: "midashunger:cooked_golden_porkchop"
+					type: "item"
+				}
+				{
+					id: "5B324FA4FF989CAE"
+					item: "midashunger:golden_kelp"
+					type: "item"
+				}
+				{
+					id: "24C62B04630791C5"
+					item: "sunflowerdelight:golden_sunflower_seed"
+					type: "item"
+				}
+				{
+					id: "540B2F5158002A62"
+					item: "cosmopolitan:golden_arbutus_berries"
+					type: "item"
+				}
+				{
+					id: "26DAB391F4842C44"
+					item: "smc:golden_broccoli"
+					type: "item"
+				}
+				{
+					id: "033089255104E5FC"
+					item: "kitchenkarrot:golden_cheese"
+					type: "item"
+				}
+				{
+					id: "0DE668B1B94364B6"
+					item: "collectorsreap:gilded_lucuma"
+					type: "item"
+				}
+				{
+					id: "17FDAF87B83A3FEF"
+					item: "kaleidoscope_tavern:gold_grape"
+					type: "item"
+				}
+			]
+			title: "&6<glitch f=2 j=0.02 b=0.005 s=0.05>弥达斯之饥</glitch>"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "2165EB1CEE06F9F5"
+			optional: true
+			rewards: [
+				{
+					id: "36FE093B53B78F90"
+					item: "touhou_little_maid:favorability_tool_full"
+					type: "item"
+				}
+				{
+					id: "3603DE925A396043"
+					item: "touhou_little_maid:substitute_jizo"
+					type: "item"
+				}
+				{
+					id: "7CA232B360815352"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "获得梦云水晶！"
+			tasks: [{
+				id: "4FE7F4B6ECE1141F"
+				item: "touhou_little_maid_spell:dream_cat_crystal"
+				type: "item"
+			}]
+			title: "<grad from=#FF9FF3 to=#F368E0>记忆中的幻想乡（可选）</grad>"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "29EB14CE837E70C2"
+			rewards: [{
+				id: "29CD366C38603718"
+				item: "the_bumblezone:royal_jelly_bottle"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.5d
+			subtitle: "配饰制造大师"
+			tasks: [
+				{
+					id: "2DEF9D4EA5EC3489"
+					item: "terra_curio:workshop"
+					type: "item"
+				}
+				{
+					id: "497EA6860947A23A"
+					item: "terra_curio:cell_phone"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "42133569121F6D19"
+					item: "terra_curio:fire_gauntlet"
+					type: "item"
+				}
+				{
+					id: "69FE3C6DF614856D"
+					item: "terra_curio:terraspark_boots"
+					type: "item"
+				}
+				{
+					id: "407A1FCD243508DC"
+					item: "terra_curio:ankh_shield"
+					type: "item"
+				}
+				{
+					id: "54FABBA1B940268C"
+					item: "terra_curio:celestial_stone"
+					type: "item"
+				}
+			]
+			title: "&b<wiggle a=1 f=0.8>汇流来世饰品</wiggle>"
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			description: ["{ \"text\": \"点击跳转-厨神魂晶获取\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"29455B153417BD9C\" } }"]
+			id: "5100BD234EE2C150"
+			rewards: [
+				{
+					id: "5F7BF304DFDEA292"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+				{
+					id: "3BDBC8F0489B61AF"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "获得饕餮之锅！"
+			tasks: [{
+				id: "47DFB41CA1944323"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:eldritch_pan"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "<rainb f=0.6>最强成长型</rainb>"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "46F924BDEF2F3CF7"
+			rewards: [
+				{
+					count: 3
+					id: "74E2602A9C9DD1B4"
+					item: "composite_material:creative_reinforced_book"
+					type: "item"
+				}
+				{
+					id: "23314CD0EC7BE05C"
+					item: "dream_relics:memory_necklace"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.5d
+			subtitle: "“买过43次”"
+			tasks: [{
+				id: "6D904B0F3D25D3FE"
+				item: "vefc:gqkj_char_siu_pork_knuckle_rice"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.25d
+		}
+		{
+			description: [
+				"    所有金色盛宴食物都会吸引掠夺者贪婪的目光。"
+				"    注意：不祥之兆效果的持续时间可能因为你的盔甲/饰品的免疫debuff效果而被清除/减少"
+			]
+			id: "369157350B31B236"
+			rewards: [
+				{
+					count: 32
+					id: "652224ED13C53A4A"
+					item: "composite_material:enlightened_book"
+					type: "item"
+				}
+				{
+					id: "22140F942547E4C9"
+					item: "composite_material:reinforced_book"
+					type: "item"
+				}
+				{
+					id: "15FA8E0D23A726E1"
+					item: {
+						Count: 1
+						id: "lethality:midas_touch"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "34E76CE98E4923CA"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.5d
+			subtitle: "集齐所有金色盛宴！"
+			tasks: [
+				{
+					id: "74D6D4D0CFCA7619"
+					item: "vefc:golden_fruit_medley"
+					type: "item"
+				}
+				{
+					id: "0D1B242CD935BA99"
+					item: "vefc:golden_fish_stew"
+					type: "item"
+				}
+				{
+					id: "20FFB21DD625E7F5"
+					item: "vefc:golden_noodle_soup"
+					type: "item"
+				}
+				{
+					id: "247786B2DA101A55"
+					item: "vefc:golden_beef_stew"
+					type: "item"
+				}
+				{
+					id: "3A2E0B295F5FF279"
+					item: "vefc:golden_stewed_randomly"
+					type: "item"
+				}
+				{
+					id: "78982530EBC97DA3"
+					item: "vefc:golden_mashed_food"
+					type: "item"
+				}
+			]
+			title: "&6<pulse base=0.7 a=0.4 f=1.5>金色盛宴</pulse>"
+			x: 3.0d
+			y: 2.25d
+		}
+		{
+			description: [
+				"    白金鲈鱼可在每日商店/集市购买"
+				"    螳螂虾可在红树林沼泽寻找"
+			]
+			id: "4AF3974F4529A2AD"
+			optional: true
+			rewards: [
+				{
+					id: "2A3018B67E0A1D4C"
+					item: "bosses_of_mass_destruction:charged_ender_pearl"
+					type: "item"
+				}
+				{
+					id: "34726E47A9C7EA50"
+					item: "composite_material:reinforced_book"
+					type: "item"
+				}
+				{
+					id: "1C9FCA9BD1872F9C"
+					item: "the_bumblezone:royal_jelly_bottle"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.5d
+			subtitle: "集齐粉丝投稿食物！"
+			tasks: [
+				{
+					id: "2977BC81A243CF22"
+					item: "vefc:guagua_jelly"
+					type: "item"
+				}
+				{
+					id: "001FCC15F37AB306"
+					item: "vefc:egg_tart"
+					type: "item"
+				}
+				{
+					id: "478A3C015D477BF7"
+					item: "vefc:end_rod_candy"
+					type: "item"
+				}
+				{
+					id: "7A2D396B54D25BD5"
+					item: "vefc:googoo_stew"
+					type: "item"
+				}
+				{
+					id: "5CF67C90EA54021B"
+					item: "vefc:chopped_chili_fish_head"
+					type: "item"
+				}
+				{
+					id: "4EF939C2477D8158"
+					item: "vefc:strawberry_mapo_tofu"
+					type: "item"
+				}
+				{
+					id: "70E03D7304964F0D"
+					item: "vefc:super_bone_broth"
+					type: "item"
+				}
+				{
+					id: "71367B54F4AF0503"
+					item: "vefc:luxury_colorful_egg_tart"
+					type: "item"
+				}
+				{
+					id: "61C1ED9EE709773D"
+					item: "vefc:noway_bro"
+					type: "item"
+				}
+				{
+					id: "7A326112AC210AAD"
+					item: "vefc:mooncake"
+					type: "item"
+				}
+			]
+			title: "<grad from=#F1C40F to=#F39C12>奇膳妙馔（可选）</grad>"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "7DF17BB38C7D1B4A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "10354D2040DF3400"
+					item: "ars_nouveau:source_gem_block"
+					type: "item"
+				}
+				{
+					id: "1334B7CDDC7104D8"
+					item: "composite_material:reinforced_book"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.5d
+			subtitle: "集齐所有可爱兜帽！"
+			tasks: [
+				{
+					id: "72E946D4101D8E99"
+					item: {
+						Count: 1
+						id: "animalhatmod:chicken_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55BE4FD5D0AB8B1A"
+					item: {
+						Count: 1
+						id: "animalhatmod:cow_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "17620DB79C87C9AF"
+					item: {
+						Count: 1
+						id: "animalhatmod:pig_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D63E9E84A511121"
+					item: {
+						Count: 1
+						id: "animalhatmod:cat_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60F0A421F2DDEFF7"
+					item: {
+						Count: 1
+						id: "animalhatmod:sheep_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E9A56215D39061C"
+					item: {
+						Count: 1
+						id: "animalhatmod:ocelot_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67E92DC4723FFD00"
+					item: {
+						Count: 1
+						id: "animalhatmod:fox_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "729A29DE3939CCC8"
+					item: {
+						Count: 1
+						id: "animalhatmod:wolf_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E8C13841E2E40CB"
+					item: {
+						Count: 1
+						id: "animalhatmod:bat_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "606ACD2BCA70DD8B"
+					item: {
+						Count: 1
+						id: "animalhatmod:bunny_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B303F1D5779A8DF"
+					item: {
+						Count: 1
+						id: "animalhatmod:frog_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "21488883324EECBA"
+					item: {
+						Count: 1
+						id: "animalhatmod:dolphin_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E5D2E4A6671F9C1"
+					item: {
+						Count: 1
+						id: "animalhatmod:axolotl_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0C46FAE900D93FC1"
+					item: {
+						Count: 1
+						id: "animalhatmod:bee_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6AB1D4F38D03D748"
+					item: {
+						Count: 1
+						id: "animalhatmod:pufferfish_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "233346B037FE3A49"
+					item: {
+						Count: 1
+						id: "animalhatmod:polar_bear_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02904DB19828A755"
+					item: {
+						Count: 1
+						id: "animalhatmod:armadillo_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C6F54B818377300"
+					item: {
+						Count: 1
+						id: "animalhatmod:camel_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51E5AC3FD367D275"
+					item: {
+						Count: 1
+						id: "animalhatmod:donkey_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22D5CD08B49E68FE"
+					item: {
+						Count: 1
+						id: "animalhatmod:horse_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4DBB48D5584B32DD"
+					item: {
+						Count: 1
+						id: "animalhatmod:sniffer_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42D6EDC5EB66E4D2"
+					item: {
+						Count: 1
+						id: "animalhatmod:squid_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2838940C6272497F"
+					item: {
+						Count: 1
+						id: "animalhatmod:strider_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03B6DCE6295A7272"
+					item: {
+						Count: 1
+						id: "animalhatmod:turtle_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "07770B61D6FBD95A"
+					item: {
+						Count: 1
+						id: "animalhatmod:goat_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "230EC05B107E17E1"
+					item: {
+						Count: 1
+						id: "animalhatmod:panda_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "564F2EABB719DFF5"
+					item: {
+						Count: 1
+						id: "animalhatmod:llama_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&d<bounce a=0.5 f=1>可爱兜帽（可选）</bounce>"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "&l永恒的回忆"
+}

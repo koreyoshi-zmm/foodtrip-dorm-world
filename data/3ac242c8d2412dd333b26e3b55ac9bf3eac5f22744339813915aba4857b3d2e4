@@ -1,0 +1,371 @@
+// 物品提示框文本描述添加
+ItemEvents.tooltip(event => {
+
+    // 为所有带有 xxx:xxx 标签的物品添加工具提示
+    event.add('#ltc2:latiao_clubs', [
+        Text.of('§6§l———§6主手持§4§l辣棒§6，副手食用§4§l辣条类食物§6，可增加辣棒§d§l§n攻击叠层§6§l———').green().italic(true).bold()
+    ])
+
+
+    
+
+    event.addAdvanced("oceanic_delight:elder_guardian_eye", (item, advanced, text) => {
+        text.add(1, "§d§l• §d使用§6小刀类武器§d击杀§3远古守卫者§d固定掉落一个");
+        text.add(2, " ");
+    })
+    event.addAdvanced("enigmaticlegacy:guardian_heart", (item, advanced, text) => {
+        text.add(1, "§d§l• §d佩戴七咒之戒击杀§3远古守卫者§d有概率掉落§5§l§n守卫者之心");
+        text.add(2, " ");
+    })
+    event.addAdvanced("autumnity:sap_bottle", (item, advanced, text) => {
+        text.add(1, "§d§l• §6枫树树液瓶§d：使用玻璃瓶右击§6满溢树液的枫木（原木）§d获得，可进一步加工为§6枫糖瓶§d。");
+        text.add(2, "§d§l• §6满溢树液的枫木（原木）§d：用斧子去皮§6枫木（原木）§d时，50%概率得到。");
+        text.add(3, " ");
+    })
+    event.addAdvanced("autumnity:sappy_maple_wood", (item, advanced, text) => {
+        text.add(1, "§d§l• §6满溢树液的枫木§d：用斧子去皮§6枫木§d时，50%概率得到。");
+        text.add(2, "§d§l• §6枫树树液瓶§d：使用玻璃瓶右击§6满溢树液的枫木§d获得，可进一步加工为§6枫糖瓶§d。");
+        text.add(3, " ");
+    })
+    event.addAdvanced("autumnity:sappy_maple_log", (item, advanced, text) => {
+        text.add(1, "§d§l• §6满溢树液的枫木原木§d：用斧子去皮§6枫木原木§d时，50%概率得到。");
+        text.add(2, "§d§l• §6枫树树液瓶§d：使用玻璃瓶右击§6满溢树液的枫木原木§d获得，可进一步加工为§6枫糖瓶§d。");
+        text.add(3, " ");
+    })
+    event.addAdvanced("collectorsreap:lucuma", (item, advanced, text) => {
+        text.add(1, "§d§l• §6蛋黄果§d：打掉§6蛋黄果树树叶§d概率掉落");
+        text.add(2, "§d§l• §6蛋黄果树§d不会结果，只能是打掉§6蛋黄果树树叶§d才能获得§6蛋黄果§d，不必干等了");
+        text.add(3, "§d§l• §6蛋黄果树苗§d需要足够的生长空间，以及不一定能快速催熟");
+        text.add(4, " ");
+    })
+    event.addAdvanced("collectorsreap:lucuma_sapling", (item, advanced, text) => {
+        text.add(1, "§d§l• §6蛋黄果§d：打掉§6蛋黄果树树叶§d概率掉落");
+        text.add(2, "§d§l• §6蛋黄果树§d不会结果，只能是打掉§6蛋黄果树树叶§d才能获得§6蛋黄果§d，不必干等了");
+        text.add(3, "§d§l• §6蛋黄果树苗§d需要足够的生长空间，以及不一定能快速催熟");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobs:lost_tentacle", (item, advanced, text) => {
+        text.add(1, "§d§l• §6遗落的触手§d：小刀类武器击杀§c大王乌贼§d概率掉落");
+        text.add(2, "§d§l• §c大王乌贼§d：可由§6鱿鱼§d被雷劈转化而来");
+        text.add(3, " ");
+    })
+    event.addAdvanced("alexsmobs:spawn_egg_giant_squid", (item, advanced, text) => {
+        text.add(1, "§d§l• §c大王乌贼§d：可由§6鱿鱼§d被雷劈转化而来");
+        text.add(2, "§d§l• §6遗落的触手§d：小刀类武器击杀§c大王乌贼§d概率掉落");
+        text.add(3, " ");
+    })
+    event.addAdvanced("beachparty:coconut_open", (item, advanced, text) => {
+        text.add(1, "§d§l• §d手持§6椰子§d对空气右键可将§6椰子§d投掷出去，落到地上变成§6开口椰子");
+    })
+    event.addAdvanced("beachparty:coconut", (item, advanced, text) => {
+        text.add(1, "§d§l• §d手持§6椰子§d对空气右键可将§6椰子§d投掷出去，落到地上变成§6开口椰子");
+    })
+    event.addAdvanced("smc:perfrostite_upgrade_scroll", (item, advanced, text) => {
+        text.add(1, "§d§l• §d可以在§6雪屋、§6霜冻锻造坊§d的箱子里找到");
+        text.add(2, "§d§l• §d可以使用§6彩虹钓鱼竿§d钓鱼获得");
+    })
+    event.addAdvanced("smc:calibur_block", (item, advanced, text) => {
+        text.add(1, "§d§l• §6石中剑§d自然生成于§6星喵工艺§d的§6圣剑之基§d结构中");
+        text.add(2, "§d§l• 完成前置任务后，拥有Ⅴ级或以上的§6力量§d效果时，右击§6石中剑（方块）§d可获得武器§6石中剑");
+        text.add(3, "§d§l• §6力量V效果§d可通过§6JQKA的叉烧猪肘饭§d来获取");
+        text.add(4, "§5• §3§l誓约圣剑：§d由§6石中剑§d耐久耗尽后转化而来");
+        text.add(5, " ");
+    })
+    event.addAdvanced("smc:calibur", (item, advanced, text) => {
+        text.add(1, "§d§l• §6石中剑§d自然生成于§6星喵工艺§d的§6圣剑之基§d结构中");
+        text.add(2, "§d§l• 完成前置任务后，拥有Ⅴ级或以上的§6力量§d效果时，右击§6石中剑（方块）§d可获得武器§6石中剑");
+        text.add(3, "§d§l• §6力量V效果§d可通过§6JQKA的叉烧猪肘饭§d来获取");
+        text.add(4, "§5• §3§l誓约圣剑：§d由§6石中剑§d耐久耗尽后转化而来");
+        text.add(5, " ");
+    })
+    event.addAdvanced("smc:excalibur", (item, advanced, text) => {
+        text.add(1, "§5• §3§l誓约圣剑：§d由§6石中剑§d耐久耗尽后转化而来");
+        text.add(2, "§d也可通过§6石中剑§d与进化源质合成获取");
+    })
+    event.addAdvanced("muffins_thaidelight:flower_crab", (item, advanced, text) => {
+        text.add(1, "§d§l• §6花蟹§d：生成于§6竹林湿地、紫藤树林、热带盆地、河沼、草本沼泽、湖沼、真菌洼沼、白色红树林草沼§d群系");
+    })
+    event.addAdvanced("alexsmobsdelight:steamed_stuffed_crocodile", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, " ");
+
+    })
+    event.addAdvanced("alexsmobsdelight:raw_whole_crocodile", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 此物品的所有配方材料都能靠§4§l诅咒魂晶刀§d右键§6鳄鱼§d获取");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobsdelight:raw_crocodile_tail", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 使用§4§l诅咒魂晶刀§9右键§6鳄鱼§9可以获取此物品");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobsdelight:raw_crocodile_claw", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 使用§4§l诅咒魂晶刀§9右键§6鳄鱼§9可以获取此物品");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobsdelight:raw_crocodile_meat", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 使用§4§l诅咒魂晶刀§9右键§6鳄鱼§9可以获取此物品");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobs:crocodile_scute", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 使用§4§l诅咒魂晶刀§9右键§6鳄鱼§9可以获取此物品");
+        text.add(4, " ");
+    })
+    event.addAdvanced("alexsmobs:crocodile_egg", (item, advanced, text) => {
+        text.add(1, "§d§l• §6鳄鱼§d：通常生成在§6河流§d、§6沼泽§d等群系中");
+        text.add(2, "§d§l• §d使用§4诅咒魂晶刀§d右键§6鳄鱼§d可以在不杀死它的情况下获取它的掉落物，并且把它变成幼体形态");
+        text.add(3, "§9§l▲▲▲▲▲ 使用§4§l诅咒魂晶刀§9右键§6鳄鱼§9可以获取此物品");
+        text.add(4, " ");
+    })
+    event.addAdvanced("enigmaticdelicacy:curse_crystal_knife", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在铁砧类方块上使用§4诅咒灵魂水晶碎片§d升级§4诅咒刃片§d可获取§4诅咒魂晶刀§d，该过程消耗玩家全部经验值");
+        text.add(2, "§9§l▲▲▲▲▲ 右键某些生物可使其转变为幼体并掉落战利品");
+        text.add(3, " ");
+    })
+    event.addAdvanced("enigmaticdelicacy:curse_blade", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在铁砧类方块上使用§4诅咒灵魂水晶碎片§d升级§4诅咒刃片§d可获取§4诅咒魂晶刀§d，该过程消耗玩家全部经验值");
+        text.add(2, " ");
+    })
+
+    
+    event.addAdvanced("smc:divine_shard", (item, advanced, text) => {
+        text.add(1, "§d§l• §d进行挑战需要将§6神圣碎片§d佩戴在头上");
+    })
+    event.addAdvanced("eeeabsmobs:immortal_bone", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀主线Boss§6不朽者§d会掉落12个§6不朽之骨");
+    })
+    event.addAdvanced("terramity:energized_core", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6试炼尖塔§d的Boss§6试炼守护者§d有20%概率掉落");
+    })
+    event.addAdvanced("terramity:perish_staff", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6试炼尖塔§d的Boss§6试炼守护者§d必定掉落");
+    })
+    event.addAdvanced("terramity:offering_pedestal", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6幽冥地牢§d中的敌对生物概率获得§6神秘面纱§d：§6念咒使§d、§6左轮幽魂");
+        text.add(2, "§d§l• §d手持§6神秘面纱§d右击§4供奉祭坛§d即可召唤本mod最终Boss：§6大法师·甘道夫");
+    })
+    event.addAdvanced("terramity:occult_fabric", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6幽冥地牢§d中的敌对生物概率获得§6神秘面纱§d：§6念咒使§d、§6左轮幽魂");
+        text.add(2, "§d§l• §d手持§6神秘面纱§d右击§4供奉祭坛§d即可召唤本mod最终Boss：§6大法师·甘道夫");
+    })
+    event.addAdvanced("vefc:rotten_brain", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀Alex§6毒化洞穴§d的§6舐脑魔§d掉落");
+    })
+    event.addAdvanced("enigmaticlegacy:forbidden_fruit", (item, advanced, text) => {
+        text.add(1, "§d§l• §d可以在§6猪灵堡垒§d中的§6堡垒桥和堡垒疣猪兽棚§d找到的奇怪果实");
+        text.add(2, "§d§l• §d也可在§6地牢浮现之时§d的§6铸造厂§d中找到");
+        text.add(3, " ");
+    })
+    event.addAdvanced("alexsmobs:cosmic_cod", (item, advanced, text) => {
+        text.add(1, "§d§l• §6衣壳体§d获得方式： §6末影噬菌体§d主要生成在§6末地中型岛屿§d，打死掉落§6衣壳体");
+        text.add(2, "§d§l• §d食用§6宇宙鳕鱼§d可概率获得持续时间为20分钟的§6末影流感§d效果，并获得进度:“与时间赛跑”——在该效果结束后玩家会受到一次足以致死的伤害并生成§6末影噬菌体");
+    })
+    event.addAdvanced("alexsmobs:capsid", (item, advanced, text) => {
+        text.add(1, "§d§l• §6衣壳体§d获得方式： §6末影噬菌体§d主要生成在§6末地中型岛屿§d，打死掉落§6衣壳体");
+        text.add(2, "§d§l• §d食用§6宇宙鳕鱼§d可概率获得持续时间为20分钟的§6末影流感§d效果，并获得进度:“与时间赛跑”——在该效果结束后玩家会受到一次足以致死的伤害并生成§6末影噬菌体");
+    })
+    event.addAdvanced("composite_material:enlightened_totem", (item, advanced, text) => {
+        text.add(1, "§d§l• §d 战胜5级袭击后可获得3个§6英雄之证");
+        text.add(2, " ");
+    })
+    event.addAdvanced("ltc2:evil", (item, advanced, text) => {
+        text.add(1, "§d§l• §d 通过食用§4邪恶辣条§d来获取§4万恶之源");
+        text.add(2, " ");
+    })
+    event.addAdvanced("dream_relics:dream_balance", (item, advanced, text) => {
+        text.add(1, "§d§l• §6悬赏板§d里的§6图书管理员§d §6悬赏令§d中概率刷出");
+        text.add(2, " ");
+    })
+    event.addAdvanced("exquisito:starcloud_bulbs", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在§6幻想舱囊§d里种植§2发光浆果§d可得到作物形态的§3以太球果§d");
+        text.add(2, " ");
+    })
+    event.addAdvanced("exquisito:midnight_berries", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在§6幻想舱囊§d里种植§4甜浆果§d可得到作物形态的§3夜影浆果§d");
+        text.add(2, " ");
+    })
+    event.addAdvanced("exquisito:imaginal_capsule", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在§6幻想舱囊§d种植§2发光浆果§d、§4甜浆果§d来分别得到作物形态的§6以太球果§d、§3夜影浆果§d");
+        text.add(2, "§d§l• §6以太球果§d：在§6幻想舱囊§d里种植§2发光浆果§d可得到作物形态的§6以太球果§d");
+        text.add(3, "§d§l• §3夜影浆果§d：在§6幻想舱囊§d里种植§4甜浆果§d可得到作物形态的§3夜影浆果§d");
+    })
+    event.addAdvanced("immortalers_delight:sextlotus_seeds", (item, advanced, text) => {
+        text.add(1, "§d§l• §3既望莲子§d：使用§6附魔装置§d而不是灌注室合成来获取。");
+        text.add(2, "§d§l• §d此作物生长时会吸收周围作物和方块的养分(也包括§4无尽沃土！！！)");
+        text.add(3, " ");
+    })
+    event.addAdvanced("immortalers_delight:sextlotus_root", (item, advanced, text) => {
+        text.add(1, "§d§l• §3既望莲子§d：使用§6附魔装置§d而不是灌注室合成来获取。");
+        text.add(2, "§d§l• §d此作物生长时会吸收周围作物和方块的养分(也包括§4无尽沃土！！！)");
+        text.add(3, " ");
+    })
+    event.addAdvanced("immortalers_delight:sextlotus_leaf", (item, advanced, text) => {
+        text.add(1, "§d§l• §3既望莲子§d：使用§6附魔装置§d而不是灌注室合成来获取。");
+        text.add(2, "§d§l• §d此作物生长时会吸收周围作物和方块的养分(也包括§4无尽沃土！！！)");
+        text.add(3, "§d§l• §d由§3既望莲子§d种植后收获而得");
+        text.add(4, " ");
+    })
+    event.addAdvanced("ltc2:pepper_frost", (item, advanced, text) => {
+        text.add(1, "§d§l• §d通常生长在§6雪原、苔原§d等寒冷的群系");
+        text.add(2, " ");
+    })
+    event.addAdvanced("ltc2:wild_pepper_frost", (item, advanced, text) => {
+        text.add(1, "§d§l• §d通常生长在§6雪原、苔原§d等寒冷的群系");
+        text.add(2, " ");
+    })
+    event.addAdvanced("youkaisfeasts:raw_boarchop", (item, advanced, text) => {
+        text.add(1, "§d§l• §6野猪§d：自然生成在§6兽道§d群系中");
+        text.add(2, " ");
+    })
+    event.addAdvanced("youkaisfeasts:boar_spawn_egg", (item, advanced, text) => {
+        text.add(1, "§d§l• §6野猪§d：自然生成在§6兽道§d群系中");
+        text.add(2, " ");
+    })
+    event.addAdvanced("etcetera:golden_eggple", (item, advanced, text) => {
+        text.add(1, "§d§l• §6金苹蛋§d：§6下界竞技场§6、§d猪灵遗迹（猪灵堡垒）§6、§d铸造厂§d等等结构的箱子里有概率可以开出来");
+        text.add(2, "§6§l 推荐去§6§n下界竞技场§6打下界铁掌");
+    })
+    event.addAdvanced("biomeswevegone:oddion_bulb", (item, advanced, text) => {
+        text.add(1, "§d§l• §d在绒球葱§6灌丛地（推荐）§d或§6热带雨林§d中稀有的生成活着的§2奇异洋葱§d，击败获得§6奇异洋葱");
+        text.add(2, "§d§l• §d也可在§2青蛙§d肚子里找到");
+        text.add(3, " ");
+    })
+    event.addAdvanced("alexsmobsdelight:alligator_snapping_turtle_shell", (item, advanced, text) => {
+        text.add(1, "§d§l• §6大鳄龟§d：通常会生成在§6沼泽§d群系");
+    })
+    event.addAdvanced("immortalers_delight:golden_fabric", (item, advanced, text) => {
+        text.add(1, "§d§l• §d通过与§6猪灵§d以物易物获得。");
+    })
+    event.addAdvanced("farmersdelight:cutting_board", (item, advanced, text) => {
+        text.add(1, "§d§l• §6砧板§d的旁边如果有§6§l篮子§d，那么产物会自动吸收到§6§l篮子§d里");
+        text.add(2, " ");
+    })
+    event.addAdvanced("farmersdelight:basket", (item, advanced, text) => {
+        text.add(1, "§d§l• §6砧板§d的旁边如果有§6§l篮子§d，那么产物会自动吸收到§6§l篮子§d里");
+        text.add(2, " ");
+    })
+    event.addAdvanced("sniffer:s_12", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6嗅探兽§d固定掉落4个§6§l芳香草药");
+        text.add(2, "§d§l建议杀之前用§6剪刀§d右键嗅探兽，可获得1个§6生嗅探兽尾§d、多个§6嗅探兽毛");
+        text.add(3, " ");
+    })
+    event.addAdvanced("immortalers_delight:raw_sniffer_tail", (item, advanced, text) => {
+        text.add(1, "§d§l• §6用§6剪刀§d右键嗅探兽，可获得1个§6生嗅探兽尾§d、多个§6嗅探兽毛");
+        text.add(2, " ");
+    })
+    event.addAdvanced("immortalers_delight:sniffer_fur", (item, advanced, text) => {
+        text.add(1, "§d§l• §6用§6剪刀§d右键嗅探兽，可获得1个§6生嗅探兽尾§d、多个§6嗅探兽毛");
+        text.add(2, " ");
+    })
+    event.addAdvanced("deeperdarker:resonarium", (item, advanced, text) => {
+        text.add(1, "§d§l• §d击杀§6深暗之域§d维度里，§6繁花洞穴§d群系中自然生成的淡蓝色史莱姆类生物-§6§l污泥怪§d概率掉落");
+        text.add(2, " ");
+    })
+    event.addAdvanced("twilightforest:ender_bow", (item, advanced, text) => {
+        text.add(1, "§d§l• §6§l末影弓§d：可以跟射中的生物交换位置，并不会直接对其造成伤害");
+        text.add(2, " ");
+    })
+    event.addAdvanced("kaleidoscope_cookery:millstone", (item, advanced, text) => {
+        text.add(1, "§d§l• 需要3×3的空地才能放置石磨；");
+        text.add(2, "§d§l• 需要绑定§6牛/村民/骡子/驯服的马§d等等生物才能磨东西");
+    })
+    event.addAdvanced("vinery:grapevine_pot", (item, advanced, text) => {
+        text.add(1, "§d§l• 可以放入葡萄类作物§d，然后在不穿靴子的时候，在上面踩可以变成对应葡萄种类的葡萄汁");
+        text.add(2, "§d§l• 葡萄汁需要用§6葡萄酒瓶§d才能收集");
+    })
+    event.addAdvanced("touhou_little_maid:chair", (item, advanced, text) => {
+        text.add(1, "§d§l• §d此物品即为§6坐垫");
+        text.add(2, " ");
+    })
+    event.addAdvanced("terra_curio:tabi", (item, advanced, text) => {
+        text.add(1, "§d§l• §6猛冲§d功能对鞘翅类也有用");
+        text.add(2, " ");
+    })
+    event.addAdvanced("terra_curio:master_ninja_gear", (item, advanced, text) => {
+        text.add(1, "§d§l• §6猛冲§d功能对鞘翅类也有用");
+        text.add(2, " ");
+    })
+    event.addAdvanced("dungeonsdelight:rotbulb", (item, advanced, text) => {
+        text.add(1, "§d§l• §6§l腐芋§d：§3腐烂地牢§d结构中找§6腐芋作物§d，避光种植，催熟，摧毁，出怪，击杀后掉落§6§l腐芋");
+        text.add(2, " ");
+    })
+    event.addAdvanced("collectorsreap:clam", (item, advanced, text) => {
+        text.add(1, "§d§l• §6海潮蛤§d：生成于§6海洋、深海、暖水海洋、温水海洋、冷水海洋、温水深海、冷水深海、冻洋、封冻深海、海草床、暖水深海、水母田、岩底、死海、繁茂石拱林、裸岩岸礁、锆蓝深海、渊海陷窟§d群系。可收容并被德格米刷取掉落物");
+        text.add(2, "§d§l• §6月光珍珠§d：用§6小刀类工具§d在砧板上切制§6海潮蛤§d有 10% 的概率获得，§6沉船箱子、埋藏的宝藏、海底废墟§d也有概率出。");
+    })
+    event.addAdvanced("collectorsreap:lunar_pearl", (item, advanced, text) => {
+        text.add(1, "§d§l• §6月光珍珠§d：用§6小刀类工具§d在砧板上切制§6海潮蛤§d有 10% 的概率获得，§6沉船箱子、埋藏的宝藏、海底废墟§d也有概率出。");
+        text.add(2, "§d§l• §6海潮蛤§d：生成于§6海洋、深海、暖水海洋、温水海洋、冷水海洋、温水深海、冷水深海、冻洋、封冻深海、海草床、暖水深海、水母田、岩底、死海、繁茂石拱林、裸岩岸礁、锆蓝深海、渊海陷窟§d群系。可收容并被德格米刷取掉落物");
+    })
+    event.addAdvanced("alexsmobs:rainbow_jelly", (item, advanced, text) => {
+        text.add(1, "§d§l• 食用§6海绵果冻§d后，你会变成彩虹一样的颜色");
+        text.add(2, "§d§l• 手持§6海绵§d右键空气可擦除此彩虹效果，之后会获取一个湿海绵");
+        text.add(3, "§d§l•• 手持§6彩虹果冻§d右键生物可以令生物变彩虹皮（目前发现Terramity的生物无效），用干海绵右键擦除");
+    })
+    event.addAdvanced("minecraft:sponge", (item, advanced, text) => {
+        text.add(1, "§d§l• 手持海绵右键空气可擦除你身上的彩虹效果，之后会获取一个湿海绵");
+        text.add(2, " ");
+    })
+    event.addAdvanced("enigmaticlegacy:the_acknowledgment", (item, advanced, text) => {
+        text.add(1, "§4§l• §6物品栏/古旧书袋§4里携带§3启示之证/倒转之启§4，攻击会有§6火焰附加§4的效果，请注意");
+        text.add(2, " ");
+    })
+    event.addAdvanced("enigmaticlegacy:the_twist", (item, advanced, text) => {
+        text.add(1, "§4§l• §6物品栏/古旧书袋§4里携带§3启示之证/倒转之启§4，攻击会有§6火焰附加§4的效果，请注意");
+        text.add(2, " ");
+    })
+    event.addAdvanced("composite_material:void_will", (item, advanced, text) => {
+        text.add(1, "§d• §d获取建议：手持【坚韧的意志】，配合鞘翅和烟花火箭，跳入末地虚空，收到虚空伤害时右键即可获取");
+        text.add(2, "§4§l• §4如果想要获取此§6虚无的意志§4，请不要在物品栏或者古旧书袋里携带虚伪审判");
+    })
+    event.addAdvanced("enigmaticlegacy:animal_guidebook", (item, advanced, text) => {
+        text.add(1, "§4§l• §6物品栏/古旧书袋§4里携带§2兽友指南/生灵颂词§4会使你无法对§6暝煌龙§4造成伤害");
+        text.add(2, " ");
+    })
+    event.addAdvanced("enigmaticaddons:ode_to_living", (item, advanced, text) => {
+        text.add(1, "§4§l• §6物品栏/古旧书袋§4里携带§2兽友指南/生灵颂词§4会使你无法对§6暝煌龙§4造成伤害");
+        text.add(2, " ");
+    })
+    event.addAdvanced("composite_material:strong_will", (item, advanced, text) => {
+        text.add(1, "§4§l• §4如果想要获取§6虚无的意志§4，请不要在物品栏或者古旧书袋里携带虚伪审判");
+        text.add(2, " ");
+    })
+    event.addAdvanced("delighto_flight:thunder_fruit_seeds", (item, advanced, text) => {
+        text.add(1, "§4§l• §4如果想要获取此§6雷电果种子§4 ，请不要在物品栏或者古旧书袋里携带虚伪审判");
+        text.add(2, " ");
+    })
+    event.addAdvanced("delighto_flight:thunder_fruit", (item, advanced, text) => {
+        text.add(1, "§4§l• §4如果想要获取§6雷电果种子§4，请不要在物品栏或者古旧书袋里携带虚伪审判");
+        text.add(2, " ");
+    })
+    event.addAdvanced("alexscaves:nuclear_bomb", (item, advanced, text) => {
+        text.add(1, "§4§l• §4获取后可能会导致崩溃，谨慎使用");
+    })
+    event.addAdvanced("enigmaticlegacy:void_pearl", (item, advanced, text) => {
+        text.add(1, "§4§l• §4佩戴时免疫一切状态效果，请谨慎使用");
+        text.add(2, " ");
+    })
+    event.addAdvanced("lethality:broken_biome_blade", (item, advanced, text) => {
+        text.add(1, "§4§l！！！特别注意！！！");
+        text.add(2, "§4§l• §4此武器尚未完成，容易卡界面，请谨慎使用");
+        text.add(3, "§4§l！！！特别注意！！！");
+        text.add(4, " ");
+    })
+    event.addAdvanced("enigmaticlegacy:void_ston", (item, advanced, text) => {
+        text.add(1, "§4§l！！！特别注意！！！");
+        text.add(2, "§4§l• §4请不要用此物品右键你的背包");
+        text.add(3, "§4§l！！！特别注意！！！");
+        text.add(4, " ");
+    })
+
+})

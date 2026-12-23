@@ -1,0 +1,7 @@
+[Unit]
+Description=FoodTrip restart
+After=mc-foodtrip.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/foodtrip/maintain.py restart
+TimeoutStartSec=20min

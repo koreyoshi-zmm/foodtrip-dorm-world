@@ -1,0 +1,50 @@
+// ============================================================
+// rare_mob_spawns.js —— 接管原 spawner.json 里「模组自身无自然刷怪」
+// 的稀有生物，改为正常的群系刷怪数据包。
+// ------------------------------------------------------------
+// 背景：InControl 的 spawner.json 走 EntityType.spawn，不触发
+// MobSpawnEvent.PositionCheck，会绕过 spawn.json 的群系白名单。
+// 这些生物在模组里没有 forge:biome_modifier，删掉 spawner 条目就会
+// 绝迹，因此在这里按 spawn.json 的白名单补回自然生成。
+// 权重 / 数量按稀有生物设定，不宜调高。
+// ============================================================
+
+var RARE_SPAWNS = [
+    {
+        file: 'incontrol_creeblossom', id: 'more_critters:creeblossom',
+        weight: 6, min: 1, max: 2,
+        biomes: ['minecraft:badlands', 'minecraft:eroded_badlands', 'minecraft:wooded_badlands',
+            'natures_spirit:wooded_drylands', 'biomeswevegone:rugged_badlands', 'biomeswevegone:sierra_badlands']
+    },
+    {
+        file: 'incontrol_springling', id: 'species:springling',
+        weight: 4, min: 1, max: 1,
+        biomes: ['biomeswevegone:crag_gardens', 'natures_spirit:carnation_fields', 'natures_spirit:shrubby_highlands',
+            'natures_spirit:flowering_shrubland', 'natures_spirit:golden_wilds', 'natures_spirit:marigold_meadows',
+            'natures_spirit:blooming_highlands', 'regions_unexplored:clover_plains', 'regions_unexplored:flower_fields',
+            'biomeswevegone:amaranth_grassland', 'biomeswevegone:coconino_meadow', 'biomeswevegone:firecracker_chaparral']
+    },
+    {
+        file: 'incontrol_goober', id: 'species:goober',
+        weight: 4, min: 1, max: 1,
+        biomes: ['biomeswevegone:crag_gardens', 'natures_spirit:carnation_fields', 'natures_spirit:shrubby_highlands',
+            'natures_spirit:flowering_shrubland', 'natures_spirit:golden_wilds', 'natures_spirit:marigold_meadows',
+            'natures_spirit:blooming_highlands', 'regions_unexplored:clover_plains', 'regions_unexplored:flower_fields',
+            'biomeswevegone:amaranth_grassland', 'biomeswevegone:coconino_meadow', 'biomeswevegone:firecracker_chaparral']
+    }
+]
+
+ServerEvents.highPriorityData(event => {
+    RARE_SPAWNS.forEach(function (entry) {
+        event.add('kubejs:forge/biome_modifier/' + entry.file + '.json', JSON.stringify({
+            type: 'forge:add_spawns',
+            biomes: entry.biomes,
+            spawners: {
+                type: entry.id,
+                weight: entry.weight,
+                minCount: entry.min,
+                maxCount: entry.max
+            }
+        }))
+    })
+})

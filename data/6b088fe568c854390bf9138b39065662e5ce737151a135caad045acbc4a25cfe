@@ -1,0 +1,40 @@
+// ============================================================
+// spawn_mod_tweaks.js —— Spawn 模组刷怪参数微调
+// ------------------------------------------------------------
+// spawn:clam 原生生成：weight 150，每组 4–12 只。
+// 关键：蛤蜊是 Spawn 自建类别 WATER_DECORATION（上限 15）里
+// 唯一的成员，weight 只表示“同类别内各生物的占比”，
+// 所以 150 改成 3 对实际数量毫无影响。
+// 真正决定痛感的是“每组数量”和“同一处能堆多少只”，因此：
+//   1) 这里用 highPriorityData 覆盖模组自带的
+//      data/spawn/forge/biome_modifier/add_clam.json，
+//      把每组压到 1–2 只（同名同路径，优先级最高，直接替换）；
+//   2) 自然生成的概率/密度限制改由
+//      startup_scripts/src/mob/spawn_mod_spawn_gate.js 的
+//      MobSpawnEvent.PositionCheck 处理（KJS 的 EntityEvents.checkSpawn
+//      在 Forge 47.3.33 只对刷怪笼生效，自然刷怪不触发）。
+// 只拦自然生成，刷怪蛋 / summon / 刷怪笼不受影响。
+// ============================================================
+
+ServerEvents.highPriorityData(event => {
+    event.add('spawn:forge/biome_modifier/add_clam.json', JSON.stringify({
+        type: 'forge:add_spawns',
+        biomes: [
+            'minecraft:beach',
+            'minecraft:warm_ocean',
+            'minecraft:lukewarm_ocean',
+            'spawn:rocky_shore',
+            'spawn:tropical_island',
+            'spawn:volcanic_island',
+            'spawn:sandy_island'
+        ],
+        spawners: [
+            {
+                type: 'spawn:clam',
+                weight: 1,
+                minCount: 1,
+                maxCount: 1
+            }
+        ]
+    }))
+})

@@ -1,0 +1,5 @@
+{
+  "message.ordertocook.rename_not_enough": "现金不足，重命名需要 1 财产点数",
+  "screen.ordertocook.order_machine.upgrade.cost": "需要 %s 财产点数",
+  "screen.ordertocook.order_machine.rename.tooltip": "首次命名免费，重命名餐厅名称1 财产点数"
+}

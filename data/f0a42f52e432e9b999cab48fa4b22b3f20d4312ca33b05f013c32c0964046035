@@ -1,0 +1,48 @@
+// 标题屏动态背景（FancyVideo / sp.mp4）预热
+//
+// 现象：进主界面时红色加载画面迟迟不退，标题和按钮先叠在上面，约 10 秒后视频才出来。
+// 原因：FancyVideo 要等标题屏首次绘制背景时才开始初始化 FFmpeg（原生库 + bytedeco 类加载），
+//       这段开销发生在「已经进入主界面」的时刻，因此表现为卡顿。
+// 处理：客户端脚本加载时（早于标题屏约 1 分钟）提前完成这部分初始化。
+//
+// KubeJS 2001.6.5 API 注意事项（踩过的坑）：
+//   1. 必须写在顶层，不能包在 ClientEvents.init 里——该事件类型无效，整段会静默失效。
+//   2. 加载类只能用 Java.loadClass / Java.tryLoadClass，没有 Java.type。
+//   3. 有类过滤器：java.lang.System 之类的 JDK 类会被拒绝（"Class is not allowed by class filter"），
+//      所以计时一律用纯 JS 的 Date.now()。
+
+const t0 = Date.now()
+
+const prewarm = () => {
+  const Loader = Java.tryLoadClass('com.fancyvideo.core.FfmpegNativeLoader')
+  if (Loader === null) {
+    console.warn('[FancyVideo 预热] 找不到 FfmpegNativeLoader（类加载器不可见），跳过')
+    return
+  }
+
+  try {
+    Loader.ensureLoaded()
+  } catch (e) {
+    console.warn('[FancyVideo 预热] ensureLoaded 异常（不影响游戏）：' + e)
+  }
+
+  // 一并预热视频链路中体量最大的几个类，避免首次渲染时才触发类加载
+  const classes = [
+    'org.bytedeco.javacv.FFmpegFrameGrabber',
+    'org.bytedeco.javacv.Java2DFrameConverter',
+    'org.bytedeco.ffmpeg.global.avcodec',
+    'org.bytedeco.ffmpeg.global.avformat',
+    'org.bytedeco.ffmpeg.global.avutil',
+    'org.bytedeco.ffmpeg.global.swscale',
+    'com.fancyvideo.core.VideoDecoder',
+    'com.fancyvideo.core.VideoPlayback',
+    'com.fancyvideo.texture.VideoTexture'
+  ]
+  classes.forEach(name => Java.tryLoadClass(name))
+
+  console.info('[FancyVideo 预热] 完成，耗时 ' + (Date.now() - t0) + ' ms')
+}
+
+// 直接同步执行。这里刻意不用后台线程：KubeJS 的 Rhino 未确认支持把 JS 函数隐式转成
+// Runnable，若转换失败会再浪费一次重启。代价是这段时间加到加载屏里（本就有一百多秒）。
+prewarm()

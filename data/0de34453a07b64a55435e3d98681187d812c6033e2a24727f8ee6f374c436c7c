@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:shipwrecks",
+    "minecraft:ocean_ruins",
+    "minecraft:ruined_portals",
+    "cataclysm:sunken_city",
+    "cataclysm:acropolis",
+    "makit_better:prismarine_altar",
+    "totw_modded:overworld",
+    "dungeons_arise:minor_structures",
+    "dungeons_arise_seven_seas:minor_structures",
+    "bosses_of_mass_destruction:void_blossom",
+    "aquamirae:pirate_outpost",
+    "aquamirae:pirate_shelter",
+    "aquamirae:pirate_ship",
+    "terramity:trial_spire",
+    "more_critters:ghost_ship_small",
+    "more_critters:ghost_ship_medium",
+    "more_critters:ghost_ship_large",
+    "more_critters:ghost_ship_mega"
+  ]
+}

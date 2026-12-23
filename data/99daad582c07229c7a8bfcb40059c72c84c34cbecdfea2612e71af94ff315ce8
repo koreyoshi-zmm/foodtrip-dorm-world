@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "composite_material:allay_steel_sword_reinforced"
+    },
+    {
+      "item": "composite_material:primitive_sword_reinforced"
+    },
+    {
+      "item": "composite_material:obsidian_sword_reinforced"
+    },
+    {
+      "item": "lethality:pixie_alloy"
+    },
+    {
+      "item": "smc:salt_fish_sword"
+    },
+    {
+      "item": "lethality:pixie_alloy"
+    },
+    {
+      "item": "smc:colorful_ice_cream"
+    },
+    {
+      "item": "smc:chop_kebab"
+    },
+    {
+      "item": "smc:chocolate_sword"
+    }
+  ],
+  "result": {
+    "item": "smc:zenish"
+  }
+}

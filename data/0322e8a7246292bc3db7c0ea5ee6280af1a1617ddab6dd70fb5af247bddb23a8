@@ -1,0 +1,47 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    [
+      {
+        "item": "alexscaves:dusk_anemone"
+      },
+      {
+        "item": "alexscaves:twilight_anemone"
+      },
+	  {
+        "item": "alexscaves:midnight_anemone"
+      }
+    ],
+	[
+      {
+        "item": "alexscaves:dusk_anemone"
+      },
+      {
+        "item": "alexscaves:twilight_anemone"
+      },
+	  {
+        "item": "alexscaves:midnight_anemone"
+      }
+    ],
+	[
+      {
+        "item": "alexscaves:dusk_anemone"
+      },
+      {
+        "item": "alexscaves:twilight_anemone"
+      },
+	  {
+        "item": "alexscaves:midnight_anemone"
+      }
+    ],
+	{
+      "item": "minecraft:potato"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "untameddelight:fried_sea_anemone"
+  }
+}

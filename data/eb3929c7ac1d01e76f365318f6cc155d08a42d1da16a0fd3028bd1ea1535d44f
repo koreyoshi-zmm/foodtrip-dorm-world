@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:cooked_gwibsteak"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:cooked_gwibfillet",
+      "count": 3
+    },
+	{
+      "item": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

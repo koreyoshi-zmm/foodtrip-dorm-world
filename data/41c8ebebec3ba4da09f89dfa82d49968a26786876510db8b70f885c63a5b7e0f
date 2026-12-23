@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "tag": "c:corn"
+  },
+  "result": "braziliandelight:cooked_corn",
+  "experience": 0.35,
+  "cookingtime": 600
+}

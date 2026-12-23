@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,support=none": { "model": "handson_alt:block/ancient_cauldron_hollow" },
+    "facing=south,support=none": { "model": "handson_alt:block/ancient_cauldron_hollow", "y": 180 },
+    "facing=west,support=none": { "model": "handson_alt:block/ancient_cauldron_hollow", "y": 270 },
+    "facing=east,support=none": { "model": "handson_alt:block/ancient_cauldron_hollow", "y": 90 },
+    "facing=north,support=tray": { "model": "handson_alt:block/ancient_cauldron_hollow_tray" },
+    "facing=south,support=tray": { "model": "handson_alt:block/ancient_cauldron_hollow_tray", "y": 180 },
+    "facing=west,support=tray": { "model": "handson_alt:block/ancient_cauldron_hollow_tray", "y": 270 },
+    "facing=east,support=tray": { "model": "handson_alt:block/ancient_cauldron_hollow_tray", "y": 90 },
+    "facing=north,support=handle": { "model": "legendary_delicacies:block/ancient_cauldron_handle" },
+    "facing=south,support=handle": { "model": "legendary_delicacies:block/ancient_cauldron_handle", "y": 180 },
+    "facing=west,support=handle": { "model": "legendary_delicacies:block/ancient_cauldron_handle", "y": 270 },
+    "facing=east,support=handle": { "model": "legendary_delicacies:block/ancient_cauldron_handle", "y": 90 }
+  }
+}

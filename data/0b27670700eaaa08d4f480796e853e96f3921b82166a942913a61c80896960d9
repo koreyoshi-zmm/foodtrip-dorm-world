@@ -1,0 +1,541 @@
+// ============================================================
+// dragon_iridium_gate.js —— 末影龙进度门控（铱 + 以太）
+// ------------------------------------------------------------
+// 在玩家击杀末影龙之前：
+//   ① 方块挖掘门控（铱矿 + 以太矿，未解锁取消挖掘并提示）
+//   ② 全服共享解锁，多路触发（任一命中即解锁，避免单点失效）：
+//      · 击杀末影龙（EntityEvents.death）
+//      · 进度 minecraft:end/kill_dragon（PlayerEvents.advancement）
+//      · FTB 任务「末地的主宰」完成（FTBQuestsEvents.completed）
+//      · 登录自检 + 每 5 秒自愈（任务已完成 / 击杀统计已记录 / 记分板已解锁）
+//      · 管理员命令 /iridiumunlock（权限 2）
+//   ③ 禁止拾取门控物品
+//   ④ 禁止右键使用门控物品
+//   ⑤ 每 tick 清空背包/盔甲/副手/光标中的门控物品（兜底）
+//   ⑥ 拦截 /give 获取门控物品
+// 说明：不采用 RecipeStages 配方门控——其 assemble 阶段判定在
+//       Refined Storage 终端这类无玩家上下文的合成里解析不到玩家，
+//       会把 RS 终端合成永久锁死。铱锭/碎片/块已全部并入物品层门控，
+//       配合挖掘门控即可完整阻断铱的取得，无需配方门控。
+// 依赖：GameStages + KubeJS 6
+// ============================================================
+
+var STAGE = 'killed_ender_dragon'
+var DEBUG = false
+
+// 与「击杀末影龙」等价的其它解锁凭据
+var QUEST_CODE = '71D1F0817253F8C9'          // FTB 任务「末地的主宰」
+var DRAGON_ADVANCEMENT = 'minecraft:end/kill_dragon'
+
+// 需要门控的「物品」：禁止拾取 / 使用 / 持有 / 命令获取
+var GATED_ITEMS = [
+    'terramity:iridium',
+    'terramity:iridium_chunk',
+    'terramity:iridium_block',
+    'enigmaticlegacy:etherium_ore',
+    'enigmaticdelicacy:etherium_ore'
+]
+
+// 需要门控的「方块」：未解锁时禁止挖掘，值为挖掘时的提示语
+var GATED_BLOCKS = {
+    'terramity:deepslate_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'terramity:end_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'terramity:nether_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'enigmaticdelicacy:etherium_ore': '击败末影龙以获得采集以太的能力',
+    'enigmaticlegacy:etherium_block': '击败末影龙以获得采集以太的能力'
+}
+
+// 记分板持久化（用于全服共享解锁跨重启记忆）
+var SCOREBOARD_OBJECTIVE = 'kjs_dragon'
+var SCOREBOARD_HOLDER = '#kjs_global'
+
+var GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+var PlayerClass = Java.loadClass('net.minecraft.world.entity.player.Player')
+var ItemStackClass = Java.loadClass('net.minecraft.world.item.ItemStack')
+var EnderDragonClass = Java.loadClass('net.minecraft.world.entity.boss.enderdragon.EnderDragon')
+var SetTitleTextPacket = Java.loadClass('net.minecraft.network.protocol.game.ClientboundSetTitleTextPacket')
+var SetSubtitleTextPacket = Java.loadClass('net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket')
+var ResourceLocationClass = Java.loadClass('net.minecraft.resources.ResourceLocation')
+var FTBQuestsKubeJSWrapper = Java.loadClass('dev.ftb.mods.ftbxmodcompat.ftbquests.kubejs.FTBQuestsKubeJSWrapper')
+
+function log(msg) {
+    if (DEBUG) console.log('[iridium-gate] ' + msg)
+}
+
+var stageDataNullLogged = false
+
+/**
+ * 判断玩家是否拥有阶段 killed_ender_dragon。
+ * 直接读阶段数据，**不要**用 GameStageHelper.hasStage()：
+ * 后者会 post 一个 GameStageEvent.Check，其返回值可能被其它监听者改写，
+ * 实测会出现「addStage 成功、/gamestage info 能看到、hasStage 却恒为 false」。
+ */
+function hasStage(player) {
+    if (!player) return false
+    try {
+        var data = GameStageHelper.getPlayerData(player)
+        if (data == null) {
+            if (!stageDataNullLogged) {
+                stageDataNullLogged = true
+                try {
+                    console.warn('[iridium-gate] 阶段数据不可用（player=' + player.getClass().getName() + '），改用解锁标记判定')
+                } catch (e) {}
+            }
+            return false
+        }
+        return data.hasStage(STAGE)
+    } catch (e) {
+        return false
+    }
+}
+
+/** 从玩家对象取 MinecraftServer（客户端 / 假玩家时为 null） */
+function serverOf(player) {
+    try {
+        if (player) return player.getServer()
+    } catch (e) {}
+    return null
+}
+
+/** 判断玩家是否创造模式（创造模式无视阶段限制） */
+function isCreative(player) {
+    if (!player) return false
+    try {
+        return player.isCreative()
+    } catch (e) {
+        return false
+    }
+}
+
+/** 授予阶段，addStage 签名要求 ServerPlayer */
+function grantStage(player) {
+    if (!player) return false
+    try {
+        GameStageHelper.addStage(player, STAGE)
+    } catch (e) {
+        console.error('[iridium-gate] grantStage 异常: ' + e)
+        return false
+    }
+    try {
+        console.info('[iridium-gate] 已授予阶段 ' + STAGE + ' 给 ' + player.getGameProfile().getName())
+    } catch (e) {}
+    return true
+}
+
+/** 判断物品 ID 是否为门控物品 */
+function isGatedItemId(id) {
+    return GATED_ITEMS.indexOf(String(id)) >= 0
+}
+
+/** 判断实体是否为末影龙（instanceof + 注册表 ID 双重兜底） */
+function isEnderDragon(entity) {
+    if (!entity) return false
+    try {
+        if (entity instanceof EnderDragonClass) return true
+    } catch (e) {}
+    try {
+        var key = entity.getType().builtInRegistryHolder().key().location()
+        if (String(key) === 'minecraft:ender_dragon') return true
+    } catch (e) {}
+    return false
+}
+
+var advCheckWarned = false
+
+/** 判断玩家是否已获得「解放末地」进度（兼容装门控之前就已击杀的存档） */
+function hasDragonKillAdvancement(player) {
+    if (!player) return false
+    try {
+        var server = serverOf(player)
+        if (!server) return false
+        var advancement = server.getAdvancements().getAdvancement(new ResourceLocationClass(DRAGON_ADVANCEMENT))
+        if (advancement == null) return false
+        return player.getAdvancements().getOrStartProgress(advancement).isDone()
+    } catch (e) {
+        if (!advCheckWarned) {
+            advCheckWarned = true
+            console.warn('[iridium-gate] 进度检测异常，其余判定仍可用: ' + e)
+        }
+        return false
+    }
+}
+
+/** 判断玩家是否已完成 FTB 任务「末地的主宰」（与击杀末影龙等价） */
+function hasCompletedDragonQuest(player) {
+    if (!player) return false
+    try {
+        var data = FTBQuestsKubeJSWrapper.INSTANCE.getServerDataFromPlayer(player)
+        if (!data) return false
+        return data.isCompleted(QUEST_CODE)
+    } catch (e) {
+        return false
+    }
+}
+
+/**
+ * 统一解锁判定（多路任一命中即放行）。
+ * 只用 hasStage 作单点判断是不够的：若阶段数据读不到（假玩家 / 玩家数据
+ * 尚未加载 / 其它 mod 干扰），会表现为「阶段已授予但仍被拦截」。
+ */
+function isUnlocked(server, player) {
+    if (!player) return false
+    if (isCreative(player)) return true
+    if (hasStage(player)) return true
+    if (server && isDragonKilled(server)) return true
+    if (hasCompletedDragonQuest(player)) return true
+    if (hasDragonKillAdvancement(player)) return true
+    return false
+}
+
+// tick 里每个玩家每 tick 都做「进度 / 任务」查询太贵，改为每 5 秒刷新一次缓存
+var unlockCache = {}
+
+function playerKey(player) {
+    try {
+        return String(player.getUUID())
+    } catch (e) {
+        return null
+    }
+}
+
+function refreshUnlockCache(server, player) {
+    var key = playerKey(player)
+    if (key == null) return
+    unlockCache[key] = isUnlocked(server, player)
+}
+
+function isUnlockedCached(player) {
+    var key = playerKey(player)
+    if (key == null) return isUnlocked(serverOf(player), player)
+    var v = unlockCache[key]
+    if (v === undefined) {
+        v = isUnlocked(serverOf(player), player)
+        unlockCache[key] = v
+    }
+    return v
+}
+
+/** 清空玩家背包（主背包 + 盔甲 + 副手）与光标中的门控物品 */
+function purgeGatedItems(player) {
+    var removed = false
+    try {
+        var inv = player.getInventory()
+        var lists = [inv.items, inv.armor, inv.offhand]
+        for (var l = 0; l < lists.length; l++) {
+            var list = lists[l]
+            // set() 不改变列表长度，避免每个槽位重复跨 Java 边界查询 size。
+            var slotCount = list.size()
+            for (var i = 0; i < slotCount; i++) {
+                var stack = list.get(i)
+                if (stack != null && !stack.isEmpty() && isGatedItemId(stack.id)) {
+                    list.set(i, ItemStackClass.EMPTY)
+                    removed = true
+                }
+            }
+        }
+        // 光标（拖拽/手持中）物品不在 inventory 列表内
+        try {
+            var carried = player.containerMenu.getCarried()
+            if (carried != null && !carried.isEmpty() && isGatedItemId(carried.id)) {
+                player.containerMenu.setCarried(ItemStackClass.EMPTY)
+                removed = true
+            }
+        } catch (e) {}
+    } catch (e) {
+        console.error('[iridium-gate] purgeGatedItems 异常: ' + e)
+    }
+    return removed
+}
+
+// ---------- 记分板持久化辅助（全服共享解锁） ----------
+function ensureDragonFlagObjective(server) {
+    try {
+        var sb = server.getScoreboard()
+        if (sb.getObjective(SCOREBOARD_OBJECTIVE)) return true
+        server.runCommandSilent('scoreboard objectives add ' + SCOREBOARD_OBJECTIVE + ' dummy')
+        return sb.getObjective(SCOREBOARD_OBJECTIVE) != null
+    } catch (e) {
+        console.error('[iridium-gate] ensureDragonFlagObjective 异常: ' + e)
+        return false
+    }
+}
+
+function setDragonKilledFlag(server) {
+    try {
+        if (!ensureDragonFlagObjective(server)) return
+        var sb = server.getScoreboard()
+        var obj = sb.getObjective(SCOREBOARD_OBJECTIVE)
+        var score = sb.getOrCreatePlayerScore(SCOREBOARD_HOLDER, obj)
+        score.setScore(1)
+    } catch (e) {
+        console.error('[iridium-gate] setDragonKilledFlag 异常: ' + e)
+    }
+}
+
+function isDragonKilled(server) {
+    try {
+        var sb = server.getScoreboard()
+        var obj = sb.getObjective(SCOREBOARD_OBJECTIVE)
+        if (!obj) return false
+        var score = sb.getOrCreatePlayerScore(SCOREBOARD_HOLDER, obj)
+        return score.getScore() >= 1
+    } catch (e) {
+        return false
+    }
+}
+
+function grantStageToAllOnline(server) {
+    try {
+        var players = server.getPlayerList().getPlayers()
+        for (var j = 0; j < players.size(); j++) {
+            grantStage(players.get(j))
+        }
+    } catch (e) {
+        console.error('[iridium-gate] grantStageToAllOnline 异常: ' + e)
+    }
+}
+
+// ---------- ① 方块挖掘门控 ----------
+// 未解锁：取消挖掘（方块保留、不掉落）并提示；
+// 已解锁：不拦截，保留原始掉落（含时运 / 精准采集）。
+// 注意：必须用「全局监听 + 回调内按方块 ID 判断」，而不能把方块 ID 作为
+// 第一参数传给 BlockEvents.broken 做过滤——KubeJS 会把无法解析成方块的 ID
+// （例如物品 ID）转成全局监听，导致所有方块都被拦截。
+BlockEvents.broken(event => {
+    var player = null
+    try {
+        player = event.getPlayer()
+    } catch (e) {
+        player = null
+    }
+    if (!player) return
+
+    var blockId = null
+    try {
+        blockId = String(event.block.id)
+    } catch (e) {
+        blockId = null
+    }
+    var msg = GATED_BLOCKS[blockId]
+    if (!msg) return // 不是门控方块 -> 放行
+    if (isUnlocked(serverOf(player), player)) return
+
+    try {
+        player.tell(Text.red(msg))
+    } catch (e) {}
+
+    event.cancel() // 通过抛异常实现，切勿放进 try/catch
+})
+
+// ---------- ② 击杀末影龙 / 完成任务 -> 全服共享解锁 ----------
+function announceDragonUnlock(server) {
+    try {
+        var playerList = server.getPlayerList()
+        playerList.broadcastAll(new SetTitleTextPacket(Text.gold('你已获取支配铱的能力！')))
+        playerList.broadcastAll(new SetSubtitleTextPacket(Text.aqua('以太能量已被释放！')))
+    } catch (e) {
+        console.error('[iridium-gate] 击杀标题播报异常: ' + e)
+    }
+}
+
+/** 全服解锁：写记分板持久化标记 + 授予所有在线玩家 + 播报 */
+function unlockForServer(server, reason) {
+    if (!server) return
+    setDragonKilledFlag(server)
+    grantStageToAllOnline(server)
+    announceDragonUnlock(server)
+    // 清空缓存，让在线玩家下一次 tick 立即按已解锁处理
+    unlockCache = {}
+    console.info('[iridium-gate] 已全服解锁（' + reason + '），在线玩家获得阶段 ' + STAGE)
+}
+
+EntityEvents.death(event => {
+    try {
+        var entity = event.getEntity()
+        if (!isEnderDragon(entity)) return
+        unlockForServer(event.getServer(), '击杀末影龙')
+    } catch (e) {
+        console.error('[iridium-gate] 末影龙死亡处理异常: ' + e)
+    }
+})
+
+// 原版进度 minecraft:end/kill_dragon：死亡事件万一漏掉时的第二路触发
+PlayerEvents.advancement(event => {
+    try {
+        if (String(event.getAdvancement().getId()) !== DRAGON_ADVANCEMENT) return
+        unlockForServer(event.getServer(), '进度 ' + DRAGON_ADVANCEMENT)
+    } catch (e) {
+        console.error('[iridium-gate] 进度解锁处理异常: ' + e)
+    }
+})
+
+// FTB 任务「末地的主宰」完成：第三路触发（任务完成记录可跨重启持久化）
+try {
+    FTBQuestsEvents.completed(event => {
+        try {
+            var obj = event.getObject()
+            if (!obj) return
+            if (String(obj.getCodeString()).toUpperCase() !== QUEST_CODE) return
+            unlockForServer(event.getServer(), '任务 ' + QUEST_CODE)
+        } catch (e) {
+            console.error('[iridium-gate] 任务解锁处理异常: ' + e)
+        }
+    })
+} catch (e) {
+    console.error('[iridium-gate] 注册 FTBQuestsEvents.completed 失败: ' + e)
+}
+
+// ---------- ③ 玩家登录 -> 若满足解锁条件则补发阶段 ----------
+PlayerEvents.loggedIn(event => {
+    try {
+        var player = event.player
+        if (!player) return
+        var server = event.getServer()
+        if (isUnlocked(server, player)) return
+        if (server && isDragonKilled(server)) {
+            grantStage(player)
+            console.info('[iridium-gate] 已为新登录玩家补发阶段 ' + STAGE)
+            return
+        }
+        // 兼容装门控之前的存档：任务已完成或进度已获得
+        if (hasDragonKillAdvancement(player) || hasCompletedDragonQuest(player)) {
+            if (server) setDragonKilledFlag(server)
+            grantStage(player)
+            console.info('[iridium-gate] 登录自检通过，已补发阶段 ' + STAGE)
+        }
+    } catch (e) {
+        console.error('[iridium-gate] loggedIn 异常: ' + e)
+    }
+})
+
+// ---------- ④ 禁止拾取 ----------
+ItemEvents.canPickUp(event => {
+    var shouldCancel = false
+    try {
+        shouldCancel = isGatedItemId(event.item.id) && !isUnlocked(serverOf(event.player), event.player)
+    } catch (e) {
+        return
+    }
+    if (shouldCancel) {
+        log('拦截拾取门控物品 ' + event.item.id)
+        event.cancel()
+    }
+})
+
+// ---------- ⑤ 禁止右键使用 ----------
+ItemEvents.rightClicked(event => {
+    var shouldCancel = false
+    try {
+        shouldCancel = isGatedItemId(event.item.id) && !isUnlocked(serverOf(event.player), event.player)
+    } catch (e) {
+        return
+    }
+    if (shouldCancel) {
+        try {
+            event.player.tell(Text.red('你需要先击杀末影龙才能使用该物品。'))
+        } catch (e) {}
+        event.cancel()
+    }
+})
+
+// ---------- ⑥ 每 tick 清空门控物品（最终兜底） ----------
+var reconcileTicks = 0
+
+/** 兜底自愈：解锁条件已满足但阶段缺失时补发（每 5 秒检查一次） */
+function tryReconcileUnlock(server, player) {
+    if (!player || isUnlocked(server, player)) return
+    if (server && isDragonKilled(server)) {
+        grantStage(player)
+        return
+    }
+    if (hasDragonKillAdvancement(player) || hasCompletedDragonQuest(player)) {
+        if (server) {
+            unlockForServer(server, '定时自检')
+        } else {
+            grantStage(player)
+        }
+    }
+}
+
+PlayerEvents.tick(event => {
+    try {
+        var player = event.player
+        if (!player) return
+        reconcileTicks++
+        if (reconcileTicks >= 100) {
+            reconcileTicks = 0
+            tryReconcileUnlock(event.getServer(), player)
+            refreshUnlockCache(event.getServer(), player)
+        }
+        if (isUnlockedCached(player)) return
+        purgeGatedItems(player)
+    } catch (e) {
+        console.error('[iridium-gate] tick 异常: ' + e)
+    }
+})
+
+// ---------- ⑦ 拦截 /give 获取门控物品 ----------
+ServerEvents.command(event => {
+    var player = null
+    try {
+        if (!isGiveGated(event)) return
+        player = getCommandPlayer(event)
+    } catch (e) {
+        console.error('[iridium-gate] command 判断异常: ' + e)
+        return
+    }
+    if (!player || isUnlocked(serverOf(player), player)) return
+    try {
+        player.tell(Text.red('你需要先击杀末影龙才能获取该物品。'))
+        console.info('[iridium-gate] 已拦截 ' + player.getGameProfile().getName() + ' 的 /give 门控物品')
+    } catch (e) {}
+    event.cancel()
+})
+
+/** 判断命令是否为「give 门控物品」 */
+function isGiveGated(event) {
+    var input = String(event.getInput() || '').trim()
+    if (input.indexOf('/') === 0) input = input.substring(1)
+    var lower = input.toLowerCase()
+    if (lower.indexOf('give') !== 0 && lower.indexOf('minecraft:give') !== 0) return false
+    for (var i = 0; i < GATED_ITEMS.length; i++) {
+        if (lower.indexOf(GATED_ITEMS[i]) >= 0) return true
+    }
+    return false
+}
+
+/** 从命令执行上下文中解析出执行玩家 */
+function getCommandPlayer(event) {
+    try {
+        var results = event.getParseResults()
+        if (!results) return null
+        var ctx = results.getContext()
+        if (!ctx) return null
+        var src = ctx.getSource()
+        if (!src) return null
+        var entity = src.getEntity()
+        if (entity && entity instanceof PlayerClass) return entity
+        return null
+    } catch (e) {
+        return null
+    }
+}
+
+// ---------- ⑧ 手动解锁命令（管理员兜底） ----------
+// 用法：/iridiumunlock（单人存档或开启作弊/管理员权限时可用）
+ServerEvents.commandRegistry(event => {
+    try {
+        event.register(event.getCommands().literal('iridiumunlock')
+            .requires(src => src.hasPermission(2) || src.getServer().isSingleplayer())
+            .executes(ctx => {
+                var server = ctx.getSource().getServer()
+                unlockForServer(server, '命令 /iridiumunlock')
+                try {
+                    ctx.getSource().sendSystemMessage(Text.gold('[铱门控] 已强制解锁，在线玩家均获得阶段 ' + STAGE))
+                } catch (e) {}
+                return 1
+            }))
+    } catch (e) {
+        console.error('[iridium-gate] 注册 /iridiumunlock 失败: ' + e)
+    }
+})

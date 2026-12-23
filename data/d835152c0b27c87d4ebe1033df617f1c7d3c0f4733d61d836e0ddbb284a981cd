@@ -1,0 +1,14 @@
+{
+    "gui.bakery.street_sign.done": "完成",
+    "gui.bakery.street_sign.edit": "编辑街边招牌",
+    "sound.bakery.cabinet_close": "橱柜关闭",
+    "sound.bakery.cabinet_open": "橱柜打开",
+    "sound.bakery.cake_cut": "蛋糕被切开",
+    "sound.bakery.cooking_pot_hit": "叮当！",
+    "sound.bakery.drawer_close": "抽屉关闭",
+    "sound.bakery.drawer_open": "抽屉打开",
+    "tooltip.bakery.banner.thankyou_1": "制作所有烘焙食品的奖励",
+    "tooltip.bakery.banner.thankyou_2": "放置后：",
+    "tooltip.bakery.banner.thankyou_3": "感谢游玩烘焙坊！",
+    "tooltip.bakery.banner.thankyou_4": "在 8 格半径内提供抗性提升"
+}

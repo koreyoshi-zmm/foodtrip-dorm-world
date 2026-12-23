@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:coal"
+    },
+    {
+      "item": "terramity:hellspec_alloy"
+    },
+    {
+      "item": "terramity:hellspec_alloy"
+    },
+    {
+      "item": "terramity:hellspec_alloy"
+    },
+    {
+      "item": "terramity:hellspec_alloy"
+    },
+    {
+      "item": "smc:star_dust"
+    }
+  ],
+  "result": {
+    "item": "smc:infinite_fuel"
+  }
+}

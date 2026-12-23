@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": [],
+  "features": "spawn:sea_urchin",
+  "step": "vegetal_decoration"
+}

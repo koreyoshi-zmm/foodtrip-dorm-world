@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:spell_core_i",
+    "kubejs:spell_core_ii",
+    "kubejs:spell_core_iii",
+    "kubejs:spell_core_iv",
+    "kubejs:spell_core_v"
+  ]
+}

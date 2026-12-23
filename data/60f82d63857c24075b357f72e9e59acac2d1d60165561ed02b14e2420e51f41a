@@ -1,0 +1,83 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3F0BF5DCCB19D9DB"
+	group: "7A5FD5EA889A4DC5"
+	id: "3F0BF5DCCB19D9DB"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -3.0d
+		y: 0.0d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"蘑菇森林、萤火虫森林中常见的蘑菇"
+				"&a种植方式：种在沃土上可长成菌落（荧光蘑菇菌落和荧光蘑菇本身没有外观区别），用剪刀左键获取荧光蘑菇菌落，剪刀右键获取荧光蘑菇"
+			]
+			id: "4C1618125B2D108B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6222497A501690A5"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "一把小小的荧光伞"
+			tasks: [{
+				id: "72AC1879B64B22C1"
+				item: "twilightforest:mushgloom"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"暮色森林的洞穴中的闪亮浆果，世界中的魔力无法让它自然成熟"
+				"&a种植方式：使用骨粉催熟火炬浆果植物；击杀骷髅德鲁伊"
+			]
+			id: "02B781433DEB837B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33F5772C52D6FCFD"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "“以火书写”"
+			tasks: [{
+				id: "16A2902AFEE330B5"
+				item: "twilightforest:torchberries"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"劫掠兽死亡后掉落"
+				"&a种植方式：无法种植量产"
+			]
+			id: "4C2AC761E3930216"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D7D05B565C02019"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "自掠夺者处掠夺而来"
+			tasks: [{
+				id: "61CCA72AC47E2573"
+				item: "ltc2:illage_lime"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	title: "其它作物"
+}

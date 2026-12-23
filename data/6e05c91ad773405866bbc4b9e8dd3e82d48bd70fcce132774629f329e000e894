@@ -1,0 +1,140 @@
+
+{
+	"content": {
+
+		"butcher_rew_rabbit_stew": {
+			"type": "item",
+			"content": "minecraft:wither_skeleton_skull",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 3000
+		},
+
+		"butcher_rew_cooked_porkchop": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "collectorsreap:lunar_pearl",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 3000
+		},
+
+		"butcher_rew_cooked_chicken": {
+			"type": "item",
+			"content": "cataclysm:dying_ember",
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 600
+		},
+
+		"butcher_rew_leather": {
+			"type": "item",
+			
+			"content": "dungeonsdelight:rotbulb",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 1500
+		},
+
+		"butcher_rew_cooked_beef": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "dungeonsdelight:ancient_egg",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+
+		"butcher_rew_cooked_mutton": {
+			"type": "item",
+			
+			"content": "dungeonsdelight:dungeon_stove",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1250
+		},
+
+		"butcher_rew_phantom_membrane": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "twilightdelight:fiery_knife",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+		"butcher_rew_cat_paw": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "smc:cat_paw",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+
+		"butcher_rew_feather": {
+			"type": "item",
+			"content": "enigmaticaddons:ichor_droplet",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+		"butcher_rew_lucky_nugget": {
+			"type": "item",
+			"content": "smc:lucky_nugget",
+			"amount": {
+				"min": 1,
+				"max": 6
+			},
+			"unitWorth": 500
+		},
+		"butcher_rew_jerky": {
+			"type": "item",
+			"content": "smc:jerky",
+			"amount": {
+				"min": 1,
+				"max": 6
+			},
+			"unitWorth": 500
+		},
+		"butcher_rew_oil": {
+			"type": "item",
+			"content": "kaleidoscope_cookery:oil",
+			"amount": {
+				"min": 8,
+				"max": 16
+			},
+			"unitWorth": 200
+		},
+		"butcher_rew_egg": {
+			"type": "item",
+			"content": "minecraft:egg",
+			"amount": {
+				"min": 16,
+				"max": 64
+			},
+			"unitWorth": 200
+		}
+
+
+
+	}
+
+}

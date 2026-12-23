@@ -1,0 +1,21 @@
+
+[Normal]
+	showEmitterOutline = true
+	#Range: 0 ~ 16384
+	maxTrackersPerEntity = 64
+
+[Attach]
+	#Range: 20 ~ 1000
+	emitterLimit = 50
+	#Range: 10 ~ 260
+	fpsThreshold = 30
+	allowsVanillaParticleWhenReachLimit = false
+	#Range: 1 ~ 1200
+	emitterAutoRemoveIntervalTick = 1
+	#Range: 16 ~ 256
+	minimumEmitterAutoRemoveDistance = 32
+	#Range: 0 ~ 64
+	minimumEmitterAutoRemoveAttenuationDistance = 16
+	#Range: 0.0 ~ 1.0
+	minimumEmitterAutoRemoveAttenuationCoefficient = 0.25
+

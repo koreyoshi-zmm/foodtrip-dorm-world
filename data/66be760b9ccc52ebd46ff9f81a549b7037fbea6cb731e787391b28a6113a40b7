@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:twistytwig"
+    }
+  ],
+  "result": [
+    {
+      "item": "farmersdelight:straw",
+      "count": 1
+    }
+  ],
+  "sound": "minecraft:block.hanging_roots.break",
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+}

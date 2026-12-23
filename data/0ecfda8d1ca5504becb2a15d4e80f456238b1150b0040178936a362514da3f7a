@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:rare_gold_bracelet",
+          "weight": 3,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "rare_gold_bracelet"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "rare_gold_bracelet"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:royal_crown",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "royal_crown"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "royal_crown"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

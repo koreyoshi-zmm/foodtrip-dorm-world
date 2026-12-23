@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 5, "max": 10 },
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:bone", "weight": 4, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:string", "weight": 3, "functions": [ { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } } ] },
+        { "type": "minecraft:item", "name": "terramity:daemonium_chunk", "weight": 3, "functions": [ { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:bone_block", "weight": 3 },
+        { "type": "minecraft:item", "name": "royalvariations:royal_bone_meal", "weight": 5, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "irons_spellbooks:arcane_ingot", "weight": 3, "functions": [ { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } } ] },
+        { "type": "minecraft:item", "name": "composite_material:allay_steel_ingot", "weight": 3, "functions": [ { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } } ] }
+      ]
+    },
+    {
+      "rolls": { "min": 1, "max": 3 },
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 3 },
+        { "type": "minecraft:item", "name": "terramity:sapphire_armor_chestplate", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:onyx_armor_chestplate", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:topaz_armor_chestplate", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:ruby_armor_chestplate", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:sapphire_armor_helmet", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:onyx_armor_helmet", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:topaz_armor_helmet", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:ruby_armor_helmet", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:sapphire_armor_boots", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:onyx_armor_boots", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:topaz_armor_boots", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:ruby_armor_boots", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:sapphire_armor_leggings", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:onyx_armor_leggings", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:topaz_armor_leggings", "weight": 1 },
+        { "type": "minecraft:item", "name": "terramity:ruby_armor_leggings", "weight": 1 },
+        { "type": "minecraft:item", "name": "lethality:skysplitter_sword", "weight": 1 },
+        { "type": "minecraft:item", "name": "lethality:sword_of_acclaim", "weight": 1 },
+        { "type": "minecraft:item", "name": "lethality:sword_of_splendor", "weight": 1 },
+        { "type": "minecraft:item", "name": "lethality:sword_of_majesty", "weight": 1 }
+      ]
+    },
+    {
+      "rolls": { "min": 0, "max": 1 },
+      "entries": [
+        { "type": "minecraft:item", "name": "caster_curios_bonus:all_by_movement", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:calamity_resonator", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:crimson_pledge", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:eureka", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:giant_killer", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:mana_overflow", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:mind_to_matter", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:night_hunter", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:reckless_utterance", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:venomous_assault", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:voidsnare", "weight": 1 },
+        { "type": "minecraft:item", "name": "caster_curios_bonus:zephyr_boon", "weight": 1 }
+      ]
+    }
+  ]
+}

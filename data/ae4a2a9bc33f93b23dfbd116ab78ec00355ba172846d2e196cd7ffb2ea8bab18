@@ -1,0 +1,46 @@
+
+[task_timeouts]
+	#任务超时时间设置（单位：tick，20tick = 1秒）
+	#打包任务超时时间（默认600tick = 30秒）
+	#Range: 100 ~ 12000
+	taskTimeoutPackaging = 600
+	#配送任务超时时间（默认1200tick = 60秒）
+	#Range: 100 ~ 12000
+	taskTimeoutDelivery = 1200
+	#烹饪任务超时时间（默认1800tick = 90秒，每道菜独立计时）
+	#Range: 100 ~ 12000
+	taskTimeoutCooking = 1800
+	#备菜任务超时时间（默认1200tick = 60秒）
+	#Range: 100 ~ 12000
+	taskTimeoutPrep = 1200
+	#洗碗任务超时时间（默认1200tick = 60秒）
+	#Range: 100 ~ 12000
+	taskTimeoutDishwashing = 1200
+	#收盘子任务超时时间（默认300tick = 15秒）
+	#Range: 100 ~ 12000
+	taskTimeoutCollectPlate = 300
+
+[pending_and_device]
+	#PENDING任务与厨具占用超时设置
+	#ASSIGNED任务女仆未开始交互超时时间（默认600tick = 30秒，超时后自动失败重新分配；烹饪任务如果女仆有CookRequest会自动延长）
+	#Range: 100 ~ 12000
+	assignedTaskTimeout = 600
+	#PENDING任务无女仆领取超时时间（默认600tick = 30秒，超时后自动移除任务）
+	#Range: 100 ~ 12000
+	pendingTaskTimeout = 600
+	#厨具占用超时时间（默认200tick = 10秒，超时后自动释放厨具占用）
+	#Range: 50 ~ 6000
+	deviceOccupyTimeout = 200
+
+[retry_and_detection]
+	#重试次数与检测间隔设置
+	#任务失败最大重试次数（默认1次，超时后重试1次，仍失败则移除任务）
+	#Range: 0 ~ 5
+	maxRetries = 1
+	#任务状态检测间隔（默认10tick = 0.5秒，越小检测越频繁但性能消耗越大）
+	#Range: 5 ~ 100
+	checkInterval = 10
+	#激进卡住检测倍数（默认3.0倍，任务创建后超过 超时时间×倍数 则强制释放，即使心跳正常）
+	#Range: 1.5 ~ 10.0
+	stuckDetectionMultiplier = 3.0
+

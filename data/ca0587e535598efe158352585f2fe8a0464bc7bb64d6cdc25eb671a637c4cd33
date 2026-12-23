@@ -1,0 +1,1304 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alex"
+	group: "130A53A3296FF5C0"
+	icon: "alex_caves_dimensions:abyssal_chasm_key"
+	id: "7825F4972F8E3BF7"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: ["    Alex的洞穴已从主世界剔除，并统合进6个维度中！"]
+			id: "05106B0807AB0617"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往渊海陷窟"
+			tasks: [{
+				id: "530810B72FCF217D"
+				item: "alex_caves_dimensions:abyssal_chasm_key"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: [
+				"    Alex的洞穴已从主世界剔除，并统合进6个维度中！"
+				"    &a瓶装原生孢子&r的获取可前往【任务书-闲情雅致-纸鸢庄园】查看"
+			]
+			id: "1AECC428F62FF8AB"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往毒化洞穴"
+			tasks: [{
+				id: "62E10C200DD6D6CE"
+				item: "alex_caves_dimensions:toxic_caves_key"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: ["    Alex的洞穴已从主世界剔除，并统合进6个维度中！"]
+			id: "670E27D64ABF3E37"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往糖果龋洞"
+			tasks: [{
+				id: "6108E6E255EB8D88"
+				item: "alex_caves_dimensions:candy_cavity_key"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: ["    Alex的洞穴已从主世界剔除，并统合进6个维度中！"]
+			id: "1E021E09FC0A308E"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往原始洞穴"
+			tasks: [{
+				id: "074F0F98940499DC"
+				item: "alex_caves_dimensions:primordial_caves_key"
+				type: "item"
+			}]
+			title: "始祖原矿"
+			x: -7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: ["    Alex的洞穴已从主世界剔除，并统合进6个维度中！"]
+			id: "26E778C69C41C4E5"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往异寂空谷"
+			tasks: [{
+				id: "01BDFCB880E66EA2"
+				item: "alex_caves_dimensions:forlorn_hollows_key"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["2E0DB5456C891F84"]
+			description: ["    Alex的洞穴已从主世界剔除，并统合进6个维度中！"]
+			id: "5ADEBAA53CF5732B"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "手持右键前往磁场洞穴"
+			tasks: [{
+				id: "751D4F979864BA90"
+				item: "alex_caves_dimensions:magnetic_caves_key"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 15.5d
+		}
+		{
+			description: [
+				"制作洞穴对应的道具，手持并右键即可进出对应洞穴维度"
+				""
+				"&c主世界不再刷新此6个洞穴及相关结构&r，同时不再需要经历洞穴石板——破译地图等流程"
+			]
+			id: "2E0DB5456C891F84"
+			size: 1.5d
+			subtitle: "    Alex的洞穴已从主世界剔除，并统合进6个维度中！"
+			tasks: [{
+				id: "6A740209DA63C433"
+				type: "checkmark"
+			}]
+			title: "Alex洞穴维度"
+			x: -13.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"&b【习性】&r成群猎食，会从远处跃起扑咬；橙色纹路的首领更强，首领倒下后群体容易溃散。能开门、翻箱，偷走箱内的肉类。"
+				"&b【交互】&r偷吃恐龙肉块后会放松，此时喂幽静沙拉可驯服；驯服后可用恐龙肉块繁殖，低血量时会隐身回血。"
+				"&b【食材】&r本身不提供食材；驯服/繁殖会消耗恐龙肉块与幽静沙拉。"
+			]
+			id: "3AEFB61535B891BC"
+			rewards: [{
+				ftb_money: 200L
+				id: "77039FD1113053B1"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_vallumraptor"
+				id: "55AD6F01EDD35BA0"
+				observe_type: 5
+				timer: 10L
+				title: "阔鼻迅猛龙"
+				to_observe: "alexscaves:vallumraptor"
+				type: "observation"
+			}]
+			title: "阔鼻迅猛龙"
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r在毒化洞穴酸液池中游动的三眼变异鱼，偶尔会跃出酸液；可用酸液桶捕捉，也能在水里存活。"
+				"&b【食材】&r击杀掉落自身，可烹饪。洞穴乐事可做辐鳃鱼炖菜、辐鳃鱼切片；森罗厨房可做烤辐鳃鱼，本包还可用于毒鱼汤。"
+			]
+			id: "44A87AFEDA20175E"
+			rewards: [{
+				ftb_money: 200L
+				id: "385ED2A0E2CDFAE6"
+				type: "sdmshop:money"
+			}]
+			subtitle: "毒化洞穴酸液池中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_radgill"
+				id: "33260B98F5FB0682"
+				observe_type: 5
+				timer: 5L
+				title: "辐鳃鱼"
+				to_observe: "alexscaves:radgill"
+				type: "observation"
+			}]
+			title: "辐鳃鱼"
+			x: -5.5d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【习性】&r大型草食恐龙，平时只顾吃植物；受击会用角顶飞目标，或用带刺的尾巴横扫。"
+				"&b【交互】&r吃下卷叶蕨后会产出蕨菜；可用星树果繁殖并产蛋。"
+				"&b【食材】&r掉落 1-2 个恐龙肉骨和 0-2 张坚韧兽皮。肉骨可切块做烤肉、意面、炒饭、炖菜，也是洞穴角龙躯体/烤洞穴角龙的主料；蕨菜可做蕨菜茶、三叶虾面汤。"
+			]
+			id: "42322F0DD46FA163"
+			rewards: [{
+				ftb_money: 200L
+				id: "3B1B7A82E2373DD3"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_grottoceratops"
+				id: "442EEA9027DA200B"
+				observe_type: 5
+				timer: 10L
+				title: "洞穴角龙"
+				to_observe: "alexscaves:grottoceratops"
+				type: "observation"
+			}]
+			title: "洞穴角龙"
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r数十格长的巨型糖果蠕虫，在巧克力/蛋糕层中钻行，偶尔破土跃出；性格中立但会猛烈反击。"
+				"&b【交互】&r可用拐杖糖钩索双持钩住并骑乘控制。"
+				"&b【掉落】&r击杀掉落蛀牙。"
+			]
+			id: "44530036214273F5"
+			rewards: [{
+				ftb_money: 200L
+				id: "34C3D3C10D51BAC6"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞可见，较为罕见，会到处钻地"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gum_worm"
+				id: "75D999FB2F727F4D"
+				observe_type: 5
+				timer: 1L
+				title: "口香糖蠕虫"
+				to_observe: "alexscaves:gum_worm"
+				type: "observation"
+			}]
+			title: "口香糖蠕虫"
+			x: 6.5d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r中立飞行生物，栖息在原始洞穴的洞壁或巢穴，也会在空腔中盘旋；可被骑乘，但只能短暂上升。"
+				"&b【交互】&r用生三叶虾尾驯服，用鳕鱼繁殖；巢穴中可找到蛋。"
+				"&b【食材】&r本身不掉食材；驯服消耗三叶虾尾，小型恐龙蛋可煎成煎蛋。"
+			]
+			id: "26FD40A93278613D"
+			rewards: [{
+				ftb_money: 200L
+				id: "76286594B55EE0D7"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴地面、空中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_subterranodon"
+				id: "0A87B5A827D752F6"
+				observe_type: 5
+				timer: 0L
+				title: "地底翼龙"
+				to_observe: "alexscaves:subterranodon"
+				type: "observation"
+			}]
+			title: "地底翼龙"
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r大型中立杂食恐龙，会啃食树叶、伸颈捞食水中的三叶虾；喂原始汤后会发狂撞倒附近的树。"
+				"&b【交互】&r可用星树果繁殖，产大型恐龙蛋。"
+				"&b【食材】&r掉落羽毛、恐龙肉骨和沉重骨头。肉骨用于恐龙烤肉、炖菜、意面；骨头可做恐龙骨汤；大型恐龙蛋可煮成煮恐龙蛋。"
+			]
+			id: "0913A5D123DCB2EB"
+			rewards: [{
+				ftb_money: 200L
+				id: "652BB7FEAF5F9F4D"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_relicheirus"
+				id: "15AB35E783CC55B0"
+				observe_type: 5
+				timer: 0L
+				title: "遗迹恐手龙"
+				to_observe: "alexscaves:relicheirus"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r原始洞穴的顶级掠食者，脚步声会震动地面；会吼叫震慑、撕咬或叼起小目标甩击。"
+				"&b【交互】&r用原始大棒反复击晕后喂幽静沙拉可驯服；驯服后可骑乘，并用恐龙肉骨繁殖。"
+				"&b【食材】&r掉落恐龙肉骨和沉重骨头；大型恐龙蛋可煮成煮恐龙蛋。肉骨与骨头是恐龙料理和恐龙骨汤的主要来源。"
+			]
+			id: "390BFCBDA773D9DC"
+			rewards: [{
+				ftb_money: 200L
+				id: "0AA82FBB5BFCACF8"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴地面可见，较为罕见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_tremorsaurus"
+				id: "277E8C9D291CDF21"
+				observe_type: 5
+				timer: 0L
+				title: "撼地龙"
+				to_observe: "alexscaves:tremorsaurus"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r暝煌龙被击败后才会出现；中立草食恐龙，会用尾巴和带刺前腿反击。"
+				"&b【交互】&r喂幽静沙拉后可临时骑乘，踩踏能整平大片地形；可用星树果繁殖。"
+				"&b【食材】&r掉落 7-9 个恐龙肉骨和 5-9 个沉重骨头，是稳定的大型肉源；大型恐龙蛋可煮成煮恐龙蛋。"
+			]
+			id: "49F8170C0EEC4FB7"
+			rewards: [{
+				ftb_money: 200L
+				id: "681E4150B50FD5B7"
+				type: "sdmshop:money"
+			}]
+			subtitle: "暝煌龙死后，原始洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_atlatitan"
+				id: "24936E28AE3E49AA"
+				observe_type: 5
+				timer: 0L
+				title: "擎天龙"
+				to_observe: "alexscaves:atlatitan"
+				type: "observation"
+			}]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4原始洞穴&r"
+				"&b【召唤步骤】&r"
+				"1.自行合成&a灾厄触媒&r"
+				"2.把&a灾厄触媒&r丢入&r&4原始洞穴&r地下的&d火山&r口（&d火山&r是结构，不是群系）"
+				"&b【战斗要点】&r"
+				"会踩踏、踢飞、尾扫破盾，并能引发熔岩喷发与火山灰；建议携带防火、远程武器和方块防护。"
+				"&b【菜品材料】&r"
+				"&a沉重骨头&r：击杀&e&l遗迹恐手龙、撼地龙、擎天龙&r掉落"
+				"&a恐龙肉骨&r：击杀&e&l遗迹恐手龙、撼地龙、擎天龙、洞穴角龙&r掉落"
+				"&a板块碎片&r：击杀&e&l暝煌龙&r后散落在击杀位置周围；可做板块意面、板块芝士蛋糕、火山辣肉骨，以及森罗厨房的火山炉灶、板块平底锅、审判日恐龙烩肉、暝焰茶包等"
+				"&a蕨菜&r：&e&l洞穴角龙&r吃下卷叶蕨后产出；用于蕨菜茶、三叶虾面汤等"
+				"&a琥珀&r：&4原始洞穴&r地下洞顶可见，可得琥珀珍品用于琥珀茶包；琥珀树脂草汁汤/琥珀浇汁战斧龙排使用南洋杉树脂与蕨菜"
+				"&a星树果/恐龙蛋&r：恐龙繁殖与蛋类料理的材料"
+				"&b【复活方式】&r"
+				"不存在复活；重复挑战请重新合成灾厄触媒并丢入火山口。"
+			]
+			id: "734693C62FCC7D1C"
+			rewards: [{
+				ftb_money: 200L
+				id: "4C1B11CF08C17868"
+				type: "sdmshop:money"
+			}]
+			subtitle: "将灾厄触媒丢入火山即可召唤"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_luxtructosaurus"
+				id: "527322A39D4B7C64"
+				observe_type: 5
+				timer: 0L
+				title: "暝煌龙"
+				to_observe: "alexscaves:luxtructosaurus"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r原始洞穴水域的小型节肢动物，能短暂离水，受击会咬人；可用桶捕捉。"
+				"&b【食材】&r击杀掉落 0-1 个生三叶虾尾。洞穴乐事可把整只三叶虾煮成煮三叶虾，或把虾尾切成切片做填馅三叶虾尾、三叶虾面汤；森罗厨房可把虾尾嫩化成生三叶虾肉，做油泼三叶虾、火山烤三叶虾肉。"
+				"&b【用途】&r生三叶虾尾也是驯服地底翼龙的食物。"
+			]
+			id: "51084446F33515A5"
+			rewards: [{
+				ftb_money: 200L
+				id: "5994D5EC3034B505"
+				type: "sdmshop:money"
+			}]
+			subtitle: "原始洞穴维度水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_trilocaris"
+				id: "4986283372E384C1"
+				observe_type: 5
+				timer: 0L
+				title: "三叶虾"
+				to_observe: "alexscaves:trilocaris"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【习性】&r大型辐射蟑螂，平时中立；会攻击身上带辐射效果的生物。受伤时释放辐射毒云，并可能抓取其他怪物丢向目标。"
+				"&b【掉落】&r击杀掉落毒化烂泥，可用于辐射相关料理/材料。"
+			]
+			id: "3FDC691AB33A6F4F"
+			rewards: [{
+				ftb_money: 200L
+				id: "647B7ADC8FF07C92"
+				type: "sdmshop:money"
+			}]
+			subtitle: "毒化洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gammaroach"
+				id: "10C8B4DE0AE5D645"
+				observe_type: 5
+				timer: 10L
+				title: "伽马蟑螂"
+				to_observe: "alexscaves:gammaroach"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【习性】&r被动亡灵猫，靠吸收周围生物的辐射治疗自己；会驱赶核能苦力怕，并偶尔吸收主人的辐射效果。"
+				"&b【交互】&r喂辐鳃鱼可驯服，也可用辐鳃鱼繁殖。"
+				"&b【食材】&r本身不掉食材；驯服/繁殖消耗辐鳃鱼。"
+			]
+			id: "2E5CF95AA031FD57"
+			rewards: [{
+				ftb_money: 200L
+				id: "6F723127D11EDC8E"
+				type: "sdmshop:money"
+			}]
+			subtitle: "毒化洞穴地面可见，可用辐鳃鱼驯服"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_raycat"
+				id: "26C23477B071D763"
+				observe_type: 5
+				timer: 0L
+				title: "射线猫"
+				to_observe: "alexscaves:raycat"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【习性】&r缓慢充能的核能苦力怕，核心闭合时会发出警报并闪灯；完全闭合后产生原子爆炸。"
+				"&b【掉落】&r在爆炸前击杀可掉落火药，偶尔掉落裂变核心。"
+				"&b【用途】&r裂变核心用于合成核弹、镭射枪、远程引爆器；核弹也是召唤撼地斯拉的道具。"
+			]
+			id: "72DB326253C10987"
+			rewards: [{
+				ftb_money: 200L
+				id: "2937230B881622F1"
+				type: "sdmshop:money"
+			}]
+			subtitle: "毒化洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_nucleeper"
+				id: "5298C3462288FB3C"
+				observe_type: 5
+				timer: 10L
+				title: "核能苦力怕"
+				to_observe: "alexscaves:nucleeper"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【习性】&r由多具僵尸拼成的高速高攻怪物，长舌可远程抽击；背上的废料桶可用来回血或泼酸。攻击有概率附加辐射。"
+				"&b【掉落】&r腐肉、“绿色食品”（辐射时饮用可治疗）和焦化残骸。"
+				"&b【食材】&r本包额外掉落腐烂脑子，可用于辐射炖菜等料理。"
+			]
+			id: "25801BC1CED48DBF"
+			rewards: [{
+				ftb_money: 200L
+				id: "1DC15478226FBEE7"
+				type: "sdmshop:money"
+			}]
+			subtitle: "毒化洞穴地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_brainiac"
+				id: "757AE498109169FD"
+				observe_type: 5
+				timer: 5L
+				title: "舐脑魔"
+				to_observe: "alexscaves:brainiac"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&c核弹爆炸的破坏性不受任何保护措施控制，请不要在家门口炸"
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤步骤】&r"
+				"1.自行合成&a撼地斯拉蛋&r"
+				"2.将&a撼地斯拉蛋&r放在地上，在旁边放&a核弹&r并用&a打火石&r点燃，爆炸后产生&c幼年&r&e&l撼地斯拉&r"
+				"&b【菜品材料】&r"
+				"&a撼地斯拉肉排&r：击杀&c成年&r&e&l撼地斯拉&r掉落（每次 12 个；执行收容也可获得）"
+				"&a撼地龙蛋&r：每日商店概率刷出"
+				"&a永恒胚胎&r：击杀&e&l碎船兽&r掉落，或商店购买"
+				"&a腐烂脑子&r：击杀&4毒化洞穴&r的&e&l舐脑魔&r掉落"
+				"&a裂变核心&r：击杀&4毒化洞穴&r的&e&l核能苦力怕&r掉落"
+				"&a氡气瓶&r：&4毒化洞穴&r地下酸液池的地热通口，手持&a玻璃瓶&r右键采集"
+				"&b【料理用途】&r"
+				"腐烂脑子 + 撼地斯拉肉排 + 氡气瓶可做&6辐射炖菜&r；永恒胚胎可用于永恒鱼籽稻荷寿司等深海料理。"
+				"&b【复活方式】&r"
+				"不存在复活；重复挑战请重新制作并炸开撼地斯拉蛋。"
+				"&b【备注】&r"
+				"1.&e&l撼地斯拉&r为中立生物。喂食&a废料桶&r可驯服，喂食&a核弹&r可催其长大。"
+				"2.如误点了&a核弹&r，可在爆炸发生前手持&a剪刀&r右键解除爆炸。"
+			]
+			id: "754DC5D462E3A05A"
+			rewards: [{
+				ftb_money: 200L
+				id: "1A0AC0F0E3E1B040"
+				type: "sdmshop:money"
+			}]
+			subtitle: "制作并放置撼地斯拉蛋，用核弹炸即可孵化为撼地斯拉"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_tremorzilla"
+				id: "174B5A2BDA91D7C0"
+				observe_type: 5
+				timer: 20L
+				title: "撼地斯拉"
+				to_observe: "alexscaves:tremorzilla"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【习性】&r巡逻的机械苦力怕，会连续发射弹跳口香糖球；弹药用尽后冲向目标自爆。"
+				"&b【掉落】&r爆炸前击杀掉落火药和口香糖堆。"
+			]
+			id: "79F7459FD71723A8"
+			rewards: [{
+				ftb_money: 200L
+				id: "40A9C675177E569E"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gumbeeper"
+				id: "42D0FD5CF45D7724"
+				observe_type: 5
+				timer: 10L
+				title: "糖球苦力怕"
+				to_observe: "alexscaves:gumbeeper"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r薄荷糖骷髅怪，见人就攻击；远距离会跃起用长臂缠绕，近距离会快速挥舞糖杖。"
+				"&b【掉落】&r掉落拐杖糖，有概率掉落削尖的拐杖糖。"
+			]
+			id: "1446DEA8774EC8E1"
+			rewards: [{
+				ftb_money: 200L
+				id: "18E6D65B6965FD74"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_caniac"
+				id: "205245CEBA76DECC"
+				observe_type: 5
+				timer: 5L
+				title: "嗜糖魔"
+				to_observe: "alexscaves:caniac"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r在糖果龋洞的紫色苏打水/瓶中游动的软糖鱼，有红、绿、黄、蓝、粉等颜色；可用苏打水桶捕捉。"
+				"&b【食材】&r击杀并烹饪后变成明胶；Caves Delight 可按颜色切成软糖鱼切片并制作寿司卷。"
+			]
+			id: "4831F376D6E450A4"
+			rewards: [{
+				ftb_money: 200L
+				id: "3F5A2232B6779703"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞苏打水池中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_sweetish_fish"
+				id: "7D186D742756D558"
+				observe_type: 5
+				timer: 3L
+				title: "软糖鱼"
+				to_observe: "alexscaves:sweetish_fish"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r糖果独角兽，小群体中立生物，用角自卫；骑乘高速奔跑可蓄力冲刺。"
+				"&b【交互】&r用焦糖苹果驯服，装上鞍即可骑乘；用拐杖糖繁殖。"
+				"&b【掉落】&r击杀掉落糖。"
+			]
+			id: "4A310B729D913E5C"
+			rewards: [{
+				ftb_money: 200L
+				id: "7E77F40A24B2F606"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_candicorn"
+				id: "30AAA0E7589F6ABD"
+				observe_type: 5
+				timer: 30L
+				title: "糖果独角兽"
+				to_observe: "alexscaves:candicorn"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r明胶熊，常在紫色苏打水边捕食同色软糖鱼，会保护幼崽。"
+				"&b【交互】&r喂任何药水后进入休眠，醒来会在甘草糖上蹭下带有该药水效果的糖豆；用同色软糖鱼繁殖。"
+				"&b【掉落】&r击杀掉落明胶。"
+			]
+			id: "16F1962C5AF65519"
+			rewards: [{
+				ftb_money: 200L
+				id: "7DBE9E5A9E88E9FF"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gummy_bear"
+				id: "5903C3599EA74D39"
+				observe_type: 5
+				timer: 10L
+				title: "软糖熊"
+				to_observe: "alexscaves:gummy_bear"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r姜饼镇的小型糖果生物，会偷走玩家背包和地上的糖果；数量多时会群起攻击。"
+				"&b【交互】&r偷到足够稀有糖果后，会在姜饼桶里拼出一件姜饼护甲。"
+				"&b【掉落】&r受击可能掉落姜饼屑。"
+			]
+			id: "1BFC8F5082637557"
+			rewards: [{
+				ftb_money: 200L
+				id: "145742E5FFD118A6"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞的姜饼镇结构（在地下）可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gingerbread_man"
+				id: "23F4D2B9406BA5C0"
+				observe_type: 5
+				timer: 10L
+				title: "姜饼人"
+				to_observe: "alexscaves:gingerbread_man"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r糖果龋洞的创造者，成群出现；会投掷饥饿药水、召唤地面咒阵和飞行薄荷糖，并召唤糖果生物助战。"
+				"&b【掉落】&r稀有掉落糖果法杖和虹彩香精。"
+			]
+			id: "172FE3EC1055FCC2"
+			rewards: [{
+				ftb_money: 200L
+				id: "48860EC7C4DCE90B"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞的甘草女巫塔结构（在地下）可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_licowitch"
+				id: "29F221BF3CAA4369"
+				observe_type: 5
+				timer: 10L
+				title: "甘草女巫"
+				to_observe: "alexscaves:licowitch"
+				type: "observation"
+			}]
+			x: 5.0d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r鼹鼠状邪教徒，视力差、侦测范围小；每次挥爪后会钻地并出现在附近。怕光，会主动破坏光源。"
+				"&b【仪式】&r抓到幽暗蛾后，若附近有三名以上同伴，会开始黑暗仪式，把幽暗蛾转化为窥心者；抓到夜行蝠则会产生遗弃者。"
+				"&b【掉落】&r黑暗布条，极低概率掉落荒芜匕首；本包额外掉落鼹鼠鼻子。"
+			]
+			id: "45A497E5FA6F9148"
+			rewards: [{
+				ftb_money: 200L
+				id: "587555B3CCD07D53"
+				type: "sdmshop:money"
+			}]
+			subtitle: "异寂空谷地面可见少量，地下更常见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_underzealot"
+				id: "5CD4743886C14827"
+				observe_type: 5
+				timer: 10L
+				title: "地底异教徒"
+				to_observe: "alexscaves:underzealot"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r在异寂空谷的墙体和地面中穿行的啮齿兽，会从近处钻出咬人；极度怕光，强光会让它惊慌逃跑。"
+				"&b【掉落】&r粗土和蚀牙兽之齿。"
+			]
+			id: "0ADC6AD910B47A5A"
+			rewards: [{
+				ftb_money: 200L
+				id: "729A10491B66DB2A"
+				type: "sdmshop:money"
+			}]
+			subtitle: "异寂空谷地面可见少量，地下更常见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_corrodent"
+				id: "69D35EED15CFCD59"
+				observe_type: 5
+				timer: 20L
+				title: "蚀牙兽"
+				to_observe: "alexscaves:corrodent"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r被动的大型蛾类，会趋光聚集在火把附近；本身无威胁，但会引来捕食者和邪教徒。"
+				"&b【掉落】&r蛾鳞粉；本包额外掉落幽暗蛾，可用于蛾炖汤等料理。"
+			]
+			id: "18C815E2E3A6292C"
+			rewards: [{
+				ftb_money: 200L
+				id: "1357478723285463"
+				type: "sdmshop:money"
+			}]
+			subtitle: "异寂空谷空中与地下均有可能出现，建议在地面跑跑"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gloomoth"
+				id: "2B5B6132E5916D22"
+				observe_type: 5
+				timer: 5L
+				title: "幽暗蛾"
+				to_observe: "alexscaves:gloomoth"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r巨大的黑暗蝙蝠，会追杀幽暗蛾；玩家从下方经过时会俯冲撕咬，被盾牌挡下会短暂落地。"
+				"&b【掉落】&r夜行蝠翼和粪便；也可能被地底异教徒抓去献祭，召唤遗弃者。"
+			]
+			id: "6225F7846C54761F"
+			rewards: [{
+				ftb_money: 200L
+				id: "345A782265034CC8"
+				type: "sdmshop:money"
+			}]
+			subtitle: "异寂空谷地下可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_vesper"
+				id: "6363835ED6797BAF"
+				observe_type: 5
+				timer: 1L
+				title: "夜行蝠"
+				to_observe: "alexscaves:vesper"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r由地底异教徒用幽暗蛾献祭产生；会远距离锁定玩家，偶尔附身并强制玩家以它的视角观察。"
+				"&b【战斗】&r近身利爪攻击后会化为灵体飞行，持续附身并攻击；难度较高。"
+				"&b【掉落】&r黑暗布条和少量神秘宝石。"
+			]
+			id: "6370F144F7221A96"
+			rewards: [{
+				ftb_money: 200L
+				id: "1469A13C75BDF31F"
+				type: "sdmshop:money"
+			}]
+			subtitle: "通过异教徒召唤"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_watcher"
+				id: "369CBC6353EB140B"
+				observe_type: 5
+				timer: 10L
+				title: "窥心者"
+				to_observe: "alexscaves:watcher"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r仪式召唤"
+				"&b【维度】&r&4异寂空谷&r"
+				"&b【召唤方式】&r"
+				"1.前往&r&4异寂空谷&r"
+				"2.让&e&l地底异教徒&r抓住&l&e夜行蝠&r，附近至少三名异教徒会开始黑暗仪式，等待仪式完成即可召唤"
+				"&b【战斗要点】&r"
+				"会地面砸击、抓取啃咬、远程/近程音波；低血量进入暗影状态，在无直射光时快速回血，建议用发光手段压制。"
+				"&b【菜品材料】&r"
+				"&a夜行蝠翼&r：击杀&e&l夜行蝠&r掉落"
+				"&a幽暗蛾&r：击杀&e&l幽暗蛾&r掉落；本包可用于蛾炖汤"
+				"&a鼹鼠鼻子&r：击杀&e&l地底异教徒&r掉落"
+				"&a纯粹黑暗&r：击杀&e&l遗弃者&r掉落"
+				"&b【复活方式】&r"
+				"不存在复活；重复挑战请重新让异教徒献祭夜行蝠。"
+			]
+			id: "6A8918B5243EDA2A"
+			rewards: [{
+				ftb_money: 200L
+				id: "76951AAA29953D03"
+				type: "sdmshop:money"
+			}]
+			subtitle: "通过异教徒召唤"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_forsaken"
+				id: "556F6A8B5E85E308"
+				observe_type: 5
+				timer: 10L
+				title: "遗弃者"
+				to_observe: "alexscaves:forsaken"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r焦糖史莱姆，会跳向玩家并留下减速的熔融焦糖；体型越大越强，死亡后分裂。"
+				"&b【掉落】&r最小体型死亡时可能掉落焦糖。"
+			]
+			id: "134142D0C4176CA1"
+			rewards: [{
+				ftb_money: 200L
+				id: "29F8F599698D0EA1"
+				type: "sdmshop:money"
+			}]
+			subtitle: "糖果龋洞地面可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_caramel_cube"
+				id: "3F6C1C0F8288B8FD"
+				observe_type: 5
+				timer: 20L
+				title: "焦糖怪"
+				to_observe: "alexscaves:caramel_cube"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&b【习性】&r由头和绞盘两部分组成的机械生物，常用链条挂在洞顶；发现目标后会爬到正上方砸下。射击绞盘可让它摔落并短暂恐惧。"
+				"&b【掉落】&r锁链和配重块。"
+			]
+			id: "5BE00135751ED630"
+			rewards: [{
+				ftb_money: 200L
+				id: "6CBF9996115F5F44"
+				type: "sdmshop:money"
+			}]
+			subtitle: "磁场洞穴可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_boundroid"
+				id: "4210BD76D6F557D2"
+				observe_type: 5
+				timer: 10L
+				title: "弹跳机兵"
+				to_observe: "alexscaves:boundroid"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 15.5d
+		}
+		{
+			description: [
+				"&b【习性】&r被动的悬浮扫描机，会扫描外来生物并在附近投射全息影像，把怪物引向目标；本身不攻击。"
+				"&b【掉落】&r扫描机兵零件。"
+			]
+			id: "6641DF3AC2C8C8F7"
+			rewards: [{
+				ftb_money: 200L
+				id: "7A7BCE91EA1711BC"
+				type: "sdmshop:money"
+			}]
+			subtitle: "磁场洞穴可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_notor"
+				id: "75390A5FD98756C0"
+				observe_type: 5
+				timer: 1L
+				title: "扫描机兵"
+				to_observe: "alexscaves:notor"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 15.5d
+		}
+		{
+			description: [
+				"&b【习性】&r方铅岩覆盖的悬浮施法者，头顶悬浮铁制工具并远程操控攻击；可缓慢飞行与空中横向移动。"
+				"&b【掉落】&r磁流核以及少量赤钕/青钕，是可再生钕来源。"
+			]
+			id: "0CC34B2549A7682F"
+			rewards: [{
+				ftb_money: 200L
+				id: "05E5E89A01B308D3"
+				type: "sdmshop:money"
+			}]
+			subtitle: "磁场洞穴可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_teletor"
+				id: "06655A4DBCDC6EAB"
+				observe_type: 5
+				timer: 10L
+				title: "磁流灵"
+				to_observe: "alexscaves:teletor"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 15.5d
+		}
+		{
+			description: [
+				"&b【习性】&r平时以核心滚动，发现入侵者后会吸附周围方块组成巨大身体；偏好磁性方块，若附近有铁砧等金属方块会当作武器增强伤害。"
+				"&b【掉落】&r死亡后解体，掉落机铁之心。"
+			]
+			id: "540761991A95EA2A"
+			rewards: [{
+				ftb_money: 200L
+				id: "04F138BF27E1754F"
+				type: "sdmshop:money"
+			}]
+			subtitle: "磁场洞穴可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_magnetron"
+				id: "7F8620E13CA866F4"
+				observe_type: 5
+				timer: 10L
+				title: "磁控机兵"
+				to_observe: "alexscaves:magnetron"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 15.5d
+		}
+		{
+			description: [
+				"&b【习性】&r适应磁场洞穴的铁磁史莱姆，可悬浮移动但只能沿坐标轴直线移动；会与其他富铁史莱姆合并，头部越多越强。"
+				"&b【掉落】&r死亡分裂，最小体型掉落富铁黏液球。"
+			]
+			id: "7442677F5DDA341F"
+			rewards: [{
+				ftb_money: 200L
+				id: "6B6A675AFA3DA2AF"
+				type: "sdmshop:money"
+			}]
+			subtitle: "磁场洞穴可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_ferrouslime"
+				id: "201A4DF6E1F199B9"
+				observe_type: 5
+				timer: 20L
+				title: "富铁史莱姆"
+				to_observe: "alexscaves:ferrouslime"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 15.5d
+		}
+		{
+			description: [
+				"&b【习性】&r渊海陷窟水底的凝胶状生物，用多足缓慢爬行，会翻找淤泥中的食物；可用水桶捕捉。"
+				"&b【交互】&r喂淤泥、黏土球或泥巴后会消化并回吐骨粉、海洋玻璃碎片、珍珠甚至海雪；也可作为（有毒）食物。"
+				"&b【食材】&r掉落自身。洞穴乐事可做海猪寿司卷、海猪面汤；森罗厨房可做烤海猪、芝士海猪手握、拉莱耶怀石料理；还能加速木鱼花作物生长。"
+			]
+			id: "324504C1FE34A185"
+			rewards: [{
+				ftb_money: 200L
+				id: "102A833556545C12"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水底可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_sea_pig"
+				id: "51913900E88488BD"
+				observe_type: 5
+				timer: 30L
+				title: "海猪"
+				to_observe: "alexscaves:sea_pig"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r渊海陷窟海床附近的三脚鱼，常用三根鳍棘“站”在水底；可用水桶捕捉。"
+				"&b【食材】&r掉落自身。森罗厨房可做三脚鱼刺身、生/熟三脚鱼丸、三脚鱼天妇罗、三脚鱼手握；Caves Delight 可做生/熟三脚鱼切片、三脚鱼卷。"
+			]
+			id: "0A516EABEC6A219F"
+			rewards: [{
+				ftb_money: 200L
+				id: "55346B6360EC1F7B"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中、水底可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_tripodfish"
+				id: "23C0CDA72A1983C3"
+				observe_type: 5
+				timer: 1L
+				title: "三脚鱼"
+				to_observe: "alexscaves:tripodfish"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r渊海陷窟水中漂游的大型多毛类蠕虫，是碎船兽喜爱的猎物；可用水桶捕捉。"
+				"&b【食材】&r击杀掉落 0-3 个生物荧光质，可做深海荧光意面、印斯茅斯幽光茶包等。"
+				"&b【特殊】&r用梦之献祭击杀会额外掉落荧光卵团，可制作荧光鱼籽酱/荧光鱼籽军舰。"
+			]
+			id: "0FA5B8DA3A38F67A"
+			rewards: [{
+				ftb_money: 200L
+				id: "21B48F67E2704BB9"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_gossamer_worm"
+				id: "4ACEA4B3344CCCD9"
+				observe_type: 5
+				timer: 10L
+				title: "浮蚕"
+				to_observe: "alexscaves:gossamer_worm"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r深潜者会远远跟随入侵者，被发现后逃离；被逼入绝境会喷墨隐身。攻击深潜者会永久降低整个深潜者社会的评价。"
+				"&b【交互】&r在渊海祭坛上放珍珠或海洋之心可进行以物易物，逐步提升好感；好感足够高后它们会协助战斗。"
+				"&b【食材】&r普通深潜者本身不掉食材；深潜者厨师（森罗厨房）在祭坛回礼时会给出木鱼花、梦之献祭、海玻璃餐盘、印斯茅斯风味芝士、深潜者水母酱等食材。"
+			]
+			id: "546B377A3C150871"
+			rewards: [{
+				ftb_money: 200L
+				id: "3229D20AD6A21CD0"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_deep_one"
+				id: "0D72BEEC164D1286"
+				observe_type: 5
+				timer: 5L
+				title: "深潜者"
+				to_observe: "alexscaves:deep_one"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r操控水魔法的深潜者，会召唤水弹、水墙和困住目标的巨大水泡；与所有深潜者共享好感。"
+				"&b【交互】&r可在渊海祭坛用珍珠/海洋之心交换物品，回礼包括鹦鹉螺壳、附魔瓶、海洋法杖等。"
+				"&b【食材】&r与法师在祭坛交易时有机会额外获得深潜者水母酱；森罗厨房的深潜者厨师回礼也能获得水母酱与印斯茅斯风味芝士。"
+			]
+			id: "113B87A5FC757EBF"
+			rewards: [{
+				ftb_money: 200L
+				id: "3E6F4296EA3304BD"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_deep_one_mage"
+				id: "52E331525C7895D2"
+				observe_type: 5
+				timer: 5L
+				title: "深潜者法师"
+				to_observe: "alexscaves:deep_one_mage"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r深潜者中更强壮的战士，常持三叉戟或螺纹长枪进行近战；与其他深潜者共享好感。"
+				"&b【交互】&r同样在渊海祭坛交易，回礼偏向战斗装备：螺纹长枪、三叉戟、护甲、海晶石、神奇海螺等。"
+				"&b【食材】&r骑士本身不提供食材；需要深海食材时找深潜者厨师或法师交易。"
+			]
+			id: "4B83C9E89740B722"
+			rewards: [{
+				ftb_money: 200L
+				id: "0EDA288BBABFDEEB"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_deep_one_knight"
+				id: "4895634B3931F344"
+				observe_type: 5
+				timer: 5L
+				title: "深潜者骑士"
+				to_observe: "alexscaves:deep_one_knight"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r被锚链固定在渊海遗迹海床上的机械守卫，会周期性睁眼扫描；发现近距离目标后漂向目标并自爆。"
+				"&b【掉落】&r在自爆前击杀会掉落深海弹；深海弹可投掷，在水下也能炸开方块。"
+				"&b【食材】&r不提供食材。"
+			]
+			id: "1FE25468381C91F9"
+			rewards: [{
+				ftb_money: 200L
+				id: "4BE5810CA5D5F52C"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水底可见，球形水雷状，长得不像活物"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_mine_guardian"
+				id: "0C801B257BFD12B8"
+				observe_type: 5
+				timer: 30L
+				title: "水雷守卫者"
+				to_observe: "alexscaves:mine_guardian"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r体长超过十五格的巨型掠食鱼，靠寻找发光目标狩猎；会先绕圈观察再冲撞/撕咬。关闭灯光、移除发光效果可降低被发现概率。"
+				"&b【掉落】&r击杀掉落海洋玻璃碎片、永恒胚胎、奥秘引擎、铜锭和废金属。"
+				"&b【食材】&r用梦之献祭攻击碎船兽时，每次命中 15% 概率额外掉落海怪肉排（抢夺每级 +10%）。海怪肉排可做海怪肉骨、烤海怪肉排、芝士焗海怪刺身、火山烤海怪肉排；海怪肉骨与豪华深海寿司拼盘、潜艇回转寿司台可合成海怪活造回转寿司。"
+				"&b【提示】&r驾驶潜水艇时被盯上，先关掉所有探照灯，等它离开。"
+			]
+			id: "00599CD4066EBD6B"
+			rewards: [{
+				ftb_money: 200L
+				id: "48B6E2B7B4EB76A6"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_hullbreaker"
+				id: "2F61B32666AC56E9"
+				observe_type: 5
+				timer: 20L
+				title: "碎船兽"
+				to_observe: "alexscaves:hullbreaker"
+				type: "observation"
+			}]
+			x: 5.0d
+			y: 17.5d
+		}
+		{
+			can_repeat: true
+			id: "6897B01E2ACF1610"
+			optional: true
+			rewards: [
+				{
+					id: "3C68376ABFF84F01"
+					item: "alexscaves:spawn_egg_watcher"
+					type: "item"
+				}
+				{
+					id: "705C3CE5F63C12FA"
+					item: "alexscaves:spawn_egg_forsaken"
+					type: "item"
+				}
+			]
+			subtitle: "就当为了异教而献祭（"
+			tasks: [{
+				entity: "alexscaves:underzealot"
+				icon: "alexscaves:spawn_egg_underzealot"
+				id: "618F8C6F6CFF810B"
+				title: "击杀地底异教徒"
+				type: "kill"
+				value: 15L
+			}]
+			title: "如果对你来说仪式太难了..."
+			x: 3.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&b【习性】&r渊海陷窟水域中成群活动的小型发光鱼，夜间会游向更浅的水层；可用水桶捕捉。"
+				"&b【食材】&r掉落自身。森罗厨房可做灯笼鱼刺身、生/熟灯笼鱼丸、灯笼鱼刺身军舰；Caves Delight 可做生/熟灯笼鱼切片、灯笼鱼卷。"
+				"&b【提示】&r成群的灯笼鱼可作为寻找渊海陷窟的线索。"
+			]
+			id: "6A2D8F4C1B9E7350"
+			rewards: [{
+				ftb_money: 200L
+				id: "74AE8F027429E086"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟水中成群可见"
+			tasks: [{
+				icon: "alexscaves:spawn_egg_lanternfish"
+				id: "7B3E9A1C4D8F2650"
+				observe_type: 5
+				timer: 5L
+				title: "灯笼鱼"
+				to_observe: "alexscaves:lanternfish"
+				type: "observation"
+			}]
+			title: "灯笼鱼"
+			x: 6.5d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&b【习性】&r深潜者中的厨师变种，和深潜者一样在渊海陷窟的深水区稀有地自然生成，会主动前往附近的渊海祭坛；与其他深潜者共享好感。"
+				"&b【自行召唤】&r若找不到该生物，可制作&d神奇海螺&r（也可用渊海祭坛与深潜者骑士交易获取），长按右键召唤（记得在渊海祭坛附近召唤）。"
+				"&b【回礼玩法】&r在它附近的&b渊海祭坛&r上放&a珍珠&r或&a海洋之心&r，厨师会取走供品并回赠一份深海特产。回礼可能包含：三脚鱼刺身、灯笼鱼、荧光卵团、海玻璃餐盘/碎片、贻贝、木鱼花、海带、印斯茅斯风味芝士、深潜者水母酱、螺壳锅铲、梦之献祭。"
+				"&b【食材用途】&r木鱼花可种植并制作肉松木鱼花寿司；梦之献祭可猎取海怪肉排；荧光卵团可做荧光鱼籽酱。"
+			]
+			id: "6D6E09C4C6AD9967"
+			rewards: [{
+				ftb_money: 200L
+				id: "2D6F9A4C8E1B7350"
+				type: "sdmshop:money"
+			}]
+			subtitle: "渊海陷窟深水区自然生成，会前往渊海祭坛"
+			tasks: [
+				{
+					id: "5A2C011104787BBE"
+					item: {
+						Count: 1
+						id: "alexscaves:magic_conch"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: "kaleidoscope_cavescookery:deep_one_chef_spawn_egg"
+					id: "4E8A2C6D9F1B3750"
+					observe_type: 5
+					timer: 10L
+					title: "深潜者厨师"
+					to_observe: "kaleidoscope_cavescookery:deep_one_chef"
+					type: "observation"
+				}
+			]
+			title: "深潜者厨师"
+			x: 8.0d
+			y: 17.5d
+		}
+	]
+	subtitle: ["    Alex的洞穴已从主世界剔除，并统合进6个独立维度中！"]
+	title: "Alex的洞穴"
+}

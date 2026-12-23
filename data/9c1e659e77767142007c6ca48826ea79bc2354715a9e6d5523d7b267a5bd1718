@@ -1,0 +1,185 @@
+
+{
+	"content": {
+
+        "leatherer_rew_leather_chest": {
+            "type": "item",
+            "content": "meadow:fur_chestplate",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 200,
+            "nbt": "{Damage:0}",
+            "forbids": [
+                {
+                    "type": "item",
+                    "content": "minecraft:leather"
+                }
+            ]
+        },
+
+        "leatherer_rew_leather_legs": {
+            "type": "item",
+            "content": "meadow:fur_leggings",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 200,
+            "nbt": "{Damage:0}",
+            "forbids": [
+                {
+                    "type": "item",
+                    "content": "minecraft:leather"
+                }
+            ]
+        },
+
+        "leatherer_rew_leather_helm": {
+            "type": "item",
+            "content": "meadow:fur_helmet",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 200,
+            "nbt": "{Damage:0}",
+            "forbids": [
+                {
+                    "type": "item",
+                    "content": "minecraft:leather"
+                }
+            ]
+        },
+
+        "leatherer_rew_turtle_helmet": {
+            "type": "item",
+            
+            "content": "minecraft:turtle_helmet",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 400,
+            "nbt": "{Damage:0}",
+            "forbids": [
+                {
+                    "type": "item",
+                    "content": "minecraft:scute"
+                }
+            ]
+        },
+
+        "leatherer_rew_leather_boots": {
+            "type": "item",
+            "content": "meadow:fur_boots",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 200,
+            "nbt": "{Damage:0}",
+            "forbids": [
+                {
+                    "type": "item",
+                    "content": "minecraft:leather"
+                }
+            ]
+        },
+        "metal_obj_rooted_boots": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:rooted_boots",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_running_shoes": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:running_shoes",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_snowshoes": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:snowshoes",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_steadfast_spikes": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:steadfast_spikes",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_bunny_hoppers": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:bunny_hoppers",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 6000
+},
+"metal_obj_kitty_slippers": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:kitty_slippers",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_aqua_dashers": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:aqua_dashers",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_elven_boots": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:elven_boots",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+
+        "leatherer_rew_saddle": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "minecraft:saddle",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3000
+        }
+
+
+	}
+
+}

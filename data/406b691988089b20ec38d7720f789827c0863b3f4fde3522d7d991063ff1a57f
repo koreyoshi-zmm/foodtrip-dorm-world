@@ -1,0 +1,87 @@
+{
+  "base_chance": 5,
+  "catch_info": {
+    "entity": "aquaculture:catfish",
+    "fish_bucket": {
+      "identifier": "aquaculture:catfish_bucket"
+    },
+    "item": {
+      "identifier": "aquaculture:catfish"
+    }
+  },
+  "difficulty": {
+    "decay": 0,
+    "hp": 100,
+    "missPenalty": 40,
+    "modifiers": [],
+    "speed": 11,
+    "sweetspots": [
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 20,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 20,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      }
+    ]
+  },
+  "has_guide_entry": true,
+  "rarity": "epic",
+  "restrictions": [
+    {
+      "type": "starcatcher:dimension",
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [],
+      "blacklist": [
+        "#starcatcher:is_ocean",
+        "#starcatcher:is_river",
+        "#starcatcher:is_mushroom_fields"
+      ],
+      "translation_override": "gui.guide.lakes",
+      "hover_translation": "gui.guide.lakes.hover"
+    },
+    {
+      "type": "starcatcher:elevation_restriction",
+      "max_y": 2147483647,
+      "min_y": 100,
+      "translation_override": "gui.guide.elevation.mountains"
+    },
+    {
+      "type": "starcatcher:weather_restriction",
+      "weather": "rain"
+    }
+  ],
+  "size_and_weight": {
+    "average_size_cm": 150,
+    "average_weight_grams": 100000,
+    "deviation_size_cm": 40,
+    "deviation_weight_grams": 25000,
+    "golden_chance": 0.02
+  },
+  "skips_minigame": false,
+  "textures": {
+    "buttons": "starcatcher:textures/gui/minigame/buttons.png",
+    "handle": "starcatcher:textures/gui/minigame/handle.png",
+    "rod": "starcatcher:textures/gui/minigame/rod.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "treasure": "starcatcher:textures/gui/minigame/treasure.png",
+    "wheels": "starcatcher:textures/gui/minigame/wheels.png"
+  }
+}

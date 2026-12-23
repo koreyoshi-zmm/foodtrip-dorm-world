@@ -1,0 +1,184 @@
+ServerEvents.recipes(event =>{
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:glass_bottle','#vefc:sea_crops'],
+            'irons_spellbooks:rare_ink', // output
+            10, // exp
+            200, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['smc:high_calcium_milk','composite_material:primitive_nostrum'],
+            'smc:wild_dog_milk', // output
+            1000, // exp
+            200, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['#minecraft:flowers','#c:seeds','#minecraft:flowers','cosmopolitan:herbal_powder','cosmopolitan:herbal_powder'],
+            'cosmopolitan:tisane', // output
+            10, // exp
+            100, // cookTime
+            'minecraft:honey_bottle',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['kitchenkarrot:milk','bygonenether:withered_debris'],
+            'minecraft:ancient_debris', // output
+            1000, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['terramity:fairy_dust','terramity:fairy_dust','vefc:immortal_crystal','composite_material:vanitatium_crystal'],
+            'lethality:pixie_alloy', // output
+            5000, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['terramity:fairy_dust','terramity:fairy_dust','vefc:immortal_crystal','composite_material:etherite_ingot'],
+            'lethality:pixie_alloy', // output
+            5000, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['terramity:nyxium','terramity:reverium','lethality:nihilite'],
+            'lethality:annihilation_alloy', // output
+            5000, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['beachparty:coconut_open','beachparty:coconut_open','beachparty:coconut_open','beachparty:coconut_open'],
+            'natures_delight:coconut_sauce', // output
+            10, // exp
+            100, // cookTime
+            'minecraft:bowl',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['beachparty:coconut_open','minecraft:sugar','minecraft:egg','minecraft:bread'],
+            'natures_delight:coconut_bread', // output
+            10, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['beachparty:coconut_open','minecraft:sugar','kitchenkarrot:milk'],
+            'natures_delight:cocada', // output
+            10, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['beachparty:coconut_open','farmersdelight:rice','kitchenkarrot:milk'],
+            'natures_delight:coconut_pancakes', // output
+            10, // exp
+            100, // cookTime
+            'minecraft:bowl',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['alexscaves:vesper_wing','vefc:gloomoth','vefc:underzealot_nose','alexscaves:pure_darkness'],
+            'vefc:dark_cuisine', // output
+            10, // exp
+            100, // cookTime
+            'farmersdelight:cooking_pot',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:egg','farmersdelight:onion','minecraft:carrot','farm_and_charm:corn','farmersdelight:rice'],
+            'farmersdelight:fried_rice', // output
+            30, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['#forge:dough','bakery:strawberry_jam','#forge:milk'],
+            'collectorsreap:strawberry_jam_bun', // output
+            30, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:egg','minecraft:egg','#forge:milk','#forge:dough'],
+            'casualness_delight:yorkshire_pudding', // output
+            30, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:sugar','minecraft:sugar','#forge:milk','farm_and_charm:corn'],
+            'culturaldelights:creamed_corn', // output
+            10, // exp
+            100, // cookTime
+            'minecraft:bowl',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['natures_spirit:desert_turnip','rottencreatures:frozen_rotten_flesh','#forge:milk','rottencreatures:frozen_rotten_flesh'],
+            'youkaisfeasts:higan_soup', // output
+            10, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['#forge:grain/rice','#dumplings_delight:onion','#forge:vegetables','#forge:vegetables/potato','#c:berries','cosmopolitan:roasted_mushroom'],
+            'delightful:stuffed_cantaloupe_block', // output
+            50, // exp
+            100, // cookTime
+            'delightful:cantaloupe',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['the_bumblezone:royal_jelly_bottle','terramity:exodium_superalloy','immortalers_delight:golden_himekaido'],
+            'immortalers_delight:enchanted_golden_himekaido', // output
+            50, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['#forge:fruits/orange','#forge:fruits/orange'],
+            'bountifulfares:citrus_essence', // output
+            50, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['jellyfishing:tube_plant'],
+            'jellyfishingdelight:tube_plant_stick', // output
+            50, // exp
+            100, // cookTime
+            'minecraft:stick',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['#forge:grain/rice','#dumplings_delight:onion','alexsdelight:raw_bison','#forge:vegetables/potato','#c:berries','cosmopolitan:roasted_mushroom'],
+            'trailandtales_delight:stuffed_sniffer_egg_block', // output
+            50, // exp
+            100, // cookTime
+            'trailandtales_delight:sniffer_eggshell',
+        );
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:kelp','alexsmobsdelight:banana_slice','minecraft:honey_bottle','minecraft:sugar'],
+            'collectorsreap:banana_gummy', // output
+            10, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['minecraft:kelp','farm_and_charm:strawberry','minecraft:honey_bottle','minecraft:sugar'],
+            'collectorsreap:strawberry_gummy', // output
+            10, // exp
+            100, // cookTime
+        );
+        event.recipes.farmersdelight.cooking(
+            ['oceanic_delight:squid_tentacles','oceanic_delight:squid_tentacles','#forge:dough','farmersdelight:onion'],
+            'miners_delight:takoyaki', // output
+            10, // exp
+            100, // cookTime
+            'minecraft:bowl',
+        );
+        // 暮色乐事「迷宫饭」：原配方在 JEI 中查不到，这里按原内容重建，容器仍是幻影头盔。
+        // 先按 id 移除原配方，避免出现两份。
+        event.remove({ id: 'twilightdelight:cooking/delicious_in_maze' });
+        event.custom({
+            type: 'farmersdelight:cooking',
+            container: { item: 'twilightforest:phantom_helmet' },
+            cookingtime: 400,
+            experience: 0.5,
+            ingredients: [
+                { item: 'twilightdelight:phantom_bone' },
+                [
+                    { item: 'minecraft:brown_mushroom' },
+                    { item: 'minecraft:red_mushroom' },
+                    { item: 'twilightforest:mushgloom' },
+                ],
+                { tag: 'forge:crops' },
+                { tag: 'forge:crops/rice' },
+                { item: 'twilightdelight:helmet_crab_claw' },
+                { item: 'twilightdelight:helmet_crab_claw' },
+            ],
+            result: { item: 'twilightdelight:delicious_in_maze' },
+        });
+        //RED GRAPE
+})

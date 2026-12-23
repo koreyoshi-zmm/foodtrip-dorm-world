@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:tall_shimmerweed"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:shimmerpearl",
+      "count": 2
+    },
+	{
+      "item": "farmersdelight:straw",
+      "count": 1
+    }
+  ],
+  "sound": "minecraft:block.grass.break",
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+}

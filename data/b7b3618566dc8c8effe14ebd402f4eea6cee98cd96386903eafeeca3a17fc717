@@ -1,0 +1,16 @@
+[Unit]
+Description=FoodTrip daily snapshot
+After=network-online.target mc-foodtrip.service
+StartLimitIntervalSec=4h
+StartLimitBurst=6
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/foodtrip/archive.py daily
+ExecStopPost=/usr/bin/python3 /usr/local/lib/foodtrip/archive.py resume
+Nice=12
+IOSchedulingClass=idle
+CPUQuota=120%
+MemoryMax=1500M
+TimeoutStartSec=45min
+Restart=on-failure
+RestartSec=15min

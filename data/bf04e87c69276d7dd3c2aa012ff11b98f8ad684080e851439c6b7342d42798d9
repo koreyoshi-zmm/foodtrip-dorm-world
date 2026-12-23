@@ -1,0 +1,135 @@
+{
+  "base_chance": 5,
+  "catch_info": {
+    "always_spawn_entity": true,
+    "entity": "collectorsreap:chieftain_crab",
+    "fish_bucket": {
+      "identifier": "collectorsreap:chieftain_crab_bucket"
+    },
+    "item": {
+      "identifier": "collectorsreap:chieftain_crab"
+    },
+    "override_minigame_item": "starcatcher:unknown_fish"
+  },
+  "difficulty": {
+    "decay": 1,
+    "hp": 100,
+    "missPenalty": 10,
+    "modifiers": [],
+    "speed": 14,
+    "sweetspots": [
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 24,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 10,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_claw.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 24,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 10,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_claw.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 13452613,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 1,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0,
+        "sweetspot_type": "starcatcher:normal"
+      }
+    ]
+  },
+  "has_guide_entry": true,
+  "rarity": "uncommon",
+  "restrictions": [
+    {
+      "type": "starcatcher:dimension",
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [
+        "#collectorsreap:has_spawn/chieftain_crab"
+      ],
+      "blacklist": []
+    }
+  ],
+  "size_and_weight": {
+    "average_size_cm": 28,
+    "average_weight_grams": 260,
+    "deviation_size_cm": 8,
+    "deviation_weight_grams": 60,
+    "golden_chance": 0.02
+  },
+  "skips_minigame": false,
+  "textures": {
+    "buttons": "starcatcher:textures/gui/minigame/buttons.png",
+    "handle": "starcatcher:textures/gui/minigame/handle.png",
+    "rod": "starcatcher:textures/gui/minigame/rod.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "treasure": "starcatcher:textures/gui/minigame/treasure.png",
+    "wheels": "starcatcher:textures/gui/minigame/wheels.png"
+  }
+}

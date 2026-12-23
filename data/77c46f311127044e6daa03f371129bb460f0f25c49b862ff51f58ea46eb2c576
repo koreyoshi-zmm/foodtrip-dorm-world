@@ -1,0 +1,31 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "crabbers_delight_expand:coconut_pieces"
+    },
+    {
+      "item": "crabbers_delight_expand:coconut_pieces"
+    },
+    {
+      "item": "crabbersdelight:crab"
+    },
+    {
+      "item": "minecraft:tropical_fish"
+    },
+    {
+      "tag": "minecraft:leaves"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+"container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "crabbers_delight_expand:coconut_crab_stew"
+  },
+  "experience": 1.0,
+  "cookingtime": 300
+}

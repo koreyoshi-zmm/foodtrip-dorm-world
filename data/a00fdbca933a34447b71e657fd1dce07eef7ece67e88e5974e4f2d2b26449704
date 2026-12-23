@@ -1,0 +1,8 @@
+gamestage remove @a bosshealth_2_0
+gamestage remove @a bosshealth_3_0
+gamestage remove @a bosshealth_4_0
+gamestage remove @a bosshealth_5_0
+gamestage remove @a bosshealth_10_0
+gamestage remove @a bosshealth_50_0
+gamestage add @a bosshealth_1_0
+tellraw @a {"text":"§a§l【BOSS血量】已更改为1倍！"}

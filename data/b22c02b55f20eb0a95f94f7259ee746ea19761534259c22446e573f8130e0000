@@ -1,0 +1,3116 @@
+{
+	autofocus_id: "58B31B3C0AAA36EB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "463DCA530EF2B439"
+	group: ""
+	icon: "vefc:immortal_heart"
+	id: "463DCA530EF2B439"
+	images: [
+		{
+			height: 1.0d
+			image: "enigmaticlegacy:textures/unused/blackstone_hollow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			height: 5.0d
+			image: "alexsmobs:block/rainbow_glass_all"
+			order: 2
+			rotation: 0.0d
+			width: 5.0d
+			x: 37.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "enigmaticlegacy:textures/unused/blackstone_hollow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			height: 3.0d
+			image: "more_critters:textures/particle/custodian_lazer_6.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.0d
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			height: 3.0d
+			image: "herbalbrews:block/cauldron_top"
+			order: 2
+			rotation: 0.0d
+			width: 3.0d
+			x: 23.0d
+			y: 2.5d
+		}
+		{
+			height: 3.0d
+			image: "galosphere:textures/particle/aura_ringer_indicator.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.0d
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			height: 4.0d
+			image: "royalvariations:textures/particle/end_splash9.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 27.0d
+			y: 6.5d
+		}
+		{
+			height: 4.0d
+			image: "netherexp:textures/particle/mod_compat/oreganized/jackhammer_5.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "simplehats:item/hats/floatingstar"
+			order: 3
+			rotation: 0.0d
+			width: 2.0d
+			x: 36.0d
+			y: 1.5d
+		}
+		{
+			height: 15.0d
+			image: "alexsmobs:block/rainbow_glass_all"
+			rotation: 0.0d
+			width: 61.0d
+			x: 14.25d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -9.0d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.75d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.75d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.75d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.75d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.75d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 12.25d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 12.25d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 12.25d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 20.75d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 25.0d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 20.75d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 20.75d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 25.0d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 29.25d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 33.5d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 29.25d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 29.25d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 33.5d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 33.5d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 37.75d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 37.75d
+			y: 2.0d
+		}
+		{
+			height: 5.0d
+			image: "cosmopolitan:block/vanilla_ice_cream_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 37.75d
+			y: 6.0d
+		}
+		{
+			height: 3.0d
+			image: "more_critters:textures/particle/custodian_lazer_7.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.0d
+			x: 15.25d
+			y: 2.5d
+		}
+		{
+			height: 4.0d
+			image: "alexsmobs:block/rainbow_glass_all"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 32.0d
+			y: 2.5d
+		}
+		{
+			height: 4.5d
+			image: "cataclysm:textures/entity/leviathan/dimensional_rift/abyss_black_hole_idle3.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.5d
+			x: 27.0d
+			y: -1.5d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "4C524717B876A21B"
+			linked_quest: "3A8C4F526420B207"
+			shape: "none"
+			x: -9.0d
+			y: 7.0d
+		}
+		{
+			id: "1A0C1049B37C7A8D"
+			linked_quest: "3888D18B7F8627A2"
+			shape: "none"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			id: "4B72C7B4BD2C81EF"
+			linked_quest: "34BCC1B9D84498DB"
+			shape: "none"
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "6C57EA3062E802D9"
+			linked_quest: "2DC2D4E166C66C18"
+			shape: "none"
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			id: "0A14BAA968FD933B"
+			linked_quest: "7042A0FB2A87CE50"
+			shape: "none"
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "618E178767F0C090"
+			linked_quest: "41C1A349E7D72B59"
+			shape: "none"
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			id: "56FDDE7D9F6D2D9B"
+			linked_quest: "6CBE1BEF350B22C3"
+			shape: "none"
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:diamond_spell_book"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 10
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "36C0C52E0F3A8754"
+			linked_quest: "1459B387E32989C7"
+			shape: "none"
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			id: "2BB67733001FA729"
+			linked_quest: "5D039C9EE3FCF8B3"
+			shape: "none"
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			id: "2F6C8A4713E64486"
+			linked_quest: "7E2B441A23CFF74B"
+			shape: "none"
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			id: "20DDE4D90D361BAE"
+			linked_quest: "711C4C12694EEEED"
+			shape: "none"
+			x: -6.5d
+			y: 0.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3EFA85DEC75D235C"]
+			id: "0103E9ED6D505D07"
+			rewards: [
+				{
+					id: "7B9EB05AD6C97BAE"
+					item: "simplehats:hatbag_common"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "22163ACEBD595919"
+					item: "culturaldelights:elote"
+					type: "item"
+				}
+				{
+					id: "76D351AD24EE55C5"
+					item: "refinedstorage:64k_storage_part"
+					type: "item"
+				}
+				{
+					id: "6D9239E5887A6C24"
+					item: "refinedstorage:storage_housing"
+					type: "item"
+				}
+				{
+					id: "726FB659A8E2AD2E"
+					item: {
+						Count: 1
+						id: "composite_material:copper_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			size: 2.0d
+			subtitle: "    <bounce a=0.25 f=1>万！恶！之！源！"
+			tasks: [{
+				id: "28C0980BC963B3C3"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "初来乍到"
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6C980DE9AA63087D"]
+			description: ["    &n&l完成此任务可在商店解锁&6珀金、钻石&r等"]
+			id: "6DF1D42A289CD2F9"
+			rewards: [
+				{
+					id: "799394149FE0EF3B"
+					item: {
+						Count: 1
+						id: "minecraft:painting"
+						tag: {
+							EntityTag: {
+								variant: "artisticraft:far_land"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50D42D5D7F12868E"
+					item: "dream_relics:soul_mirror"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 2.0d
+			tasks: [{
+				id: "1AC5C3A7A8212D90"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "<grad from=11998E to=38EF7D><neon>钻石"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			description: [
+				"    将控制器、合成终端、驱动器相邻放置，无线发送器随便放在其中一个上即可制作存储网络。"
+				""
+				"    再将&a存储磁盘&r插入&b磁盘驱动器&r即可使用（最多可插8个）。"
+				""
+				"    获取更多的磁盘/无线终端请移步本章节下侧“致富之路”。"
+			]
+			icon: "refinedstorage:white_creative_controller"
+			id: "6C980DE9AA63087D"
+			rewards: [
+				{
+					id: "5A4011F31697030C"
+					item: "refinedstorage:white_creative_controller"
+					type: "item"
+				}
+				{
+					id: "7AE61D41A1FE3626"
+					item: "refinedstorage:white_crafting_grid"
+					type: "item"
+				}
+				{
+					id: "031B9ADA3F04CFF0"
+					item: "refinedstorage:disk_drive"
+					type: "item"
+				}
+				{
+					id: "69CA6028B24028B3"
+					item: "refinedstorage:white_wireless_transmitter"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "68F7ABEA6E106360"
+					item: "minecraft:raw_iron_block"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "存储网络！"
+			tasks: [{
+				id: "508A30B5E317F1B6"
+				item: "expandedstorage:iron_chest"
+				type: "item"
+			}]
+			title: "<rainb f=0.5>精致存储"
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"    在主世界y=-17~-14区间寻找&a棱光池塘&r，浸泡在其中可以获得生命恢复II的效果。这种重要的液体可以用于在下界灭火，同时也是&b沃土&r和&d金魔法果&r的重要材料之一。"
+				""
+				"    完成此任务可在商店解锁&6虚无本质、电路板、幽冥水晶&r"
+			]
+			icon: "terramity:prism_solution_bucket"
+			id: "095969F71941C652"
+			rewards: [{
+				id: "616A78119ACAA9DE"
+				item: "obscure_api:astral_dust"
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "<turb a=0.5>愈合一切的功效"
+			tasks: [
+				{
+					id: "2A454BE989B41EDE"
+					item: "terramity:prism_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "246E75445C7E460F"
+					structure: "terramity:prismatic_pond"
+					title: "前往结构：棱光池塘"
+					type: "structure"
+				}
+			]
+			title: "<rainb f=0.5>棱彩解药桶"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"07EFA40E703EF8F1"
+				"288E205F1BE38E55"
+			]
+			description: [
+				"&c&l<wave a=0.3 f=2>击败末影龙后解锁使用以太的能力&r"
+				""
+				"    高阶材料，几乎没有重量，可在末地城获得。"
+				""
+				"    完成此任务可在商店解锁&6以太矿石、深渊之心&r等"
+				""
+				"&l&c需要完成末影龙Boss料理任务来解锁此任务，点击左上角小箭头即可查看前置，点击下方链接也可以跳转"
+				""
+				"{ \"text\": \"点击跳转-末影龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"288E205F1BE38E55\" } }"
+			]
+			hide_dependency_lines: false
+			icon: "enigmaticlegacy:etherium_ore"
+			id: "78CB32205F586C7C"
+			rewards: [
+				{
+					id: "17EA5829B676F13E"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B62BF959B84743B"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			subtitle: "<turb a=0.5>永恒能量在其中涌动"
+			tasks: [
+				{
+					id: "5A4CC0F153720E6B"
+					item: "enigmaticlegacy:etherium_ore"
+					type: "item"
+				}
+				{
+					id: "2BF729CFDADDA2D8"
+					item: "enigmaticlegacy:etherium_ingot"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<rainb f=0.5>以太"
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			id: "0AD505310ADC00D5"
+			rewards: [{
+				id: "71E8B2490066FD49"
+				item: {
+					Count: 1
+					id: "alexsmobs:endolocator"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "0D9DA9806AE55023"
+				item: "enchantinginfuser:enchanting_infuser"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"左键点击物品查看来源，右击查看用途！"
+				"{ \"text\": \"点击跳转-监守者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"700AF62403BA9758\" } }"
+				"头盔：穿戴者免疫失明与黑暗效果"
+				"护腿：穿戴者获得永久速度效果"
+				"靴子：穿戴者行走时发出的振动将不会被幽匿感测体检测到"
+			]
+			id: "066F1715417CBE01"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "050CB18A500FF58E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "击败监守者获取"
+			tasks: [{
+				id: "66963F13CA28DFBD"
+				item: "deeperdarker:reinforced_echo_shard"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"左键点击物品查看来源，右击查看用途！"
+				"{ \"text\": \"点击跳转-末影龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"288E205F1BE38E55\" } }"
+				"胸甲：可以与鞘翅融合"
+			]
+			id: "508E0442A4A5DD23"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "498E38512B31E243"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "击败末影龙获取"
+			tasks: [{
+				id: "6EA109B54AD061FA"
+				item: "dragonloot:dragon_scale"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["49AA11AF9FD721F4"]
+			description: [
+				"    右键点击即可激活。右键已激活的传送石碑可打开 GUI。默认情况下传送会消耗经验。"
+				"    默认会在村庄内自动生成，在野外也会小概率自然生成。"
+			]
+			id: "0EBEA88A20FDCC8D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30827EF0FE952815"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "09ECBA479D9020B9"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "<grad from=B060E0 to=7A2FA0>指路石"
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			description: [
+				"    长按右键，片刻后显示 GUI，可以选择传送到任意已激活的传送石碑。"
+				"    可重复使用，冷却时间为300秒。"
+			]
+			id: "49AA11AF9FD721F4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45605B06F486EF0F"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "3CC5E15E83300797"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"左键点击物品查看来源，右击查看用途！"
+				"&d盔甲套装能力：&r发射一道音波，造成轻微伤害并将你向后推动"
+			]
+			id: "4FC4C3295EB19EF7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "204752C2CC113739"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "需要使用下界合金及以更高等级镐子挖掘！"
+			tasks: [{
+				id: "69F5434F09A56577"
+				item: "terramity:dimlite_ingot"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"左键点击物品查看来源，右击查看用途！"
+				"&d盔甲套装能力：&r切换&a荷叶漫步&r，在你脚下放置临时的荷叶方块"
+			]
+			id: "2E8068024BBBB625"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20038EAE0E706369"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "需要使用下界合金及以更高等级镐子挖掘！"
+			tasks: [{
+				id: "7A7C96AD3689617B"
+				item: "terramity:virentium_alloy_ingot"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: [
+				"左键点击物品查看来源，右击查看用途！"
+				"&d盔甲套装能力：&r切换以翻转自身的重力"
+			]
+			id: "355BAAED20AF9E93"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5AA6FD5C8EC8C72E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "需要使用下界合金及以更高等级镐子挖掘！"
+			tasks: [{
+				id: "4EAC1E9ECE03CFE9"
+				item: "terramity:cosmilite_ingot"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0AD505310ADC00D5"]
+			id: "2ACC56E94647750A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C7C55D2B743C9CD"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "解锁宝藏附魔以及更多强力附魔"
+			tasks: [{
+				id: "6BA88481B3B5C254"
+				item: "enchantinginfuser:advanced_enchanting_infuser"
+				type: "item"
+			}]
+			title: "<grad from=B060E0 to=7A2FA0>进阶高级附魔台"
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["095969F71941C652"]
+			description: [
+				"&c&l<wave a=0.3 f=2>击败末影龙后解锁使用铱锭的能力&r"
+				""
+				"    铱矿仅可用&c幽邃/维伦合金/寰宇/龙鳞/监守者&r及更高等级的镐子挖掘！&d钻石等级无法挖掘，请注意&r！"
+				""
+				"    完成此任务可在商店解锁&6铱碎块、星尘&r等"
+			]
+			id: "07EFA40E703EF8F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C605DC18129D27D"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "446509DB99F1ADBF"
+					item: "bosses_of_mass_destruction:mob_ward"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 2.0d
+			subtitle: "&l完成此任务可在商店解锁&6铱碎块、星尘&r&l等"
+			tasks: [{
+				id: "5CB84CDCDEEAC0EA"
+				item: "terramity:iridium"
+				type: "item"
+			}]
+			title: "<grad from=5FF0FF to=2FA8FF><neon>铱锭"
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["747BBEFBA7B7C6ED"]
+			description: [
+				"{ \"text\": \"击败下界铁掌可直接获取下界合金锭-点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"119F1F6FE361E8B8\" } }"
+				""
+				"{ \"text\": \"使用牛奶烹煮凋零残骸可获取远古残骸-点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"58AAFA2189D2F306\" } }"
+				""
+				"    &l完成此任务可在商店解锁&6盖亚矿簇、寰宇碎块、幽邃碎片、远古残骸&r等"
+			]
+			icon: "minecraft:netherite_ingot"
+			id: "726395B012524C13"
+			rewards: [
+				{
+					command: "/curios add belt @s 1"
+					elevate_perms: true
+					icon: "terramity:diamond_studded_belt"
+					id: "7CB27FB2DC50C907"
+					title: "腰带栏位+1"
+					type: "command"
+				}
+				{
+					id: "7ECB2A0DB5BC0046"
+					item: "trailandtales_delight:big_wooden_spoon"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 2.0d
+			subtitle: "&l完成此任务可在商店解锁&6盖亚矿簇、寰宇碎块、幽邃碎片、远古残骸&r等"
+			tasks: [
+				{
+					id: "7033091845601A37"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "06C90DB4D8B8DA94"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "<grad from=B060E0 to=7A2FA0><neon>远古残骸"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["107B99F9A5419859"]
+			description: [
+				"    将&a无限范围增幅卡&r放入&a无线发送器&r中，即可在主世界任意区域访问存储网络。"
+				""
+				"    PS：存储网络所在区块必须&c强加载&r(&a方法：M打开大地图-选择区块右键-选择认领-选择强加载&r)"
+				""
+				"    鼠标悬停在地图区块上，若下方显示为“XX的认领（可强制加载）”即为正在强加载中"
+				""
+				"{ \"text\": \"点击跳转 区块与强加载\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"259298CBC0DD8B73\" } }"
+			]
+			id: "03536397E5DABCEB"
+			rewards: [
+				{
+					id: "3652C787E8987884"
+					item: "refinedstorageaddons:creative_wireless_crafting_grid"
+					type: "item"
+				}
+				{
+					id: "2030019C55A6C4A0"
+					item: "rsinfinitybooster:infinity_card"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 2.0d
+			subtitle: "暴发户！"
+			tasks: [{
+				id: "47D4D60E21643B13"
+				type: "sdmshop:money"
+				value: 1000L
+			}]
+			title: "<bounce a=0.25 f=1>财大气粗"
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1D49545EC696A7A8"]
+			description: [
+				"    将&a维度卡&r放入&a无线发送器&r中，即可在任意维度的任意区域访问存储网络。"
+				""
+				"   PS：存储网络所在区块必须&c强加载&r(&a方法：M打开大地图-选择区块右键-选择认领-选择强加载&r)"
+				""
+				"    鼠标悬停在地图区块上，若下方显示为“XX的认领（可强制加载）”即为正在强加载中"
+				""
+				"{ \"text\": \"点击跳转 区块与强加载\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"259298CBC0DD8B73\" } }"
+			]
+			id: "2AA687BB0B1E0FAE"
+			rewards: [
+				{
+					id: "7CDF2EFA6C7A5502"
+					item: "rsinfinitybooster:dimension_card"
+					type: "item"
+				}
+				{
+					id: "0D7A6008ACAF17F9"
+					item: "cornucopia:cornucopia"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 2.0d
+			subtitle: "这一大片地都是我家的！"
+			tasks: [{
+				id: "3142FCEAE744F45E"
+				type: "sdmshop:money"
+				value: 50000L
+			}]
+			title: "<bounce a=0.25 f=1>沃野千里"
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2AA687BB0B1E0FAE"]
+			id: "55CA2CBD8FC37042"
+			rewards: [
+				{
+					id: "0BECA66C509F998B"
+					item: {
+						Count: 1
+						id: "deeperdarker:soul_elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3169D5BCB33949D4"
+					item: {
+						Count: 1
+						id: "nsprefab:structure_spawner"
+						tag: {
+							RepairCost: 0
+							Size: [
+								31
+								25
+								31
+							]
+							StructureName: "虹彩玻璃屋"
+							display: {
+								Name: "{\"text\":\"虹彩玻璃屋\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 2.0d
+			subtitle: "买东西不看价！"
+			tasks: [{
+				id: "2D59E252ED169BE2"
+				type: "sdmshop:money"
+				value: 100000L
+			}]
+			title: "<bounce a=0.25 f=1>钟鸣鼎食"
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["362E2399F791D149"]
+			description: [
+				"    可出售的作物会显示价格，将其放入出货箱，等待即可转化为&b货币对应的财产点数&r存入账户，&bO键打开商店，可使用财产点数进行购买，且财产点数和实体货币可相互转化。"
+				""
+				"    出货箱可以升级，升级后可增加容量与售卖速度，最高为下界合金等级。出货箱支持漏斗/输出面板（精致存储）输入。"
+				""
+				"货币-财产点数转换："
+				"铜币=1"
+				"铁币=10"
+				"金币=100"
+				"绿宝石币=1,000"
+				"钻石币=10,000"
+				"下界合金币=100,000"
+				""
+				"{ \"text\": \"点击跳转 自动化作物售卖\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C8AD4A7F6100F69\" } }"
+				"{@pagebreak}"
+				"&n香草纪元：食旅纪行专属经济系统："
+				"&r"
+				"&l游戏内一天为一个周期，在一个周期内："
+				""
+				"&l· 某种作物&2长时间未售卖&r，其价格会逐渐&4上涨&r"
+				"&l· 某种作物&4短时间内售卖多组&r，其价格会逐渐&a下跌&r"
+				"&l· 一次性出售&c4组以上作物&r可享受价格加成"
+				"&l· 一次性出售&d3种以上不同作物&r可享受价格加成"
+				"&l· 可以通过睡觉来快速度过一个周期，一个周期结束后，&e上个周期的价格变动将会衰减一半&r"
+				"&l· 此外，每天所有作物还存在着&b±5%的随机价格浮动&r"
+			]
+			icon: "xiangcaomengjia:wood_selling_bin"
+			id: "107B99F9A5419859"
+			rewards: [
+				{
+					count: 7
+					id: "3D987C4A1788E642"
+					item: "refinedstorage:64k_storage_part"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "051110C98284284A"
+					item: "refinedstorage:storage_housing"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			size: 2.0d
+			subtitle: "出货箱"
+			tasks: [
+				{
+					id: "3B7F654CD1F15FD7"
+					item: "xiangcaomengjia:wood_selling_bin"
+					type: "item"
+				}
+				{
+					id: "71DCC61F34CB8310"
+					type: "sdmshop:money"
+					value: 100L
+				}
+			]
+			title: "白手起家"
+			x: -8.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"    打开商店请按\"O\"，或在物品栏左上角点击商店图标。"
+				""
+				"&n香草纪元：食旅纪行专属经济系统："
+				"&r"
+				"&l游戏内一天为一个周期，在一个周期内："
+				"&l· 某种作物&2长时间未售卖&r，其价格会逐渐&4上涨&r"
+				"&l· 某种作物&4短时间内售卖多组&r，其价格会逐渐&a下跌&r"
+				"&l· 一次性出售&c4组以上作物&r可享受价格加成"
+				"&l· 一次性出售&d3种以上不同作物&r可享受价格加成"
+				"&l· 可以通过睡觉来快速度过一个周期，一个周期结束后，&e上个周期的价格变动将会衰减一半&r"
+				"&l· 此外，每天所有作物还存在着&b±5%的随机价格浮动&r"
+			]
+			id: "362E2399F791D149"
+			rewards: [{
+				id: "73859EA64E36F7F0"
+				item: "terra_curio:magic_mirror"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "自己动手，丰衣足食"
+			tasks: [{
+				id: "4C159C98F760EEA1"
+				title: "致富之路"
+				type: "checkmark"
+			}]
+			title: "致富之路"
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"    如任务界面过大/过小，可通过按住Ctrl键时滚动鼠标滚轮以调节任务界面大小"
+				""
+				"&e快捷键Ctrl+F可以打开任务搜索框&r"
+				""
+				"    整合包默认难度较低，如果想追求挑战或者定制的游戏体验可以前往下面的任务链接："
+				"{ \"text\": \"点击跳转 其它-难度调节\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"441DF40FC2BF0993\" } }"
+				""
+				"    初次游玩不知道调什么难度？在游玩过程中再根据实际情况调节也是可以的！"
+			]
+			id: "3EFA85DEC75D235C"
+			rewards: [{
+				id: "1431ACA89DC7394B"
+				item: "sophisticatedbackpacks:diamond_backpack"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "整体的发展框架"
+			tasks: [{
+				id: "126620258A760323"
+				title: "装备精进"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"0BC1A615831B627B"
+				"68283F317A9343AE"
+			]
+			description: [
+				"    通过制作&l【厨神之证】&r系列料理可获取&d厨神证章&r"
+				""
+				"    你可以在&l【商店-下一世代】使用&6&l厨神证章&r兑换&d&l厨神魂晶&r了"
+			]
+			icon: "vefc:immortal_medal"
+			id: "510D9A794E7CD06C"
+			rewards: [{
+				id: "7DADA84ADE3216BD"
+				item: "dream_relics:dream_totem"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 2.0d
+			subtitle: "<turb a=0.5>实力与财富的双重证明"
+			tasks: [
+				{
+					id: "2891BCA234F30147"
+					type: "sdmshop:money"
+					value: 150000L
+				}
+				{
+					id: "6CC24C3C8030A7D8"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			title: "<neon>厨神证章"
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["07EFA40E703EF8F1"]
+			description: ["&d盔甲套装能力：&r赋予&d相位移动&r效果，持续5秒"]
+			id: "772411391A896DF3"
+			rewards: [
+				{
+					count: 4
+					id: "2209AFBF201BC00D"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3824767BF80B7592"
+					item: "terramity:empty_essence"
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "1360260F3B6B8785"
+				item: "terramity:void_alloy"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["07EFA40E703EF8F1"]
+			description: ["&d盔甲套装能力：&r恢复出厂设置：清除所有状态效果"]
+			id: "50CC8943AC454132"
+			rewards: [
+				{
+					count: 4
+					id: "5CB55CD0C64C1714"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "346A297F9DBA4172"
+					item: "terramity:circuit_board"
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "38C669DDB88A37C1"
+				item: "terramity:conductite"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07EFA40E703EF8F1"]
+			description: ["&d盔甲套装能力：&r赋予&c生命窃取&r效果，持续25秒"]
+			id: "26F15191836BF92E"
+			rewards: [
+				{
+					count: 4
+					id: "3B0831DABFE253EC"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "439508CD3F49B8E2"
+					item: "terramity:chthonic_crystal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "08492F861FD8240A"
+				item: "terramity:hellspec_alloy"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["78CB32205F586C7C"]
+			description: [
+				"    这三种金属的绝大部分合成材料通过&b商店购买&r获得，其中异维锭可另通过完成【异世界相关】的任务获得！"
+				""
+				"    合成三种传说金属的必要材料-&6反棱柱&r需要制作&d终界甲壳烧&r后在商店解锁购买！"
+				""
+				"    合成三种传说金属的必要材料-&6炽炎锭&r需要制作&d掌上明猪腿&r后在商店解锁购买！"
+				""
+				"{ \"text\": \"点击跳转-终界甲壳烧\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"555BE206663C38C8\" } }"
+				"{ \"text\": \"点击跳转-掌上明猪腿\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42CE44A1F3C91D2E\" } }"
+				""
+				"    完成此任务可在商店解锁&6粗虚无石&r"
+				"    完成此任务可拥有在结构&6圣剑之基&r拔出&6石中剑&r的资格"
+			]
+			id: "3756F5AD589B0E24"
+			rewards: [
+				{
+					id: "0B19205E695B34DA"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					command: "/curios add ring @s 1"
+					elevate_perms: true
+					icon: "terramity:diamond_ring"
+					id: "0BC68B8487A9FDBE"
+					title: "戒指栏位+1"
+					type: "command"
+				}
+			]
+			shape: "goldtier"
+			size: 2.0d
+			subtitle: "&l完成此任务可在商店解锁&6粗虚无石&r"
+			tasks: [
+				{
+					id: "31E0FE118B4F186B"
+					item: "terramity:reverium"
+					type: "item"
+				}
+				{
+					id: "4656D58756EA5B2E"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+				{
+					id: "12B28CD615B2D84F"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFFF6B to=FFC02F><neon>传说中的金属"
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3756F5AD589B0E24"]
+			id: "71391D052B663576"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04E525408B1B6AE4"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "03EAFAD806A93FB2"
+					item: {
+						Count: 1
+						id: "terramity:nyxium_knight_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "390B9F88C1F21960"
+					item: {
+						Count: 1
+						id: "terramity:nyxium_knight_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1EC0A4C18AFE825F"
+					item: {
+						Count: 1
+						id: "terramity:nyxium_knight_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A85307919B44EA0"
+					item: {
+						Count: 1
+						id: "terramity:nyxium_knight_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "冥河夜神骑士套装"
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3756F5AD589B0E24"]
+			id: "60A7B54CB6CB1B34"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "287F225B02F67F5B"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "7DD7ACBDBABA7D6E"
+					item: {
+						Count: 1
+						id: "terramity:exodium_warlock_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3C35602121F3200D"
+					item: {
+						Count: 1
+						id: "terramity:exodium_warlock_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E16C7036A11C786"
+					item: {
+						Count: 1
+						id: "terramity:exodium_warlock_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "75D59B31F63BF6AB"
+					item: {
+						Count: 1
+						id: "terramity:exodium_warlock_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "异维术士套装"
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3756F5AD589B0E24"]
+			id: "45A79678A872D39D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1356B06AB7F9EA8A"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "3E30E40B212C5ACB"
+					item: {
+						Count: 1
+						id: "terramity:reverium_paladin_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "263AEFEF70826934"
+					item: {
+						Count: 1
+						id: "terramity:reverium_paladin_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "69090966FC32032A"
+					item: {
+						Count: 1
+						id: "terramity:reverium_paladin_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50B18ABF0A11BE86"
+					item: {
+						Count: 1
+						id: "terramity:reverium_paladin_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "尊神圣堂武士套装"
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["29455B153417BD9C"]
+			description: [
+				"    &b&n&l任务提示：使用厨锅，将以太合金与厨神魂晶融合，制作出仙灵注魔合金，证明你初步掌握了厨神之力。"
+				""
+				"    &a浩劫余烬获取方式详见下一页=>"
+				"{@pagebreak}"
+				"    制作出荒古秘药之后，你获取了一种名为“浩劫余烬”的神秘物质。这种物质如同锅炉中的残渣，一刻不停地燃烧着，散发出特殊的气息——那个味道让你想起了&d宇宙和时间。"
+				"浩劫余烬共有9个，其余8个的获取方式："
+				"&l&a1.完成作物全收集"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3DBC186444EDE91B\" } }"
+				"&l&b2.击败不朽者"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7A6568422D2806A1\" } }"
+				"&l&63.完成“半步厨神”"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0399934300B5D2AB\" } }"
+				"&l&94.击败星之魔女酒狐"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1F6560F3F4CB87CC\" } }"
+				"&l&55. 制作饕餮之锅"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5100BD234EE2C150\" } }"
+				"&l&d6. 完成无尽沃土的制作"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"41C1A349E7D72B59\" } }"
+				"&l&47\\&8. 制作所有异界神器"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6C11154C758C84BC\" } }"
+			]
+			icon: "lethality:pixie_alloy"
+			id: "64B4013049DDF05B"
+			invisible_until_tasks: 1
+			rewards: [
+				{
+					count: 50
+					id: "1F6D44A16CEBC06B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "39416CC9C75DC943"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1350A35D59E463F8"
+					item: "smc:rainbow_chip"
+					type: "item"
+				}
+				{
+					id: "3D0D54C3B3F03855"
+					item: {
+						Count: 1
+						id: "smc:golden_hanger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 2.0d
+			subtitle: "<turb a=0.5>厨神之力的谜团"
+			tasks: [{
+				id: "74DA9690E73E3586"
+				item: "lethality:pixie_alloy"
+				type: "item"
+			}]
+			title: "<neon>结束了吗？"
+			x: 23.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6DF1D42A289CD2F9"]
+			description: [
+				"    寻找至高木（位于群系：至高木森林），制作灌注室和奥术基座，解锁神兵宝鉴系列合成吧！"
+				""
+				"    魔源石的工作台配方：用任意石头围绕一圈，中间放魔源宝石即可合成"
+				""
+				"    &b灌注系统的摆放：以灌注室为中心，在周围3*3*3范围内可自由摆放奥术基座。"
+				"    使用方式：将催化剂物品放在奥术基座上，使用灌注物品右键灌注室即可开始合成仪式，催化剂物品不被消耗。"
+				"&e（由于检测范围较宽，所以当你发现一直显示找不到配方的时候，不妨检查一下是不是有其它放了东西的基座被检测到了，把它上面的东西取下。并检查自己的材料有没有拿错）&r    "
+				"    合成时间：默认时间较慢，若在灌注室周围5*5*5范围内存在魔源罐（内有魔源），可以加速合成进度。"
+				""
+				"    &c&l厨神献祭&r合成贯穿了游戏的主线，一些重要阶段的物品离不开厨神献祭合成。"
+				""
+				"    &n&l完成此任务，在商店解锁高级作物和至高木树苗。"
+			]
+			id: "747BBEFBA7B7C6ED"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DD65E6DD8281E19"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "5997C38716AC3CC3"
+					item: "composite_material:obsidian_steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "献祭料理的精华 ！"
+			tasks: [
+				{
+					id: "5A3BEE7C8630BA24"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+				{
+					id: "729CE6DBF5DCEB8D"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+				{
+					id: "22FEB9B14F7976DC"
+					item: "ars_nouveau:sourcestone"
+					type: "item"
+				}
+			]
+			title: "<rainb f=0.5>灌注合成（厨神献祭）"
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["36F4F971978BFD7F"]
+			description: ["制作以太镐后，本任务即视作完成。"]
+			id: "1916D2AA918A9AD5"
+			optional: true
+			rewards: [{
+				id: "29FBA8C586CB09B6"
+				item: "terramity:profaned_ore"
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "可以采掘自然生成的炽炎矿"
+			tasks: [
+				{
+					id: "2E7496008C36A094"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D20BE8DB220A3F4"
+					item: {
+						Count: 1
+						id: "terramity:hellspec_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4D9E99F36BB58452"
+					item: {
+						Count: 1
+						id: "terramity:conductite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "514151A7C0A513A3"
+					item: {
+						Count: 1
+						id: "terramity:void_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7CB31790E572AC47"
+					item: {
+						Count: 1
+						id: "composite_material:primitive_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4F8AE9F8779EF3B2"
+					item: {
+						Count: 1
+						id: "composite_material:echoium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "挖掘等级：(炽炎/以太)下界合金+2"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"79638350760E01BA"
+				"371D0EB13BDCB02A"
+				"4F14E10A227F3F7B"
+				"3AC39AA9E7FFA279"
+				"5AD80E2027332AA1"
+			]
+			description: [
+				"    当&c永恒&r、&a财富&r与&e战力&r三种力量终于在你手中交汇，你才有资格将&b浩劫余烬&r投入时空的炉膛——从宇宙与时间的灰烬里，熔炼出那件最核心的馈赠：&d创造之心&r。"
+				"    眼前这些来自时空深处的恩赐——&d创造之心、饕餮之锅、无尽沃土、非欧立方&r，无一不在昭示：你的力量与财富早已无可匹敌，你已经完全掌控了这一切。"
+				"    &l&a但你的故事，仍在继续&r——这枚创造之心将与其余时空遗物一同，静候你叩响&d合成香草之心&r的大门。"
+				""
+				"    商店：下一世代 已解锁&6创世强化书&r！"
+			]
+			hide_text_until_complete: true
+			icon: "enigmaticlegacy:enigmatic_item"
+			id: "1F7A936D4D6881BA"
+			rewards: [
+				{
+					id: "715151A585FE463F"
+					item: "enigmaticlegacy:enigmatic_item"
+					type: "item"
+				}
+				{
+					id: "3A18E41BA052A8AC"
+					item: "dream_relics:mist_veil_ring"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 3.0d
+			subtitle: "完成章节组：纪念品长廊 即可使用&l&6浩劫余烬&r兑换"
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "4695A988D7B51396"
+				item: "vefc:the_ash"
+				type: "item"
+			}]
+			title: "<turb><grad>完全掌控！创造之心！"
+			x: 32.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["261D3C06556073F8"]
+			description: ["制作铱镐后，本任务即视作完成。"]
+			id: "36F4F971978BFD7F"
+			optional: true
+			rewards: [
+				{
+					id: "3C7ED30D857C186D"
+					item: "terramity:deepslate_iridium_ore"
+					type: "item"
+				}
+				{
+					id: "1063B1C3C2D4BBDE"
+					item: "terramity:nether_iridium_ore"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "可以采掘自然生成的铱矿"
+			tasks: [
+				{
+					id: "79DB3A7E0C148586"
+					item: {
+						Count: 1
+						id: "terramity:iridium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3081698923259062"
+					item: {
+						Count: 1
+						id: "dragonloot:dragon_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1A56930D26ACA949"
+					item: {
+						Count: 1
+						id: "terramity:dimlite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "793D54D9023D20EC"
+					item: {
+						Count: 1
+						id: "terramity:virentium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D3809D79C4B3C12"
+					item: {
+						Count: 1
+						id: "terramity:cosmilite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "072258C5DCA890C9"
+					item: {
+						Count: 1
+						id: "deeperdarker:warden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "62F16BD032A7111D"
+					item: {
+						Count: 1
+						id: "ltc2:hotaurum_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "挖掘等级：(铱)下界合金+1"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["658DE10886414F62"]
+			description: [
+				"    通过制作&l【厨神之证】&r系列料理可获取&d厨神证章&r，厨神证章用于在商店&l【下一世代】&r兑换&6厨神魂晶&r，目标是制作&l荒古秘药&r，材料如下："
+				"    &l·&r&6厨神魂晶&r"
+				"    &l·&r&d荒古坚材&r "
+				"    &l·&r&6来自深暗之园维度的蘑菇&r"
+				"    &l·&r&d金魔法果&r 可从结构&b远古城市&r中搜刮获得"
+				"    &l·&r&6星之果实&r 作为催化剂，获取方式详见&6作物图鉴"
+				"&a需使用星辰发酵罐制作"
+				" "
+				"    制作出荒古秘药，此任务即会判定为完成，之后就可以&l&6在商店使用货币（财产点数）直接兑换厨神魂晶了"
+			]
+			icon: "vefc:immortal_crystal"
+			id: "29455B153417BD9C"
+			rewards: [
+				{
+					id: "4CCFFB9D3FE38AE8"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+				{
+					id: "47A360D2103E14E6"
+					item: "dream_relics:time_hourglass"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 2.0d
+			subtitle: "你对料理的掌控已至化境！"
+			tasks: [
+				{
+					id: "17D62571AC0A9131"
+					item: "vefc:immortal_crystal"
+					type: "item"
+				}
+				{
+					id: "0D15EA8FE84C8F9E"
+					item: "composite_material:primitive_nostrum"
+					type: "item"
+				}
+				{
+					id: "01D5DE56B2838CEA"
+					item: "smc:wild_dog_milk"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<neon><rainb f=0.5>炉火纯青"
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["03536397E5DABCEB"]
+			id: "1D49545EC696A7A8"
+			rewards: [
+				{
+					count: 2
+					id: "691D2669F9EC351F"
+					item: "magnumtorch:diamond_magnum_torch"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "702A0B3E011A50B1"
+					item: "jellyfishingdelight:children_krabby_patty"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 2.0d
+			subtitle: "超级暴发户！"
+			tasks: [{
+				id: "438358E175CFFBE7"
+				type: "sdmshop:money"
+				value: 10000L
+			}]
+			title: "<bounce a=0.25 f=1>富甲一方"
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1F7A936D4D6881BA"]
+			description: [
+				"    &l&6恭喜你，完成了本整合包所有重要物品的收集，主线任务部分至此完结。"
+				"                        &d感谢游玩香草纪元：食旅纪行"
+			]
+			hide_details_until_startable: true
+			hide_text_until_complete: true
+			icon: "vefc:immortal_heart"
+			id: "53D4EE77D9D5DBDF"
+			rewards: [
+				{
+					count: 64
+					id: "3FF40AB702DA467C"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+				{
+					id: "519A5471EED5CA19"
+					type: "xp_levels"
+					xp_levels: 9999
+				}
+				{
+					id: "767E0925F7B743AB"
+					item: "tanukidecor:display_case"
+					type: "item"
+				}
+				{
+					id: "532ABD20C42C1A76"
+					item: {
+						Count: 1
+						id: "nsprefab:structure_spawner"
+						tag: {
+							RepairCost: 0
+							Size: [
+								21
+								21
+								21
+							]
+							StructureName: "cakeroom.nbt"
+							display: {
+								Name: "{\"text\":\"香草蛋糕屋（一周年纪念！）\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "444CD697A0F4DEBC"
+					item: "dream_relics:memory_stardust"
+					type: "item"
+				}
+				{
+					id: "6D53B723235DFD2D"
+					item: "smc:command_block_wand"
+					type: "item"
+				}
+				{
+					id: "753CB7207B164084"
+					item: "smc:divine_halo"
+					type: "item"
+				}
+				{
+					id: "467A6993FB0767E6"
+					item: "smc:glitch_particle"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 4.0d
+			subtitle: "&l&d<turb a=0.5>最终目标"
+			tasks: [{
+				id: "5F3A339B96B1FAFE"
+				item: "vefc:immortal_heart"
+				type: "item"
+			}]
+			title: "&l<bounce a=0.25 f=1><rainb>香草之心"
+			x: 37.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"79638350760E01BA"
+				"64B4013049DDF05B"
+			]
+			description: [
+				"    全能之徽：一枚精致的徽章，中心是由&b浩劫余烬&r引燃的火焰，宇宙的能量在其中喷涌。"
+				"    它诞生自&d【永恒的回忆】&r——当你把散落于时光长河中的每一段记忆逐一集齐，那些被你珍藏的伙伴、盆宠、图腾与珍馐，在厨神的注视下凝作不灭的火焰，烙印在这枚徽章之上。"
+				"    &a&l炉火不熄，回忆不朽。&r&a<shake a=0.3 f=1.5><grad from=5FF0FF to=2FA8FF>你，即是永恒。"
+				""
+				"    &b&l任务提示：完成章节「永恒的回忆」后，持有一枚&d厨神魂晶&r即可兑换。"
+				"&ltips：此为全能之徽的唯一获取途径，因此得到第一枚全能之徽后，请先使用幻灭结晶来复制全能之徽，防止弄丢"
+				"{ \"text\": \"点击跳转 永恒的回忆\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"79638350760E01BA\" } }"
+			]
+			hide_details_until_startable: true
+			icon: "vefc:immortal_badge"
+			id: "3AC39AA9E7FFA279"
+			rewards: [
+				{
+					id: "6BA12096E51AEA66"
+					item: "vefc:immortal_badge"
+					type: "item"
+				}
+				{
+					id: "4C66CA96C1D3845E"
+					item: "dream_relics:memory_stardust"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 3.0d
+			subtitle: "完成章节：永恒的回忆 即可使用&l&d厨神魂晶&r兑换"
+			tasks: [{
+				consume_items: true
+				id: "67CA61BBDF90F725"
+				item: "vefc:immortal_crystal"
+				type: "item"
+			}]
+			title: "<wave><grad from=6B6BFF to=3F3FD0>我即永恒"
+			x: 27.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"371D0EB13BDCB02A"
+				"64B4013049DDF05B"
+			]
+			description: [
+				"    丰熟犁铧：执掌耕耘的权杖。用它锄过田垄，那些因&c作物重复合并统一&r而被&b隐藏/统一&r的作物种子，都会重新破土而出，回归你的怀抱。"
+				"    它是对&d【厨神之证】&r的最终见证——当你一道道落成餐桌上的盛宴、集齐厨神证章，厨神便赐下这把犁铧：你拥有的不再是几块田地，而是取之不尽的丰收。"
+				"    &l&a财富，&r<grad from=5FF0FF to=2FA8FF f=0.3><turb a=0.5>永远眷顾勤耕不辍的人。"
+				""
+				"    &b&l任务提示：完成章节「厨神之证」后，持有一枚&d厨神魂晶&r即可兑换。"
+				"&ltips：厨神之证外层两圈为可选任务，无需全部做完"
+				"{ \"text\": \"点击跳转  厨神之证\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"371D0EB13BDCB02A\" } }"
+			]
+			hide_details_until_startable: true
+			icon: {
+				Count: 1
+				id: "composite_material:disc_hoe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4F14E10A227F3F7B"
+			rewards: [
+				{
+					id: "6444A6BB1275D110"
+					item: {
+						Count: 1
+						id: "composite_material:disc_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "101971EFFA68E2BA"
+					item: {
+						Count: 1
+						id: "smc:vacuum_sniffer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 3.0d
+			subtitle: "完成章节：厨神之证 即可使用&l&d厨神魂晶&r兑换"
+			tasks: [{
+				consume_items: true
+				id: "73809EADD0DD8E0E"
+				item: "vefc:immortal_crystal"
+				type: "item"
+			}]
+			title: "<wave><grad from=FFD700 to=FF7F50 f=0.3><grad from=FFD700 to=FF7F50 f=0.3>无尽财富"
+			x: 27.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"64B4013049DDF05B"
+				"727383DC0E21F371"
+			]
+			description: [
+				"    盲肠人之剑（MCR之剑）：汇集了&b来自更高维度的MCR代码之力&r，虽然&e形式简单&r，但是&c破坏力极强。"
+				"    它并非凡铁。当你在&d【异界神器库】&r中逐一打造出所有异界神器、执掌湮灭合金与仙灵注魔合金的锋芒，这把剑便承载起了整个次元的重量，成为你手中最纯粹的毁灭。"
+				"    &l&a战力，&r<bounce a=0.25 f=1><grad from=5FF0FF to=2FA8FF>是你与诸界平等对话的资格。"
+				""
+				"    &b&l任务提示：完成章节「异界神器库」后，持有一枚&d厨神魂晶&r即可兑换。"
+				"{ \"text\": \"点击跳转  异界神器库\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"727383DC0E21F371\" } }"
+			]
+			hide_details_until_startable: true
+			icon: {
+				Count: 1
+				id: "smc:mcr_sword"
+				tag: {
+					BielGGSwordSpellSlot: 1b
+					Damage: 0
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "5AD80E2027332AA1"
+			rewards: [
+				{
+					id: "38BEC58A4DD466AD"
+					item: {
+						Count: 1
+						id: "smc:mcr_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B4EC90A24632336"
+					item: "dream_relics:liminal_key"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 3.0d
+			subtitle: "完成章节：异界神器库 即可使用&l&d厨神魂晶&r兑换"
+			tasks: [{
+				consume_items: true
+				id: "0C54861E8C27847E"
+				item: "vefc:immortal_crystal"
+				type: "item"
+			}]
+			title: "<wave><grad from=F0A0FF to=C060FF>无限战力"
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1916D2AA918A9AD5"]
+			description: ["制作以太合金镐后，本任务即视作完成。"]
+			id: "58B31B3C0AAA36EB"
+			optional: true
+			rewards: [{
+				id: "7798AF625425F6A6"
+				item: {
+					Count: 1
+					id: "cataclysm:infernal_forge"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "可以采掘自然生成的虚无矿"
+			tasks: [
+				{
+					id: "27E58A016D91484B"
+					item: {
+						Count: 1
+						id: "terramity:exodium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4BB4D557B89D9C2A"
+					item: {
+						Count: 1
+						id: "terramity:reverium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0C6B2118E1F99F6D"
+					item: {
+						Count: 1
+						id: "terramity:nyxium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "17C1A08C766F7FD3"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_pickaxe"
+						tag: {
+							Damage: 0
+							Unbreakable: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19322613C7F8B47A"
+					item: {
+						Count: 1
+						id: "terramity:devastation"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5849CE22D7E59A33"
+					item: {
+						Count: 1
+						id: "composite_material:allay_steel_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "挖掘等级：(最终)下界合金+3"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["65D6238974A8A7F5"]
+			description: ["制作下界合金镐后，本任务即视作完成。"]
+			id: "261D3C06556073F8"
+			optional: true
+			rewards: [{
+				id: "254C981E2B4BC47B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			subtitle: "可以采掘自然生成的幽邃、盖亚（维伦合金）、寰宇矿"
+			tasks: [
+				{
+					id: "7683FE06294AE636"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "504525359CD727BA"
+					item: {
+						Count: 1
+						id: "additionaladditions:gilded_netherite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4864011B683BC9CD"
+					item: {
+						Count: 1
+						id: "terramity:hellrok_gigaton_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "63E2A48A2F982E51"
+					item: {
+						Count: 1
+						id: "aquaculture:neptunium_pickaxe"
+						tag: {
+							Damage: 0
+							inWater: 0b
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "挖掘等级：下界合金"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6DF1D42A289CD2F9"]
+			id: "65D6238974A8A7F5"
+			shape: "none"
+			subtitle: "可以采掘黑曜石、远古残骸"
+			tasks: [{
+				id: "1105467243E35D61"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "挖掘等级：钻石"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    你可以将食物放入次元之胃，会根据食物的饱食度进行对应的属性加成，次元之胃内食物的&d饱食度越高，加成的属性就越多。"
+				"    每种食物的饱食度仅可被计算一次，将同一个食物摆满次元之胃只能计算一次属性加成！"
+				"    使用&6末影箱果/恶魔辣椒/天体洋葱&r来升级次元之胃！"
+				"    默认&c按G打开&r次元之胃，可以切换三种不同的胃，它们互相独立，加成的属性各不相同。"
+				"    中间一排为&6特殊格子&r，在此槽位的食物加成的属性更多，未来会加入更多功能和特殊效果！"
+			]
+			id: "3DD8CF9E08EFB317"
+			rewards: [{
+				id: "458D070909B1B923"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			shape: "none"
+			subtitle: "次元之胃升级I"
+			tasks: [{
+				id: "27C1586F7E456F72"
+				item: "dimensional_stomach:stomach_upgrade_1_to_2"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["107B99F9A5419859"]
+			description: [
+				"    可以自行合成，也可以在村庄中找到。&a拿取悬赏任务，完成目标后右击悬赏板即可提交任务。"
+				""
+				"    同时添加了另一种名为“悬赏令”的物品，悬赏令可控制悬赏板中出现的任务。举例来说，将铁匠悬赏令放入悬赏板后，出现的任务内容与奖励将均与盔甲相关。一个悬赏板最多可放入三个悬赏令，当任务刷新时，会匹配所有与放入的悬赏令相关的任务。"
+				"    可通过特定的任务获得悬赏令，也可在村民的高级交易中获得。"
+				""
+				"悬赏等级："
+				"    和物品一样，悬赏任务也分为不同的等级与稀有度。有些悬赏任务更为稀有，这些任务的奖励也更加丰厚。&b共分为普通、特殊、稀有、史诗、传说五个等级。"
+				"    完成悬赏任务可以增加下方的声望值，有助于刷新出更稀有的悬赏任务。"
+			]
+			id: "6AE4654832854633"
+			rewards: [{
+				id: "47DD559DA705089A"
+				item: {
+					Count: 1
+					id: "nsprefab:structure_spawner"
+					tag: {
+						RepairCost: 0
+						Size: [
+							9
+							7
+							9
+						]
+						StructureName: "一键配置小厨房.nbt"
+						display: {
+							Name: "{\"text\":\"街边小厨房\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "54A1F7B0FA4DB2C5"
+				item: "bountiful:bountyboard"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["747BBEFBA7B7C6ED"]
+			description: [
+				"    在此页面鼠标左键点击该物品查看合成表，按照图中所示摆放催化剂物品，在中间摆放灌注物品（这里是钻石）即可开始合成。"
+				"{image:ftb:textures/ftb6.png width:220 height:150 align:center}"
+				"    &d虹彩铋晶&r：制作【任务书-食录逸闻】中的任意料理即可获得，下方可直接跳转"
+				"{ \"text\": \"点击跳转-食录逸闻\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"25822C9D60AD1AB6\" } }"
+			]
+			id: "2A71606EE65DEFF4"
+			rewards: [{
+				id: "477810F2B9DE92AC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			tasks: [{
+				id: "5266B3BABFB734F3"
+				item: "dream_relics:flawless_gem"
+				type: "item"
+			}]
+			title: "第一次灌注合成：学习制作无暇宝石"
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6DF1D42A289CD2F9"]
+			description: [
+				"有“标记”和“探测”两步操作"
+				"&e请确认打开了视频设置-质量-粒子效果，不能是“最少”"
+				"&r&d&l第一步：标记&r&r（两法任选其一）"
+				"方法一：主手持矿物探测仪，准心对准要检测的方块，Shift右键以进行标记"
+				"方法二：主手持矿物探测仪，副手持要标记的方块，准心对空气，Shift右键标记"
+				"&d第二步：探测&r"
+				"把矿物探测仪&c放在副手&r，即可显示周围的目标方块"
+			]
+			id: "2DBD8793540E2A94"
+			rewards: [{
+				id: "463DFFF5F7A70A95"
+				item: {
+					Count: 1
+					id: "smc:spear_gun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "实际上可用于探测任意方块"
+			tasks: [{
+				id: "67C19786EAB3205C"
+				item: "smc:ore_detector"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53D4EE77D9D5DBDF"]
+			description: [
+				"此物品的合成&e不消耗&r香草之心"
+				"现在开始1＝∞的自由游玩吧"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "642441AC4717ED64"
+			rewards: [{
+				id: "66629EC415111F4B"
+				item: "solcarrot:food_book"
+				type: "item"
+			}]
+			subtitle: "当你看到这个任务，说明本包的官设主线你已完成"
+			tasks: [{
+				id: "649DE403378BFC84"
+				item: "sophisticatedbackpacks:survival_infinity_upgrade"
+				type: "item"
+			}]
+			x: 41.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6DF1D42A289CD2F9"]
+			description: [
+				"     &d无法破坏&r是指无法通过常规消耗耐久的方式损毁，如果物品掉入熔岩、虚空等，还是会消失的"
+				""
+				"（三种方法彼此独立）"
+				"&b方法一&r：在佩戴七咒之戒且佩戴&d无瑕锻造之石&r的情况下，将两个完全相同、&e满耐久&r（修满也算）且&e无附魔&r的工具/武器/装备放在铁砧上，即可合并为无法破坏的工具/武器/装备"
+				""
+				"&b方法二&r：&d不灭之石&r（末影龙后物品）在钛合金砧上，&e满耐久&r（修满也算）且&e无附魔&r的工具/武器/装备在前，&d不灭之石&r在后，即可打造为无法破坏的工具/武器/装备"
+				""
+				"&b方法三&r：&d不毁图腾&r（后期物品，使用方法见物品自身描述）"
+				""
+				"{@pagebreak}"
+				"    当佩戴失落引擎时，玩家若被雷劈则会被&c秒杀&r，且随机破坏一些工具/武器/装备，请尽量&c&l不要佩戴"
+				"&c代码优先级高于无法破坏&r"
+			]
+			id: "550D6E662AD78219"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "48546816B39C8754"
+				item: "makit_better:immortal_stone"
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "如果三种方法均失效，那就是此物品无法打上“无法破坏”"
+			tasks: [
+				{
+					id: "581EEF500B2BDD40"
+					item: "enigmaticaddons:forger_crystal"
+					type: "item"
+				}
+				{
+					id: "7EE5A38BE6C281CF"
+					item: "makit_better:titanium_anvil"
+					type: "item"
+				}
+				{
+					id: "75E3FEFF7D17D773"
+					item: "makit_better:immortal_stone"
+					type: "item"
+				}
+				{
+					id: "1064D4DAA95B3271"
+					item: "composite_material:etherite_totem"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1450B5D5D8475248"
+					item: "enigmaticaddons:lost_engine"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<turb>！⸮无法破坏？！"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["29455B153417BD9C"]
+			id: "4A4A9F2DDDCA3864"
+			rewards: [{
+				id: "4DE9FF1A89F852EA"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "0203095E2ED17259"
+					item: "composite_material:primitive_totem"
+					type: "item"
+				}
+				{
+					id: "5E39533EFB563419"
+					item: "composite_material:primitive_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50>荒古系列"
+			x: 19.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["29455B153417BD9C"]
+			description: ["    姬排通过合成获取；姬尾羽可从Cloudy Garden（云中花园）的箱子中获取"]
+			id: "38C7945BC364287E"
+			rewards: [{
+				id: "022102451EFE7AF5"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "netheritetier"
+			subtitle: "配合物品收集装置使用！（例如背包、漏斗）"
+			tasks: [{
+				id: "62A26A3F423BEFC5"
+				item: "smc:chicken_harvester_egg"
+				type: "item"
+			}]
+			title: "<grad from=FFD700 to=FF7F50>收割姬蛋"
+			x: 19.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["510D9A794E7CD06C"]
+			description: [
+				"    使用&l&63种【传说中的金属】&r、&6&l进化源质&r、&6&l以太锭&r可锻造出&d&l以太合金&r"
+				""
+				"    使用&l&63种【传说中的金属】&r、&6&l进化源质&r、&6&l虚无宝珠&r可锻造出&d&l幻灭结晶&r"
+			]
+			id: "658DE10886414F62"
+			rewards: [
+				{
+					count: 4
+					id: "2AD4FC396212A1A5"
+					item: "composite_material:etherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0CCF56AD3BB32D0F"
+					item: "composite_material:vanitatium_crystal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			subtitle: "<turb a=0.5>兼具毁灭性与稳定性的最终套装"
+			tasks: [
+				{
+					id: "73B2B621EF68FC0B"
+					item: "composite_material:etherite_ingot"
+					type: "item"
+				}
+				{
+					id: "7F4E7BC021B6528C"
+					item: "composite_material:vanitatium_crystal"
+					type: "item"
+				}
+			]
+			title: "<neon><grad from=F7971E to=FFD200>以太合金锭/幻灭结晶"
+			x: 15.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["658DE10886414F62"]
+			description: ["    关键材料：虚无的意志、英雄之证"]
+			id: "5D93F02C86267784"
+			rewards: [{
+				id: "19C7F16136D4ED7D"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "15859D10EC906415"
+					item: "composite_material:etherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "5C4BE4BE5C244B0E"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_helmet"
+						tag: {
+							CMEtheriteUnbreakable: 1b
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A614E8DD0533A63"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_chestplate"
+						tag: {
+							CMEtheriteUnbreakable: 1b
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "088AB2866AD4CFA6"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_leggings"
+						tag: {
+							CMEtheriteUnbreakable: 1b
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "744DB55D9BDB64A8"
+					item: {
+						Count: 1
+						id: "composite_material:etherite_boots"
+						tag: {
+							CMEtheriteUnbreakable: 1b
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "<grad from=F7971E to=FFD200>以太合金套装"
+			x: 15.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["658DE10886414F62"]
+			description: ["    关键材料：虚无的意志、英雄之证"]
+			id: "57AF927516628CF3"
+			rewards: [{
+				id: "70D74E34D217124E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "7C2C8C6AC2521BCE"
+					item: "composite_material:vanitatium_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "5045FF7FC42112D8"
+					item: {
+						Count: 1
+						id: "composite_material:vanitatium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "221622B66B94EE98"
+					item: {
+						Count: 1
+						id: "composite_material:vanitatium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72EF628F7BFE8D3A"
+					item: {
+						Count: 1
+						id: "composite_material:vanitatium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "416172787D0A1F30"
+					item: {
+						Count: 1
+						id: "composite_material:vanitatium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "<grad from=F7971E to=FFD200>幻灭套装"
+			x: 15.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["726395B012524C13"]
+			description: ["更高级的锻造台，功能与原版锻造台一致，但升级装备时不会消耗锻造模板"]
+			id: "4F520766542C29D4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B341408172E373A"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "none"
+			subtitle: "通过合成或在云中花园里找到"
+			tasks: [{
+				id: "655D10333F72343D"
+				item: "smc:ancient_smithing_table"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3756F5AD589B0E24"]
+			description: [
+				"    进化源质是无尽沃土的必须材料，也是一些高级物品的下位材料，是你逐步深入游玩的标志性物品。"
+				""
+				"    完成此任务后，你可以在商店直接购买&6进化源质&r了"
+			]
+			icon: "composite_material:evolutium"
+			id: "0BC1A615831B627B"
+			rewards: [
+				{
+					id: "75A3DF2ED80130E5"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 64
+					id: "0F9E335856BE908D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "<turb a=0.5>二次突破的奇迹"
+			tasks: [
+				{
+					id: "3C5243A18128416D"
+					item: "composite_material:evolutium"
+					type: "item"
+				}
+				{
+					id: "069D2B71E154B66F"
+					item: "composite_material:evolutium_smithing_template"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<neon><grad from=6BFF6B to=2FCB2F>进化源质"
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0BC1A615831B627B"]
+			id: "05E36EEA4E379EBA"
+			rewards: [{
+				id: "72DF6FAF9DDD8CE6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "369845323857A0E7"
+					item: {
+						Count: 1
+						id: "composite_material:allay_steel_sword_reinforced"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "321704EA1AF705E9"
+					item: {
+						Count: 1
+						id: "composite_material:obsidian_sword_reinforced"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B4C5AC89526DD16"
+					item: {
+						Count: 1
+						id: "composite_material:primitive_sword_reinforced"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>进化的力量"
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["55CA2CBD8FC37042"]
+			description: ["    你可以在&l【商店-下一世代】购买&6&l狂野生长精华&r了"]
+			id: "68283F317A9343AE"
+			rewards: [{
+				id: "1B180FE110556A58"
+				item: "dragonloot:dragon_anvil"
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "&n&l完成此任务可在商店解锁&6狂野生长精华&r"
+			tasks: [{
+				id: "2F46518BA29FE13C"
+				item: "enigmaticlegacy:infinimeal"
+				type: "item"
+			}]
+			title: "<pulse><grad>狂野生长精华"
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["78CB32205F586C7C"]
+			id: "12DC195792464905"
+			rewards: [{
+				id: "0BC23EA5246B1320"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "0C5293033457ED5A"
+					item: "composite_material:echoium_ingot"
+					type: "item"
+				}
+				{
+					id: "6CE485D63DDB46EC"
+					item: "composite_material:primitive_tenacity"
+					type: "item"
+				}
+			]
+			title: "回响之锭/荒古坚材"
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["07EFA40E703EF8F1"]
+			id: "11CFA6C4D080F742"
+			rewards: [{
+				id: "2A6B649C6BC14894"
+				item: "makit_better:blackblood_clot"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "21863BEBCF82688C"
+				item: "smc:infinite_fuel"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+	]
+	subtitle: ["&l主线任务"]
+	title: "⭐&l&c指引-主线任务&r⭐"
+}

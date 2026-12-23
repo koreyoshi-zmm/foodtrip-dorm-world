@@ -1,0 +1,8 @@
+# Debug switch: keep only addon-mod Arcane Anvil entries and hide every base
+# Iron's Spells entry (original tab and this mod's Quick Reference alike).
+keep_addons_only = false
+# Show Iron's Spells' original Arcane Anvil JEI tab.
+# When disabled, that tab is hidden (recipes are still registered by Iron's).
+# Toggle from /jeic -> 功能合集. This mod's own Arcane Anvil Quick Reference is unaffected.
+enabled = true
+

@@ -1,0 +1,82 @@
+
+["Pepper Fertilizer / 辣椒催生粉"]
+	#Minimum wild pepper count when using Pepper Fertilizer / 使用辣椒催生粉生成的野生辣椒最小数量
+	#Range: 0 ~ 24
+	MinWildPepperCountFertilizer = 5
+	#Maximum wild pepper count when using Pepper Fertilizer / 使用辣椒催生粉生成的野生辣椒最大数量
+	#Range: 1 ~ 25
+	MaxWildPepperCountFertilizer = 8
+	#Wild Pepper Generation Bias with Pepper Fertilizer / 野生辣椒生成概率因子
+	#The higher this value is, the closer the number of peppers generated with fertilizer will be to the maximum / 此值越大，则使用辣椒催生粉生成的野生辣椒数量越接近最大值。
+	#Range: 0.01 ~ 1.0
+	WildPepperGenChanceFertilizer = 0.25
+
+["Common Settings / 一般设置"]
+	#Allow the Wandering Traders to sell items from Latiao Craft 2 / 流浪商人是否会贩卖本模组的物品
+	WanderingTraderSell = true
+	#Minimum Undying Dust count obtained after consuming Undying Latiao / 通过食用不死辣条获取不死粉尘的最小数量
+	#Range: 0 ~ 127
+	MinUndyingDustCount = 5
+	#Maximum Undying Dust count obtained after consuming Undying Latiao / 通过食用不死辣条获取不死粉尘的最大数量
+	#Range: 1 ~ 128
+	MaxUndyingDustCount = 10
+	#The count of enchanted books obtained after consuming Enchanter Latiao / 通过食用附魔师辣条可获取附魔书的数量
+	#Range: 1 ~ 128
+	EnchanterBookCount = 10
+	#Are the enchanted books obtained from consuming Enchanter Latiao always at its maximum level / 通过食用附魔师辣条获取的附魔书是否为最大等级
+	#true: fixed maximum level | false: random level / true：固定最大等级 | false：随机等级
+	EnchanterBookLevel = true
+	#The count of Latiao Frames obtained after consuming Duplishape Latiao / 通过食用衍变辣条可获取辣条框架的数量
+	#Range: 1 ~ 128
+	LatiaoFrameCount = 16
+	#The count of Legendary Yummy Sauce obtained after consuming Duplishape Latiao / 通过食用衍变辣条可获取传世美味酱的数量
+	#Range: 1 ~ 128
+	LegendaryYummySauceCount = 16
+	#Does Latiao Mending work on items in armor slots? / “辣条修补”是否对护甲槽的物品生效
+	LatiaoMendingArmor = false
+	#Minimum Mushroom Crème count obtained after consuming Creamy Mushroom Latiao / 通过食用奶油蘑菇辣条获取鲜菇凝乳膏的最小数量
+	#Range: 0 ~ 127
+	MinMushroomCremeCount = 10
+	#Maximum Mushroom Crème count obtained after consuming Creamy Mushroom Latiao / 通过食用奶油蘑菇辣条获取鲜菇凝乳膏的最大数量
+	#Range: 1 ~ 128
+	MaxMushroomCremeCount = 20
+
+["Drops Settings / 掉落物配置"]
+	#Allow the Warden to drop items from Latiao Craft 2 / 监守者是否会掉落本模组的物品
+	WardenDrop = true
+	#Allow the Strider to drop items from Latiao Craft 2 / 炽足兽是否会掉落本模组的物品
+	StriderDrop = true
+	#Allow the Ravager to drop items from Latiao Craft 2 / 劫掠兽是否会掉落本模组的物品
+	RavagerDrop = true
+	#Allow the Undead mob to drop items from Latiao Craft 2 / 亡灵生物是否会掉落本模组的物品
+	UndeadDrop = true
+	#The Yummy Sauce Drop Chance / 美味酱的掉落概率
+	#Range: 0.01 ~ 1.0
+	YummySauceDropChance = 0.2
+	#The Legendary Yummy Sauce Drop Chance / 传世美味酱的掉落概率
+	#Range: 0.01 ~ 1.0
+	LegendaryYummySauceDropChance = 0.05
+	#Allow the Rooted Dirt to drop items from Latiao Craft 2 / 缠根泥土是否会掉落本模组的物品
+	RootedDirtDrop = true
+	#The Bitterheart Root Drop Chance / 苦心根的掉落概率
+	#Range: 0.01 ~ 1.0
+	BitterheartDropChance = 0.1
+
+["Festival Content Settings / 节日彩蛋设置"]
+	#Enable Spring Festival Surprises / 是否开启春节彩蛋
+	SpringFestivalEnable = true
+	#Enable Valentine's Day Surprises / 是否开启情人节彩蛋
+	ValentinesDayEnable = true
+	#Enable Fool's Day Surprises / 是否开启愚人节彩蛋
+	FoolsDayEnable = true
+	#Enable Mod's Anniversary Surprises / 是否开启模组周年庆彩蛋
+	ModsAnniversaryEnable = true
+
+["Underground Oil / 地沟油"]
+	#Does the Underground Oil apply the Nausea effect to entities that fall into it/ 地沟油是否会向陷入的生物施加反胃效果
+	EffectUndergroundOil = true
+
+["Jalapeno TNT / 火爆TNT"]
+	#Does the Jalapeno TNT generate fire after exploding/ 火爆TNT爆炸后是否会生成火焰
+	JalapenoTNTExplodeFire = true
+

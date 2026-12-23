@@ -1,0 +1,30 @@
+{
+  "replaceDefaults": false,
+  "blacklist": [],
+  "learning": {
+    "enabled": true,
+    "maxEntries": 256,
+    "requireMaidNearby": true,
+    "maidRange": 16,
+    "notify": true
+  },
+  "rules": [
+    {
+      "id": "示例_甜浆果精确匹配",
+      "blocks": [
+        "minecraft:sweet_berry_bush"
+      ],
+      "maturity": {
+        "type": "PROPERTY_MAX",
+        "property": "age",
+        "minValue": 3,
+        "threshold": 0,
+        "value": "fruits",
+        "resetValue": 0,
+        "isBooleanReset": false
+      },
+      "action": "RIGHT_CLICK",
+      "replant": false
+    }
+  ]
+}

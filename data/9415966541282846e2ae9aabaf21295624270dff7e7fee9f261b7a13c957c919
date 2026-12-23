@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:coral_blocks",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
+    "#minecraft:sand",
+    "#minecraft:gravel",
+    "#minecraft:dirt",
+    "minecraft:clay",
+    "#minecraft:base_stone_overworld",
+    "#forge:stone"
+  ]
+}

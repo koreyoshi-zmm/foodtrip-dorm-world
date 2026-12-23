@@ -1,0 +1,147 @@
+// ============================================================
+// calibur_quest_gate.js —— 石中剑拔剑门控
+// ------------------------------------------------------------
+// 玩家右键 smc:calibur_block（石中剑方块）时，仅当已完成 FTB
+// Quests 任务「传说中的金属」(3756F5AD589B0E24) 才放行原版拔剑
+// 逻辑；否则取消交互并提示。
+//
+// 为什么不能只靠 BlockEvents.rightClicked（2026-11-28）：
+//   吃掉「永恒海鸥排」后该食物进入 8 秒物品冷却，KubeJS 在手持
+//   冷却中物品时不会派发 rightClicked 事件，而 Forge 的
+//   ServerPlayerGameMode#useItemOn 没有物品冷却检查、仍会调用
+//   CaliburBlock#use，导致右键门控被跳过。
+//   因此额外加「拾取拦截 + 每 tick 清理」两层兜底。
+//
+// 整个脚本包在 IIFE 里：KubeJS 6 服务端脚本共享全局作用域，
+// 顶层同名符号（QUEST_CODE / DEBUG / log / purgeGatedItems 等）
+// 会与 dragon_iridium_gate.js 互相覆盖，曾导致圣剑门控调用到
+// 铱/以太的清理函数，把玩家背包里的以太矿一起清空。
+//
+// 不做任何模式豁免（创造模式同样拦截）。
+// 依赖：FTB Quests + FTB XMod Compat（官方 KubeJS 集成）+ KubeJS 6
+// ============================================================
+
+(function () {
+    var QUEST_CODE = '3756F5AD589B0E24'
+    var BLOCK_ID = 'smc:calibur_block'
+    var GATED_ITEM_IDS = ['smc:calibur', 'smc:excalibur']
+    var DEBUG = false
+
+    var FTBQuestsKubeJSWrapper = Java.loadClass('dev.ftb.mods.ftbxmodcompat.ftbquests.kubejs.FTBQuestsKubeJSWrapper')
+    var ItemStackClass = Java.loadClass('net.minecraft.world.item.ItemStack')
+
+    function caliburLog(msg) {
+        if (DEBUG) console.log('[calibur-gate] ' + msg)
+    }
+
+    /** 任务完成状态：true=已完成，false=未完成，null=查询失败（不确定） */
+    function queryQuestCompletion(player) {
+        try {
+            var playerData = FTBQuestsKubeJSWrapper.INSTANCE.getServerDataFromPlayer(player)
+            if (!playerData) return null
+            return playerData.isCompleted(QUEST_CODE) ? true : false
+        } catch (e) {
+            console.error('[calibur-gate] 任务状态查询异常: ' + e)
+            return null
+        }
+    }
+
+    function tellBlocked(player) {
+        try {
+            player.tell(Text.red('你必须达成主线任务-传说中的金属来证明你的力量'))
+        } catch (e) {}
+    }
+
+    // ---------- ① 右键拦截（正常路径）----------
+    // 用全局监听 + 回调内按方块 ID 判断：避免把 ID 作为第一参数时，
+    // 一旦 ID 解析失败就退化成全局拦截（参考 dragon_iridium_gate.js）。
+    BlockEvents.rightClicked(event => {
+        var blockId = null
+        try {
+            blockId = String(event.block.id)
+        } catch (e) {
+            return
+        }
+        if (blockId !== BLOCK_ID) return
+
+        var player = null
+        try {
+            player = event.getPlayer()
+        } catch (e) {
+            player = null
+        }
+        if (!player) return
+
+        // 已完成前置任务：放行，不拦截原版拔剑逻辑（原版仍需力量 V 效果）
+        if (queryQuestCompletion(player) === true) {
+            caliburLog('放行拔剑: ' + player.getGameProfile().getName())
+            return
+        }
+
+        // 未完成：取消交互并提示（event.cancel() 内部抛异常，切勿放进 try/catch）
+        tellBlocked(player)
+        event.cancel()
+    })
+
+    // ---------- ② 拾取拦截（背包满时剑会被掉落，防止再捡起）----------
+    ItemEvents.canPickUp(event => {
+        var shouldCancel = false
+        try {
+            shouldCancel = GATED_ITEM_IDS.indexOf(String(event.item.id)) >= 0
+                && queryQuestCompletion(event.player) !== true
+        } catch (e) {
+            return
+        }
+        if (shouldCancel) {
+            caliburLog('拦截拾取未解锁的 ' + event.item.id)
+            event.cancel()
+        }
+    })
+
+    // ---------- ③ 每 tick 清理兜底（覆盖右键事件被跳过的路径）----------
+    function purgeCaliburItems(player) {
+        var removed = false
+        try {
+            var inv = player.getInventory()
+            var lists = [inv.items, inv.armor, inv.offhand]
+            for (var l = 0; l < lists.length; l++) {
+                var list = lists[l]
+                // set() 不改变列表长度，避免每个槽位重复跨 Java 边界查询 size。
+                var slotCount = list.size()
+                for (var i = 0; i < slotCount; i++) {
+                    var stack = list.get(i)
+                    if (stack != null && !stack.isEmpty() && GATED_ITEM_IDS.indexOf(String(stack.id)) >= 0) {
+                        list.set(i, ItemStackClass.EMPTY)
+                        removed = true
+                    }
+                }
+            }
+            // 光标（拖拽/手持中）物品不在 inventory 列表内
+            try {
+                var carried = player.containerMenu.getCarried()
+                if (carried != null && !carried.isEmpty() && GATED_ITEM_IDS.indexOf(String(carried.id)) >= 0) {
+                    player.containerMenu.setCarried(ItemStackClass.EMPTY)
+                    removed = true
+                }
+            } catch (e) {}
+        } catch (e) {
+            console.error('[calibur-gate] 清理异常: ' + e)
+        }
+        return removed
+    }
+
+    PlayerEvents.tick(event => {
+        try {
+            var player = event.player
+            if (!player) return
+            // 只处理「明确未完成」的玩家；FTB 数据不可用时跳过，避免误删
+            if (queryQuestCompletion(player) !== false) return
+            if (purgeCaliburItems(player)) {
+                tellBlocked(player)
+                caliburLog('已清理未完成任务玩家的石中剑')
+            }
+        } catch (e) {
+            console.error('[calibur-gate] tick 异常: ' + e)
+        }
+    })
+})()

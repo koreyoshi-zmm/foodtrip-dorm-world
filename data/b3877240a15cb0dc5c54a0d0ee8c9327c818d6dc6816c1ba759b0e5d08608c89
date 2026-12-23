@@ -1,0 +1,232 @@
+
+{
+	"content": {
+
+        "metal_obj_bread_knife": {
+  "type": "item",
+  "content": "bakery:bread_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_bone_knife": {
+  "type": "item",
+  "content": "delightful:bone_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_pearlescent_knife": {
+  "type": "item",
+  "content": "delightful:pearlescent_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_end_stone_knife": {
+  "type": "item",
+  "content": "ends_delight:end_stone_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_titanium_alloy_knife": {
+  "type": "item",
+  "content": "farmersdelight:titanium_alloy_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_iron_knife": {
+  "type": "item",
+  "content": "farmersdelight:iron_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_knife": {
+  "type": "item",
+  "content": "kitchenkarrot:knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_scrap_metal_knife": {
+  "type": "item",
+  "content": "jellyfishingdelight:scrap_metal_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_chrome_knife": {
+  "type": "item",
+  "content": "jellyfishingdelight:chrome_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_cutlass": {
+  "type": "item",
+  "content": "more_critters:cutlass",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_brick_layer": {
+  "type": "item",
+  "content": "terra_curio:brick_layer",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_amethyst_scissors": {
+  "type": "item",
+  "content": "dream_relics:icarus_wings",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3500,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_crocodile_knife": {
+  "type": "item",
+  "content": "alexsmobsdelight:crocodile_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_mantis_shrimp_axe": {
+  "type": "item",
+  
+  "content": "alexsmobsdelight:mantis_shrimp_axe",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_mantis_shrimp_hammer": {
+  "type": "item",
+  
+  "content": "alexsmobsdelight:mantis_shrimp_hammer",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_mantis_shrimp_shovel": {
+  "type": "item",
+  
+  "content": "alexsmobsdelight:mantis_shrimp_shovel",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_mantis_shrimp_scythe": {
+  "type": "item",
+  
+  "content": "alexsmobsdelight:mantis_shrimp_scythe",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_lobster_knife": {
+  "type": "item",
+  "content": "alexsmobsdelight:lobster_knife",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 2000,
+  "nbt": "{Damage:0}"
+},
+"metal_obj_past_ring": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:past_ring",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_years_amber": {
+  "type": "item",
+  "rarity": "RARE",
+  "content": "dream_relics:years_amber",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 7000
+},
+"metal_obj_liminal_key": {
+  "type": "item",
+  "rarity": "EPIC",
+  "content": "dream_relics:liminal_key",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 6000
+},
+"metal_obj_core_destruction'": {
+  "type": "item",
+  "content": "constructionwand:core_destruction",
+  
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1500
+}
+
+	}
+
+}

@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "cook_tick": 200,
+  "ingredient": {
+    "item": "minecraft:potato"
+  },
+  "result": {
+    "item": "minecraft:baked_potato"
+  }
+}

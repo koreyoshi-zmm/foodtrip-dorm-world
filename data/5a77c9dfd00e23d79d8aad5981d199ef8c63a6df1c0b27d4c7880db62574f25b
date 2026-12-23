@@ -1,0 +1,17 @@
+{
+  "item.dimensional_stomach.stomach_upgrade_1_to_2": "末影箱果",
+  "item.dimensional_stomach.stomach_upgrade_2_to_3": "恶魔辣椒",
+  "item.dimensional_stomach.stomach_upgrade_3_to_4": "天体洋葱",
+
+  "key.categories.dimensional_stomach": "异次元之胃",
+  "key.dimensional_stomach.open_red": "打开攻击之胃 (红)",
+  "key.dimensional_stomach.open_blue": "打开速度之胃 (蓝)",
+  "key.dimensional_stomach.open_yellow": "打开敏捷之胃 (黄)",
+
+  "gui.dimensional_stomach.red_title": "攻击之胃",
+  "gui.dimensional_stomach.blue_title": "速度之胃",
+  "gui.dimensional_stomach.yellow_title": "敏捷之胃",
+
+  "tooltip.dimensional_stomach.slot_locked": "槽位未解锁",
+  "tooltip.dimensional_stomach.use_expander": "使用次元之胃扩展物品解锁更多槽位"
+}

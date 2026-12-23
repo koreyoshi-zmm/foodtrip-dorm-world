@@ -1,0 +1,12 @@
+{
+  "jade.terramity_jade_compat.basic_tools": "可采集（%s/%s）：",
+  "jade.terramity_jade_compat.unverified_tools": "标签候选，需实测（%s/%s）：",
+  "jade.terramity_jade_compat.empty_tag": "工具标签未配置：%s",
+  "jade.terramity_jade_compat.held_yes": "✓ 手持工具：可采集",
+  "jade.terramity_jade_compat.held_no": "✕ 手持工具：不可采集",
+  "jade.terramity_jade_compat.held_unknown": "? 手持工具：无法判定",
+  "config.jade.plugin_terramity_jade_compat.mining_tools_carousel": "扩展挖掘工具",
+  "config.jade.plugin_terramity_jade_compat.auto_discover": "自动发现模组镐",
+  "config.jade.plugin_terramity_jade_compat.show_unverified": "显示需实测的标签候选",
+  "jade.terramity_jade_compat.allowed_tools": "符合挖掘规则（%s/%s）："
+}

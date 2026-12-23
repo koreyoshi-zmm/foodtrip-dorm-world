@@ -1,0 +1,4025 @@
+{
+	autofocus_id: "4287AC639CCD8FB9"
+	default_hide_dependency_lines: false
+	default_quest_shape: "none"
+	filename: "1FEDE70BD7310E61"
+	group: "5D0E5C1B9C47EF62"
+	icon: "brewinandchewin:beer"
+	id: "1FEDE70BD7310E61"
+	images: [
+		{
+			height: 4.0d
+			image: "brewinandchewin:item/beer"
+			rotation: 0.0d
+			width: 4.0d
+			x: -1.5d
+			y: -10.5d
+		}
+		{
+			height: 4.0d
+			image: "brewery:item/beer_nettle"
+			rotation: 0.0d
+			width: 4.0d
+			x: -12.0d
+			y: -10.5d
+		}
+		{
+			height: 4.0d
+			image: "brewery:item/beer_haley"
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.0d
+			y: -10.5d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["    将多个筒仓竖直摆放，放入小麦，大麦，玉米或燕麦，等待即可"]
+			id: "383BE125687216DC"
+			rewards: [
+				{
+					count: 5
+					id: "0962EEED2B84F823"
+					item: "brewery:hops_seeds"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "19590FA157A56537"
+					item: "brewery:hops"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "酿酒所用的风干作物需要筒仓来制作"
+			tasks: [{
+				id: "44E1A64D51C9B15B"
+				item: "brewery:wooden_brewingstation"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["383BE125687216DC"]
+			id: "56802DD4F979B6CA"
+			rewards: [{
+				id: "71EAE7CDFDB1F4BE"
+				item: "brewery:breathalyzer"
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "57380E13C9C45203"
+				item: "brewery:copper_brewingstation"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["56802DD4F979B6CA"]
+			id: "41C8E52655701EB3"
+			rewards: [
+				{
+					count: 2
+					id: "43285B0080574DAE"
+					item: "brewery:beer_elemental_spawn_egg"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "388F38B189DF7390"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "35B0A67A362CE38E"
+				item: "brewery:netherite_brewingstation"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["383BE125687216DC"]
+			id: "73E8E6F10A7314D5"
+			rewards: [{
+				count: 8
+				id: "2DA791153C5B0A35"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "66D96B58C65714E8"
+				item: "brewery:beer_mug"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -6.0d
+		}
+		{
+			id: "67AA5398CFBC79F2"
+			rewards: [
+				{
+					id: "7F2CD83E3C40B75F"
+					item: "brewery:dried_oat"
+					type: "item"
+				}
+				{
+					id: "38FBFFA2E1CCB54F"
+					item: "brewery:dried_barley"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3E7004AE2708CD6A"
+					item: "brewery:dried_wheat"
+					type: "item"
+				}
+				{
+					id: "0FACE599F3A809BE"
+					item: "brewery:dried_corn"
+					type: "item"
+				}
+			]
+			x: -10.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["383BE125687216DC"]
+			id: "25498D0C1FCF0E04"
+			rewards: [
+				{
+					id: "4FC5D4337DF7FADE"
+					item: "brewery:dried_wheat"
+					type: "item"
+				}
+				{
+					id: "1C5BFABB4F8422EC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1647C8BA278FF4CB"
+				item: "brewery:beer_wheat"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -6.0d
+		}
+		{
+			id: "5C29452EFD6EC850"
+			rewards: [
+				{
+					id: "222905C6F0E84D50"
+					item: "brewery:dried_corn"
+					type: "item"
+				}
+				{
+					id: "26BEEF766F80F374"
+					item: "brewery:dried_wheat"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "14E4AF4891C592DA"
+					item: "brewery:dried_barley"
+					type: "item"
+				}
+				{
+					id: "1BF1167745594836"
+					item: "brewery:dried_oat"
+					type: "item"
+				}
+			]
+			x: -13.5d
+			y: -4.5d
+		}
+		{
+			id: "6245CB4C5AE2EB52"
+			rewards: [
+				{
+					id: "3D960D5F328B68B7"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_dress"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B9CE1522211DDF3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1FF8C1EA90FD20D9"
+				item: "brewery:beer_barley"
+				type: "item"
+			}]
+			x: -14.5d
+			y: -6.5d
+		}
+		{
+			id: "66FAF9E9D3745D8C"
+			rewards: [
+				{
+					id: "6F1ACB6F654822D0"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_hat_red"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "374B93C8F01DB5A3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "749D15293E751470"
+				item: "brewery:beer_hops"
+				type: "item"
+			}]
+			x: -14.5d
+			y: -5.5d
+		}
+		{
+			id: "3A57413C2991A85F"
+			rewards: [
+				{
+					id: "3381B355E4596F3E"
+					item: "minecraft:glow_ink_sac"
+					type: "item"
+				}
+				{
+					id: "1E756F10F98887A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0E3EE08A2D5050D2"
+				item: "brewery:beer_nettle"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -6.5d
+		}
+		{
+			id: "0BF1994E82CB94EC"
+			rewards: [
+				{
+					id: "557E14E9534AF3EA"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_hat"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73E068778CA2D03C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7EC1C5538A50904B"
+				item: "brewery:beer_oat"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -5.5d
+		}
+		{
+			id: "3A8543073A9D7DFF"
+			rewards: [
+				{
+					count: 32
+					id: "0284ABAEA2050752"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "086FAA11D9DE4ED8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "43B90292812F29CC"
+				item: "brewery:beer_haley"
+				type: "item"
+			}]
+			x: -16.5d
+			y: -6.5d
+		}
+		{
+			id: "2CAF7B57B2B4DC3A"
+			rewards: [{
+				count: 8
+				id: "04A50AE58E33D312"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "708440EBAF6B0D5F"
+				item: "brewery:barrel_main"
+				type: "item"
+			}]
+			x: -16.5d
+			y: -5.5d
+		}
+		{
+			id: "64A8719EFECDACC4"
+			rewards: [
+				{
+					id: "33D669E4E0A1B54B"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_regalia"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30ECB1118E9DEB74"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "39F100F89E5FB217"
+				item: "brewery:whiskey_lilitusinglemalt"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -6.5d
+		}
+		{
+			id: "68AB03F9FE207D97"
+			rewards: [
+				{
+					id: "1619A8460777B979"
+					item: "brewery:gingerbread"
+					type: "item"
+				}
+				{
+					id: "19F6FE6F0D2C2AB3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "648C9520A838549F"
+				item: "brewery:whiskey_jojannik"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -5.5d
+		}
+		{
+			id: "11EA450786B95F3E"
+			rewards: [
+				{
+					id: "63793FB144D6AEC9"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_trousers"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0BD817C5F9C9D0F3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "18A0D382E8D5695D"
+				item: "brewery:whiskey_cristelwalker"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -6.5d
+		}
+		{
+			id: "78760B50A821D3AD"
+			rewards: [
+				{
+					id: "2D82EDF1890E4227"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30BACFE2802B036D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "48E0215B54697E51"
+				item: "brewery:whiskey_maggoallan"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -5.5d
+		}
+		{
+			id: "19C0EB480F3B8793"
+			rewards: [
+				{
+					id: "4AB5F16E5DE3AD32"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_blouse"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D6E52BFEFA5DBC2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "276AD2A7D6217597"
+				item: "brewery:whiskey_carrasconlabel"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			id: "6A3618F349657776"
+			rewards: [
+				{
+					id: "69EDB3939F86E45C"
+					item: {
+						Count: 1
+						id: "brewery:brewfest_shoes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "07D7D242D87757B4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "723B8C095B629E7E"
+				item: "brewery:whiskey_ak"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			id: "642B02C7964A0C3B"
+			rewards: [
+				{
+					id: "7517D5440EFD626A"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "1E4A9B4286E253DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "444FE77392515DD9"
+				item: "brewery:whiskey_highland_hearth"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -3.0d
+		}
+		{
+			id: "3475BCCF57E21918"
+			rewards: [
+				{
+					id: "632D01F4A2CA6D4A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "7C52738436D64E0F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1E1773A5EFE0AE8E"
+				item: "brewery:whiskey_smokey_reverie"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -2.5d
+		}
+		{
+			id: "3AF128CD5FFA3771"
+			rewards: [
+				{
+					id: "2B68C88AE73CEA5F"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1A1446F5DBF60865"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1A19D14239926344"
+				item: "brewery:whiskey_jamesons_malt"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.0d
+		}
+		{
+			id: "22EA1B1A43AFA9D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EC63FC4C95D580A"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "存在温度机制，温度与群系以及附近某些方块有关"
+			tasks: [{
+				id: "0D673A25705BD483"
+				item: "brewinandchewin:keg"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["22EA1B1A43AFA9D7"]
+			id: "3A15C3EFE20E36F3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "643E7EAAF54BF0FB"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "用以升温"
+			tasks: [{
+				id: "02B7DABAF276DC19"
+				item: "brewinandchewin:heating_cask"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["22EA1B1A43AFA9D7"]
+			id: "45287CEC39940561"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "196ED632CE3AA7B0"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "用以降温"
+			tasks: [{
+				id: "3F644CEC6B8173DB"
+				item: "brewinandchewin:ice_crate"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["22EA1B1A43AFA9D7"]
+			id: "2C83D0326DAAA83F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6613327A75C22BA9"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "6E73C49A61926AEA"
+				item: "brewinandchewin:coaster"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2C83D0326DAAA83F"]
+			id: "569DE0DF7384E42E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "73921200405B615E"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "54BDF26997AABB95"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "72F2DC7692312B93"
+				item: "brewinandchewin:tankard"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -16.5d
+		}
+		{
+			id: "7BE5EDA81BB01991"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C94D0EE11EB3ADA"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6B2391CF6A9EA404"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7EFC4761D996759C"
+				item: "brewinandchewin:beer"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -15.0d
+		}
+		{
+			id: "352B74D56849BD97"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "748314EB5BBD3BAC"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "54909281D897033C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "44794129612F8756"
+				item: "brewinandchewin:kombucha"
+				type: "item"
+			}]
+			x: -14.5d
+			y: -15.0d
+		}
+		{
+			id: "46E31BFC2A23955D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B8A6DAE6E51947D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "06EBFCE179F00862"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "27A31A098E43F82A"
+				item: "brewinandchewin:dread_nog"
+				type: "item"
+			}]
+			x: -14.5d
+			y: -14.0d
+		}
+		{
+			id: "6845443436D4A44B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "015A88F9B029533E"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "7F3A2A19075990AD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40E08C2CA1AA7BD0"
+				item: "brewinandchewin:withering_dross"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -13.0d
+		}
+		{
+			id: "5831AFBB8DC2231D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2A8C2C256315A53F"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "39C0391334405A29"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1CEDA06E98550BE5"
+				item: "brewinandchewin:red_rum"
+				type: "item"
+			}]
+			x: -14.5d
+			y: -13.0d
+		}
+		{
+			id: "5EEF2FDD39DA29CB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B7C9C3AE39B6158"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "3797FA988B4ECD7D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "535107220691A099"
+				item: "brewinandchewin:bloody_mary"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -15.0d
+		}
+		{
+			id: "3CB446258D15EF6B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0367665DC538D024"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "37CC049009E1F0B2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "411D0CD2251692F7"
+				item: "brewinandchewin:glittering_grenadine"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -15.0d
+		}
+		{
+			id: "444393E09C1ACF26"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3DAE93F3F21317E5"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4BC3A4BC9D4D8FE4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "08EB0A4689B2F73B"
+				item: "brewinandchewin:steel_toe_stout"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -14.0d
+		}
+		{
+			id: "5E9F9F447AEC07FE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2F27ADE7641B0C86"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "45CA17C798A33924"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1EDF9B5406D2C1F6"
+				item: "brewinandchewin:vodka"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -13.0d
+		}
+		{
+			id: "7A737D991FB8B607"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7575A1DEDEB6F4A1"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "3F139FC60B0A59D3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1B2A6A8978FAEE8C"
+				item: "brewinandchewin:mead"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -13.0d
+		}
+		{
+			id: "74FFA56C1994E373"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "33F4D5F575CA302A"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "20C739B0997B8B55"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "13B594B5CF4D38AB"
+				item: "brewinandchewin:rice_wine"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -16.5d
+		}
+		{
+			id: "5D11668952BD18FC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B5706F81B33F782"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "539937B1A3D2F9A7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2E92666C11A389D7"
+				item: "brewinandchewin:egg_grog"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -16.5d
+		}
+		{
+			id: "0C4A6BE7D5BB0CB3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D280B3E4CC161CF"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0FBA80E4AE75C0FB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "15DA2F3B754EAA44"
+				item: "brewinandchewin:strongroot_ale"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -17.5d
+		}
+		{
+			id: "31EA857347253CE0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "47F6B701A680E3DA"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "59A4D529CB1D1493"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "19528CE22DAF7EAB"
+				item: "brewinandchewin:saccharine_rum"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -17.5d
+		}
+		{
+			id: "1754FB6D491BAB3B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DF2F5C36BBD2473"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "2151D365313F5D8A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3509A1954D9922D2"
+				item: "brewinandchewin:pale_jane"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -17.5d
+		}
+		{
+			id: "311D52067506254A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "020B635A5FDB1DBE"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "7EECDA85700F2907"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7465271B32D0D46A"
+				item: "brewinandchewin:salty_folly"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -18.5d
+		}
+		{
+			id: "6A92152CD7477797"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40994BF89BE117C7"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "43656F8BFEF55E84"
+				item: "drinkbeer:beer_barrel"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["6A92152CD7477797"]
+			id: "0CE316AA3A1433DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "643B15F31869424D"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "10EED1A41C52B7BC"
+				item: "drinkbeer:bartending_table_normal"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["6A92152CD7477797"]
+			id: "47BCC88F76E40768"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63E64F7674B977DA"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "6B19B268F803452D"
+				item: "drinkbeer:recipe_board_package"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["6A92152CD7477797"]
+			id: "35D3E3A3C0451DE6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "340988B937731B80"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "79762E6CF81B2991"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C2C536C953F529A"
+				item: "drinkbeer:empty_beer_mug"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -17.0d
+		}
+		{
+			id: "29A4482BF8F9E005"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0A35353334D20D17"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "434C9F5995D013C2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7936E40E96AEB054"
+				item: "drinkbeer:beer_mug"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -17.0d
+		}
+		{
+			id: "21921B9C955321B9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "052A7AA6D2E810E9"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4DBAC57901C5681E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A00EB1D7436D983"
+				item: "drinkbeer:beer_mug_blaze_stout"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -17.0d
+		}
+		{
+			id: "2B36179A238F7FC8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E6A419B79E8624B"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6ECD8F30A5406B19"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0E971B19514749EE"
+				item: "drinkbeer:beer_mug_blaze_milk_stout"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -18.0d
+		}
+		{
+			id: "6F18A9082BD9C457"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "241DEB6F6DADAABE"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "7D6D7BAD0B1432A5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4354EABBD1CDB34A"
+				item: "drinkbeer:beer_mug_apple_lambic"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -18.0d
+		}
+		{
+			id: "132A1CD5C39B0CFE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5904BE403A324CA1"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "35AF6B6310AA1D0E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "295C0B5F9B460713"
+				item: "drinkbeer:beer_mug_sweet_berry_kriek"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -18.0d
+		}
+		{
+			id: "06F41C12AA898A32"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "61DE45D312182EB4"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "684AFDFBA05A4DB9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0916C5DC4BB5A608"
+				item: "drinkbeer:beer_mug_frothy_pink_eggnog"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -18.0d
+		}
+		{
+			id: "280A6784442C0CAC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3FF14CB710E16FDD"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "324DBDF00492BEA8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2EC03363BA18E7B8"
+				item: "drinkbeer:beer_mug_pumpkin_kvass"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -19.0d
+		}
+		{
+			id: "27B5415A5E177255"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "23166360218E27D7"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "064BABCB13DCEC54"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6B9610FE982E6BFB"
+				item: "drinkbeer:beer_mug_night_howl_kvass"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "0E54046014B73E64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53236F9F588B9F0D"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "03F26F0D13D047FF"
+				item: "drinkbeer:spice_blaze_paprika"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "40C49A3A8C93BB54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D8A39F33BA3C8C1"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6DB60DEF7F7326DF"
+				item: "drinkbeer:spice_dried_eglia_bud"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "69B40D698C2A0179"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "606263DEAB5CA3ED"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A51D50AA2B2A499"
+				item: "drinkbeer:spice_smoked_eglia_bud"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "2E51BEA41882DE55"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75E38612BFC99919"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C9422396A69106B"
+				item: "drinkbeer:spice_amethyst_nigella_seeds"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "40C83CE9B3295DBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6939D72652AB9CB9"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54E287CC69D58A12"
+				item: "drinkbeer:spice_citrine_nigella_seeds"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "57724F99EABB4CAE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5245E80E358F7C92"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "372CF3C56CE3C9CA"
+				item: "drinkbeer:spice_ice_mint"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "2F80B144E08848EE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E6C91E0A57EB49E"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EB81FDB0DB5A9DD"
+				item: "drinkbeer:spice_ice_patchouli"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "737F70887072217C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F7B61220F9726DF"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5781F0955C57A6BF"
+				item: "drinkbeer:spice_storm_shards"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -14.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "435F14799BD4EE76"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52314A21FDB301E8"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08AC2679B195C548"
+				item: "drinkbeer:spice_roasted_red_pine_nuts"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "0148726377068558"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09C927EA5E9FD9DF"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5732FCA89C4143FC"
+				item: "drinkbeer:spice_glace_goji_berries"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "4CFAC6AECAA0E395"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "350AF6F11AB206FF"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0CDDC4E1F332C22A"
+				item: "drinkbeer:spice_dried_selaginella"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "4146967D05CDA58A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "229133C12AFB0809"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "524CCEB8D2612918"
+				item: "drinkbeer:spice_golden_cinnamon_powder"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "4CB4EAFC3DC84291"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "521958D2E00FA55F"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FB2785FB8365CA8"
+				item: "drinkbeer:spice_silver_needle_white_tea"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "13B4A246CC683FFE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4920E0787AD5AE29"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1578D8820C1F623D"
+				item: "drinkbeer:spice_roasted_pecans"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["59E4353B8D3F49F0"]
+			id: "6A9809381BD1B3D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B1E80739007F6CE"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "310DC8E310BAE43C"
+				item: "drinkbeer:spice_frozen_persimmon"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -15.0d
+		}
+		{
+			description: [
+				"GUI界面中间小管子显示会告诉你目前这个陈酿桶的基液是什么液体或者需要什么液体："
+				"Apple Juice——苹果汁"
+				"无前缀的red/white grapejuice——普通葡萄汁"
+				"（red grapejuice和white grapejuice分别需要使用森罗酒馆的葡萄和青提葡萄）"
+				"Taiga前缀——针叶林葡萄汁"
+				"Jungle前缀——丛林葡萄汁 "
+				"Savanna前缀——热带葡萄汁"
+				"Crimson Red Grapejuice——赤铁葡萄汁（其实就是红色葡萄的葡萄汁）"
+				"Warped White Grapejuice——诡异葡萄汁"
+			]
+			id: "3D2711923BD0D484"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60E042F514756958"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "葡萄酒！"
+			tasks: [{
+				id: "1114AB9F83D5E0F5"
+				item: "vinery:fermentation_barrel"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"    将葡萄放入，通过踩踏制成对应的葡萄汁。"
+				"    葡萄汁使用葡萄酒瓶来盛装。"
+				"    各种红/白葡萄汁可以转换成葡萄汁桶，用于森罗酒馆的相关酿造！"
+			]
+			id: "2D797EA4FAC86176"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BFA7442EE5E6A78"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "6DAC7C3E5EACF624"
+				item: "vinery:grapevine_pot"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			description: ["右键下半侧才能打开界面"]
+			id: "55647E1A7E19C57B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "479AD47F484D4274"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "非常慢，如果需要苹果汁，记得放葡萄酒瓶"
+			tasks: [{
+				id: "5AC445F273CA5B8C"
+				item: "vinery:apple_press"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["55647E1A7E19C57B"]
+			id: "577DD7C054942220"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07AAE1D390BBC558"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2333CA368CBE94FE"
+				item: "vinery:apple_mash"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["577DD7C054942220"]
+			id: "633CE6001911CB50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4308121BDDA1A116"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0E73EB526F76FFA5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3E86E4D9F7455DCD"
+				item: "vinery:apple_juice"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["633CE6001911CB50"]
+			id: "286965D43C2D8575"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "76B4CE31D8539072"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6BA1F83DAD802A7B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2BAF00F7A8766329"
+				item: {
+					Count: 1
+					id: "vinery:apple_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["633CE6001911CB50"]
+			id: "37489108825A5FC3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B21F56F9D5D04EE"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "150D15FC4268D336"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2092047431F529F0"
+				item: {
+					Count: 1
+					id: "vinery:apple_cider"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			id: "5AFAF1673B08851F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4C5CF3FFC468919D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "67C26EB8DCD48F35"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "114C556D6D40E847"
+				item: "vinery:red_grapejuice"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			id: "149F8AD96ECE06F8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "767D404AB43F4EB7"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6885867F84C1372E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "616D7EB7DF993D63"
+				item: "vinery:red_taiga_grapejuice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			id: "2EA99FDF53413ABC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BBB6372198AD1B1"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "732F56730DF5281A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "14DB4B08511154D1"
+				item: "vinery:white_grapejuice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			id: "102D7EB881493CBD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08E94D8152E55A3A"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "5ECB5BB7DD11BA18"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5E92DE8C0904EB17"
+				item: "vinery:white_taiga_grapejuice"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			id: "42B25DF5E4291E47"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6BD62B5A07630763"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "22A8599BC5EFFE48"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2468412C41E61989"
+				item: "vinery:red_jungle_grapejuice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			id: "6BA4F80419435094"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D317448523BCF70"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "1F2311CF560A99BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2556AF6E9683252E"
+				item: "vinery:white_jungle_grapejuice"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -7.5d
+		}
+		{
+			id: "34FC134A1240C0B2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "455EB1A8D03C6402"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6A39D29D12C3615F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B7DC8F8F72C56E7"
+				item: "vinery:red_savanna_grapejuice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			id: "3777F004DD964632"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C1201A569C437FB"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0405D398B843EB2A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "532DD1E49E2CE028"
+				item: "vinery:white_savanna_grapejuice"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			id: "386D37E37502D096"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5131D3AF7413393F"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "18549A52B4DFA5F7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "791E2083F53EFEF2"
+				item: "vinery:wine_bottle"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2EA99FDF53413ABC"]
+			id: "024183252D22333D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38DCB85EE85987E9"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "60C1D785D798F10D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3E8B88E4E3A1917A"
+				item: {
+					Count: 1
+					id: "vinery:glowing_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2EA99FDF53413ABC"]
+			id: "726DF81A0F4D0CEF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7A7A84C0D1165378"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "09CB4E63C4E5C94A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1186E99A7FB0D5F1"
+				item: {
+					Count: 1
+					id: "vinery:solaris_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2EA99FDF53413ABC"]
+			id: "44BF842A69816819"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2779B1BB06475628"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "507961EACBD4B7CD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "185D100E8B940D50"
+				item: {
+					Count: 1
+					id: "vinery:mellohi_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2EA99FDF53413ABC"]
+			id: "063EC3C43667A0C4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "461FEC841CD62CB1"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "57682DBE461618AB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "373EA48F32776456"
+				item: {
+					Count: 1
+					id: "vinery:jellie_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			id: "456AB1CC15B8AAA4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6095AFFC33251F0E"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6A7AB796EA580609"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0C929B3E3207F5F7"
+				item: "nethervinery:crimson_grapejuice"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.5d
+		}
+		{
+			id: "3E650D27244A6634"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1BA3F0DC430BBE4E"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4824ABB52A4A6BE8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3C2DBFF87F92000B"
+				item: "nethervinery:warped_grapejuice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["456AB1CC15B8AAA4"]
+			id: "3AAD5743F7F0891D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C850414575933D2"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "5428557B91D2FEFB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58B9A3E9761E36B9"
+				item: {
+					Count: 1
+					id: "nethervinery:blazewine_pinot"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["456AB1CC15B8AAA4"]
+			id: "66349CDB5ABA25E2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "220B804FE4173B19"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "659A044D3DAAB8E3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0F78B713AD169D5F"
+				item: {
+					Count: 1
+					id: "nethervinery:netherite_nectar"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3E650D27244A6634"]
+			id: "17E066A29F254363"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0FF148891BB26DEB"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "26FE9F9B4D8008BE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "330C595C7F67CA34"
+				item: {
+					Count: 1
+					id: "nethervinery:ghastly_grenache"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["633CE6001911CB50"]
+			id: "451C19AA1BDB0F8B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3C504755440A81ED"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "22CA2B0C194246D9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A49E55C1E3C0354"
+				item: {
+					Count: 1
+					id: "vinery:mead"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["42B25DF5E4291E47"]
+			id: "61F306A56205BF55"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2C4BBF664C19A2E2"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "048185C9BF1CE6F0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1C8F155FC3A43A2D"
+				item: {
+					Count: 1
+					id: "vinery:magnetic_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["42B25DF5E4291E47"]
+			id: "45A585576605ECE0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BBEF59D3B0120F9"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "15DAF014B7950313"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "61906C696D805F73"
+				item: {
+					Count: 1
+					id: "vinery:stal_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["42B25DF5E4291E47"]
+			id: "3FF94944046FAB9B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "64433E14D0C63F06"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "1E86FEDCA9D8BE46"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5EACB926F9F3C75D"
+				item: {
+					Count: 1
+					id: "vinery:chenet_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "3151C6B49BB6DAC7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "369F0A6299735B40"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "361A3FFEFA5DA727"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1A7A263886A586A0"
+				item: {
+					Count: 1
+					id: "vinery:cherry_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "6CB00B2776E32C89"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18F1DFCB1DE8C202"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "471C8AB7D5348325"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "64D6FADDC10C859D"
+				item: {
+					Count: 1
+					id: "vinery:cristel_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "30C052554BA5940F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D713DFBC3C3C310"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "1AFABFF7175800B4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "49B39A8F2805C8F4"
+				item: {
+					Count: 1
+					id: "vinery:bottle_mojang_noir"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "22CF4D07A2A4CEB8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46EC58F87D277CDF"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6F6CD0AEFB391F1B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B27829578E27FCB"
+				item: {
+					Count: 1
+					id: "vinery:noir_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "0D132BE16EB2C4DB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3EC07DACBFBE2AF8"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0F5BBE7682F043F9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4947E508D8B17980"
+				item: {
+					Count: 1
+					id: "vinery:strad_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5AFAF1673B08851F"]
+			id: "5E031DAA7DB4AA0F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "050B16B961EB6CFA"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "073CB8BD21EF7692"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "31789516A86D61D2"
+				item: {
+					Count: 1
+					id: "vinery:red_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3777F004DD964632"]
+			id: "25F5EC50F5A137F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A0071768378EF7D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "66E34D95744EF38E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C9ABB8232583D05"
+				item: {
+					Count: 1
+					id: "vinery:kelp_cider"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6BA4F80419435094"]
+			id: "0013C2D4B379A3E2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "192AB824362490DF"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "086DF890D5E9112F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "23DE146AAEA709C8"
+				item: {
+					Count: 1
+					id: "vinery:villagers_fright"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3777F004DD964632"]
+			id: "1F32CEEC0912E1DD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4BD2EF80A59EFDBC"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4D39C525E4A621EB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "035CAA06AE50D4AB"
+				item: {
+					Count: 1
+					id: "vinery:creepers_crush"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["34FC134A1240C0B2"]
+			id: "4B79322CBBF02BF6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5601E0F83BABCC3C"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "77CA44B47AE2718A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A422117DC7050AF"
+				item: {
+					Count: 1
+					id: "vinery:jo_special_mixture"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["102D7EB881493CBD"]
+			id: "38C09B9D89F4A4E4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A5BF255857C9544"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "140A23D11C7DCED3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7006C22EC303B38F"
+				item: {
+					Count: 1
+					id: "vinery:aegis_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["102D7EB881493CBD"]
+			id: "4584BCF7AD540AB8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4B012905BDC8CD6A"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "00EF3AB7CBA61D8D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "52B30F618C04CD0B"
+				item: {
+					Count: 1
+					id: "vinery:eiswein"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6BA4F80419435094"]
+			id: "60C11F9364811B22"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6EA51536543B9E67"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "340C2F1B692464BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "272948F90D89F456"
+				item: {
+					Count: 1
+					id: "vinery:clark_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["149F8AD96ECE06F8"]
+			id: "1C74BD8692BB1B20"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D9856331D8A99C3"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "190E54A27FF968F8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "16262AFA900BCF43"
+				item: {
+					Count: 1
+					id: "vinery:chorus_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["149F8AD96ECE06F8"]
+			id: "47E6C9C5807EF659"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2AFA163584722C6C"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "064E41317D88CE22"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "633030BA25E062EA"
+				item: {
+					Count: 1
+					id: "vinery:bolvar_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["34FC134A1240C0B2"]
+			id: "49F2736FAE10F8F6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "011388E7F3259F4F"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "131223DA313A6A10"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					id: "35BB90ADB8DFA5DC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1EE322DB396AB4DC"
+				item: {
+					Count: 1
+					id: "vinery:lilitu_wine"
+					tag: {
+						Year: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			id: "5C82CDC51C024AF9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E13CA235F8A9296"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "54D67D0EF1CEEAAA"
+				item: "kitchenkarrot:brewing_barrel"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "6B530596E48A0CC9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0AAA690F72251AB6"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4789C6619053FBC7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0AE130B595CF55F8"
+				item: "kitchenkarrot:iced_melon_lager"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "33D50453D3EE7671"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3A57B58B4663E1CB"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0D57354E4F5E0E79"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B4926EAD2AB0130"
+				item: "kitchenkarrot:glow_berry_lager"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "44A228DAF4857508"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74997F32E4651400"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "42258060612E59BC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4D25DC6A96060F72"
+				item: "kitchenkarrot:acorn_wine"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "624E212A5000CA57"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "75DDF5D477FEE688"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0A28D5261DE55A5E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "59B40232669C9CD2"
+				item: "kitchenkarrot:mead"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "30F2024D5690D06C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4F77B0FEDE5F8929"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4D3A1B91D91BBF85"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "16CF24A6D6103E1A"
+				item: "kitchenkarrot:rum"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C82CDC51C024AF9"]
+			id: "28841FBDD104C731"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "62F08656DF27B15F"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6D80A76F76CE466B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "65988D528B590D42"
+				item: "kitchenkarrot:vodka"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			id: "5C98AEE8A24FCBEE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1366661268C719B7"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "鸡尾酒！"
+			tasks: [{
+				id: "0AFB63692A67FA2C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 12
+						}
+					}
+					id: "kitchenkarrot:shaker"
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: -13.5d
+		}
+		{
+			id: "2D250DF9A33FB7C6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "26ADEBE6688FDD29"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "7A49DDED637243F5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7708B751D69182D6"
+				item: "kitchenkarrot:acorn_wine_base"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			id: "553916B059D1AEFF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6EDFB3E1B2B3B650"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "32A7A2FDB50C4BC8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3482F1A6B0884667"
+				item: "kitchenkarrot:mead_base"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.5d
+		}
+		{
+			id: "57383BA44274DE06"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "02552E1FDD13E9CF"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "2ED38FD13A43F635"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "35937B35062A90DB"
+				item: "kitchenkarrot:vodka_base"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.5d
+		}
+		{
+			id: "75DB88B5F8C2C3FB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "352F591C78C70F76"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6C0E7DEC0C41385D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "22E4B2D9F7B21EDD"
+				item: "kitchenkarrot:rum_base"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -7.5d
+		}
+		{
+			id: "36A95C1CA47996EF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "783B6CA521A29C7E"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "550748A6632CE653"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "75FD2713C2A0D950"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/milk_acorn_wine"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.5d
+			y: -13.0d
+		}
+		{
+			id: "54FD52BB978DC05B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "239413E5ABA5187D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "79034D13CD461AE4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5555617E3F56B58C"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:unknown"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 8.5d
+			y: -12.5d
+		}
+		{
+			id: "6D137E51B43A5A71"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "22AADEFB3F020276"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6CB837FD0EB89809"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6FACD95A72C471F2"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/july_21"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -12.5d
+		}
+		{
+			id: "3DC935C46DAF5518"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "36C161BF4A97DF82"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "71A4A56654CD9FA7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2A84A853C581A620"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/sweet_berry_martini"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -13.0d
+		}
+		{
+			id: "49A2AD7AA1776C88"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70FB1731D0402EE9"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "37114BDD6CF776B1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "194AD19E97E8EEC6"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/tsundere_heroine"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.5d
+			y: -14.0d
+		}
+		{
+			id: "56BD1D75CC4E7F18"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2EF4B084399A9344"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "4514F431DF04F0BE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D506696B28E3A2E"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/birch_sap_vodka"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 8.5d
+			y: -14.5d
+		}
+		{
+			id: "7A64F99A328EFF7D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "77AB5273A16C5CDA"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "2BC8715E02C36898"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7ED8336DF3F4632C"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/red_lizard"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -14.5d
+		}
+		{
+			id: "588728C3967A8C46"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "095102F3EDFA726B"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "7BAB14008EA56267"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "43971E0ECD74D538"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/second_guess"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -14.0d
+		}
+		{
+			id: "28245BEAB3AF5425"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0323985B73B7AF1C"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "19D1CD629583CA59"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58F1B793CC735B3F"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/light_yellow_firefly"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.5d
+			y: -15.5d
+		}
+		{
+			id: "15782B078873F5D5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52E182834C67DC09"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "5E210D20E8437325"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "66724E08286AC83F"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/black_pearl"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 8.5d
+			y: -15.5d
+		}
+		{
+			id: "00A02A84F59F1B96"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1391C1C515CC5DAC"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "5D19C847A337D90A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6718C40E5107BE57"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/slimy_ball"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -15.5d
+		}
+		{
+			id: "7C99FCB8F2944504"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2748D71F39D795B6"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "3150EEC2F37D2FCF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6901D15B20361534"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/mushy_sunset"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -15.5d
+		}
+		{
+			id: "42664FCC1E6FADB1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D9D4CCCBC59E0C6"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "21CAE3FD5223E99D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2656E1784679BFCF"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/sculked_garden"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.5d
+			y: -16.5d
+		}
+		{
+			id: "2C045B1F56EEFCC4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B753CAC444910BB"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "52F0EE26F65BEAFF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "59D7A668DCFD5BDA"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/tears_of_stanley"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 8.5d
+			y: -16.5d
+		}
+		{
+			id: "5C8CE6B4EC2F605E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A433668072F2D91"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0609EF31CA9C8EF6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5BA0410373D506B6"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/yura_punk"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -16.5d
+		}
+		{
+			id: "3EA97C2C8543CABF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C7E47F57B3153FE"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "34B87D0789EAD1CF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2AF717F6369A4330"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/bane_of_arthropods"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -16.5d
+		}
+		{
+			id: "3A332F89EA7720B2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2E91B8F36876503D"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "66B309766616DC1D"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					id: "5A37ADA872BFD288"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "05F66CBE828A5C99"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/nebula_chronicles"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 6.5d
+			y: -14.5d
+		}
+		{
+			id: "427E8D509E3F246A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "750180AEA93AE3D0"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "5F485AFA142342AF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3DF28C1235C9DDE9"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/shanghai_beach"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -14.5d
+		}
+		{
+			id: "1F8749755AACFA12"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3AC763A9AE04105C"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "63CE17370C5BD075"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3C79F94D7BE38D5E"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/jacks_story"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 6.5d
+			y: -15.5d
+		}
+		{
+			id: "397CA6F7D5A6F486"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0C0CD06A649B2BFB"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "214E26DDFDDBE103"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					id: "6FB0FA634E258672"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "44E92DD91CD0AB0B"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/twilight_forest"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -15.5d
+		}
+		{
+			id: "41569ED22553524B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "275C453E6E483BEE"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "2ECCC3E19F24A865"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B1F66F30CF52489"
+				item: {
+					Count: 1
+					id: "kitchenkarrot:cocktail"
+					tag: {
+						cocktail: "kitchenkarrot:cocktails/shooting_star"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.0d
+			y: -17.5d
+		}
+		{
+			id: "4287AC639CCD8FB9"
+			rewards: [{
+				id: "002612840602A64E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "720B0924240FA4EE"
+				title: "六种酿酒方式各有不同。"
+				type: "checkmark"
+			}]
+			title: "开一个酿酒厂！"
+			x: -1.5d
+			y: -11.0d
+		}
+		{
+			description: [
+				"    魔凝机分为能量槽（左侧）、输入槽（中间四格）、容器槽和成品槽（右侧）。"
+				"    能量槽放入青金石后会对上方能量条进行充能，充满需消耗三颗青金石，制作食物时会消耗能量；魔凝机的配方是无序的，如果材料包含容器（例如：奶桶），则制作完成后空容器会从顶部排出；从顶部可向输入槽输入物品，从侧面可向容器槽或能量槽输入物品（容器槽三个面、能量槽一个面），而从底部可输出成品"
+			]
+			id: "4DE55F3311D6E508"
+			shape: "gear"
+			tasks: [{
+				id: "3701B1281F9A55C0"
+				item: "immortalers_delight:enchantal_cooler"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "675C38B9B2D2907F"
+			rewards: [
+				{
+					id: "73D22A28CD7FF163"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "49538D2F79091D79"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "60941F88E776E78E"
+				item: "immortalers_delight:sparrow_wine"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "75ADC3C9356C42FB"
+			rewards: [
+				{
+					id: "1C8CC9358D6D1B4B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "29D840670256A5E5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "30F8B2F6E5C55F90"
+				item: "immortalers_delight:green_tea_fizz"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "42B980B2156878FC"
+			rewards: [
+				{
+					id: "389303F58259A7CB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "22B9387D04CFCFF3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "49307573ADB3BD1F"
+				item: "immortalers_delight:dragon_slaying_art"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "7B3A3B1C19F64D9E"
+			rewards: [
+				{
+					id: "37D3B623A8A3763C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4944FA3D2F1DA1FB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B0BA78593D5CB37"
+				item: "immortalers_delight:morning_fizz"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "195ED8ABEC71FB8B"
+			rewards: [
+				{
+					id: "12C2DF477AC58148"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "13775D5713468507"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5D8938893B84D266"
+				item: "immortalers_delight:glistering_fizz"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4DE55F3311D6E508"]
+			id: "1E83E27470B9BE60"
+			rewards: [
+				{
+					id: "44837F4C269065AA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0D2319ABBCC869E5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "10C4C3E604FA5BD4"
+				item: "immortalers_delight:sextlotus_fizz"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"    在野外的树下生成，生成逻辑与原版的蜂巢一致。"
+				"    种植在藤架下方，会向上攀爬，长出葡萄，藤架可以搭建成任意形状。"
+			]
+			id: "38BC7926DBA98201"
+			shape: "gear"
+			tasks: [{
+				id: "30FD4C1A570CF618"
+				item: "kaleidoscope_tavern:grapevine"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			id: "4FAA1C6B05BAD75B"
+			subtitle: "用于种植葡萄"
+			tasks: [{
+				id: "11DC2E0216F4F99A"
+				item: "kaleidoscope_tavern:trellis"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			description: [
+				"    将红葡萄放入（葡萄/丛林红葡萄/针叶林红葡萄/热带草原红葡萄）放入，踩踏即可制成葡萄汁，用桶盛出。"
+				"    桶装葡萄汁视为四种红葡萄汁的混合，可以与任意一种瓶装红葡萄汁进行转换。"
+			]
+			id: "1A983AE37EA32EF9"
+			tasks: [{
+				id: "48482BB24201FA92"
+				item: "kaleidoscope_tavern:pressing_tub"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			description: [
+				"    首先查看对应酒的配方，先倒入需要的液体，再按照配方放入配料（配方错误则会酿出醋），关闭桶盖，再右键桶身即可开始酿造，时间越长，酿出酒的品质越高。"
+				"    在桶正面的小孔放置龙头，下方放置一个空瓶，即可将酿成的酒接出。"
+			]
+			icon: "kaleidoscope_tavern:barrel"
+			id: "02AD495976C5A3BA"
+			tasks: [
+				{
+					id: "0F998D98C63600D0"
+					item: "kaleidoscope_tavern:barrel"
+					type: "item"
+				}
+				{
+					id: "7F4621E12EA19B5D"
+					item: "kaleidoscope_tavern:tap"
+					type: "item"
+				}
+				{
+					id: "7C5A33C2C943060E"
+					item: "kaleidoscope_tavern:empty_bottle"
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			id: "1AB0CCEA91A29A63"
+			subtitle: "可供爬上酒桶"
+			tasks: [{
+				id: "0925B2DCCC540DE1"
+				item: "kaleidoscope_tavern:stepladder"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			id: "1474D3AED96E3F12"
+			rewards: [{
+				count: 4
+				id: "4E8BA9DA8B94FAEB"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5961C8B02751B295"
+				item: "kaleidoscope_world_liquor:maotai"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38BC7926DBA98201"]
+			id: "76DD919996CD272D"
+			rewards: [{
+				count: 4
+				id: "78233210794F849C"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B27A06BD3AC758F"
+				item: "kaleidoscope_world_liquor:bombay_sapphire_gin"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6A92152CD7477797"]
+			id: "59E4353B8D3F49F0"
+			shape: "gear"
+			subtitle: "此模组所有的小木碟子装的调料只可通过易货箱随机购买获得"
+			tasks: [{
+				id: "649EF9D10E900D3B"
+				item: "drinkbeer:trade_box_normal"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -15.0d
+		}
+	]
+	subtitle: [
+		"&l&n鼠标悬停在食材上面按B键即可跳转到百科页面！"
+		"&l&n部分食材若任务书有具体的获取说明，请先以任务书为准！"
+	]
+	title: "酒林诗韵"
+}

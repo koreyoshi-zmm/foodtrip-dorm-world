@@ -1,0 +1,11 @@
+{
+"item.sellingbin.error": "§6错误的物品",
+"block.sellingbin.error": "§6错误的方块",
+"block.sellingbin.selling_bin": "§f\uDB80\uDCB6 §6出售此商品可获得  §r",
+"block.sellingbin.selling_bin.wood": "§6木制出货箱",
+"block.sellingbin.selling_bin.redstone": "§6红石出货箱",
+"block.sellingbin.selling_bin.iron": "§6铁制出货箱",
+"block.sellingbin.selling_bin.diamond": "§6钻石出货箱",
+"block.sellingbin.selling_bin.netherite": "§6下界合金出货箱",
+"container.selling_bin": "§6出货箱"
+}

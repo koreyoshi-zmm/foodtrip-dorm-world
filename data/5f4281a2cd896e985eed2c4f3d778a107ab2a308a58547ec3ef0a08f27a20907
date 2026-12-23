@@ -1,0 +1,212 @@
+
+[fixes]
+
+	[fixes.minecraft]
+
+		[fixes.minecraft.network]
+			#Dedicated server only: extend login, read and keep-alive response timeouts; preserve normal heartbeat cadence.
+			extendTimeouts = true
+			#Login deadline in nominal server seconds (20 ticks each).
+			#Range: 30 ~ 3600
+			loginTimeoutSeconds = 120
+			#Socket read timeout for new connections, in seconds; applies after restart or reconnect.
+			#Range: 30 ~ 3600
+			readTimeoutSeconds = 120
+			#Maximum wait for a keep-alive reply, in seconds; does not delay normal heartbeat requests.
+			#Range: 15 ~ 3600
+			keepAliveTimeoutSeconds = 120
+			#Dedicated server only: raise bounded receive limits, without changing VarInt/VarLong or 21-bit frame encoding.
+			extendInboundLimits = true
+			#Range: 8388608 ~ 67108864
+			maxInboundDecompressedBytes = 33554432
+			#Receive payload limit; also capped by maxInboundDecompressedBytes. Client must already support sending the payload.
+			#Range: 1048576 ~ 67108864
+			maxInboundPayloadBytes = 4194304
+			#NBT accounting quota for network reads only; not a limit on compressed wire bytes.
+			#Range: 2097152 ~ 67108864
+			maxInboundNbtBytes = 8388608
+			#Split encoded PLAY packets only for peers advertising Forge's existing forge:split channel; no extra client mod required.
+			splitOutboundPackets = true
+			#Original packet bytes per fragment; leaves space for Forge's payload header.
+			#Range: 16384 ~ 1048570
+			outboundFragmentBytes = 1000000
+			#Bounded encoded size before splitting; does not bypass client NBT/string/payload checks or support LOGIN splitting.
+			#Range: 8388608 ~ 67108864
+			maxOutboundPacketBytes = 33554432
+
+	[fixes.bosses_rise]
+		#Stops an expired Yeti leap-smash particle ring from growing without bounds.
+		#Also prevents its cosmetic block sampling from loading new chunks.
+		yetiLeapSmashBounds = true
+
+	[fixes.chapter_of_yuusha_3_core]
+		#Clamps Nine Sword Books levels and prevents the small level from incrementing past its cap.
+		nineSwordLevelBounds = true
+
+[optimize]
+
+	[optimize.vanilla]
+		#Skips BiomeManager distance calculations that cannot beat the current nearest biome.
+		optimizeBiomeLookup = true
+		#Caches immutable per-type recipe lists and rebuilds them after recipe reloads.
+		optimizeRecipeLookup = true
+		#Propagates state changes across straight powered-rail lanes in one update.
+		#Experimental because this changes powered-rail update behavior.
+		experimentalOptimizePoweredRails = true
+		#Experimental straight-lane propagation distance; never exceeds vanilla's limit of 8.
+		#Range: 1 ~ 8
+		poweredRailPowerLimit = 8
+		#Reuses the immutable wheat item set used by villager-to-villager trading.
+		optimizeVillagerTradeAllocations = true
+		#Ticks mob goal selectors less often as their distance from the nearest player increases.
+		throttleMobGoals = true
+		#Player distance, in blocks, where mob goal throttling starts.
+		#Range: 1 ~ 256
+		mobGoalThrottleStartDistance = 45
+		#Maximum interval, in ticks, between throttled mob goal-selector updates.
+		#Range: 1 ~ 200
+		mobGoalMaxTickInterval = 20
+		#Right shift applied to squared player distance when calculating the goal tick interval.
+		#Range: 1 ~ 16
+		mobGoalDistanceShift = 8
+		#Keeps revisited chunks loaded temporarily and force-loads chunks after prolonged player use.
+		#Expired temporary tickets are reclaimed only while the loaded-chunk count is under pressure.
+		enableChunkRetention = true
+		#Player presence required before a visited chunk receives a temporary retention ticket.
+		#Range: 1 ~ 86400
+		chunkRetentionShortStaySeconds = 60
+		#How long a temporary retention ticket remains after the last visit.
+		#Range: 1 ~ 86400
+		chunkRetentionRevisitGraceSeconds = 300
+		#Total player presence required before a chunk is permanently force-loaded.
+		#Range: 60 ~ 604800
+		chunkRetentionWhitelistSeconds = 3600
+		#Loaded-chunk threshold at which expired temporary retention tickets are reclaimed.
+		#Range: 0 ~ 200000
+		chunkRetentionMinLoadedChunks = 2000
+		#Maximum number of tracked chunk states inspected in one maintenance pass.
+		#Range: 1 ~ 65536
+		chunkRetentionMaintenanceScanBudget = 256
+		#Interval, in server ticks, between chunk-retention maintenance passes.
+		#Range: 1 ~ 1200
+		chunkRetentionMaintenanceIntervalTicks = 20
+		#Unsafe: skips vanilla's collision-free portal exit search.
+		#This can place entities inside blocks; disable it if portal exits behave incorrectly.
+		unsafeSkipPortalCollisionSearch = true
+		#Temporarily caches empty LookAtPlayerGoal and AvoidEntityGoal entity searches.
+		cacheFailedAiQueries = true
+		#Cooldown, in ticks, before a failed AI search is attempted again.
+		#Range: 1 ~ 200
+		aiQueryFailureCooldownTicks = 5
+
+	[optimize.friendsandfoes]
+		#Removes avoidable allocations and block lookups from Glare dark-spot
+		#and glow-berry searches while preserving the original candidate order.
+		optimizeGlareSearches = true
+		#Avoids rewriting unchanged Glare memories and recalculating the same
+		#Brain activity selection every tick.
+		optimizeGlareBrainState = true
+		#Scans the Glare's Brain sensors less often while no living player is nearby.
+		#Navigation, movement, collision, memories, and running behaviors still tick normally.
+		throttleGlareSensors = true
+		#Player distance, in blocks, beyond which Glare sensors are throttled.
+		#Range: 1 ~ 256
+		glareSensorThrottleStartDistance = 48
+		#Minimum interval, in ticks, between completed sensor scans for a distant Glare.
+		#Vanilla and Friends&Foes Glare sensors normally scan every 20 ticks.
+		#Range: 20 ~ 1200
+		glareFarSensorScanIntervalTicks = 60
+
+	[optimize.dried_ghast]
+		#Moves a leashed Happy Ghast directly toward its nearby leash holder.
+		#This avoids rebuilding an expensive three-dimensional flying path every tick.
+		optimizeLeashMovement = true
+
+	[optimize.immersiveengineering]
+		#Indexes Immersive Engineering wire connectors by ChunkPos so chunk watch/unwatch
+		#sync does not scan every ConnectionPoint in the dimension.
+		optimizeWireChunkIndex = true
+		#Keeps a local wire network's empty next-tick task list instead of replacing it
+		#with a new list on every tick. Handlers are still updated first and queued tasks
+		#keep their original order and next-tick timing.
+		reuseEmptyWireTaskQueue = true
+		#Reuses the per-tick snapshot array of local wire networks while their number is
+		#unchanged. Nested updates always take a fresh snapshot.
+		reuseWireNetSnapshot = true
+		#Skips replacing the per-tick energy transfer statistics maps of a wire network
+		#while both are empty and no reference to them has been handed out.
+		#Maps are never cleared or shared between ticks that transferred energy.
+		skipIdleEnergyTransferMaps = true
+		#Indexes excavator mineral veins by grid cell, and makes a newly generated vein drop only
+		#the cached mineral info of the columns it covers instead of the whole cache.
+		#Lookups still use the original distance test and vein order, so results are unchanged.
+		indexExcavatorVeins = true
+
+	[optimize.securitycraft]
+		#Discards a security camera entity when the viewing player's camera is switched away from it
+		#outside SecurityCraft (teleports, sneaking, other mods), and releases securitycraft entity
+		#chunk tickets whose camera entity has been missing for two checks in a row (30 s apart).
+		releaseOrphanedCameraChunks = true
+
+	[optimize.pipez]
+		#Counts the remaining non-full destinations of a round-robin fluid transfer
+		#instead of rescanning every destination on each step. Nothing is cached between calls.
+		optimizeFluidEqualDistribution = true
+
+	[optimize.advancedLootInfo]
+		#Limits oversized AdvancedLootInfo synchronization payloads.
+		#Players receive an empty AdvancedLootInfo data set when the limit is exceeded.
+		limitSyncEnabled = true
+		#Maximum number of 32 KiB compressed AdvancedLootInfo chunks sent to one player.
+		#A payload with more chunks is replaced with an empty data set.
+		#Range: > 1
+		maxSyncChunks = 8
+
+	[optimize.chapter_of_yuusha_3_core]
+		#Reuses a one-tick Curios equipment snapshot for repeated Chapter queries.
+		cacheCurioLookups = true
+		#Limits Chapter's block-break and liquid-transformation visual-effect broadcasts.
+		#Gameplay block changes are not affected.
+		limitEffectPacketBroadcasts = true
+		#Maximum evenly sampled block positions in a supported Chapter effect packet.
+		#Range: > 1
+		maxEffectPacketPositions = 96
+		#Maximum broadcast radius, in blocks, for supported Chapter effect packets.
+		#Range: 0.0 ~ 1.7976931348623157E308
+		maxEffectBroadcastRadius = 24.0
+
+	[optimize.infinite_abyss]
+		#Runs legacy Infinite Abyss's global timer only once per server tick in the Overworld.
+		#Also throttles its all-player SavedData synchronization.
+		optimizeGlobalTimer = true
+		#Minimum ticks between Infinite Abyss global-timer broadcasts.
+		#Range: > 1
+		globalTimerSyncIntervalTicks = 20
+
+	[optimize.l2tabs]
+		#Skips repeated L2Tabs player self-sync attribute-name packets whose complete payload is unchanged.
+		#Tracking-entity broadcasts are preserved because their recipient set can change.
+		deduplicateAttributeSync = true
+
+	[optimize.moonstone]
+		#Caches each entity's equipped Curios item set for one game tick.
+		cacheCurioLookups = true
+
+	[optimize.relics]
+
+		[optimize.relics.midnightRobe]
+			#Reduces the Midnight Robe particle ring's server collision checks and packets.
+			#Samples remain evenly distributed around the complete ring.
+			optimizeParticles = true
+			#Number of ticks between optimized Midnight Robe particle rings.
+			#Range: > 1
+			particleIntervalTicks = 5
+			#Maximum evenly spaced samples in each optimized Midnight Robe particle ring.
+			#Range: 1 ~ 4096
+			particleSamples = 32
+
+	[optimize.rough_blade]
+		#Skips repeated Rough Blade player-variable packets when the complete NBT payload is unchanged.
+		#Login, respawn, cloning, and dimension-change synchronization is always preserved.
+		deduplicatePlayerVariableSync = true
+

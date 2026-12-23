@@ -1,0 +1,149 @@
+
+{
+	"content": {
+
+
+        "cleric_rew_glowstone": {
+            "type": "item",
+			
+            "content": "more_critters:shark_tooth",
+            "amount": {
+                "min": 1,
+                "max": 8
+            },
+            "unitWorth": 1000
+        },
+
+        "cleric_rew_ghast_tear": {
+            "type": "item",
+            
+            "content": "more_critters:blossombush_seed",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000
+        },
+
+        "cleric_rew_ender_pearl": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "savage_and_ravage:creeper_spores",
+            "amount": {
+                "min": 1,
+                "max": 8
+            },
+            "unitWorth": 2000
+        },
+
+
+        "cleric_rew_xp_bottle": {
+            "type": "item",
+			"rarity": "RARE",
+            "content": "minecraft:experience_bottle",
+            "amount": {
+                "min": 1,
+                "max": 16
+            },
+            "unitWorth": 100.0
+        },
+
+        "cleric_rew_ender_pearl_bargain": {
+            "type": "item",
+			"rarity": "EPIC",
+            "content": "more_critters:sculk_essence",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2500
+        },
+
+        
+        "cleric_rew_ender_dragon_breath": {
+            "type": "item",
+			"rarity": "RARE",
+            "content": "minecraft:dragon_breath",  
+            "amount": {
+                "min": 4,
+                "max": 8
+            },
+            "unitWorth": 500
+        },
+        "cleric_rew_ender_astral_dust": {
+            "type": "item",
+			"rarity": "EPIC",
+            "content": "obscure_api:astral_dust",  
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 1000
+        },
+        "cleric_rew_ender_rose_core": {
+            "type": "item",
+			"rarity": "RARE",
+            "content": "makit_better:rose_core",  
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 1000
+        },
+        "cleric_rew_ender_wicked_wax": {
+            "type": "item",
+			
+            "content": "species:wicked_wax",  
+            "amount": {
+                "min": 4,
+                "max": 8
+            },
+            "unitWorth": 300
+        },
+        "cleric_rew_ender_lichen_cordyceps": {
+            "type": "item",
+			"rarity": "COMMON",
+            "content": "galosphere:lichen_cordyceps",  
+            "amount": {
+                "min": 4,
+                "max": 8
+            },
+            "unitWorth": 200
+        },
+        "cleric_rew_ender_wisp_bottle": {
+            "type": "item",
+			
+            "content": "netherexp:wisp_bottle",  
+            "amount": {
+                "min": 1,
+                "max": 8
+            },
+            "unitWorth": 500
+        },
+        "cleric_rew_heart_voice_pendant": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "dream_relics:heart_voice_pendant",  
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 5000
+        },
+        "cleric_rew_ender_abandoned_core'": {
+            "type": "item",
+			"rarity": "EPIC",
+            "content": "exquisito:abandoned_core",  
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3000
+        }
+
+
+ 
+
+	}
+
+}

@@ -1,0 +1,8 @@
+#This file stores configuration options for Iris, such as the currently active shaderpack
+#Mon Dec 21 01:46:20 CST 2026
+colorSpace=SRGB
+disableUpdateMessage=false
+enableDebugOptions=false
+enableShaders=false
+maxShadowRenderDistance=4
+shaderPack=Photon-GAMS-fix-GGTU.zip

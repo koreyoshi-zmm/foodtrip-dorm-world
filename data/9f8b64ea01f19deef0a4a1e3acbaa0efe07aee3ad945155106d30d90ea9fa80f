@@ -1,0 +1,1618 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "staple"
+	group: "5D0E5C1B9C47EF62"
+	icon: "minecraft:bread"
+	id: "213B4DBA8216B407"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f面食食材树·小麦"
+				"&7获取：破坏草丛得&f小麦种子&r，在耕地上种植，成熟后收获小麦。"
+			]
+			id: "15A218F382D439B2"
+			rewards: [{
+				id: "02A159B452EE478A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·小麦"
+			tasks: [{
+				id: "1A21025159A853AB"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "小麦"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15A218F382D439B2"]
+			description: ["&7获取：工作台无序合成&f小麦×3+鸡蛋&r → 小麦面团×3。"]
+			id: "58F22FD583FF065F"
+			rewards: [{
+				id: "0451D41C1037DEA4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "76E0308E49836577"
+				item: "farmersdelight:wheat_dough"
+				type: "item"
+			}]
+			title: "小麦面团"
+			x: -3.0d
+			y: 1.2d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b熔炉/熏炉&r烤制。"
+				"&f材料获取：&7小麦面团。"
+			]
+			id: "25B48D29AE6331F5"
+			rewards: [
+				{
+					id: "42D622659918B6C3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7BB06960B012635E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "177304790F753DC7"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			title: "面包"
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["15A218F382D439B2"]
+			description: ["&f获取：&b工作台&r合成&f牛奶+小麦&r（需牛奶桶/奶瓶）。"]
+			id: "433111A71D8BBD9D"
+			rewards: [{
+				id: "6A4C7B5D62638400"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "半成品"
+			tasks: [{
+				id: "7A0BFCF300DA09B7"
+				item: "farmersdelight:pie_crust"
+				type: "item"
+			}]
+			title: "派皮"
+			x: -3.0d
+			y: 2.3d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7小麦×3、派皮、苹果×3、糖。"
+			]
+			id: "56B56BA05C2C3492"
+			rewards: [
+				{
+					id: "33A0911ABFF91576"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "78A4C23444FF133C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "47D1571340A7B0F0"
+				item: "farmersdelight:apple_pie"
+				type: "item"
+			}]
+			title: "苹果派"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7可可豆×3、牛奶×3、糖、派皮。"
+			]
+			id: "4B276789ACA3B409"
+			rewards: [
+				{
+					id: "59042CA2CF8AFC69"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "558EFA0DE478CD7F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "0092B68EAECC9088"
+				item: "farmersdelight:chocolate_pie"
+				type: "item"
+			}]
+			title: "巧克力派"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。&8[KJS新增]"
+				"&f材料获取：&7面团、草莓酱(bakery)、牛奶。"
+			]
+			id: "46AF706E2A4ED5BE"
+			rewards: [
+				{
+					id: "2D708F9FC941E43E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "17F34A0B9E118E96"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮"
+			tasks: [{
+				id: "6E9B88FABD91C853"
+				item: "collectorsreap:strawberry_jam_bun"
+				type: "item"
+			}]
+			title: "草莓酱包"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。&8[KJS新增]"
+				"&f材料获取：&7鸡蛋×2、牛奶、面团。"
+			]
+			id: "3C8EA0C097925547"
+			rewards: [
+				{
+					id: "2D70F405A2EA282D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "060FC1862820FC56"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮"
+			tasks: [{
+				id: "3125B0F33D40CA6C"
+				item: "casualness_delight:yorkshire_pudding"
+				type: "item"
+			}]
+			title: "约克郡布丁"
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&f主食食材树·稻穗"
+				"&7获取：在稻田中种植&f稻&r（野生稻破坏也可得），成熟后收获稻穗。"
+			]
+			id: "4B1E44B894C15533"
+			rewards: [{
+				id: "2BFEA69B308D95FE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·稻穗"
+			tasks: [{
+				id: "0AB3A6146F198750"
+				item: "farmersdelight:rice_panicle"
+				type: "item"
+			}]
+			title: "稻穗"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B1E44B894C15533"]
+			description: ["&7获取：&f砧板+小刀&r切稻穗 → &f大米+稻草&r。"]
+			id: "1A9000DDA61FB357"
+			rewards: [{
+				id: "331BAF86341A6625"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "222D7E724E0F4F72"
+				item: "farmersdelight:rice"
+				type: "item"
+			}]
+			title: "大米"
+			x: 4.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&f材料获取：&7大米。"
+			]
+			id: "30F8664956539AC9"
+			rewards: [{
+				id: "4B01DDF3B1DB6411"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "煨煮"
+			tasks: [{
+				id: "1ECA06513066509E"
+				item: "farmersdelight:cooked_rice"
+				type: "item"
+			}]
+			title: "熟米饭"
+			x: 4.0d
+			y: 2.3d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。&8[KJS改：需玉米]"
+				"&f材料获取：&7鸡蛋、洋葱、胡萝卜、玉米、大米。"
+			]
+			id: "75F9075DA294D9BD"
+			rewards: [
+				{
+					id: "0C013937CBEA791D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "13314803912D3A79"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炒制"
+			tasks: [{
+				id: "5501DB311F4A77E5"
+				item: "farmersdelight:fried_rice"
+				type: "item"
+			}]
+			title: "炒饭"
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源、碗)。"
+				"&f材料获取：&7大米、虾、番茄、鱿鱼须、鸡蛋。"
+			]
+			id: "1C296998BC816541"
+			rewards: [
+				{
+					id: "441F3B03C5FCBBAE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1525E05E29AAFB2F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煨煮"
+			tasks: [{
+				id: "3B0496D6BFC09CDF"
+				item: "oceanic_delight:shrimp_rice"
+				type: "item"
+			}]
+			title: "虾仁饭"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源、平底锅)。"
+				"&f材料获取：&7大米×2、虾、番茄、生鸡肉。"
+			]
+			id: "1A549DA612160FE8"
+			rewards: [
+				{
+					id: "1879FEE324844615"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6DCF5AF25DAE5CE2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎焖"
+			tasks: [{
+				id: "14364C4B5003115E"
+				item: "oceanic_delight:paella_plate"
+				type: "item"
+			}]
+			title: "西班牙海鲜饭"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7三文鱼籽、熟米饭×3、干海带×3。"
+			]
+			id: "371658E0F3A76B4A"
+			rewards: [
+				{
+					id: "0F7CFEC3546E2F5F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4594FFCEB862D386"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "寿司"
+			tasks: [{
+				id: "0E8D35BC47C5F763"
+				item: "oceanic_delight:fish_egg_roll"
+				type: "item"
+			}]
+			title: "鱼籽饭团"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7煎蛋×2、熟米饭、干海带（得2个）。"
+			]
+			id: "6105B6C37533E186"
+			rewards: [
+				{
+					id: "0A44BE65A2106BE7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "065D6B1222E18768"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "寿司"
+			tasks: [{
+				id: "0D2A1BBC7ED9AC27"
+				item: "oceanic_delight:egg_roll"
+				type: "item"
+			}]
+			title: "鸡蛋卷"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源，以哈密瓜为容器)。"
+				"&f材料获取：&7大米、洋葱、蔬菜、土豆、浆果、烤蘑菇(cosmopolitan:roasted_mushroom)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "3E5C8A1B6D9F02B4"
+			rewards: [
+				{
+					id: "4F6D9B2C7E4013C5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "507EAC3D8F5124D6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿烤"
+			tasks: [{
+				id: "618FBD4E906235E7"
+				item: "delightful:stuffed_cantaloupe_block"
+				type: "item"
+			}]
+			title: "蜜瓜酿饭"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f粗粮食材树·玉米"
+				"&7获取：在耕地上种植&f玉米&r作物，成熟后收获玉米。"
+			]
+			id: "7F7148A0ECEA432F"
+			rewards: [{
+				id: "48EF24693C15468F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·玉米"
+			tasks: [{
+				id: "6207E33DA52872CE"
+				item: "farm_and_charm:corn"
+				type: "item"
+			}]
+			title: "玉米"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: ["&7获取：&f工作台&r无序合成&f玉米×1&r → 玉米粒×3，也可作种子播种。"]
+			id: "053E1AFC84976894"
+			rewards: [{
+				id: "1F4E42212F00A73D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "22A060F0E4EB56AF"
+				item: "farm_and_charm:kernels"
+				type: "item"
+			}]
+			title: "玉米粒"
+			x: 11.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["053E1AFC84976894"]
+			description: ["&7获取：&f磨粉机&r磨制玉米粒，得玉米粉×2。"]
+			id: "605E1C482F747C77"
+			rewards: [{
+				id: "379CD3B2D196D934"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "0835ACCA1C238A2B"
+				item: "cornexpansion:cornmeal"
+				type: "item"
+			}]
+			title: "玉米粉"
+			x: 11.0d
+			y: 2.3d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b火炉&r沸煮。"
+				"&f材料获取：&7玉米粉、水桶。"
+			]
+			id: "019B56DE6B07A6D8"
+			rewards: [
+				{
+					id: "4A45FF1F172D3542"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "02D33D9F3E02E97B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "沸煮"
+			tasks: [{
+				id: "039346BE12D634BD"
+				item: "cornexpansion:polenta"
+				type: "item"
+			}]
+			title: "玉米糊"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7玉米糊、黄油。"
+			]
+			id: "0A3C57CC0A2EEB03"
+			rewards: [
+				{
+					id: "0B3566CEA5972B6A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0043A91212DC9D15"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "调制"
+			tasks: [{
+				id: "02C84A9AE510E594"
+				item: "cornexpansion:buttery_polenta"
+				type: "item"
+			}]
+			title: "黄油玉米糊"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b熔炉/营火/熏炉&r烧炼。"
+				"&f材料获取：&7玉米粒。"
+			]
+			id: "47EE6C8790438F4C"
+			rewards: [
+				{
+					id: "3460ED666955714C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A5821C1DB6819E6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧炼"
+			tasks: [{
+				id: "04C9E956177C73F7"
+				item: "cornexpansion:popcorn"
+				type: "item"
+			}]
+			title: "爆米花"
+			x: 11.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47EE6C8790438F4C"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7爆米花×3、黄油 → 得3份。"
+			]
+			id: "483A63D87340D9AC"
+			rewards: [
+				{
+					id: "76424ADF31F7C1C6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "588DA27D7D3C2C90"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "调制"
+			tasks: [{
+				id: "7551ED21ABC63534"
+				item: "cornexpansion:buttery_popcorn"
+				type: "item"
+			}]
+			title: "黄油爆米花"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: [
+				"&f烹饪方式：&b火炉&r烤制。"
+				"&f材料获取：&7玉米×2、黄油。"
+			]
+			id: "50359264F6B771D7"
+			rewards: [
+				{
+					id: "7F06CB88563F60A1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2AA38946BD8EA311"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "3211B16D0C3EB802"
+				item: "farm_and_charm:roasted_corn"
+				type: "item"
+			}]
+			title: "烤玉米"
+			x: 13.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: [
+				"&f烹饪方式：&b宴会锅&r熬煮。"
+				"&f材料获取：&7玉米×2、面粉、碗。"
+			]
+			id: "77461BC04D08A70C"
+			rewards: [
+				{
+					id: "40724507C9981D62"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "22B9D1D26BBA5B07"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "熬煮"
+			tasks: [{
+				id: "55545DD6C01F12F4"
+				item: "farm_and_charm:corn_grits"
+				type: "item"
+			}]
+			title: "玉米糁"
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7玉米、糖、玻璃瓶×2 → 得2瓶。"
+			]
+			id: "5FA65DDBDFA6B28A"
+			rewards: [
+				{
+					id: "148DC50622D653D0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2ABAA2928630AB9A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "熬糖"
+			tasks: [{
+				id: "764EA063C51000CF"
+				item: "cornexpansion:corn_syrup"
+				type: "item"
+			}]
+			title: "玉米糖浆"
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5FA65DDBDFA6B28A"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&f材料获取：&7玉米糖浆、面粉、黄油 → 得8块。"
+			]
+			id: "1E093E80ACE7F3BE"
+			rewards: [
+				{
+					id: "55A03067204B2E6A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "17F4FB4610466200"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "235FB36CDF4A7C9E"
+				item: "cornexpansion:corn_syrup_cookie"
+				type: "item"
+			}]
+			title: "玉米糖浆曲奇"
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: [
+				"&f烹饪方式：&b烘焙炉&r烘焙。"
+				"&f材料获取：&7羊肉、玉米。"
+			]
+			id: "707357133EB54E2E"
+			rewards: [
+				{
+					id: "79C8EF64A26439CF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "18651D6AC1145D60"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "1BB32F13EE02A267"
+				item: "farm_and_charm:lamb_with_corn"
+				type: "item"
+			}]
+			title: "羊肉配玉米"
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7F7148A0ECEA432F"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"
+				"&f材料获取：&7糖×2、奶、玉米。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "5B70A44A2C4E4B85"
+			rewards: [
+				{
+					id: "6C81B55B3D5F5C96"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D92C66C4E606DA7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "4568479492888C2B"
+				item: "culturaldelights:creamed_corn"
+				type: "item"
+			}]
+			title: "奶油玉米"
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Collectors Reap 炖饭）。"
+				"&f材料获取：&7双孢蘑菇、大米。"
+			]
+			id: "404891992D7DF2BC"
+			rewards: [
+				{
+					id: "66FC102137E1981D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "16828480BE93CC35"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖饭·米饭"
+			tasks: [{
+				id: "3EE8097DB1845C4E"
+				item: "collectorsreap:portobello_risotto"
+				type: "item"
+			}]
+			title: "双孢蘑菇炖饭"
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Caves Delight 烩饭）。"
+				"&f材料获取：&7T骨肉排、大米。"
+			]
+			id: "17442436AFE4F2F8"
+			rewards: [
+				{
+					id: "11FF4EB2823CBF42"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1355EDDE06EDF84C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烩饭·米饭"
+			tasks: [{
+				id: "2724E551898FAD9C"
+				item: "caves_delight:tbone_steak_risotto"
+				type: "item"
+			}]
+			title: "T骨肉排烩饭"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b那伽炖锅&r（Dungeons Delight 怪物料理）。"
+				"&f材料获取：&7那伽鳞片×2(twilightforest)、蕨菜×2、大米。"
+			]
+			id: "2BDF7CA96E3EBA22"
+			rewards: [
+				{
+					id: "660BFF3FE3408756"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2FD520896E1F5C59"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖饭·米饭"
+			tasks: [{
+				id: "51F9907361664E06"
+				item: "dungeonsdelight:scaly_fiddlehead_risotto"
+				type: "item"
+			}]
+			title: "鳞片蕨菜烩饭"
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1A9000DDA61FB357"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&f材料获取：&7海带×2、大米×2、青蛙腿(crockpot)、绳子。"
+			]
+			id: "1D448C0FFEB0CCB7"
+			rewards: [
+				{
+					id: "406C5E8BC2B35484"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6366DF1915CA3C5C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮·米饭"
+			tasks: [{
+				id: "2549DB055C7403D7"
+				item: "toward_deeper_abyss:frog_zongzi"
+				type: "item"
+			}]
+			title: "青蛙粽子"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["58F22FD583FF065F"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Farm And Charm）。"
+				"&f材料获取：&7意面、洋葱酱。"
+			]
+			id: "0730ED8379DDBEE5"
+			rewards: [
+				{
+					id: "5B1237E2153DFE33"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6CAF3913C1718208"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面·面条"
+			tasks: [{
+				id: "424FED8010E0BB93"
+				item: "farm_and_charm:pasta_with_onion_sauce"
+				type: "item"
+			}]
+			title: "洋葱酱意面"
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["58F22FD583FF065F"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Veggies Delight）。"
+				"&f材料获取：&7意面、西兰花。"
+			]
+			id: "1DEC27644CA8281E"
+			rewards: [
+				{
+					id: "5FC8E08D464DEECD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68BECC18548EA0D6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面·面条"
+			tasks: [{
+				id: "17FD36653E9D1E87"
+				item: "veggiesdelight:pasta_with_broccoli"
+				type: "item"
+			}]
+			title: "西兰花意面"
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["58F22FD583FF065F"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Oceanic Delight）。"
+				"&f材料获取：&7意面、眼球。"
+			]
+			id: "3B489B444E3991DE"
+			rewards: [
+				{
+					id: "35702CE0707AEF9C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3E9057A004871EEB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面·面条"
+			tasks: [{
+				id: "73772816CB6E5614"
+				item: "oceanic_delight:pasta_with_eyeball"
+				type: "item"
+			}]
+			title: "眼球意面"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["58F22FD583FF065F"]
+			description: [
+				"&f烹饪方式：&b见 JEI&r（Lenders Delight，下界）。"
+				"&f材料获取：&7意面、凋灵石。"
+			]
+			id: "586BB9DB49DBEF08"
+			rewards: [
+				{
+					id: "49A581D1477B935F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2FDF6381435C416A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面·面条"
+			tasks: [{
+				id: "3F09AEA0981185D1"
+				item: "lendersdelight:pasta_with_witherite"
+				type: "item"
+			}]
+			title: "凋灵石意面"
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["58F22FD583FF065F"]
+			description: [
+				"&f烹饪方式：&b蒸煮汤锅&r(Kaleidoscope End)。"
+				"&f材料获取：&7虚空海螺、鸡蛋×2、海作物×2、意面×3。"
+			]
+			id: "48C30A5E065DE9AD"
+			rewards: [
+				{
+					id: "21C7DF538057970C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "102D5395FCCCA82B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "面汤·面条"
+			tasks: [{
+				id: "034005E891BC4FE4"
+				item: "kaleidoscope_end:void_conch_noodle_soup"
+				type: "item"
+			}]
+			title: "虚空海螺面汤"
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&f面食与谷物食材汇总"
+				"&7集中列出主食相关的&f面团、意面·粉条、米、粉类&r食材。"
+			]
+			id: "03A35069623F302F"
+			rewards: [{
+				id: "7A609797027CF068"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面食与谷物食材汇总"
+			tasks: [{
+				id: "444180EF06D199CB"
+				item: "farmersdelight:wheat_dough"
+				type: "item"
+			}]
+			title: "面·米·粉"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: ["&7获取：工作台无序合成&f小麦×3+鸡蛋&r → 小麦面团×3。&8（详见小麦树）"]
+			id: "2E62A9BF7F3A0998"
+			rewards: [{
+				id: "55053944CA3D43E5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "69323685FAA907C1"
+				item: "farmersdelight:wheat_dough"
+				type: "item"
+			}]
+			title: "小麦面团"
+			x: 16.0d
+			y: 1.2d
+		}
+		{
+			description: ["&7获取：&f混合碗&r：任意面粉×1+酵母×1+水瓶×1 → 混合面团×5。"]
+			id: "74C3B8FA3D49CC91"
+			rewards: [{
+				id: "35E9A4C997ABC36E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "762F881EA9DC8A14"
+				item: "farm_and_charm:dough"
+				type: "item"
+			}]
+			title: "混合面团"
+			x: 16.0d
+			y: 2.3d
+		}
+		{
+			description: ["&7获取：&f混合碗&r：玉米面粉×1+酵母×1+水瓶×1 → 玉米面团×5。"]
+			id: "50140FCA6AD750E7"
+			rewards: [{
+				id: "7CD875C975A4D978"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "2C00EC61A18935FA"
+				item: "cornexpansion:corn_dough"
+				type: "item"
+			}]
+			title: "玉米面团"
+			x: 16.0d
+			y: 3.4d
+		}
+		{
+			description: ["&7获取：&f砧板+小刀&r切任意面团×1 → 小面团×2。"]
+			id: "5C9EF2986B7CC7E1"
+			rewards: [{
+				id: "41F6F3E04C76F24A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "771D795F18734CDE"
+				item: "ramadandelight:small_dough"
+				type: "item"
+			}]
+			title: "小面团"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			description: ["&7获取：&f工作台&r无序合成&f甜薯×2+小麦×1+鸡蛋×1&r → 红薯面团×3。"]
+			id: "75E9C7151D00E8DA"
+			rewards: [{
+				id: "721C8A3C126A615B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "4886220E957DAA8B"
+				item: "veggiesdelight:sweet_potato_dough"
+				type: "item"
+			}]
+			title: "红薯面团"
+			x: 16.0d
+			y: 5.6d
+		}
+		{
+			description: ["&7获取：&f工作台&r无序合成&f鸡蛋×2+恶魂长米×2&r → 恶魂面团×2。"]
+			id: "7BF4E6783FCAF519"
+			rewards: [{
+				id: "7941389705CA834E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "51E2CD05A57CD5E2"
+				item: "mynethersdelight:ghast_dough"
+				type: "item"
+			}]
+			title: "恶魂面团"
+			x: 16.0d
+			y: 6.7d
+		}
+		{
+			description: ["&7获取：&f工作台&r无序合成&f恶魂面团×1+任意面团×3&r → 恶魂酸面团×1；或&f发酵桶&r。"]
+			id: "743699A179382CDD"
+			rewards: [{
+				id: "64937BCDBF483639"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "面团"
+			tasks: [{
+				id: "3D599D0FF92C9896"
+				item: "mynethersdelight:ghast_sourdough"
+				type: "item"
+			}]
+			title: "恶魂酸面团"
+			x: 16.0d
+			y: 7.8d
+		}
+		{
+			description: ["&7获取：&f绞碎机&r：任意面团×1 → 生意面×2。"]
+			id: "6305F89DFD430B62"
+			rewards: [{
+				id: "3D70E6D30F278468"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "意面·粉条"
+			tasks: [{
+				id: "25BFD0BE82813A9D"
+				item: "farm_and_charm:raw_pasta"
+				type: "item"
+			}]
+			title: "生意面"
+			x: 18.0d
+			y: 1.2d
+		}
+		{
+			description: ["&7获取：&f恶魂意面&r为下界作物，种植后采集获得（无合成配方）。"]
+			id: "4377267FE43CAA8E"
+			rewards: [{
+				id: "4D445CD6031B5FEB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "意面·粉条"
+			tasks: [{
+				id: "2A8E653039C3444B"
+				item: "mynethersdelight:ghasta"
+				type: "item"
+			}]
+			title: "恶魂意面"
+			x: 18.0d
+			y: 2.3d
+		}
+		{
+			description: ["&7获取：&f烹饪锅&r(需热源)：土豆×3 → 粉条×3。"]
+			id: "1AB9C9B09C49AAC2"
+			rewards: [{
+				id: "394F409F379B388F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "意面·粉条"
+			tasks: [{
+				id: "2A604DE3B1873595"
+				item: "veggiesdelight:potato_noodle"
+				type: "item"
+			}]
+			title: "粉条"
+			x: 18.0d
+			y: 3.4d
+		}
+		{
+			description: ["&7获取：&f砧板&r切荧光物质(alexscaves:bioluminesscence)×1 → 生荧光通心粉×1。"]
+			id: "29484D44EF18CAC6"
+			rewards: [{
+				id: "6A6BC0B760212F76"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "意面·粉条"
+			tasks: [{
+				id: "2C7D262342411D62"
+				item: "caves_delight:raw_bioluminessence_pasta"
+				type: "item"
+			}]
+			title: "生荧光通心粉"
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			description: ["&7获取：&f砧板+小刀&r切稻穗 → 大米+稻草。&8（详见稻穗树）"]
+			id: "5FC5DDA49ED7E022"
+			rewards: [{
+				id: "6CEF0F12FF98E7ED"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "米"
+			tasks: [{
+				id: "3407DB281D6B2A89"
+				item: "farmersdelight:rice"
+				type: "item"
+			}]
+			title: "大米"
+			x: 20.0d
+			y: 1.2d
+		}
+		{
+			description: ["&7获取：&f砧板+小刀&r切恶魂意面×1 → 恶魂长米×1。"]
+			id: "386BA7CD77A1F093"
+			rewards: [{
+				id: "36E9D005C1226BD5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "米"
+			tasks: [{
+				id: "295596075E249E95"
+				item: "mynethersdelight:ghasmati"
+				type: "item"
+			}]
+			title: "恶魂长米"
+			x: 20.0d
+			y: 2.3d
+		}
+		{
+			description: ["&7获取：&f绞碎机&r：任意小麦×1 → 面粉×4；或袋装面粉×1 → 面粉×9。"]
+			id: "0020983E0BB225AE"
+			rewards: [{
+				id: "3CF575ADD19289B4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "粉类"
+			tasks: [{
+				id: "68C80604F51C0897"
+				item: "farm_and_charm:flour"
+				type: "item"
+			}]
+			title: "面粉"
+			x: 22.0d
+			y: 1.2d
+		}
+		{
+			description: ["&7获取：&f绞碎机&r：干燥玉米核×1 → 玉米面粉×2。"]
+			id: "5FBADCB531156147"
+			rewards: [{
+				id: "2FEBAC7076180294"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "粉类"
+			tasks: [{
+				id: "255ABD6DDB7BAEF1"
+				item: "cornexpansion:corn_flour"
+				type: "item"
+			}]
+			title: "玉米面粉"
+			x: 22.0d
+			y: 2.3d
+		}
+		{
+			description: ["&7获取：&f磨粉机&r磨制玉米粒。&8（详见玉米树）"]
+			id: "01F853ACD1C0BDED"
+			rewards: [{
+				id: "7AFB76DFD697CACF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "粉类"
+			tasks: [{
+				id: "5B87EEFDD66B225B"
+				item: "cornexpansion:cornmeal"
+				type: "item"
+			}]
+			title: "玉米粉"
+			x: 22.0d
+			y: 3.4d
+		}
+		{
+			description: ["&f烹饪方式：&b火炉&r烘焙。&f材料获取：&7玉米面团×1。"]
+			id: "335A72DC17891A0A"
+			rewards: [
+				{
+					id: "6FADF71E08445FB5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "602327C4C6A581CE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "7B54B78E59244319"
+				item: "cornexpansion:grandmas_cornbread"
+				type: "item"
+			}]
+			title: "奶奶的玉米面包"
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烧炼。&f材料获取：&7小面团×1。"]
+			id: "4E6CEEAB222A66EF"
+			rewards: [
+				{
+					id: "3C5BC779FBBCC007"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2457D6EB2AA40676"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧炼"
+			tasks: [{
+				id: "197F88ECCE5A2CA0"
+				item: "ramadandelight:flat_bread"
+				type: "item"
+			}]
+			title: "扁面包"
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。&f材料获取：&7红薯面团、蜂蜜瓶、奶。"]
+			id: "2A0A9F2C8166AD56"
+			rewards: [
+				{
+					id: "5A8995BB57AB8162"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1A52C160A6C40C15"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎制"
+			tasks: [{
+				id: "3042AB3788A892F6"
+				item: "veggiesdelight:sweet_potato_pancakes"
+				type: "item"
+			}]
+			title: "红薯煎饼"
+			x: 16.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r无序合成。&f材料获取：&7红薯面团、鸡蛋、奶 → ×3。"]
+			id: "6E1819898088BB6E"
+			rewards: [
+				{
+					id: "22DA0793FD15B270"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "23174A36D17AEBAA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙"
+			tasks: [{
+				id: "24EB1E9F26260511"
+				item: "veggiesdelight:sweet_potato_cupcake"
+				type: "item"
+			}]
+			title: "红薯纸杯蛋糕"
+			x: 17.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。&f材料获取：&7粉条×2、蒜/洋葱。"]
+			id: "7DF888FE9C284089"
+			rewards: [
+				{
+					id: "246D304B434DE410"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0F902DDE852BD290"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煨煮"
+			tasks: [{
+				id: "753D2CF828DD1625"
+				item: "veggiesdelight:potato_noodles"
+				type: "item"
+			}]
+			title: "煮粉条"
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。&f材料获取：&7生荧光通心粉、熟贻贝(alexscaves)。"]
+			id: "4CEC16218FB3F033"
+			rewards: [
+				{
+					id: "0F3EE697298D8B91"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4BAF3D22FEF38766"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煨煮·意面"
+			tasks: [{
+				id: "04A51A2387673B19"
+				item: "caves_delight:bioluminessence_pasta_with_mussel"
+				type: "item"
+			}]
+			title: "荧光贻贝通心粉"
+			x: 19.0d
+			y: 9.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。&f材料获取：&7生荧光通心粉、熟灯笼鱼片、海猪、干海带。"]
+			id: "2D9EE0A0C51FAC20"
+			rewards: [
+				{
+					id: "4F120D8EBB725357"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "03681773A262B8A9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煨煮·面汤"
+			tasks: [{
+				id: "569644A806641452"
+				item: "caves_delight:sea_noodle_soup"
+				type: "item"
+			}]
+			title: "海藻面汤"
+			x: 20.0d
+			y: 9.0d
+		}
+		{
+			description: ["&7获取：&f砧板+小刀&r切黏液棒×1 → 黏液面条×2+帆布。"]
+			id: "3305EA319EC4E543"
+			rewards: [{
+				id: "20E0C21AA998D408"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "意面·粉条"
+			tasks: [{
+				id: "4A97777C58F2C28D"
+				item: "dungeonsdelight:slime_noodles"
+				type: "item"
+			}]
+			title: "黏液面条"
+			x: 18.0d
+			y: 5.5d
+		}
+	]
+	title: "主食"
+}

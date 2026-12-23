@@ -1,0 +1,29 @@
+{
+  "musicDelayLength2": "SONGPACK_DEFAULT",
+  "musicSwitchSpeed2": "SONGPACK_DEFAULT",
+  "debugModeEnabled": false,
+  "loadedUserSongpack": "",
+  "blacklistedDimensions": [],
+  "savedHomePositions": {
+    "saved": {
+      "f_82479_": -458.5,
+      "f_82480_": 69.5625,
+      "f_82481_": 367.5
+    }
+  },
+  "soundsMuteMusic": [
+    "netmusic:",
+    "_music",
+    "music_disc_",
+    "battle",
+    "prelude",
+    "song_of",
+    "_disc",
+    "_song",
+    "revive_song",
+    "jack_in_the_box",
+    "touhou_little_maid_spell:music"
+  ],
+  "soundsMuteMusicIgnoreDistance": [],
+  "hasForcedInitialVolume": true
+}

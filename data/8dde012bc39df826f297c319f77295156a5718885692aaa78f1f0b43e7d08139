@@ -1,0 +1,15 @@
+{
+	animations: {
+		quest_hover: true
+		panel_button_hover: true
+		panel_animation: true
+		smooth_scrolling: true
+		smooth_chapter_panel: true
+	}
+	appearance: {
+		smooth_animations: true
+		shader_background: true
+		button_hover_glow_alpha: 40
+		quest_hover_glow_alpha: 100
+	}
+}

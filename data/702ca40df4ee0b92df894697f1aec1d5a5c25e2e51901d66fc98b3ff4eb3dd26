@@ -1,0 +1,11 @@
+{
+  "item.galosphere_spellbooks.sterling_spell_book": "镶银法术书",
+  "item.galosphere_spellbooks.sterling_robes_boots": "镶银靴子",
+  "item.galosphere_spellbooks.sterling_robes_leggings": "镶银护腿",
+  "item.galosphere_spellbooks.sterling_robes_chestplate": "镶银法袍",
+  "item.galosphere_spellbooks.sterling_robes_helmet": "镶银兜帽",
+  "creativetab.galosphere_spellbooks_tab": "Galosphere - 法术书",
+  "item.galosphere_spellbooks.allurite_pendant": "幽蓝晶吊坠",
+  "advancements.galosphere_spellbooks.spell_book_sterling.title": "灾厄克星",
+  "advancements.galosphere_spellbooks.spell_book_sterling.description": "制作一本镶银法术书。"
+}

@@ -1,0 +1,59 @@
+{
+  "replace": true,
+
+  "counts": {
+    "peaceful": 5,
+    "easy": 5,
+    "normal": 5,
+
+    "hard": {
+      "min": 5,
+      "max": 8
+    },
+
+    "additional_player": {
+      "min": 1,
+      "max": 2
+    }
+  },
+
+  "summons": [
+    {
+      "entity": "minecraft:zombie",
+      "weight": 1,
+
+      "equipment": {
+        "mainhand": "minecraft:iron_sword",
+
+        "random_iron_armor": {
+          "min": 2,
+          "max": 4
+        }
+      }
+    },
+
+    {
+      "entity": "minecraft:skeleton",
+      "weight": 1,
+
+      "equipment": {
+        "mainhand": "minecraft:bow",
+
+        "random_iron_armor": {
+          "min": 2,
+          "max": 4
+        }
+      }
+    },
+
+    {
+      "entity": "ydtwo:excavator",
+      "weight": 1
+    },
+
+    {
+      "entity": "ydtwo:flame_construct",
+      "weight": 1
+    }
+  ]
+}

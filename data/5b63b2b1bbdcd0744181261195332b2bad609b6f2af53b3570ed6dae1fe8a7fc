@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enigmaticdelicacy"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "toward_deeper_abyss:astral_flower"
+    },
+    {
+      "item": "toward_deeper_abyss:astral_flower"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    }
+  ],
+  "result": {
+    "item": "toward_deeper_abyss:starry_cake",
+    "count": 2
+  },
+  "container": {
+    "item": "enigmaticdelicacy:astral_leaf"
+  },
+  "cookingtime": 300,
+  "experience": 0.0
+}

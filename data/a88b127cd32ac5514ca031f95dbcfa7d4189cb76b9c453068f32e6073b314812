@@ -1,0 +1,12 @@
+#基础堆肥时间（刻）
+#默认：100刻（5秒）
+#Range: 20 ~ 72000
+baseCompostTime = 100
+#每个骨粉需要的物品数量
+#默认：8个物品
+#Range: 1 ~ 64
+itemsPerBoneMeal = 8
+#堆肥箱白名单
+#格式：modid:item_id=概率，例如：minecraft:apple=0.65
+compostBinWhitelist = []
+

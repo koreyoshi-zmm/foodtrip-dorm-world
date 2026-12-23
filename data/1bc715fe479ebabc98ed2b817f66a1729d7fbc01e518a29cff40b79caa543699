@@ -1,0 +1,20 @@
+// spawn 模组苍蝇来源限制：
+// 仅 Rotten Creatures 的不死矿工、沼泽僵尸、木乃伊僵尸自然携带苍蝇。
+// spawns_many_flies：30% 概率携带 2–9 只；spawns_flies：10% 概率携带 1–2 只。
+// 用 highPriorityData 覆盖两个实体标签，清空模组默认的动物与僵尸名单。
+
+ServerEvents.highPriorityData(event => {
+    event.add('spawn:tags/entity_types/spawns_many_flies.json', JSON.stringify({
+        replace: true,
+        values: [
+            'rottencreatures:undead_miner',
+            'rottencreatures:swampy',
+            'rottencreatures:mummy'
+        ]
+    }))
+
+    event.add('spawn:tags/entity_types/spawns_flies.json', JSON.stringify({
+        replace: true,
+        values: []
+    }))
+})

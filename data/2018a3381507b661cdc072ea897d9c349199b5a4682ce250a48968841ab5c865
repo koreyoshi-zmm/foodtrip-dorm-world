@@ -1,0 +1,22 @@
+﻿{
+  "placement": {
+    "type": "cataclysm:cataclysm_random_spread",
+    "salt": 10387317,
+    "separation": 14,
+    "spacing": 28,
+    "exclusion_zone": {
+      "other_set": "minecraft:ocean_monuments",
+      "chunk_count": 6
+    },
+    "super_exclusion_zone": {
+      "other_set": "#spawn:island_avoid",
+      "chunk_count": 4
+    }
+  },
+  "structures": [
+    {
+      "structure": "spawn:volcanic_island",
+      "weight": 1
+    }
+  ]
+}

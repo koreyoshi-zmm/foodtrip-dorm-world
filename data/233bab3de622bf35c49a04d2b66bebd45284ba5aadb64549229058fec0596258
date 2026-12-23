@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:observe_self_eye",
+          "weight": 3,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "observe_self_eye"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "observe_self_eye"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:royal_crown",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "royal_crown"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "royal_crown"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:pure_holy_grail",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "pure_holy_grail"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "pure_holy_grail"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:elven_boots",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "elven_boots"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "elven_boots"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:dream_totem",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "dream_totem"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "dream_totem"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

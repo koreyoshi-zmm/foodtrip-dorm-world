@@ -1,0 +1,285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3A2B93B9A36D26C7"
+	group: "3E080546E785CD75"
+	icon: "ordertocook:order"
+	id: "3A2B93B9A36D26C7"
+	images: [{
+		height: 4.0d
+		hover: [
+			"一个店铺的基础形态"
+			"至少包含：打单机、立牌、操作台（至少有一个是上方无方块的）"
+			"、洗碗池、桌椅、餐盘架和包装货架"
+		]
+		image: "ftb:textures/otc2.png"
+		rotation: 0.0d
+		width: 6.0d
+		x: -10.5d
+		y: 3.5d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["107B99F9A5419859"]
+			description: [
+				"    用于存储餐厅的食物并制作订单。"
+				"{image:ftb:textures/otc7.png width:200 height:150 align:center}"
+				"    可以选择“打包”或“装盘”，两者会消耗&a餐盘架&r/&b包装货架&r上的&a盘子&r/&b包装袋。"
+			]
+			id: "1E5237DCFD77E3E3"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5DA90DBCAEA50367"
+				item: "ordertocook:countertop"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E5237DCFD77E3E3"]
+			id: "0DA1EAA016616322"
+			subtitle: "用来清洗脏盘子"
+			tasks: [{
+				id: "2997C46F3344E8C3"
+				item: "ordertocook:washingtable"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3D2DF945696F5ECA"]
+			description: [
+				"    用于设置店铺提供的菜品。"
+				"{image:ftb:textures/otc4.png width:200 height:200 align:center}"
+				"    如图，打开右侧的编辑菜单模式，左键物品栏中的食物即可将其加入你的菜单。"
+				"    顾客点餐只会点立牌中包含的菜品！"
+				"    菜单中所有食物的饱食度之和会显示在右上角，是升级店铺的重要条件！"
+			]
+			id: "7D109DADC69E8D86"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "148B0BB475347DBB"
+				item: "ordertocook:board"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D2DF945696F5ECA"]
+			description: [
+				"    整个店铺的核心，用于接收订单、升级店铺、营业/休息、更改店铺名。"
+				"    菜单上的菜品的总饱食度达到一定量时，可以升级店铺，升级店铺需要消耗财产点数、固定的某些材料（具体需要的材料打单机会告诉你。材料需要放在物品栏中）"
+				"    点击“营业”即可开始等待接单，每隔一段时间会刷新订单："
+				"{image:ftb:textures/otc5.png width:200 height:140 align:center}"
+				"    有时顾客也会直接进店，右键顾客也可以获取ta们的订单！"
+				"    &n&l&c点击左上角链接按钮可跳转至章节-模拟经营查看完整教程！"
+			]
+			id: "3A8C4F526420B207"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "店铺的核心方块"
+			tasks: [{
+				id: "5094374A21926E9C"
+				item: "ordertocook:order_machine"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E5237DCFD77E3E3"]
+			icon: "ordertocook:plate_shelf"
+			id: "4A3695FBB97D2A86"
+			subtitle: "使用空盘来填充餐盘架！"
+			tasks: [
+				{
+					id: "7257962CC4AF4EB5"
+					item: "ordertocook:plate_shelf"
+					type: "item"
+				}
+				{
+					id: "45818B1E76DE210D"
+					item: "ordertocook:clean_plate"
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1E5237DCFD77E3E3"]
+			description: ["    使用皮革作为包装袋"]
+			icon: "ordertocook:shelf"
+			id: "03EB403D4ADC7F2A"
+			subtitle: "使用皮革来填充包装袋架子！"
+			tasks: [
+				{
+					id: "0C97EF4A99631154"
+					item: "ordertocook:shelf"
+					type: "item"
+				}
+				{
+					id: "77DD65E371BDD0F9"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D2DF945696F5ECA"]
+			description: [
+				"    现在你已经基本了解了模拟经营系统的所有功能性方块，下面将展示一次完整的经营过程！"
+				"    首先从&a打单机&r处查看并领取订单，将其放入&c操作台&r，选择打包或者装盘；"
+				"    订单按照服务类型分为两种：&a到店&r和&b配送&r"
+				"    &a到店订单&r：可以打包也可以装盘，然后将装好的食物放置在顾客面前的桌子上（建议装盘，顾客就餐完成后会留下脏盘子，放入&d洗碗池&r清洗之后可以反复使用）"
+				"    &b配送订单&r：必须打包，并按照订单上给出的坐标地址前去配送。"
+				"    完成订单后酬劳（财产点数）会直接打进你的账户！按O键打开商店即可看到。"
+				"{@pagebreak}"
+				"    订单根据颜色（稀有度）会有不同的收入，店铺等级越高，刷新稀有订单的概率越高。另外，外送/雨天外送/远距离外送的收入会更高。"
+				"    店铺升级：需要立牌中菜品的饱食度之和达到一定值，并且需要提交相关升级物品和财产点数。"
+				"{image:ftb:textures/otc3.png width:200 height:120 align:center}"
+				"    如图，从1级升到2级需要4个“牛排配土豆”，20财产点数以及菜单总饱食度达到40。"
+				"（&c注：此处“otc币”指财产点数&r）"
+			]
+			icon: "ordertocook:order"
+			id: "1C5CF4E2434289E3"
+			size: 2.0d
+			tasks: [{
+				id: "2BC00AEA81C54729"
+				type: "checkmark"
+			}]
+			title: "接到第一笔订单了！如何处理？"
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1E5237DCFD77E3E3"]
+			description: [
+				"    桌子可以是任意方块，用来放置餐盘。椅子则必须使用这一种椅子（其它模组的椅子无法识别）。"
+				"    提示：到店顾客所在区块被卸载的话，顾客会直接消失，导致到店订单无法提交，所以建议给店铺所在区块打开强加载！"
+			]
+			id: "3D2DF945696F5ECA"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "供进店顾客就座"
+			tasks: [{
+				id: "53696883DFBC2B6F"
+				item: "ordertocook:chair"
+				type: "item"
+			}]
+			title: "桌椅"
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1C5CF4E2434289E3"]
+			description: [
+				"    可以使用染料进行染色。"
+				"    骑上时按左键、右键以及转动视角都有特殊动画。"
+				"    骑上后按E会打开车子的存储空间，按esc关闭。"
+			]
+			icon: "ordertocook:motorcycle"
+			id: "3357486AC2C169C6"
+			rewards: [{
+				id: "7D4411CC8706843F"
+				item: "smc:todays_menu"
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "送外卖怎么能少了小电驴呢？"
+			tasks: [
+				{
+					id: "44E6CA36062B5B2E"
+					item: "ordertocook:motorcycle"
+					type: "item"
+				}
+				{
+					id: "4D751FE859015E68"
+					item: {
+						Count: 1
+						id: "ordertocook:helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"    本物品的合成需要&b渔币&r。"
+				"    渔币的获取：详见相邻任务章节-钓鱼生活"
+			]
+			id: "150340ACE07725A0"
+			shape: "none"
+			size: 1.5d
+			subtitle: "用它可以获取更高级的店铺方块！"
+			tasks: [{
+				id: "29640619981643E7"
+				item: "ordertocook:otc_upgrade_box"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["150340ACE07725A0"]
+			description: ["    手持脏盘子，洗碗机会自动打开，右键将脏盘子放入即可开始清洗！清洗完成后再次右键取出。"]
+			id: "3C5A1F177E4F2D68"
+			shape: "none"
+			size: 2.0d
+			subtitle: "加快清洗脏盘子的速度"
+			tasks: [{
+				id: "17CB879312A2DA71"
+				item: "ordertocook:dishwasher"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["150340ACE07725A0"]
+			description: ["    双开门2格高，食材堆叠上限128，允许使用操作台打包/装盘时消耗冰箱里的食材。"]
+			id: "7EC2F91EE6555335"
+			shape: "none"
+			size: 2.0d
+			subtitle: "操作台的空间不够？冰箱来满足你的需求！"
+			tasks: [{
+				id: "760A2DE3618D1DC5"
+				item: "ordertocook:refrigerator"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["150340ACE07725A0"]
+			description: ["    一次烧制3种食物，可以作为热源方块。"]
+			id: "75C1771B9C7C7C21"
+			shape: "none"
+			size: 2.0d
+			subtitle: "给你的餐厅添加一些烟火气"
+			tasks: [{
+				id: "27368C4D671B3503"
+				item: "ordertocook:stove"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+	]
+	title: "模拟经营"
+}

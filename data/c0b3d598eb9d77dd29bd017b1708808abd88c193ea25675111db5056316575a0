@@ -1,0 +1,911 @@
+// ============================================================
+// stomach_synergy.js —— 异次元之胃 联动系统
+// ------------------------------------------------------------
+// 功能：
+//   ① 饰品 × 料理 共鸣（被动强化：原版药水 + 铁魔法属性双轨制）
+//   ② 同色「黄金料理」套装 buff
+// 依赖：dimensional-stomach-bridge 桥接 addon（D:\mc\dimensional-stomach-bridge）
+//   提供 dev.stomachbridge.StomachBridgeAPI.getContentIds / getSpecialContentIds /
+//         getEquippedCurioIds / applyAttributeModifier / removeAttributeModifier
+// 若 addon 未安装，本脚本静默禁用，不影响其他脚本。
+// ============================================================
+
+var BRIDGE_CLASS = 'dev.stomachbridge.StomachBridgeAPI'
+
+// ---------- 诊断开关（排查完设 false） ----------
+var DEBUG = false
+
+// ---------- ① 共鸣表 ----------
+// accessory : 饰品 id（Boss 掉落，TerraCurio 等），玩家必须戴在 Curios 栏
+// food      : 需放入胃「中间特殊格子」的料理 id；
+//             可以是单个字符串，或字符串数组（数组 = 全部料理都放齐才触发，如 meetyourfight 双菜 Boss）
+// color     : 料理需放入的胃颜色（RED/BLUE/YELLOW），null 表示任意胃（仅邪术隐藏系）
+// effects   : 原版药水 [药水效果 id, 时长(秒), 等级]，等级 0 = 1 级；纯铁魔法共鸣可省略
+// spell     : 铁魔法属性 { power, school, maxMana, manaRegen, cdr }；纯原版共鸣可省略
+//   spell.power    : 法伤百分比（0.05 = +5%）；school=null 为通用法伤，否则为该学派法伤
+//   spell.school   : 四种写法（值域 fire/ice/lightning/holy/ender/blood/evocation/nature/eldritch/gluttony/unstable/relicron/abyssal/technomancy/annihilation）：
+//                    ① 'fire'                 单学派（用 power 数值）
+//                    ② ['fire','ice']         多学派，同一 power 均分给每个学派
+//                    ③ { fire:0.08, ice:0.05 } 多学派，各自指定数值（此时忽略 power）
+//                    ④ null / 省略            通用法伤（覆盖所有学派）
+//   spell.maxMana  : 最大法力值（加法，如 75）
+//   spell.manaRegen: 法力值恢复（乘算百分比，如 0.15 = +15%）
+//   spell.cdr      : 法术冷却缩减（乘算百分比，如 0.06 = +6%）
+// name      : 共鸣名（激活时聊天栏提示文字，§ 是颜色码）
+//
+// 三类：纯原版 = 只填 effects；纯铁魔法 = 只填 spell；混合 = 两个都填。
+// name 颜色按阶段：§a 前期 / §b 中期 / §d 后期 / §5 邪术（隐藏层，暂注释）
+var SYNERGY_TABLE = [
+    // ===================== 前期 · 启程（末影龙前 · 入门） =====================
+    {
+        key: 'fortune_bank', accessory: 'meetyourfight:slicers_dice',
+        food: 'meetyourfight:velvet_fortune',
+        color: 'RED',
+        effects: [['minecraft:luck', 12, 1], ['minecraft:resistance', 12, 0]],
+        name: '§a命运骰宴'
+    },
+    {
+        key: 'bell_knell', accessory: 'meetyourfight:spectres_grasp',
+        food: 'meetyourfight:aether_glazed_cupcake',
+        color: 'BLUE',
+        effects: [['minecraft:haste', 12, 0]],
+        spell: { power: 0.10, school: null },
+        name: '§a缠魂钟鸣'
+    },
+    {
+        key: 'swamp_feast', accessory: 'meetyourfight:caged_heart',
+        food: 'meetyourfight:marshy_delight',
+        color: 'RED',
+        effects: [['minecraft:regeneration', 12, 0]],
+        spell: { power: 0.10, school: null },
+        name: '§a沼泽盛宴'
+    },
+    {
+        key: 'dusk_bloom', accessory: 'meetyourfight:wilted_ideals',
+        food: 'meetyourfight:petal_cream',
+        color: 'YELLOW',
+        effects: [['minecraft:night_vision', 18, 0]],
+        spell: { power: 0.15, school: null },
+        name: '§a暮色花宴'
+    },
+    {
+        key: 'abyss_gaze', accessory: 'mermod:sea_necklace',
+        food: 'oceanic_delight:pasta_with_eyeball',
+        color: 'YELLOW',
+        effects: [['minecraft:conduit_power', 18, 0]],
+        spell: { power: 0.15, school: null },
+        name: '§a渊洋凝视'
+    },
+    {
+        key: 'cloud_walk', accessory: 'legendary_spellbooks:stormbound_grimoire',
+        food: 'vefc:cloud_bread_slice',
+        color: 'YELLOW',
+        effects: [['delighto_flight:turbulence', 12, 0]],
+        spell: { school: 'lightning', power: 0.25 },
+        name: '§a云端漫步'
+    },
+    {
+        key: 'ancient_feast', accessory: 'terra_curio:shackle',
+        food: 'vefc:dropfood',
+        color: 'RED',
+        effects: [['minecraft:resistance', 12, 0], ['immortalers_delight:burn_the_boats', 12, 0]],
+        spell: { school: 'relicron', power: 0.10},
+        name: '§a磐甲古宴'
+    },
+    {
+        key: 'sun_sprint', accessory: 'terra_curio:sun_stone',
+        food: 'legendary_delicacies:oasis_in_the_dust',
+        color: 'BLUE',
+        effects: [['minecraft:haste', 12, 0], ['immortalers_delight:incandescence', 12, 0]],
+        spell: { school: 'relicron', power: 0.15},
+        name: '§a烈日疾行'
+    },
+    {
+        key: 'frost_body', accessory: 'terra_curio:frozen_turtle_shell',
+        food: 'vefc:icefood',
+        color: 'RED',
+        effects: [['minecraft:resistance', 12, 0],['immortalers_delight:let_it_freeze', 12, 0]],
+        spell: { school: 'ice', power: 0.10},
+        name: '§a寒霜坚躯'
+    },
+
+    // ===================== 中期 · 逐级击破（末影龙前 · 进阶） =====================
+    {
+        key: 'demon_banquet', accessory: 'lightmanscurrency:wallet_nether_star',
+        food: 'kitchenkarrot:ultra_super_delicious_cereal_porridge',
+        color: 'BLUE',
+        effects: [['immortalers_delight:resistance_to_illager', 12, 1]],
+        spell: { school: 'blood', power: 0.15, maxMana: 75 },
+        name: '§b恶魔飨宴'
+    },
+    {
+        key: 'dragon_end', accessory: 'irons_spellbooks:dragonskin_spell_book',
+        food: 'ends_delight:dragon_leg_with_sauce',
+        color: 'RED',
+        effects: [['immortalers_delight:prehistoric_powers', 12, 0]],
+        spell: { school: 'ender', power: 0.25, maxMana: 75 },
+        name: '§b终焉龙宴'
+    },
+    {
+        key: 'deep_eye', accessory: 'lethality:warden_spine',
+        food: 'silentsdelight:heartburger',
+        color: 'YELLOW',
+        effects: [['immortalers_delight:resistance_to_abyssal', 12, 1]],
+        spell: { school: 'evocation', power: 0.25 },
+        name: '§b幽邃之眼'
+    },
+    {
+        key: 'lava_glutton', accessory: 'terra_curio:magma_stone',
+        food: 'vefc:dragonsfood',
+        color: 'RED',
+        effects: [['alexsmobs:lava_vision', 18, 0]],
+        spell: { school: 'fire', power: 0.10 },
+        name: '§b熔岩饕宴'
+    },
+    {
+        key: 'dragonbone_fire', accessory: 'terra_curio:obsidian_rose',
+        food: 'vefc:dragonsfood',
+        color: 'RED',
+        effects: [['minecraft:fire_resistance', 12, 0]],
+        spell: { school: 'fire', power: 0.15 },
+        name: '§b龙骨炽宴'
+    },
+    {
+        key: 'hate_blood', accessory: 'terra_curio:shot_put',
+        food: 'vefc:dragonsfood',
+        color: 'RED',
+        effects: [['terramity:lifesteal', 12, 0]],
+        spell: { school: 'blood', power: 0.15, maxMana: 50 },
+        name: '§b憎恶血宴'
+    },
+    {
+        key: 'life_fruit', accessory: 'terra_curio:bezoar',
+        food: 'legendary_delicacies:bowl_of_herb_soup',
+        color: 'YELLOW',
+        effects: [['immortalers_delight:vitality', 12, 0]],
+        spell: { school: 'nature', power: 0.10 },
+        name: '§b生机之实'
+    },
+    {
+        key: 'blood_suck', accessory: 'terra_curio:panic_necklace',
+        food: 'vefc:mosqfood',
+        color: 'BLUE',
+        effects: [['minecraft:strength', 12, 0],['terramity:lifesteal', 12, 0]],
+        spell: { school: 'blood', power: 0.10 },
+        name: '§b嗜血吮宴'
+    },
+    {
+        key: 'iron_fist', accessory: 'terra_curio:flesh_knuckles',
+        food: 'bosses_delight:bowl_of_ham_above_palm',
+        color: 'RED',
+        effects: [['minecraft:strength', 12, 2]],
+        spell: { school: 'fire', power: 0.10 },
+        name: '§b铁掌炽拳'
+    },
+    {
+        key: 'witch_blood_eye', accessory: 'artifacts:night_vision_goggles',
+        food: 'bosses_delight:bowl_of_lich_smoothies',
+        color: 'BLUE',
+        effects: [['smc:extension', 12, 1]],
+        spell: { school: 'evocation', power: 0.15 },
+        name: '§b巫夜血瞳'
+    },
+    {
+        key: 'void_flower', accessory: 'terra_curio:feral_claws',
+        food: 'bosses_delight:bowl_of_crystal_fruit_cube',
+        color: 'BLUE',
+        effects: [['minecraft:regeneration', 12, 0],['immortalers_delight:vitality', 12, 0]],
+        spell: { school: 'nature', power: 0.15 },
+        name: '§b虚花盛放'
+    },
+    {
+        key: 'king_sweet', accessory: 'terra_curio:fart_in_a_jar',
+        food: 'vefc:gob_king_vanilla_ice_cream',
+        color: 'YELLOW',
+        effects: [['smc:fresh_cool', 12, 0]],
+        spell: { school: ['evocation','unstable'], power: 0.10 },
+        name: '§b帝王甜宴'
+    },
+    {
+        key: 'titanium_body', accessory: 'terra_curio:shark_tooth_necklace',
+        food: 'vefc:coral_titaniumed_stew',
+        color: 'RED',
+        effects: [['delighto_flight:arc', 12, 0], ['minecraft:resistance', 12, 0]],
+        spell: { school: 'lightning', power: 0.15 },
+        name: '§b钛甲坚躯'
+    },
+    {
+        key: 'holy_wall', accessory: 'farmers_spell:affinity_ring_glutton',
+        food: 'kaleidoscope_nether:nether_reed_stew',
+        color: 'YELLOW',
+        effects: [['irons_spellbooks:gluttony', 12, 0]],
+        spell: { school: 'gluttony', power: 0.30 },
+        name: '§b饕餮之壁'
+    },
+
+    // ===================== 后期 · 讨伐之路（末影龙后 · 高难） =====================
+    {
+        key: 'world_eater', accessory: 'terra_curio:worm_scarf',
+        food: 'vefc:wormfood',
+        color: 'RED',
+        spell: { school: 'gluttony', power: 0.30 },
+        name: '§d噬界之躯'
+    },
+    {
+        key: 'shadow_veil', accessory: 'terramity:swag_glasses',
+        food: 'vefc:shadowfood',
+        color: 'BLUE',
+        spell: { school: 'abyssal', power: 0.40, cdr: 0.10 },
+        name: '§d影纱奥义'
+    },
+    {
+        key: 'trial_wall', accessory: 'terra_curio:royal_gel',
+        food: 'vefc:guardfood',
+        color: 'YELLOW',
+        effects: [['alexsmobs:soulsteal', 12, 0]],
+        spell: { school: 'technomancy', power: 0.15 },
+        name: '§d试炼铁壁'
+    },
+    {
+        key: 'genesis_light', accessory: 'terramity:archangel_halo',
+        food: 'vefc:angelfood',
+        color: 'YELLOW',
+        effects: [['irons_spellbooks:angel_wings', 12, 0],['delighto_flight:turbulence', 12, 0]],
+        spell: { school: 'holy', power: 0.20 },
+        name: '§d创世圣光'
+    },
+    {
+        key: 'dragon_treasure', accessory: 'terramity:dragon_band',
+        food: 'vefc:snifood',
+        color: 'YELLOW',
+        effects: [['minecraft:strength', 12, 3], ['minecraft:luck', 12, 2]],
+        spell: { school: 'gluttony', power: 0.20 },
+        name: '§d龙之寻宝'
+    },
+    {
+        key: 'honey_luck', accessory: 'terramity:magma_stone',
+        food: 'lendersdelight:honey_glazed_horn',
+        color: 'RED',
+        effects: [['cataclysm:monstrous', 12, 0],['alexsmobs:lava_vision', 18, 0], ['minecraft:luck', 12, 0]],
+        spell: { school: 'fire', power: 0.30 },
+        name: '§d熔岩炽运'
+    },
+    {
+        key: 'pioneer_thunder', accessory: 'cataclysm_spellbooks:mechanical_brace',
+        food: 'lendersdelight:pasta_with_witherite',
+        color: 'YELLOW',
+        effects: [['minecraft:haste', 12, 1],['delighto_flight:weather_sensing', 12, 1]],
+        spell: { school: ['lightning','technomancy'], power: 0.25 },
+        name: '§d先驱雷鸣'
+    },
+    {
+        key: 'flame_emperor', accessory: 'cataclysm:blazing_grips',
+        food: 'vefc:ignisfood',
+        color: 'RED',
+        effects: [['minecraft:fire_resistance', 12, 0],['immortalers_delight:infernal_forging', 12, 1]],
+        spell: { school: 'fire', power: 0.35 },
+        name: '§d焰魔礼赞'
+    },
+    {
+        key: 'abyss_ice', accessory: 'cataclysm_spellbooks:leviathans_blessing',
+        food: 'lendersdelight:leviathan_and_abyssal_egg',
+        color: 'BLUE',
+        effects: [['alexscaves:deepsight', 18, 0], ['cataclysm:blessing_of_amethyst', 12, 0]],
+        spell: { school: ['ice','abyssal'], power: 0.35 },
+        name: '§d深渊冰涌'
+    },
+    {
+        key: 'remnant_force', accessory: 'cataclysm:vitality_ankh',
+        food: 'lendersdelight:glazed_remnant_skull',
+        color: 'YELLOW',
+        effects: [['immortalers_delight:prehistoric_powers', 12, 1], ['immortalers_delight:incandescence', 12, 0]],
+        spell: { school: ['unstable','relicron'], power: 0.35, cdr: 0.06 },
+        name: '§d遗魂巨力'
+    },
+    {
+        key: 'wraith_ice_wing', accessory: 'cataclysm:ring_of_grudged',
+        food: 'lendersdelight:ender_blood_glazed_maledictus_heart',
+        color: 'BLUE',
+        effects: [['alexsmobs:soulsteal', 12, 2],['delighto_flight:turbulence', 12, 0]],
+        spell: { school: ['ice','abyssal'], power: 0.35 },
+        name: '§d灵骸冰翼'
+    },
+    {
+        key: 'guardian_float', accessory: 'terramity:voidguard_pendant',
+        food: 'lendersdelight:ender_guardian_crystal',
+        color: 'BLUE',
+        effects: [['irons_spellbooks:planar_sight', 18, 0]],
+        spell: { school: ['ender','abyssal'], power: 0.30 },
+        name: '§d守界浮影'
+    },
+    {
+        key: 'scylla_cold', accessory: 'enigmaticlegacy:ocean_stone',
+        food: 'lendersdelight:scylla_snake_glazed_cindaria_hat',
+        color: 'BLUE',
+        effects: [['immortalers_delight:let_it_freeze', 12, 1]],
+        spell: { school: 'ice', power: 0.35 },
+        name: '§d海蛇寒潮'
+    },
+    {
+        key: 'star_shadow', accessory: 'enigmaticlegacy:ender_ring',
+        food: 'vefc:endfood',
+        color: 'RED',
+        effects: [['minecraft:speed', 12, 0]],
+        spell: { school: 'ender', power: 0.20 },
+        name: '§d星界疾影'
+    },
+    {
+        key: 'shulker_guard', accessory: 'terra_curio:shield_of_cthulhu',
+        food: 'vefc:endfood',
+        color: 'RED',
+        effects: [['minecraft:resistance', 12, 2]],
+        spell: { school: 'ender', power: 0.15 },
+        name: '§d潜影护体'
+    },
+    {
+        key: 'oath_shield', accessory: 'terra_curio:paladins_shield',
+        food: 'vefc:knightfood',
+        color: 'YELLOW',
+        effects: [['minecraft:resistance', 12, 2],['composite_material:strong_will', 12, 0]],
+        spell: { school: ['holy','relicron'], power: 0.15 },
+        name: '§d圣誓之盾'
+    },
+    {
+        key: 'obsidian_soul', accessory: 'terra_curio:obsidian_skull_rose',
+        food: 'bosses_delight:bowl_of_obsidian_glazed_dragon_head',
+        color: 'BLUE',
+        effects: [['composite_material:armor_boost', 12, 0]],
+        spell: { school: 'ender', power: 0.10 },
+        name: '§d黑曜柱魂'
+    },
+    {
+        key: 'soul_technomancy', accessory: 'bielgg_spells:tome_of_relics',
+        food: 'vefc:soulspores',
+        color: 'BLUE',
+        effects: [['legendary_monsters:soul_rage', 12, 1]],
+        spell: { school: ['technomancy','relicron'], power: 0.20 },
+        name: '§d灵魂械律'
+    },
+    {
+        key: 'annihilators_core', accessory: 'legendary_spellbooks:annihilators_protocol',
+        food: 'vefc:rift_seared_steak',
+        color: 'YELLOW',
+        effects: [['legendary_monsters:annihilation', 12, 0]],
+        // 湮灭学派：法伤属性 = legendary_spellbooks:annihilation_spell_power（0.4.1 反编译确认）
+        spell: { school: ['annihilation','unstable'], power: 0.40 },
+        name: '§d湮灭核心'
+    },
+    {
+        key: 'immortal_curse', accessory: 'enigmaticlegacy:cursed_ring',
+        food: 'vefc:immortal_soulspores_with_rice',
+        color: 'BLUE',
+        effects: [['minecraft:strength', 12, 4]],
+        spell: { school: ['relicron','unstable'], power: 0.30 },
+        name: '§d不朽诅咒'
+    },
+
+    // ===================== 暮色森林 · 静谧的幻影之地 =====================
+    // 菜谱来源：任务书「暮色森林」章节 boss 菜（按 BOSS 顺序：娜迦→巫妖→雪怪→米诺菇→幻影骑士→九头蛇→高塔恶魂→冰雪女王）。
+    // 饰品待定：accessory 为占位符（TODO_xxx），确定饰品后替换即可，当前不会触发。
+    {
+        key: 'naga_feast', accessory: ['twilight_spellbooks:nagas_grimoire','twilight_spellbooks:naga_chain'],
+        food: 'twilightdelight:plate_of_saucy_grilled_naga', color: 'YELLOW',
+        effects: [['minecraft:resistance', 12, 0]],
+        spell: { school: 'nature', power: 0.15 },
+        name: '§a翡翠鳞宴'
+    },
+    {
+        key: 'lich_secret', accessory: 'twilight_spellbooks:lichs_secret',
+        food: 'twilightdelight:bowl_of_chaos_stew', color: 'BLUE',
+        spell: { school: ['lightning','evocation'], power: 0.15, maxMana: 100 },
+        name: '§b巫骨幽宴'
+    },
+    {
+        key: 'yeti_roar', accessory: ['twilight_spellbooks:yetis_scream','twilight_spellbooks:frozen_ring'],
+        food: 'twilightdelight:glacier_cake_slice', color: 'BLUE',
+        effects: [['minecraft:resistance', 12, 0]],
+        spell: { school: ['ice','evocation'], power: 0.15 },
+        name: '§b寒川雪宴'
+    },
+    {
+        key: 'minoshroom_feast', accessory: 'twilight_spellbooks:minoshroom_fury',
+        food: 'twilightdelight:plate_of_meef_wellington', color: 'RED',
+        effects: [['minecraft:strength', 12, 0]],
+        spell: { school: 'blood', power: 0.15 },
+        name: '§b迷宫蛮宴'
+    },
+    {
+        key: 'phantom_sword', accessory: ['twilight_spellbooks:knights_memories','twilight_spellbooks:activated_knightmetal_ring'],
+        food: 'vefc:swordfood', color: 'YELLOW',
+        effects: [['minecraft:speed', 12, 0]],
+        spell: { school: 'evocation', power: 0.15 },
+        name: '§b幻骑剑宴'
+    },
+    {
+        key: 'hydra_rage', accessory: ['twilight_spellbooks:hydra_codex','twilight_spellbooks:fiery_ring'],
+        food: 'twilightdelight:plate_of_fiery_snakes', color: 'RED',
+        effects: [['minecraft:fire_resistance', 12, 0]],
+        spell: { school: 'fire', power: 0.25 },
+        name: '§d九首炽宴'
+    },
+    {
+        key: 'urghast_abyss', accessory: ['twilight_spellbooks:urghast_chronicle','twilight_spellbooks:carminite_resonance_charm'],
+        food: 'twilightdelight:grilled_ghast', color: 'BLUE',
+        effects: [['minecraft:fire_resistance', 12, 0]],
+        spell: { school: ['unstable', 'fire'], power: 0.25 },
+        name: '§d暮初鬼宴'
+    },
+    {
+        key: 'snow_queen', accessory: ['twilight_spellbooks:queens_diary','twilight_spellbooks:queens_crown'],
+        food: 'twilightdelight:aurora_cake_slice', color: 'BLUE',
+        effects: [['minecraft:resistance', 12, 0]],
+        spell: { school: 'ice', power: 0.25 },
+        name: '§d极光冰宴'
+    },
+
+    // ===================== 终局 · 邪术隐藏层（待补菜/补饰品，暂不启用） =====================
+    // 邪术（Eldritch）是铁魔法第 9 个隐藏学派。以下 3 条共鸣需要「新的邪术菜 / 邪术饰品」，
+    // 已实装
+    {
+        key: 'mihuang_devour', accessory: 'terra_curio:molten_skull_rose',
+        food: 'cavedelight:volcanic_chop', color: 'RED',
+        effects: [['composite_material:primitive_strength', 12, 0]],
+        spell: { school: ['eldritch','fire'], power: 0.20, maxMana: 75 },
+        name: '§5瞑煌噬渊'
+    },
+    {
+        key: 'chimera_banquet', accessory: 'ars_nouveau:ring_of_greater_discount',
+        food: 'arsdelight:bowl_of_honey_glazed_chimera', color: 'YELLOW',
+        spell: { school: 'eldritch', power: 0.20, cdr: 0.06 },
+        name: '§5奇美拉狂宴'
+    },
+    {
+        key: 'realm_evil_eye', accessory: 'caster_curios_bonus:crimson_pledge',
+        food: 'vefc:dark_cuisine', color: 'BLUE',
+        effects: [['immortalers_delight:resistance_to_arthropod', 12, 0]],
+        spell: { school: ['eldritch','blood'], power: 0.15, manaRegen: 0.15 },
+        name: '§5界域邪瞳'
+    },
+    {
+        key: 'amethyst_rage', accessory: 'irons_spellbooks:amethyst_resonance_charm',
+        food: 'lendersdelight:amethyst_crab_meat_stick', color: 'BLUE',
+        effects: [['cataclysm:blessing_of_amethyst', 12, 0]],
+        spell: { school: ['lightning','nature'], power: 0.15, manaRegen: 0.15 },
+        name: '§5紫晶喷发'
+    },
+    {
+        key: 'ocean_storm', accessory: 'caster_curios_bonus:zephyr_boon',
+        food: 'vefc:captainfood', color: 'YELLOW',
+        effects: [['minecraft:conduit_power', 18, 0],['alexscaves:deepsight', 18, 0]],
+        spell: { school: ['eldritch','lightning'], power: 0.15, manaRegen: 0.15 },
+        name: '§5远洋雷暴'
+    },
+    {
+        key: 'abyssal_sacrifice', accessory: 'caster_curios_bonus:voidsnare',
+        food: 'vefc:abyss_medley', color: 'BLUE',
+        effects: [['minecraft:dolphins_grace', 12, 0], ['immortalers_delight:deepness', 12, 0]],
+        spell: { school: ['eldritch','abyssal'], power: 0.15, manaRegen: 0.15 },
+        name: '§5渊海献祭'
+    },
+    {
+        key: 'soul_crying', accessory: 'irons_spellbooks:wicked_bone_ring',
+        food: 'farmers_spell:bowl_of_glutton_hotchpotch', color: 'YELLOW',
+        spell: { school: ['eldritch','blood'], power: 0.20, manaRegen: 0.15 },
+        name: '§5亡魂之号'
+    },
+    {
+        key: 'ancient_flame', accessory: 'irons_spellbooks:betrayer_signet',
+        food: 'farmers_spell:red_velvet_cake_slice', color: 'RED',
+        spell: { school: ['eldritch','fire'], power: 0.15 },
+        name: '§5原初之焰'
+    },
+    {
+        key: 'compile_error', accessory: 'bielgg_spells:taskontrol_ring',
+        food: 'vefc:missing_food', color: 'RED',
+        effects: [['terramity:misprogrammed', 12, 0]],
+        spell: { school: 'unstable', power: 0.20, manaRegen: 0.15 },
+        name: '§5编译错误'
+    },
+]
+
+// ---------- ② 黄金套装 ----------
+// 某颜色胃内所有食物 id 都含此关键词 → 触发套装 buff
+var GOLDEN_KEYWORD = 'golden'
+var GOLDEN_SET_EFFECTS = [['minecraft:glowing', 15, 0], ['minecraft:luck', 10, 1], ['minecraft:absorption', 10, 0]]
+
+// ---------- 索引（加载时构建一次，轮询只查与已装备饰品相关的条目） ----------
+var ACC_INDEX = {}   // 饰品 id → 共鸣条目数组
+var KEY_INDEX = {}   // 共鸣 key → 条目（失活时按 key 取回 spell 定义）
+for (var tIdx = 0; tIdx < SYNERGY_TABLE.length; tIdx++) {
+    var tEntry = SYNERGY_TABLE[tIdx]
+    KEY_INDEX[tEntry.key] = tEntry
+    var tAccIds = typeof tEntry.accessory === 'string' ? [tEntry.accessory] : tEntry.accessory
+    for (var tAi = 0; tAi < tAccIds.length; tAi++) {
+        var tAid = tAccIds[tAi]
+        if (!ACC_INDEX[tAid]) ACC_INDEX[tAid] = []
+        ACC_INDEX[tAid].push(tEntry)
+    }
+}
+
+// ---------- 工具函数 ----------
+var _bridgeChecked = false
+var _bridgeOk = false
+var _bridgeApi = null
+
+function hasBridge() {
+    if (!_bridgeChecked) {
+        try {
+            _bridgeApi = Java.loadClass(BRIDGE_CLASS)
+            _bridgeOk = true
+            console.log('[syn] bridge OK')
+        } catch (e) {
+            _bridgeOk = false
+            console.warn('[syn] bridge MISSING: ' + e)
+        }
+        _bridgeChecked = true
+    }
+    return _bridgeOk
+}
+
+// 注册共鸣名到桥接层（供客户端可视化面板显示「触发了什么共鸣 + 该共鸣的加成」）
+if (hasBridge()) {
+    for (var ri = 0; ri < SYNERGY_TABLE.length; ri++) {
+        var rsy = SYNERGY_TABLE[ri]
+        if (rsy.key && rsy.name) {
+            try { _bridgeApi.registerSynergyName(rsy.key, rsy.name) } catch (e) {}
+        }
+    }
+}
+
+/** 读取某颜色胃内的食物 id 列表（去空） */
+function getStomachFoods(player, color) {
+    try {
+        var list = _bridgeApi.getContentIds(player, color)
+        if (list == null) {
+            console.error('[syn-dbg] getContentIds(' + color + ') returned null')
+            return []
+        }
+        var out = []
+        for (var i = 0; i < list.size(); i++) {
+            out.push(String(list.get(i)))
+        }
+        return out
+    } catch (e) {
+        console.error('[syn-dbg] getStomachFoods(' + color + ') EXC: ' + e)
+        return []
+    }
+}
+
+/** 读取某颜色胃内「特殊格子（中间格）」的食物 id 列表（去空） */
+function getStomachSpecialFoods(player, color) {
+    try {
+        var list = _bridgeApi.getSpecialContentIds(player, color)
+        if (list == null) {
+            console.error('[syn-dbg] getSpecialContentIds(' + color + ') returned null')
+            return []
+        }
+        var out = []
+        for (var i = 0; i < list.size(); i++) {
+            out.push(String(list.get(i)))
+        }
+        return out
+    } catch (e) {
+        console.error('[syn-dbg] getStomachSpecialFoods(' + color + ') EXC: ' + e)
+        return []
+    }
+}
+
+/** 读取玩家当前装备的全部 Curios 饰品 id */
+function getEquippedCurioIds(player) {
+    var out = []
+    try {
+        var list = _bridgeApi.getEquippedCurioIds(player)
+        if (list == null) {
+            console.error('[syn-dbg] getEquippedCurioIds returned null')
+            return out
+        }
+        for (var i = 0; i < list.size(); i++) {
+            out.push(String(list.get(i)))
+        }
+    } catch (e) {
+        console.error('[syn-dbg] getEquippedCurioIds EXC: ' + e)
+    }
+    return out
+}
+
+function applyEffects(player, effects) {
+    for (var i = 0; i < effects.length; i++) {
+        var id = effects[i][0]
+        var seconds = effects[i][1]
+        var level = effects[i][2]
+        player.potionEffects.add(id, 20 * seconds, level, false, true)
+    }
+}
+
+/** 判断某胃是否构成「黄金套装」（非空且全部含关键词） */
+function isGoldenSet(foods) {
+    if (foods.length === 0) return false
+    for (var i = 0; i < foods.length; i++) {
+        if (String(foods[i]).indexOf(GOLDEN_KEYWORD) < 0) return false
+    }
+    return true
+}
+
+/** 判断料理（单个字符串或数组）是否都已放入指定颜色胃的特殊格子 */
+function foodInSpecialColor(list, food) {
+    if (Array.isArray(food)) {
+        for (var i = 0; i < food.length; i++) {
+            if (list.indexOf(food[i]) < 0) return false
+        }
+        return true
+    }
+    return list.indexOf(food) >= 0
+}
+
+/** 判断料理（单个字符串或数组）是否都已放入「任意胃」的特殊格子 */
+function foodInAnySpecial(specialFoods, food) {
+    if (Array.isArray(food)) {
+        for (var i = 0; i < food.length; i++) {
+            if (specialFoods.RED.indexOf(food[i]) < 0
+                && specialFoods.BLUE.indexOf(food[i]) < 0
+                && specialFoods.YELLOW.indexOf(food[i]) < 0) return false
+        }
+        return true
+    }
+    return specialFoods.RED.indexOf(food) >= 0
+        || specialFoods.BLUE.indexOf(food) >= 0
+        || specialFoods.YELLOW.indexOf(food) >= 0
+}
+
+/** 学派名 → 法伤属性注册名（null = 通用法术强度）。
+ *  本体学派默认 irons_spellbooks 命名空间；附属学派各自注册在自己 mod 命名空间，查表映射。 */
+var SCHOOL_NS = {
+    // bielgg_spells 附属
+    infinity: 'bielgg_spells', relicron: 'bielgg_spells', shadow: 'bielgg_spells',
+    tainted: 'bielgg_spells', unstable: 'bielgg_spells',
+    // cataclysm_spellbooks 附属
+    abyssal: 'cataclysm_spellbooks', technomancy: 'cataclysm_spellbooks',
+    // traveloptics 附属
+    aqua: 'traveloptics',
+    // farmers_spell 附属（魔法食事）
+    gluttony: 'farmers_spell',
+    // legendary_spellbooks 附属（湮灭）。法伤属性 = annihilation_spell_power（0.4.1 反编译确认）；
+    // 附带 mod 机制：火焰+末影法伤平均值每 tick 额外加进 annihilation_spell_power，火/末影装备也能抬湮灭。
+    annihilation: 'legendary_spellbooks'
+}
+function spellPowerAttr(school) {
+    if (!school) return 'irons_spellbooks:spell_power'
+    var ns = SCHOOL_NS[school] || 'irons_spellbooks'
+    return ns + ':' + school + '_spell_power'
+}
+
+/** 解析 spell 的法伤加成 → [[学派, 数值], ...]，学派 null = 通用法伤。
+ *  四种 school 写法：'fire' 单学派 / ['fire','ice'] 多学派共用 power / {fire:0.08,ice:0.05} 各自数值 / null 通用 */
+function spellPowerEntries(spell) {
+    var entries = []
+    var school = spell.school
+    if (school != null && typeof school === 'object' && !Array.isArray(school)) {
+        for (var k in school) entries.push([k, school[k]])
+    } else if (school == null) {
+        entries.push([null, spell.power])
+    } else if (Array.isArray(school)) {
+        for (var i = 0; i < school.length; i++) entries.push([school[i], spell.power])
+    } else {
+        entries.push([school, spell.power])
+    }
+    return entries
+}
+
+/**
+ * 施加一条共鸣的铁魔法属性（幂等：桥接层先移旧值再加新值，重复轮询不会叠加）。
+ * operation：1 = MULTIPLY_BASE（法伤/回蓝/减冷却，百分比乘算）；0 = ADDITION（最大法力，加法）。
+ * spell.school 支持单学派 / 多学派数组 / 多学派对象（各学派独立修饰符，互不覆盖）。
+ */
+function applySpell(player, key, spell) {
+    if (!spell) return
+    try {
+        var entries = spellPowerEntries(spell)
+        for (var i = 0; i < entries.length; i++) {
+            var sc = entries[i][0]
+            var pv = entries[i][1]
+            if (!pv) continue
+            var mid = key + ':power' + (sc ? ':' + sc : '')
+            _bridgeApi.applyAttributeModifier(player, spellPowerAttr(sc), mid, pv, 1)
+        }
+        if (spell.maxMana) _bridgeApi.applyAttributeModifier(player, 'irons_spellbooks:max_mana', key + ':maxMana', spell.maxMana, 0)
+        if (spell.manaRegen) _bridgeApi.applyAttributeModifier(player, 'irons_spellbooks:mana_regen', key + ':manaRegen', spell.manaRegen, 1)
+        if (spell.cdr) _bridgeApi.applyAttributeModifier(player, 'irons_spellbooks:cooldown_reduction', key + ':cdr', spell.cdr, 1)
+    } catch (e) {
+        console.warn('[syn] applySpell(' + key + ') EXC: ' + e)
+    }
+}
+
+/** 移除一条共鸣的铁魔法属性（共鸣失活时调用） */
+function removeSpell(player, key, spell) {
+    if (!spell) return
+    try {
+        var entries = spellPowerEntries(spell)
+        for (var i = 0; i < entries.length; i++) {
+            var sc = entries[i][0]
+            var pv = entries[i][1]
+            if (!pv) continue
+            var mid = key + ':power' + (sc ? ':' + sc : '')
+            _bridgeApi.removeAttributeModifier(player, spellPowerAttr(sc), mid)
+        }
+        if (spell.maxMana) _bridgeApi.removeAttributeModifier(player, 'irons_spellbooks:max_mana', key + ':maxMana')
+        if (spell.manaRegen) _bridgeApi.removeAttributeModifier(player, 'irons_spellbooks:mana_regen', key + ':manaRegen')
+        if (spell.cdr) _bridgeApi.removeAttributeModifier(player, 'irons_spellbooks:cooldown_reduction', key + ':cdr')
+    } catch (e) {
+        console.warn('[syn] removeSpell(' + key + ') EXC: ' + e)
+    }
+}
+
+// ---------- 核心：每玩家每 20 tick（约 1 秒）轮询一次 ----------
+// 状态存在 global（脚本引擎生命周期内有效），按玩家名分桶：
+//   · 不依赖玩家 UUID（取不到时也不会让多人共用同一个桶）
+//   · 不依赖系统时钟，用 tick 计数
+//   · /reload 后由 ServerEvents.loaded 统一清掉上一轮留在玩家身上的属性
+var POLL_TICKS = 20       // 每 20 tick 轮询一次
+var TELL_COOLDOWN = 200   // 同一条共鸣 10 秒内不重复提示（防止胃内容瞬时抖动刷屏）
+
+function synState() {
+    if (!global.synState) global.synState = {}
+    return global.synState
+}
+
+/** 玩家标识：优先玩家名（一定存在），退而用 UUID */
+function synPid(player) {
+    try {
+        var n = player.username
+        if (n) return String(n)
+    } catch (e) {}
+    try { return String(player.getUUID()) } catch (e) {}
+    return 'unknown'
+}
+
+/** 移除某玩家身上所有已知共鸣的属性修饰符 */
+function clearAllSpells(player) {
+    for (var k in KEY_INDEX) {
+        if (KEY_INDEX[k].spell) removeSpell(player, k, KEY_INDEX[k].spell)
+    }
+}
+
+// 服务器启动 / reload：上一轮引擎加的修饰符不会自行消失，先全部清掉再重新累积状态
+ServerEvents.loaded(event => {
+    if (!hasBridge()) return
+    global.synState = {}
+    global.synTickNo = 0
+    try {
+        var players = event.server.players
+        for (var i = 0; i < players.size(); i++) {
+            clearAllSpells(players.get(i))
+        }
+    } catch (e) {
+        console.warn('[syn] loaded cleanup EXC: ' + e)
+    }
+})
+
+// 玩家下线：丢弃其状态，避免 global 无限增长
+PlayerEvents.loggedOut(event => {
+    try {
+        var st = synState()
+        var pid = synPid(event.player)
+        if (st[pid]) delete st[pid]
+    } catch (e) {}
+})
+
+/** 按需补齐三色特殊格子缓存（color 为 null 的共鸣需要三色都读） */
+function ensureSpecialFoods(player, cache) {
+    var colors = ['RED', 'BLUE', 'YELLOW']
+    for (var i = 0; i < colors.length; i++) {
+        if (!cache[colors[i]]) cache[colors[i]] = getStomachSpecialFoods(player, colors[i])
+    }
+    return cache
+}
+
+PlayerEvents.tick(event => {
+    if (!hasBridge()) return
+    var player = event.player
+    if (!player) return
+
+    global.synTickNo = (global.synTickNo || 0) + 1
+
+    // 节流：每个玩家自己的 tick 计数器（存在 global，按玩家名分桶，互不共享）
+    var st = synState()
+    var pid = synPid(player)
+    var ps = st[pid]
+    if (!ps) {
+        ps = { tick: 0, keys: [], told: {}, run: {}, announced: {} }
+        st[pid] = ps
+    }
+    ps.tick++
+    if (ps.tick < POLL_TICKS) return
+    ps.tick = 0
+
+    // 只筛出「已装备饰品」对应的共鸣（通常 0~几条），不再遍历整张表
+    var equipped = getEquippedCurioIds(player)
+    var candidates = []
+    var seen = {}
+    for (var ei = 0; ei < equipped.length; ei++) {
+        var bucket = ACC_INDEX[equipped[ei]]
+        if (!bucket) continue
+        for (var bi = 0; bi < bucket.length; bi++) {
+            var cand = bucket[bi]
+            if (!seen[cand.key]) {
+                seen[cand.key] = true
+                candidates.push(cand)
+            }
+        }
+    }
+
+    // 只读取候选共鸣需要的胃颜色；没有候选时一次也不读
+    var specialFoods = {}
+    for (var ci = 0; ci < candidates.length; ci++) {
+        var cc = candidates[ci].color
+        if (cc && !specialFoods[cc]) specialFoods[cc] = getStomachSpecialFoods(player, cc)
+    }
+
+    // ① 饰品 × 料理 共鸣（只在「新激活」时提示一次，避免刷屏）
+    //    候选已保证饰品在穿戴中，这里只需判断料理是否在对应颜色的中间格
+    var prevKeys = ps.keys
+    var activeKeys = []
+    for (var si = 0; si < candidates.length; si++) {
+        var sy = candidates[si]
+        var inStomach = sy.color
+            ? foodInSpecialColor(specialFoods[sy.color], sy.food)
+            : foodInAnySpecial(ensureSpecialFoods(player, specialFoods), sy.food)
+        if (!inStomach) continue
+
+        if (sy.effects) applyEffects(player, sy.effects)
+        if (sy.spell) applySpell(player, sy.key, sy.spell)
+        activeKeys.push(sy.key)
+
+        // 需连续两次轮询都判定激活才提示：胃内容偶发读到空值时不会反复刷提示
+        var run = (ps.run[sy.key] || 0) + 1
+        ps.run[sy.key] = run
+        if (run < 2 || ps.announced[sy.key]) continue
+        ps.announced[sy.key] = true
+        // 冷却窗口内不重复提示（例如快速摘戴饰品）
+        var last = ps.told[sy.key]
+        if (!last || global.synTickNo - last >= TELL_COOLDOWN) {
+            ps.told[sy.key] = global.synTickNo
+            player.tell(Text.of(sy.name + ' §a共鸣激活！'))
+        }
+    }
+
+    // 已失活的条目清掉确认状态，重新激活时需重新确认
+    for (var rk in ps.run) {
+        if (activeKeys.indexOf(rk) < 0) {
+            delete ps.run[rk]
+            delete ps.announced[rk]
+        }
+    }
+
+    // 移除已失活的铁魔法属性（瞬态修饰符不自动消失，需显式清理）
+    for (var pi = 0; pi < prevKeys.length; pi++) {
+        var pk = prevKeys[pi]
+        if (activeKeys.indexOf(pk) >= 0) continue
+        var pe = KEY_INDEX[pk]
+        if (pe && pe.spell) removeSpell(player, pk, pe.spell)
+    }
+
+    ps.keys = activeKeys
+
+    if (DEBUG) {
+        global.__synDbg = (global.__synDbg || 0) + 1
+        if (global.__synDbg <= 5 || global.__synDbg % 60 === 0) {
+            console.log('[syn-dbg] #' + global.__synDbg
+                + ' curio=' + JSON.stringify(equipped)
+                + ' active=' + JSON.stringify(activeKeys)
+                + ' sp=' + JSON.stringify(specialFoods))
+        }
+    }
+
+    // ② 黄金套装（某颜色胃内食物全部含 golden 关键词）
+    var colors = ['RED', 'BLUE', 'YELLOW']
+    for (var gi = 0; gi < colors.length; gi++) {
+        if (isGoldenSet(getStomachFoods(player, colors[gi]))) {
+            applyEffects(player, GOLDEN_SET_EFFECTS)
+        }
+    }
+})

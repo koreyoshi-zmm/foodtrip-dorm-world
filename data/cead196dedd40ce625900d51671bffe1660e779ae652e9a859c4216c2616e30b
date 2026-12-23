@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crabbers_delight_expand:the_real_krabby_patty",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immortalers_delight:golden_fabric",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_critters:bounceberry_bush_empty",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "more_critters:blossombush_seed",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alexscaves:radiant_essence",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aquaculture:goldfish",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aquaculture:leech",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:onion_ring",
+          "weight": 10
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 3.0,
+        "min": 2.0
+      }
+    }
+  ],
+  "random_sequence": "kaleidoscope_cookery:chest/village_hide_chest"
+}

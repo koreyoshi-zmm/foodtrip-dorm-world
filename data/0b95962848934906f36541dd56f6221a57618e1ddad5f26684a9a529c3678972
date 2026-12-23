@@ -1,0 +1,30 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "lightmanscurrency:coin_gold",
+    "count": {
+      "type": "constant",
+      "count": 64
+    }
+  },
+  "output": [
+    {
+      "item": "immortalers_delight:golden_fabric",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "the_bumblezone:royal_jelly_bottle",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

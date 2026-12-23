@@ -1,0 +1,211 @@
+// ============================================================
+// sdmshop_quest_notify.js —— 完成任务 → 商店解锁弹窗提醒
+// ------------------------------------------------------------
+// 完成 FTB Quests 某个任务后，若 sdmshop 商店中有以该任务作为
+// 解锁条件（ftbquestConditions）的商品，则向队员弹出 FTB 任务书风格
+// 的 Toast 提示框（由客户端脚本 sdmshop_unlock_toast.js 展示）：
+//   「你已在商店解锁<商品名>！前往【商店-<商店标签名>】以购买！」
+//
+// 注：本脚本（服务端）只负责把解锁消息通过 KubeJS 网络包发给玩家，
+//     实际的 FTB 风格提示框在客户端渲染（SimpleToast 仅客户端可用）。
+//
+// 依赖：
+//   · sdmshoprework（net.sixik.sdmshoprework.*）
+//   · ftb-quests + ftb-xmod-compat（提供 FTBQuestsEvents.completed）
+// ============================================================
+
+console.info('[sdmshop-notify] FTBQuestsEvents type=' + typeof FTBQuestsEvents)
+
+var ShopBase = Java.loadClass('net.sixik.sdmshoprework.common.shop.ShopBase')
+var ShopFTBQuestsCondition = Java.loadClass('net.sixik.sdmshoprework.common.shop.condition.ShopFTBQuestsCondition')
+var ShopItemEntryType = Java.loadClass('net.sixik.sdmshoprework.common.shop.type.ShopItemEntryType')
+
+var CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+var CHANNEL = 'sdmshop_unlock'
+
+// 诊断计数：避免未命中时刷屏
+var missLogged = 0
+
+// 读取 ShopFTBQuestsCondition 的受保护字段 questID（List<String>）
+// 说明：Java.loadClass 返回的 ClassWrapper 不支持 getDeclaredField，
+//       需通过实例 cond.getClass() 拿到原始 Class 对象再反射。
+function readQuestIDs(cond) {
+    var clazz = cond.getClass()
+    while (clazz != null) {
+        try {
+            var f = clazz.getDeclaredField('questID')
+            f.setAccessible(true)
+            return f.get(cond)
+        } catch (e) { /* 继续向父类查找 */ }
+        clazz = clazz.getSuperclass()
+    }
+    return null
+}
+
+// questID(大写十六进制) -> [{ tabTitle, itemName }]
+var questShopMap = null
+
+// Component -> 纯文本字符串
+function compStr(c) {
+    if (c == null) return ''
+    try {
+        return String(c.getString != null ? c.getString() : c)
+    } catch (e) {
+        return String(c)
+    }
+}
+
+// 遍历服务端商店，构建「任务ID → 商品(标签名, 商品名)」映射
+// 返回 null 表示商店数据尚未就绪（稍后重试）
+function buildQuestShopMap() {
+    var shop = ShopBase.SERVER
+    if (shop == null) return null
+
+    var map = {}
+    var tabs = shop.getShopTabs()
+    if (tabs == null) return map
+
+    for (var ti = 0; ti < tabs.size(); ti++) {
+        var tab = tabs.get(ti)
+        var tabTitle = compStr(tab.title)
+        var entries = tab.getTabEntry()
+        if (entries == null) continue
+
+        for (var ei = 0; ei < entries.size(); ei++) {
+            var entry = entries.get(ei)
+            if (entry.isSell) continue // 只提醒“购买”解锁，不提醒收购
+
+            var conds = entry.getEntryConditions()
+            var questIds = []
+            for (var ci = 0; ci < conds.size(); ci++) {
+                var cond = conds.get(ci)
+                if (cond instanceof ShopFTBQuestsCondition) {
+                    var list = readQuestIDs(cond)
+                    if (list != null) {
+                        for (var qi = 0; qi < list.size(); qi++) {
+                            questIds.push(String(list.get(qi)).toUpperCase())
+                        }
+                    }
+                }
+            }
+            if (questIds.length === 0) continue
+
+            // 商品显示名（优先取条目售卖物品的悬停名）
+            var itemName = null
+            var et = entry.getEntryType()
+            if (et instanceof ShopItemEntryType) {
+                var stack = et.itemStack
+                if (stack != null && !stack.isEmpty()) itemName = compStr(stack.getHoverName())
+            }
+            if (itemName == null && entry.title) itemName = String(entry.title)
+            if (itemName == null || itemName === '') itemName = '未知商品'
+
+            for (var q = 0; q < questIds.length; q++) {
+                var qid = questIds[q]
+                if (map[qid] == null) map[qid] = []
+                map[qid].push({ tabTitle: tabTitle, itemName: itemName })
+            }
+        }
+    }
+    return map
+}
+
+// 获取（惰性构建）任务→商店映射
+function getQuestShopMap() {
+    if (questShopMap == null) {
+        var built = buildQuestShopMap()
+        if (built != null) {
+            questShopMap = built
+            console.info('[sdmshop-notify] 已加载商店解锁映射，涉及 ' + Object.keys(questShopMap).length + ' 个任务')
+        }
+    }
+    return questShopMap
+}
+
+// 向单个玩家发送商店解锁提醒（客户端收到后弹 FTB 风格 Toast）
+function sendToast(player, group) {
+    try {
+        var tag = new CompoundTag()
+        tag.putString('tab', group.tabTitle)
+        tag.putString('names', group.names.join('\u0001'))
+        player.sendData(CHANNEL, tag)
+    } catch (e) {
+        console.error('[sdmshop-notify] 发送提醒失败: ' + e.message)
+    }
+}
+
+// 任务完成事件（ftb-xmod-compat 桥接，服务端）
+FTBQuestsEvents.completed(function (event) {
+    var obj = event.getObject()
+    if (obj == null) return
+
+    var code = String(obj.getCodeString()).toUpperCase()
+    var map = getQuestShopMap()
+    if (map == null) return
+
+    var products = map[code]
+    if (products == null || products.length === 0) {
+        // 诊断：未命中时打印 code 与少量样例键（限流防刷屏）
+        if (missLogged < 5) {
+            missLogged++
+            console.info('[sdmshop-notify] 未命中 code=' + code + '；已有键样例=' + Object.keys(map).slice(0, 5).join(','))
+        }
+        return
+    }
+
+    console.info('[sdmshop-notify] 命中 code=' + code + '，解锁商品 ' + products.length + ' 件')
+
+    // 按「标签名 + 商品名」去重
+    var seen = {}
+    var uniq = []
+    for (var i = 0; i < products.length; i++) {
+        var p = products[i]
+        var key = p.tabTitle + '\u0000' + p.itemName
+        if (!seen[key]) {
+            seen[key] = true
+            uniq.push(p)
+        }
+    }
+
+    // 按商店标签分组，同一标签合并为一条消息
+    var groups = []
+    var groupIndex = {}
+    for (var i = 0; i < uniq.length; i++) {
+        var it = uniq[i]
+        var g = groupIndex[it.tabTitle]
+        if (g == null) {
+            g = { tabTitle: it.tabTitle, names: [] }
+            groupIndex[it.tabTitle] = g
+            groups.push(g)
+        }
+        g.names.push(it.itemName)
+    }
+
+    // 通知目标：优先在线队友，其次待通知列表，最后退回触发者
+    var targets = []
+    try {
+        var om = event.getOnlineMembers()
+        if (om != null) {
+            for (var n = 0; n < om.size(); n++) targets.push(om.get(n))
+        }
+    } catch (e) {}
+    if (targets.length === 0) {
+        try {
+            var np = event.getNotifiedPlayers()
+            if (np != null) {
+                for (var n = 0; n < np.size(); n++) targets.push(np.get(n))
+            }
+        } catch (e) {}
+    }
+    if (targets.length === 0) {
+        var pl = event.getPlayer()
+        if (pl != null) targets.push(pl)
+    }
+
+    for (var t = 0; t < targets.length; t++) {
+        var target = targets[t]
+        for (var gi = 0; gi < groups.length; gi++) {
+            sendToast(target, groups[gi])
+        }
+    }
+})

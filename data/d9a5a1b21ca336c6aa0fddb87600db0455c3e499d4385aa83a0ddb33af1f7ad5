@@ -1,0 +1,40 @@
+{
+  "totalPatsCounter": {
+    "pats": 424
+  },
+  "entities": {
+    "alexsmobs:bison": {
+      "pats": 11
+    },
+    "cavedelight:roasted_grottoceratops": {
+      "pats": 3
+    },
+    "enlightened_end:ringling": {
+      "pats": 18
+    },
+    "minecraft:spider": {
+      "pats": 2
+    },
+    "minecraft:zombie": {
+      "pats": 118
+    },
+    "more_critters:carrybug": {
+      "pats": 79
+    },
+    "bosses_of_mass_destruction:void_blossom": {
+      "pats": 84
+    },
+    "alexsmobs:grizzly_bear": {
+      "pats": 84
+    },
+    "minecraft:squid": {
+      "pats": 1
+    },
+    "more_critters:wandering_collector": {
+      "pats": 11
+    },
+    "alexsmobs:rhinoceros": {
+      "pats": 2
+    }
+  }
+}

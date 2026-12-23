@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enigmaticdelicacy"
+    }
+  ],
+  "pattern": [
+    "BAB",
+    "CDC",
+    "BBB"
+  ],
+  "key": {
+    "A": { "item": "enigmaticdelicacy:stripped_astral_log" },
+    "B": { "item": "toward_deeper_abyss:astral_glass" },
+    "C": { "item": "toward_deeper_abyss:carved_astral_glass" },
+    "D": { "item": "bountifulfares:fermentation_vessel" }
+  },
+  "result": {
+    "item": "toward_deeper_abyss:fermentation_tank",
+    "count": 1
+  }
+}

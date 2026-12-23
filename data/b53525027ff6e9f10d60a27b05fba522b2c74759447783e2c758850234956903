@@ -1,0 +1,550 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6A19D69E9DDEA060"
+	group: "7A5FD5EA889A4DC5"
+	id: "6A19D69E9DDEA060"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -1.0d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"末地外岛随处可见的水果，破坏紫颂植株即可大量获取"
+				"&a种植方式：将紫颂植株顶端的紫颂花种植在末地石上即可长成新的紫颂植株"
+			]
+			id: "2B1F49C7FC013E6D"
+			rewards: [{
+				id: "2C3311E7FBF7F61B"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "传闻末影人私藏此果酿造\"瞬移酒\""
+			tasks: [{
+				id: "38417F29A6E46E2D"
+				item: "minecraft:chorus_fruit"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"苍绿色的菌群，随机分布在末地的各个群落"
+				"&a种植方式：直接种植在末地石上，花朵类作物，无法量产"
+			]
+			id: "08E6E79707B87727"
+			rewards: [{
+				id: "0A9DE4034A4F971A"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "如同末地石上的古老符文，随机散落于荒芜之地"
+			tasks: [{
+				id: "6AC804CBE0FB106E"
+				item: "endersdelight:amberveil"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"没有任何气味和光泽，却是末地菜肴的重要原料之一，随机生长在末地的各个群落"
+				"&a种植方式：直接种植在末地石上，花朵类作物，无法量产"
+			]
+			id: "58FF21D9DECF19FB"
+			rewards: [{
+				id: "71510E23F0B36E72"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "\"它让琥珀菌汤都有了层次感。\""
+			tasks: [{
+				id: "33AC4242EE86FC4E"
+				item: "endersdelight:ethereal_saffron"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"附着在各群落的末地石上，可以切制成虚空胡椒粉，带有很浓的葡萄味，古古怪怪"
+				"&a种植方式：直接种植在末地石上，采摘后可继续生长"
+			]
+			id: "54C5681B4D04EE25"
+			rewards: [{
+				id: "1CA02FD4BCDD6908"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "小心打喷嚏时把自己喷进虚空"
+			tasks: [{
+				id: "639EB6C7028AD20D"
+				item: "endersdelight:voidpepper"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"末地版本的海泡菜，分布在末地各个群系"
+				"&a种植方式：直接种植在末地石上，使用骨粉即可繁殖"
+			]
+			id: "5F3677F9E5CB5B33"
+			rewards: [{
+				id: "6D5EBABBF2556D5E"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "末影龙肉的最佳伴侣"
+			tasks: [{
+				id: "0FE511073109E36C"
+				item: "ends_delight:chorus_succulent"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"较为少见，孤零零地生长在末地石上，可代替普通蘑菇参与烹饪，只是味道…"
+				"&a种植方式：直接种植在末地石上，使用骨粉即可繁殖"
+			]
+			id: "29328893D8DC7076"
+			rewards: [{
+				id: "3892DED5578BCD2C"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "\"你根本不懂我的内在美。\""
+			tasks: [{
+				id: "048D93DC707E0451"
+				item: "unusualend:chorus_fungus"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"美丽的花朵，散发着末地独有的幽香，奇异而淡雅。生长在紫颂竹顶端，十分罕见，在末地的各个群落都有可能分布"
+				"&a种植方式：将紫颂竹插在末地石上，长成后即可开出新的紫颂竹花"
+			]
+			id: "4C9E61CFE22E567B"
+			rewards: [{
+				id: "55B7B3609DDE0C6E"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "唯有百年紫颂竹顶端方能凝结的幽香结晶"
+			tasks: [{
+				id: "460FFE8D0B39D187"
+				item: "unusualend:chorus_cane_flower"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"具有反重力特性的神秘花朵，生长在末地烟囱林的紫颂土上"
+				"&a种植方式：分解成种子，种在紫颂土上，成熟后采摘花朵，在其飞走之前收集"
+			]
+			id: "3B22975140F2F244"
+			rewards: [{
+				id: "0E809463346720A5"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "花瓣中封印着反重力法则，成熟时若未及时采收，会化作飘向虚空的蓝色萤火"
+			tasks: [{
+				id: "242E9815E57BF41F"
+				item: "enlightened_end:elevibloom"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"潮湿湿黏糊糊，但烹饪之后味道出奇的不错，大量附着在诡异礁脉的表层"
+				"&a种植方式：随处可见，可以用覆地苔藓和鲌络克交换，或者用诡异孢子/诡异疣块合成"
+			]
+			id: "57E0179D5C0672B7"
+			rewards: [{
+				id: "6C9B3DB3BFD50C61"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "潮湿岩壁上蠕动的胶质生命"
+			tasks: [{
+				id: "0E0E5BACA7E40A02"
+				item: "unusualend:warped_moss"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"散发着诡异的光芒，形状古怪，酸不溜啾，生长在诡异礁脉的岩石之上"
+				"&a种植方式：随处可见，通过采集诡异灌木种植，类似火炬浆果"
+			]
+			id: "656A28944B4A291F"
+			rewards: [{
+				id: "1742B2169736A487"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "酸到扭曲时空的发光怪胎！"
+			tasks: [{
+				id: "17F832742EBE8E3C"
+				item: "unusualend:warped_berries"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"颂黏石高地的特产，瓜瓤如同果冻，烧制后又坚硬如宝石，生长条件极为苛刻，小概率在颂黏石/颂黏板岩下方发现其瓜茎"
+				"&a种植方式：将幼苗种植在颂黏石/颂黏板岩下方"
+			]
+			id: "0E8754614B7A2E5E"
+			rewards: [{
+				id: "71D8D4C17B7FE2EC"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "颂黏石高地的地质学奇迹"
+			tasks: [{
+				id: "02CF0729871DA699"
+				item: "unusualend:gloopilon_slice"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"幽仪森林的特产，以盛开的花朵为底座，漂浮在空中，散发着吸引泡泡虫的荧光"
+				"&a种植方式：花苞可种植在末地石/幽仪森林地面上，由泡泡虫授粉后即可开花结果"
+			]
+			id: "03812522759C3893"
+			rewards: [{
+				id: "1F17CD8AAD7D9838"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "悬浮空中的荧光球体，与泡泡虫群共舞时，仿佛末地夜空被戳破的星芒"
+			tasks: [{
+				id: "29B39E0FE408F8DE"
+				item: "endergetic:bolloom_fruit"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"感染末影病毒的紫颂果，吃下有身体分裂的风险，从末影浸染幼体身上摘下"
+				"&a种植方式：无法种植"
+			]
+			id: "087FD31D4B3529CD"
+			rewards: [{
+				id: "08C1418678883D57"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "食用后打嗝会喷出紫色星尘"
+			tasks: [{
+				id: "5C5088C8AF04DA1D"
+				item: "legendary_monsters:infected_chorus_fruit"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"天蓝色，晶莹剔透的奇妙浆果，口味清新，倒挂在各类大型末地浮岛的下方"
+				"&a种植方式：直接种植在方块下方"
+			]
+			id: "27D881C150C33135"
+			rewards: [{
+				id: "65B354F991D01448"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "倒悬于浮岛之底的冰晶果实，传说吞下它的人能听见远古末影鲸的歌声"
+			tasks: [{
+				id: "16FFAD6360D27F0F"
+				item: "enlightened_end:azure_berries"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"散发着诡谲的亮光，与地底百合伴生，倒挂在各类大型末地浮岛的下方"
+				"&a种植方式：将蔚蓝藤直接种植在方块下方"
+			]
+			id: "3734790D77505A65"
+			rewards: [{
+				id: "47178A17BC0EB1F3"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "与地底百合共生的天然灯盏"
+			tasks: [{
+				id: "1C3867B30C258EA8"
+				item: "enlightened_end:glow_gourd_slice"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"坚硬无比，寒气逼人，难以烹饪，埋藏在高空浮岛的霜灼虚空页岩中"
+				"&a种植方式：使用下界合金镐挖掘霜灼虚空页岩获得"
+			]
+			id: "1D2D12637CFF017D"
+			rewards: [{
+				id: "16A093A4EFEFBE17"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "菜刀砍卷刃也切不开的鬼东西"
+			tasks: [{
+				id: "021A3FED77AF1D43"
+				item: "enlightened_end:frost_fruit"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"一种难以划分范畴的胶状物，但具有农作物的特点，本体不能直接食用，但可以制作成甜品和建材，通过破坏弃置的容器（在结构“颠倒废墟”的下方）/探索末地城获得"
+				"&a种植方式：可以种植在主世界的耕地上，也可直接种在末地的岩石上"
+			]
+			id: "716B3F518BCE0853"
+			rewards: [{
+				id: "2ABDB72A61D27611"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "难以准确划分的食材"
+			tasks: [{
+				id: "38EFD55DEECF319A"
+				item: "exquisito:elmond"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"来自另一个位面的浆果，几乎没有重量，难以名状，像是被一团云簇拥着"
+				"&a种植方式：在幻想舱囊中种植发光浆果"
+				"{ \"text\": \"点击跳转-幻想舱囊\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"27C892A21FED47E5\" } }"
+			]
+			id: "3D61F32602A26DCD"
+			rewards: [{
+				id: "4A0574FFE616176A"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "“轻得像被风吻过的云”"
+			tasks: [{
+				id: "373387C72A73553D"
+				item: "exquisito:starcloud_bulbs"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"来自另一个位面的浆果，幽暗生涩，似乎可以很好地治疗失眠症"
+				"&a种植方式：在幻想舱囊中种植甜浆果"
+				"{ \"text\": \"点击跳转-幻想舱囊\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"27C892A21FED47E5\" } }"
+			]
+			id: "3C39C53413CA92BB"
+			rewards: [{
+				id: "14F53C22E310227C"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "味道像浓缩星空，副作用是梦见Him在给你讲睡前故事"
+			tasks: [{
+				id: "127C218A03DE0C48"
+				item: "exquisito:midnight_berries"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"在末地诡异礁脉自然生成其成体，切开诡异倭瓜，使用切片和诡异孢子可以合成小诡异倭瓜"
+				"&a种植方式：直接种植在方块上，使用骨粉催熟小诡异倭瓜"
+			]
+			id: "18E72DAEC3A75903"
+			rewards: [{
+				id: "659A106F176E6FDF"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "诡异礁脉的馈赠"
+			tasks: [{
+				id: "5108A28C1E0BA4DA"
+				item: "unusualend:small_warped_squash"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"可在末地外岛发现野生植株，推荐在商店-野果集市购买"
+				"&a种植方式：直接种植在末地石/（哭泣的）黑曜石上，使用骨粉即可繁殖"
+			]
+			id: "3C170432363EDC52"
+			rewards: [{
+				id: "753F4C1DB889B08C"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "如龙翼般盛开的末影辣椒"
+			tasks: [{
+				id: "0247DFEE11556579"
+				item: "ltc2:pepper_umbrvol"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"可在末地外岛发现野生植株，推荐在商店-野果集市购买"
+				"&a种植方式：直接种植在末地石/（哭泣的）黑曜石上，使用骨粉即可繁殖"
+			]
+			id: "2F9AB28500087522"
+			rewards: [{
+				id: "7F2AC15ED2045B08"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "神秘幽暗的深渊辣椒"
+			tasks: [{
+				id: "1FD3DA21AE57414C"
+				item: "ltc2:pepper_endbond"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"至臻作物，击败Boss“黑曜巨石柱”掉落"
+				"&a种植方式：种植于黑曜石/哭泣的黑曜石上，击败Boss后可在商店购买"
+				"&l完成&6神兵宝鉴-醉星佳酿&r&l以解锁至臻作物的购买(本作物为Boss掉落，完成对应Boss任务后可购买)"
+				"{ \"text\": \"点击跳转-黑曜巨石柱\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"13C93D763D029735\" } }"
+			]
+			id: "7D6A411A35983DF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4189F40AC2738757"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "外壳如黑曜石般深邃，有类似玻璃的光泽"
+			tasks: [{
+				id: "6355FA4901EB5151"
+				item: "bosses_delight:obsidian_onion"
+				type: "item"
+			}]
+			title: "&6黑曜石洋葱"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"生长在末地石上"
+				"&a种植方式：种植在末地石/耕地方块上"
+			]
+			id: "33C5E430CEA28B95"
+			rewards: [{
+				id: "294670D52AA940CF"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "末地的芳香作物，食用后清爽提神"
+			tasks: [{
+				id: "7AD4BF584BDE904D"
+				item: "kaleidoscope_end:ender_mint"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"稀有地生长于末地浮岛的底部，建议在野果集市购买"
+				"&a种植方式：可种植在方块下方"
+			]
+			id: "63257A9CC93F4D10"
+			rewards: [{
+				id: "5D4AE31742F633FB"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "隐藏起来的末地果实，仿佛虚空中点缀的繁星"
+			tasks: [{
+				id: "41521C773AE7A586"
+				item: "kaleidoscope_end:dream_berry"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"野果集市购买量天尺，在末地种植在方块侧面；生长出果实后右键掉落并滚动，撞击到方块即获取掉落物"
+				"此果实食用动画长达数分钟，可点下方文字看解决办法"
+				"{ \"text\": \"点此跳转 喂食升级\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"237481B861E37DD3\" } }"
+				"&a种植方式：在末地把量天尺种植在方块侧面"
+			]
+			id: "090CB8E354F522CE"
+			rewards: [{
+				id: "5222AE464E9B22B6"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "末影龙最爱的果实"
+			tasks: [{
+				id: "49ED24CE4A7BB02F"
+				item: "atmospheric:ender_dragon_fruit"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+	]
+	subtitle: ["注意：种子商店中的末地作物种子需要完成任务：&5末地涉险-抵达末地&r以解锁！"]
+	title: "末地作物"
+}

@@ -1,0 +1,65 @@
+{
+  "type": "cnb:add_costed_spawns",
+  "entityType": "cnb:sporeling",
+  "spawns": [
+    {
+      "biomes": "#forge:is_mushroom",
+      "category": "creature",
+      "weight": 20,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "biomes": "#forge:is_swamp",
+      "category": "creature",
+      "weight": 26,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "biomes": [
+        "minecraft:lush_caves"
+      ],
+      "category": "creature",
+      "weight": 60,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "biomes": [
+        "minecraft:dark_forest"
+      ],
+      "category": "creature",
+      "weight": 70,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "biomes": [
+        "minecraft:nether_wastes"
+      ],
+      "category": "monster",
+      "weight": 60,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "biomes": [
+        "minecraft:warped_forest"
+      ],
+      "category": "monster",
+      "weight": 2,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "biomes": [
+        "minecraft:crimson_forest"
+      ],
+      "category": "monster",
+      "weight": 120,
+      "min": 1,
+      "max": 3
+    }
+  ]
+}

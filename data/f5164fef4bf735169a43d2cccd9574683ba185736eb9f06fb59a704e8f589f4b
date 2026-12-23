@@ -1,0 +1,24 @@
+// Alex's Caves 地下小屋（underground_cabin）维度化后的生成标签修正
+// 原标签只声明了主世界群系，AC 维度化后 alexscaves:underground_cabin 在洞穴维度内找不到合法群系，无法生成。
+// 用 highPriorityData 覆盖这两个标签（优先级高于 mod 自带数据）。
+
+const AC_CAVE_BIOMES = [
+  'alexscaves:abyssal_chasm',
+  'alexscaves:candy_cavity',
+  'alexscaves:forlorn_hollows',
+  'alexscaves:magnetic_caves',
+  'alexscaves:primordial_caves',
+  'alexscaves:toxic_caves'
+]
+
+ServerEvents.highPriorityData(event => {
+  event.add('alexscaves:tags/worldgen/biome/has_underground_cabins.json', JSON.stringify({
+    replace: true,
+    values: AC_CAVE_BIOMES
+  }))
+
+  event.add('alexscaves:tags/worldgen/biome/has_no_underground_cabins.json', JSON.stringify({
+    replace: true,
+    values: []
+  }))
+})

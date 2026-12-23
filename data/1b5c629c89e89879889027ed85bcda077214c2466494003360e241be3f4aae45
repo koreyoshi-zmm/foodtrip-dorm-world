@@ -1,0 +1,475 @@
+ServerEvents.recipes(event=>{
+    event.recipes.farmersdelight.cooking(
+        ['enlightened_end:raw_stalker', 'bosses_delight:obsidian_onion', 'legendary_monsters:portal_shard', 'endersdelight:ender_shard', 'endersdelight:ender_shard', 'endersdelight:ender_shard'],
+        'vefc:rift_seared_steak', // output
+        2500, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['bountifulfares:walnut','delightful:acorn','sunflowerdelight:peeled_sunflower_seed','alexscaves:pine_nuts','farmersrespite:coffee_beans','kitchenkarrot:milk'],
+        'vefc:moon_cake', // output
+        50, // exp
+        100, // cookTime
+        'farmersdelight:pie_crust',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['terramity:opaline_moonstone','minecraft:sugar','kitchenkarrot:milk'],
+        'vefc:mooncake', // output
+        50, // exp
+        100, // cookTime
+        'terramity:moonstone_rock',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['farmersdelight:rice','aquaculture:fish_fillet_raw','aquaculture:algae'],
+        'vefc:stuffed_driftwood', // output
+        50, // exp
+        100, // cookTime
+        'aquaculture:driftwood',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['netmusic:computer','#forge:shrimps'],
+        'vefc:noway_bro', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:stick',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:glistering_melon_slice','minecraft:golden_apple','midashunger:golden_chorus_fruit','midashunger:sweet_golden_berries'],
+        'vefc:golden_fruit_medley', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['midashunger:golden_turtle_egg','midashunger:dried_golden_kelp','midashunger:cooked_golden_salmon','midashunger:cooked_golden_cod'],
+        'vefc:golden_fish_stew', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['midashunger:cooked_golden_beef','midashunger:dried_golden_kelp','mynethersdelight:golden_egg','culturaldelights:corn_dough'],
+        'vefc:golden_noodle_soup', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['midashunger:baked_golden_potato','midashunger:cooked_golden_beef','minecraft:golden_carrot'],
+        'vefc:golden_beef_stew', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['midashunger:cooked_golden_rabbit','midashunger:cooked_golden_mutton','midashunger:cooked_golden_chicken','midashunger:golden_pumpkin_pie','smc:golden_broccoli','midashunger:golden_beetroot'],
+        'vefc:golden_stewed_randomly', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['aquaculture:goldfish','slime_delight:golden_slime_ball','midashunger:poisonous_golden_potato'],
+        'vefc:golden_mashed_food', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:yellow_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['#forge:grain/rice','brewery:pork_knuckle','midashunger:golden_turtle_egg','minecraft:honey_bottle','youkaisfeasts:soy_sauce_bottle','#forge:salad_ingredients'],
+        'vefc:gqkj_char_siu_pork_knuckle_rice', // output
+        500, // exp
+        100, // cookTime
+        'trailandtales_delight:pottery_bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['muffins_thaidelight:lime','minecraft:melon_slice','minecraft:slime_ball'],
+        'vefc:guagua_jelly', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:bone','#c:mushrooms','minecraft:ancient_debris'],
+        'vefc:googoo_stew', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['collectorsreap:platinum_bass_head','ltc2:pepper_jalapeno','ltc2:pepper_jalapeno','ltc2:pepper_jalapeno','#forge:salt'],
+        'vefc:chopped_chili_fish_head', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['youkaisfeasts:tofu','youkaisfeasts:tofu','farm_and_charm:strawberry','farm_and_charm:strawberry','#forge:raw_pork','minecraft:blaze_powder'],
+        'vefc:strawberry_mapo_tofu', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['eeeabsmobs:heart_of_pagan','farmersdelight:tomato_sauce','minecraft:nether_wart'],
+        'vefc:heart_of_pagan_stew_block', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:wither_skeleton_skull',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['#forge:grain/rice','eeeabsmobs:immortal_bone','eeeabsmobs:ancient_drive_crystal','vefc:soulspores'],
+        'vefc:immortal_soulspores_with_rice', // output
+        50, // exp
+        100, // cookTime
+        'eeeabsmobs:ghost_steel_ingot',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['#forge:pasta','eeeabsmobs:immortal_bone','eeeabsmobs:ancient_drive_crystal','vefc:soulspores','eeeabsmobs:guardian_core'],
+        'vefc:immortal_soul_pasta', // output
+        50, // exp
+        100, // cookTime
+        'eeeabsmobs:ghost_steel_ingot',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:sugar','crabbersdelight:coral_fragments','makit_better:activated_bio_titanium'],
+        'vefc:coral_titaniumed_stew', // output
+        50, // exp
+        100, // cookTime
+        'makit_better:molten_titanium_bucket',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:pure_darkness','vefc:gloomoth'],
+        'vefc:moth_stew', // output
+        50, // exp
+        100, // cookTime
+        'miners_delight:copper_cup',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:bone_worms','alexscaves:tube_worm'],
+        'vefc:worm_stew', // output
+        50, // exp
+        100, // cookTime
+        'miners_delight:copper_cup',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:mussel','alexscaves:marine_snow','alexscaves:ping_pong_sponge'],
+        'vefc:deepsea_stew', // output
+        50, // exp
+        100, // cookTime
+        'miners_delight:copper_cup',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:dusk_anemone','alexscaves:twilight_anemone','alexscaves:midnight_anemone','alexscaves:immortal_embryo'],
+        'vefc:abyss_medley', // output
+        50, // exp
+        100, // cookTime
+        'handcrafted:white_plate',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:kelp','alexscaves:bone_worms','alexscaves:ping_pong_sponge'],
+        'vefc:steamed_magic_conch', // output
+        50, // exp
+        100, // cookTime
+        'alexscaves:magic_conch',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['vefc:rotten_brain','vefc:tremorzilla_meat','alexscaves:radon_bottle'],
+        'vefc:radiant_stew', // output
+        50, // exp
+        100, // cookTime
+        'alexscaves:waste_drum',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:sulfur_dust','alexscaves:toxic_paste','alexscaves:radgill'],
+        'vefc:toxicfish_soup', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexsmobs:hemolymph_sac','alexsmobs:hemolymph_sac','alexsmobs:hemolymph_sac'],
+        'vefc:hemolymph_sausage', // output
+        50, // exp
+        100, // cookTime
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexsmobs:blood_sac','alexsmobs:blood_sac','alexsmobs:blood_sac'],
+        'vefc:blood_sausage', // output
+        50, // exp
+        100, // cookTime
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:warped_fungus','endermanoverhaul:warped_pearl','alexsmobs:mungal_spores'],
+        'alexsmobs:warped_mixture', // output
+        50, // exp
+        100, // cookTime
+        'nethervinery:warped_grapejuice',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexsmobs:maggot','alexsmobs:cockroach_ootheca','alexsmobs:leafcutter_ant_pupa'],
+        'vefc:high_protein_package', // output
+        50, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['ends_delight:chorus_succulent','bountifulfares:citrus_essence','alexsmobs:cosmic_cod','alexsmobs:void_worm_mandible','alexsmobs:void_worm_mandible'],
+        'vefc:wormfood', // output
+        500, // exp
+        100, // cookTime
+        'alexsmobs:capsid',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['lendersdelight:ignis','minecraft:blaze_powder','farmersrespite:blazing_chili'],
+        'vefc:ignisfood', // output
+        500, // exp
+        100, // cookTime
+        'minecraft:lava_bucket',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['farmersdelight:rice','kitchenkarrot:water','twilightforest:huge_water_lily','farm_and_charm:yeast'],
+        'vefc:swordfood', // output
+        500, // exp
+        100, // cookTime
+        'twilightforest:knightmetal_sword',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['kitchenkarrot:water','farm_and_charm:yeast','legendary_monsters:crystal_of_sandstorm'],
+        'vefc:sandfood', // output
+        500, // exp
+        100, // cookTime
+        'minecraft:bowl',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['minecraft:big_dripleaf','#forge:grain/rice','minecraft:sugar'],
+        'vefc:zongzi', // output
+        500, // exp
+        100, // cookTime
+    );
+    event.recipes.farmersdelight.cooking(
+        ['aquamirae_delight:wisteria_leaves','vefc:spinefish','aquamirae_delight:oxygeliumbulbs','#forge:vinegar'],
+        'vefc:captainfood', // output
+        500, // exp
+        100, // cookTime
+        'handcrafted:white_plate',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['alexscaves:sea_glass_shards','braziliandelight:cassava_flour','alexscaves:sea_pig','dumplings_delight:greenonion','dumplings_delight:greenonion'],
+        'vefc:seafood', // output
+        500, // exp
+        100, // cookTime
+        'handcrafted:white_plate',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['midashunger:golden_beetroot_soup','legendary_monsters:dinosaur_bone','legendary_monsters:withered_bone','legendary_monsters:lava_eaters_skin'],
+        'vefc:dragonsfood', // output
+        500, // exp
+        100, // cookTime
+    );
+    event.recipes.farmersdelight.cooking(
+        ['terramity:spiteful_soul','terramity:lost_soul','terramity:accursed_soul','legendary_monsters:corrupted_soul'],
+        'vefc:knightfood', // output
+        500, // exp
+        100, // cookTime
+        'handcrafted:white_plate',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['ends_delight:liquid_dragon_egg','legendary_monsters:infected_chorus_fruit','legendary_monsters:chorus_crystal'],
+        'vefc:endfood', // output
+        500, // exp
+        100, // cookTime
+        'legendary_monsters:large_shulker_shell',
+    );
+    event.recipes.farmersdelight.cooking(
+        ['terramity:spectral_soul','terramity:daemonium','terramity:spectral_soul','ltc2:pepper_jolokia','ltc2:pepper_bloody','ltc2:pepper_complained'],
+        'dimensional_stomach:stomach_upgrade_2_to_3', // output
+        500, // exp
+        100, // cookTime
+    );
+    event.shaped('dimensional_stomach:stomach_upgrade_1_to_2', [
+            ' + ',
+            '#-#',
+            '###'
+        ], {
+            '+': '#minecraft:small_flowers',
+            '#': 'minecraft:crying_obsidian',
+            '-': 'minecraft:apple'
+        });
+    event.shaped('vefc:moon_stone_cake', [
+            ' # ',
+            '#-#',
+            ' # '
+        ], {
+            '#': 'terramity:moonstone_rock',
+            '-': 'vefc:moon_cake'
+        });
+    event.shaped('vefc:mosqfood', [
+            ' + ',
+            '#-#',
+            ' + '
+        ], {
+            '#': 'ltc2:pepper_green',
+            '+': 'farmersdelight:pie_crust',
+            '-': 'alexsmobs:warped_muscle'
+        });
+    event.shaped('vefc:cloud_bread', [
+            ' + ',
+            '#-#',
+            ' = '
+        ], {
+            '#': 'farm_and_charm:yeast',
+            '+': 'legendary_monsters:cloud_rod',
+            '=': 'legendary_monsters:air_rune',
+            '-': 'delighto_flight:cloud'
+        });
+    event.shaped('vefc:egg_tart', [
+            ['#forge:dough','#c:milk','minecraft:sugar'],
+            ['#forge:eggs','#forge:eggs', ''],
+            ['','','']
+        ]);
+    event.shaped('vefc:luxury_colorful_egg_tart', [
+            ['#forge:dough','#c:milk','minecraft:sugar'],
+            ['vintagedelight:golden_egg','mynethersdelight:golden_egg', 'alexscaves:radiant_essence'],
+            ['','','']
+        ]);
+    event.shaped('vefc:end_rod_candy', [
+            ['','#c:milk',''],
+            ['','minecraft:end_rod', ''],
+            ['','minecraft:sugar','']
+        ]);
+    event.shaped('vefc:super_shrimp_fried_rice', [
+            ['aquaculture:goldfish','alexsmobsdelight:cooked_mantis_shrimp_tail','culturaldelights:corn_dough'],
+            ['alexsmobs:cooked_lobster_tail','alexsmobs:shrimp_fried_rice','lendersdelight:cooked_crab_legs'],
+            ['slime_delight:golden_slime_ball','alexscaves:cooked_trilocaris_tail','mynethersdelight:golden_egg']
+        ]);
+    event.shaped('vefc:icefood', [
+            ['','kitchenkarrot:ice_cubes',''],
+            ['','legendary_monsters:frozen_rune', ''],
+            ['','legendary_monsters:primal_ice_shard','']
+        ]);
+    event.shaped('vefc:dropfood', [
+            ['','legendary_monsters:anchor_handle',''],
+            ['collectorsreap:chieftain_claw','collectorsreap:chieftain_crab_meat','collectorsreap:chieftain_leg'],
+            ['','legendary_monsters:chiseled_ancient_dripstone_shard','']
+        ]);
+    event.shaped('vefc:shadowfood', [
+            ' + ',
+            '#-#',
+            '###'
+        ], {
+            '#': 'terramity:occult_fabric',
+            '+': 'terramity:fortunes_favor',
+            '-': 'midashunger:cooked_golden_chicken'
+        }).damageIngredient({item:"terramity:fortunes_favor"},20);
+    event.shaped('vefc:snifood', [
+            '+++',
+            '###',
+            '-=-'
+        ], {
+            '#': 'terramity:hermit_bean',
+            '+': 'midashunger:cooked_golden_beef',
+            '-': 'terramity:prismatic_jewel',
+            '=': 'terramity:dragon_band'
+        }).keepIngredient({item:"terramity:dragon_band"});
+    event.shaped('vefc:snifood', [
+            '+++',
+            '###',
+            '-=-'
+        ], {
+            '#': 'terramity:hermit_bean',
+            '+': 'midashunger:cooked_golden_beef',
+            '-': 'terramity:prismatic_jewel',
+            '=': 'terramity:ultra_sniffer_fur'
+        }).keepIngredient({item:"terramity:ultra_sniffer_fur"});
+    event.shaped('6x vefc:guardfood', [
+            ' + ',
+            '###',
+            '-=*'
+        ], {
+            '#': 'ltc2:refined_underground_oil',
+            '+': 'terramity:perish_staff',
+            '-': 'ltc2:pepper_jolokia',
+            '=': 'dungeonsdelight:rotbulb',
+            '*': 'nethers_exoticism:kiwano'
+        }).keepIngredient({item:"terramity:perish_staff"});
+    event.shaped('vefc:tsunamifood', [
+            '+=+',
+            '#-#',
+            '+=+'
+        ], {
+            '#': 'culturaldelights:cut_eggplant',
+            '+': 'cataclysm:essence_of_the_storm',
+            '-': 'farmersdelight:beef_patty',
+            '=': '#forge:cheese'
+        });
+    event.custom(
+        {
+        "type": "kaleidoscope_cookery:pot",
+        "carrier": {
+        "item": "minecraft:bowl"
+        },
+        "ingredients": [
+        {
+            "item": 'etcetera:golden_eggple'
+        },
+        {
+            "item": 'terramity:archangel_halo'
+        },
+        {
+            "item": 'terramity:angel_feather'
+        },
+        {
+            "item": "farmersdelight:cooked_rice"
+        }
+        ],
+        "result": {
+        "item": "vefc:angelfood"
+        },
+        "stir_fry_count": 7,
+        "time": 200
+        })
+    event.custom({
+        "type": "kaleidoscope_cookery:stockpot",
+        "cooking_bubble_color": 16772291,
+        "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+        "finished_bubble_color": 16034443,
+        "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+        "ingredients": [
+        {
+        "item": 'minecraft:bone'
+        },
+        {
+        "item": 'aquamirae:sharp_bones'
+        },
+        {
+        "item": 'alexscaves:heavy_bone'
+        },
+        {
+        "item": 'legendary_monsters:withered_bone'
+        },
+        {
+        "item": 'legendary_monsters:dinosaur_bone'
+        },
+        {
+        "item": 'deeperdarker:sculk_bone'
+        },
+        {
+        "item": 'eeeabsmobs:immortal_bone'
+        },
+        {
+        "item": 'royalvariations:royal_bone'
+        },
+        {
+        "item": 'cataclysm:koboleton_bone'
+        }
+        ],
+        "result": {
+        "count": 3,
+        "item": "vefc:super_bone_broth"
+        },
+        "soup_base": "minecraft:water",
+        "time": 300
+        })
+})

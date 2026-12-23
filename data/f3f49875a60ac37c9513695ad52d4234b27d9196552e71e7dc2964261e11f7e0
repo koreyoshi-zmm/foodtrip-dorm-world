@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vefc:item/heart_of_pagan_stew_block"
+  }
+}

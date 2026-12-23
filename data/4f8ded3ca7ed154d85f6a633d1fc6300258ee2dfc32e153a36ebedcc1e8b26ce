@@ -1,0 +1,5230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1E72BAAD81C37DCB"
+	group: "7A5FD5EA889A4DC5"
+	id: "1E72BAAD81C37DCB"
+	images: [{
+		height: 21.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 32.0d
+		x: 2.5d
+		y: 2.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"主世界随处可见的作物，在草丛中就能发现它的种子，富含淀粉，是一切面食的根基"
+				"&a种植方式：将小麦种子种植在耕地类方块上"
+			]
+			id: "28BD1A67152CE891"
+			rewards: [
+				{
+					id: "22DDFA0D2A36C3AF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7839B900ADCB6CA9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "万饿之源"
+			tasks: [{
+				disable_toast: true
+				id: "3B43620C7EE7A003"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "小麦"
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"海滩野生或村庄种植的红色球根，糖分饱满"
+				"&a种植方式：将甜菜根种子种植在耕地类方块上"
+			]
+			id: "0516D96BF1FEAF65"
+			rewards: [
+				{
+					id: "26CDE8932A268B7D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "73A56E02F0526EA9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "生吃爽脆，熟食甘甜"
+			tasks: [{
+				disable_toast: true
+				id: "5DC2359A20CB35F8"
+				item: "minecraft:beetroot"
+				type: "item"
+			}]
+			title: "甜菜根"
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"村庄中的常客，野生于森林、平原等地，僵尸身上偶尔也能找到"
+				"&a种植方式：直接将胡萝卜种在耕地类方块上"
+			]
+			id: "79CCD6367D2ACBEA"
+			rewards: [
+				{
+					id: "399A53410166E584"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "71F4160F5364D365"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“生活调味料-胡萝卜版”"
+			tasks: [{
+				disable_toast: true
+				id: "3FE5E56827910479"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			title: "胡萝卜"
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"多见于村庄，野生于针叶林等地，有时僵尸手里会攥着一个，怎么做也难吃不了"
+				"&a种植方式：直接将马铃薯种在耕地类方块上"
+			]
+			id: "4C495AAEB0CE8DDD"
+			rewards: [
+				{
+					id: "44B4450B4E683923"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F215D14988EDEC6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "去西伯利亚种土豆"
+			tasks: [{
+				disable_toast: true
+				id: "78CB2FA3BF0E595A"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			title: "马铃薯"
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"村庄中的作物，野生于海滩，也称“包菜”，餐桌上的常客"
+				"&a种植方式：将卷心菜种子种在耕地类方块上"
+			]
+			id: "5EBDDCAC82B08194"
+			rewards: [
+				{
+					id: "0B3A75035D9E65B6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "64007539611786BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "层层包裹的诚意！"
+			tasks: [{
+				disable_toast: true
+				id: "2D03ED41D6BE0D00"
+				item: "farmersdelight:cabbage"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"村庄中的作物，野生于热带草原等地，酸甜可口"
+				"&a种植方式：将番茄种子种在耕地类方块上，可使用绳子延长"
+			]
+			id: "4F27059EBE5412BF"
+			rewards: [
+				{
+					id: "5F8D1BAA77E4CFBD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58C2A878410A51F1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "一咬就爆汁的红"
+			tasks: [{
+				disable_toast: true
+				id: "401659E50750EAC0"
+				item: "farmersdelight:tomato"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"村庄中的作物，野生于平原、森林等地，味道辛辣"
+				"&a种植方式：直接将洋葱种在耕地类方块上"
+			]
+			id: "08F05EB7DB4ECA7A"
+			rewards: [
+				{
+					id: "45F36C947531A86B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "27845324BF9893A9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "足以让黑曜石哭泣"
+			tasks: [{
+				disable_toast: true
+				id: "4EDFC8D8C1582297"
+				item: "farmersdelight:onion"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"常见于丛林和沼泽的河流中，粒粒饱满，是米食的根基"
+				"&a种植方式：直接将稻米种在泥土类方块上/沙子上，上方需要一格水源"
+			]
+			id: "4DF0C021C4324D14"
+			rewards: [
+				{
+					id: "238ED6EA818513F6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "13CBF75D12D985EA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "\"稻花香里说丰年\""
+			tasks: [{
+				disable_toast: true
+				id: "26E10F6893153F69"
+				item: "farmersdelight:rice_panicle"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"破坏橡树树叶掉落，或是寻找野生苹果树，树叶下面会结苹果"
+				"&a种植方式：直接将苹果树苗种在泥土类方块上"
+			]
+			id: "338690D9724F58F1"
+			rewards: [
+				{
+					id: "7603A2EA386AD208"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "787F7371A7CFFB73"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "牛顿的灵感，史蒂夫的饱腹"
+			tasks: [{
+				disable_toast: true
+				id: "5DFD712E0EE3E195"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"针叶林带刺灌木的酸甜果实"
+				"&a种植方式：直接种在泥土/耕地类方块上"
+			]
+			id: "7E7B43EA14F8ACC0"
+			rewards: [
+				{
+					id: "4008EFDDE5D59FF1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0FD7930238ED6AC4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "甜里藏着刺"
+			tasks: [{
+				disable_toast: true
+				id: "0ECEFD6275314A97"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"繁茂洞穴中垂挂下来的植物，结出的果实会发出明亮而温暖的光"
+				"&a种植方式：种在方块的下方，需要骨粉催熟"
+			]
+			id: "4FD46D6B6E5DCD7B"
+			rewards: [
+				{
+					id: "08094789E8CF9F0A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F4436536B6A7CED"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "夜宵兼路灯，洞穴生存双保险"
+			tasks: [{
+				disable_toast: true
+				id: "5A9083FC684FBB04"
+				item: "minecraft:glow_berries"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"河畔沙地的制糖原料，甘甜多汁"
+				"&a种植方式：种在泥土/沙子上，旁边一格需要水源 。或直接种植在沃土类方块上"
+			]
+			id: "4689BE4E413D6B5E"
+			rewards: [
+				{
+					id: "0340AC2C404FB04E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3DDE5EDF4797607C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "不是竹子"
+			tasks: [{
+				disable_toast: true
+				id: "0EB4630C481C9169"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"深海中的速生藻类，海生生物口粮"
+				"&a种植方式：海带种植在泥土类/沙子类方块上，上方需要至少两格深的水源，海草只能通过在水中撒骨粉获得"
+			]
+			id: "4EF78DE6C9E68726"
+			rewards: [
+				{
+					id: "0E4A3C824EADB571"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "788F103C3878B6C1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "海风味的脆响"
+			tasks: [
+				{
+					id: "466064F2AFB0E81E"
+					item: "minecraft:kelp"
+					type: "item"
+				}
+				{
+					id: "3CCA5628C815DB92"
+					item: "minecraft:seagrass"
+					type: "item"
+				}
+			]
+			title: "海带/海草"
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"远古作物，嗅探兽概率挖出种子，在渡渡鸟岛上可以找到野生植株，在砧板上用木棍也可以挑出成体的种子，像真正的火把一样发光"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			icon: "minecraft:torchflower"
+			id: "19BA6EC6947F4456"
+			rewards: [
+				{
+					id: "06FAE44FB066E5CC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0E9C800407A055DE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "闪耀且辛辣，烹饪时会冒火星"
+			tasks: [{
+				disable_toast: true
+				id: "3156FBECBC5ABF20"
+				item: "minecraft:torchflower"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"古代作物，嗅探兽概率挖出瓶子草荚果，分解成体也可得到荚果，在渡渡鸟岛可以找到野生植株，不会吃蚊子"
+				"&a种植方式：种植在耕地类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "21BEFC9E0D1BE496"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29C07D49F4B90AD4"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "根茎软糯，荚果清脆"
+			tasks: [{
+				disable_toast: true
+				id: "57609E93D15D4DB5"
+				item: "trailandtales_delight:pitcher_plant"
+				type: "item"
+			}]
+			title: "&d瓶子草"
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"生长于野生的丛林树上，里面有很多籽。曾在古代中美洲被用作货币，10颗可可豆可以换得一只兔子"
+				"&a种植方式：种植于丛林原木侧面"
+			]
+			id: "1D5D252BD8341B10"
+			rewards: [
+				{
+					id: "4F5B7C59A37D1D9A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "21821ED5154AD18E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "巧克力最初的模样"
+			tasks: [{
+				disable_toast: true
+				id: "25CA25DAC2F47C47"
+				item: "minecraft:cocoa_beans"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"生长在丛林等热带群系，汁多籽也多"
+				"&a种植方式：种植在耕地类方块上，旁边需要一格泥土类方块供西瓜生长"
+			]
+			id: "5993E28C4AFB1FA5"
+			rewards: [
+				{
+					id: "71FAB202DCAE77BE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6B260951526199A6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "绿皮红瓤"
+			tasks: [{
+				disable_toast: true
+				id: "718F6B0649347E98"
+				item: "minecraft:melon_slice"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"在平原、南瓜原野等群系生成，分解得到种子"
+				"&a种植方式：种植在耕地类方块上，旁边需要一格泥土类方块供南瓜生长"
+			]
+			id: "297D1F2CCC589398"
+			rewards: [
+				{
+					id: "51F56B9A026B272C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2B09AEE2D2611D88"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "有着把方块变成傀儡的力量"
+			tasks: [{
+				disable_toast: true
+				id: "32C2136633E962B5"
+				item: "minecraft:pumpkin"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"针叶林中的野生作物，可攀附于绳索"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "58F29C1B428FDF91"
+			rewards: [
+				{
+					id: "405F29690820D7E2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "161F649EE42F403B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "果实能给酒带来独特的风味"
+			tasks: [{
+				disable_toast: true
+				id: "5D39BC7D25A6B61D"
+				item: "brewery:hops"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"生长于平原、向日葵平原、热带草原；做成面包比小麦难嚼，更有韧性"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "44DB003C0EE91174"
+			rewards: [
+				{
+					id: "005ECDEAA02AB01B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5D51412CEC7BF934"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "作物中的硬汉"
+			tasks: [{
+				disable_toast: true
+				id: "115585693D305C2E"
+				item: "farm_and_charm:barley"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"在草甸与针叶林群系可以找到；没有麦穗；营养丰富，配牛奶吃很不错"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "3AE7224968464B4B"
+			rewards: [
+				{
+					id: "37A2B4922D9A2ACA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "737881D1A9248587"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "早餐的朴实之王"
+			tasks: [{
+				disable_toast: true
+				id: "0FA79C36CEDDDFF9"
+				item: "farm_and_charm:oat"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"生长于平原、热带草原与恶地群系；高个儿作物"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "4212B9FD8633D40B"
+			rewards: [
+				{
+					id: "4CFCF29CB83547E0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "144D0B7BB9697D75"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "可惜不会扔黄油"
+			tasks: [{
+				disable_toast: true
+				id: "25CDB21BAC76F9AE"
+				item: "farm_and_charm:corn"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"生成在平原、沼泽、草甸与森林群系；脆脆的"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "259AEDF256491D9D"
+			rewards: [
+				{
+					id: "2132F28F55987A15"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0D7CA189987EDBEF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "沼泽草甸的爽脆叶菜"
+			tasks: [{
+				disable_toast: true
+				id: "6C253829024005FC"
+				item: "farm_and_charm:lettuce"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"生成在平原、沼泽、草甸与森林群系；好看又好吃"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "4AF9DEF48C91BF17"
+			rewards: [
+				{
+					id: "384CEA4EFD0F9416"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0DA6D10DA45BD07E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "青草地中的红宝石"
+			tasks: [{
+				disable_toast: true
+				id: "34EC77475BE68969"
+				item: "farm_and_charm:strawberry"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"生长在丛林中的清凉瓜类"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "35755E943964495F"
+			rewards: [
+				{
+					id: "232FA9A5512BD35F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6B99E24BF67D864C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "为什么不叫“绿瓜”？"
+			tasks: [{
+				disable_toast: true
+				id: "203EF2D2BA1B9AD1"
+				item: "vintagedelight:cucumber"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"在沼泽与丛林中生长的紫皮果实"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "365FDB5A2FBDC8F9"
+			rewards: [
+				{
+					id: "15C2492E7231C4FF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7344FA7C3AB9FB99"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "紫皮里的软糯"
+			tasks: [{
+				disable_toast: true
+				id: "74BD2E12E79687BF"
+				item: "culturaldelights:eggplant"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"沉船与村庄箱中的香辛料"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "2A72B7FFEEA02262"
+			rewards: [
+				{
+					id: "4EB42AA0AC1F8129"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0B03203115CBD38B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“‘回’字有四种写法”"
+			tasks: [{
+				disable_toast: true
+				id: "2E83AD706B76E78D"
+				item: "dumplings_delight:fennel"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"沉船、平原村庄（大/中/小）开箱获取种子"
+				"&a种植方式：种子种植在耕地类方块上"
+				""
+				"&o&l&6原版村庄无法搜索，已替换为CTOV的村庄，搜索时请注意。&r"
+			]
+			id: "16E7401A602F037E"
+			rewards: [
+				{
+					id: "5FA8AA086D8DD3FD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4534148071C69AD6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "割完一茬又长一茬"
+			tasks: [{
+				disable_toast: true
+				id: "51AE3A7EDA5BB8BD"
+				item: "dumplings_delight:garlic_chive"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"可在沉船、针叶林村庄和雪原村庄的箱子中找到种子"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "1DFA06CD50598898"
+			rewards: [
+				{
+					id: "6AB1D374AB40006D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1813543372C3756C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "百菜不如白菜"
+			tasks: [{
+				disable_toast: true
+				id: "5A067EDF2E199D92"
+				item: "dumplings_delight:chinese_cabbage"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"在森林中发现"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "53762DA1C8A5FE2E"
+			rewards: [
+				{
+					id: "5E07DE1A33CB59CF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7F66564101693C33"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "纺织业的起点"
+			tasks: [{
+				disable_toast: true
+				id: "0B82F515BB2F0E65"
+				item: "rusticdelight:cotton_boll"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在沙滩上生长；果实被叶子包着"
+				"&a种植方式：种在沙子或沃土上"
+			]
+			id: "70AAA44615E92BDE"
+			rewards: [
+				{
+					id: "55D273832F09F55E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58D17BA09B0A0EA5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "小个头，大甜头"
+			tasks: [{
+				disable_toast: true
+				id: "61EAD428E87AE465"
+				item: "delightful:cantaloupe"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"从商店购得的嫩茎蔬菜，也可通过头戴缀花草帽打草掉落种子"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "6C9C9AFD5BA15873"
+			rewards: [
+				{
+					id: "15B05C9AA1C1486E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "470DB00BF286B9AA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "清凉败火的鲜嫩根茎"
+			tasks: [{
+				disable_toast: true
+				id: "792D7870B5E06DC3"
+				item: "crockpot:asparagus"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"丛林三色灯笼椒，甜而不辣"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "07F7344B28FCC495"
+			rewards: [
+				{
+					id: "7D53456EB564A0E2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F334F0912A993EC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "甜椒的彩色小型变种"
+			tasks: [
+				{
+					id: "21D8E5B16411008C"
+					item: "rusticdelight:bell_pepper_green"
+					type: "item"
+				}
+				{
+					id: "4F0B769E6DB154F0"
+					item: "rusticdelight:bell_pepper_yellow"
+					type: "item"
+				}
+				{
+					id: "2DD20DFE2732514D"
+					item: "rusticdelight:bell_pepper_red"
+					type: "item"
+				}
+			]
+			title: "红/黄/绿甜椒"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"在沙漠生物群系中自然生成"
+				"&a种植方式：将种子种在耕地上"
+			]
+			id: "0F9630BB0E5F8486"
+			rewards: [
+				{
+					id: "68F0D62293C281EB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "31AD7D6E84B173D0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "咬下一口夏天"
+			tasks: [{
+				disable_toast: true
+				id: "45E8C35A832131D2"
+				item: "fruitsdelight:hamimelon_slice"
+				type: "item"
+			}]
+			title: "哈密瓜"
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"生长在丛林中"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "27EA68B6C1798895"
+			rewards: [
+				{
+					id: "77B3F3F8B491B14A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7CB85124CA8FD5BD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "提神醒脑"
+			tasks: [{
+				disable_toast: true
+				id: "6A7C34B60897E8BB"
+				item: "herbalbrews:coffee_beans"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"热带草原的烈焰果实"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "5F2491360F2E46CC"
+			rewards: [
+				{
+					id: "661B2E6ED7C23EAE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5839CD8CFDD55865"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“辣两头”"
+			tasks: [{
+				disable_toast: true
+				id: "6DC87AABDDA7D7D8"
+				item: "muffins_thaidelight:pepper"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生长于丛林/竹林中"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "4E88951FBB8B7C26"
+			rewards: [
+				{
+					id: "0349B0785ECC98DF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "28A2311813D8E8F8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "柠檬味的香菜，同时有水果和蔬菜的香味"
+			tasks: [{
+				disable_toast: true
+				id: "2379A278711CF93C"
+				item: "ubesdelight:lemongrass"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"大片的生长在平原的河流旁"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "51F978EA63AF3B7D"
+			rewards: [
+				{
+					id: "48775645E9598495"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6190CDB4E20F5291"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "气味常用来驱逐末影人"
+			tasks: [{
+				disable_toast: true
+				id: "297B59F46FC40B6C"
+				item: "bountifulfares:leek"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生长于森林、丘陵和热带草原群系，需要将大蒜切成大蒜瓣种植"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "11A1473B66246D84"
+			rewards: [
+				{
+					id: "60057F0DFCA3269D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2F12A9A97AB647CB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "祛腥解腻，吸血鬼的克星"
+			tasks: [{
+				disable_toast: true
+				id: "15BC25F33FE0E9CC"
+				item: "braziliandelight:garlic_bulb"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"自然生成于森林和风袭丘陵/山地群系，需要将豆荚切成黑豆/斑豆种植"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "670CA3F730779FF1"
+			rewards: [
+				{
+					id: "096EDA4CA360F7CB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7C97C61691C50A97"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "炖肉的黄金配角"
+			tasks: [
+				{
+					id: "4F869B1AA1AF4580"
+					item: "braziliandelight:black_beans"
+					type: "item"
+				}
+				{
+					id: "782111DD35DA3E7A"
+					item: "braziliandelight:carioca_beans"
+					type: "item"
+				}
+			]
+			title: "黑豆/斑豆"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"清脆爽口，补气养血"
+				"&a种植方式：在沼泽地采摘野生莲花以获得莲子（也可在种子商店购买），将种子种在至少三格深的水中的泥巴上，会向下生长，使下面的两块泥块也变成缠根泥巴（用锄头右键挖出）"
+			]
+			id: "09FC1ED5211201D7"
+			rewards: [
+				{
+					id: "521C0047E288739B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "05DFFA54268C70A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "玉玲珑"
+			tasks: [{
+				disable_toast: true
+				id: "1687E331E5082680"
+				item: "delighto_flight:lotus_root"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"生成于针叶林的苦涩叶菜"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "7D2BA7B953698D04"
+			rewards: [
+				{
+					id: "2A3BCE96BB8C0CB7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "267C92282F6DC1D9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "高膳食纤维，高维生素的苦味绿叶"
+			tasks: [{
+				disable_toast: true
+				id: "50102C6E8D22449B"
+				item: "braziliandelight:collard_greens"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"海洋作物，击败远古守卫者掉落种子，绵密的口感，海盐的咸味混着金枪鱼的鲜味，可以从商店购买"
+				"&a种植方式：种在泥土/沙子类方块上，上方需要一格水源"
+				"完成&b逐级击破-钛之心&r以解锁海洋作物的购买"
+				"{ \"text\": \"点击跳转-逐级击破-钛之心\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2790EA8271328206\" } }"
+			]
+			id: "08CFC2FB5FE6B23F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F33F36107280263"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			subtitle: "去四处探险是谁的愿望"
+			tasks: [{
+				disable_toast: true
+				id: "2B4FB7A8799EB1F0"
+				item: "bountifulfares:spongekin_slice"
+				type: "item"
+			}]
+			title: "&b海绵瓜"
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"远古植物，由嗅探兽挖出；就像袖珍的青金石"
+				"&a种植方式：种在格架上"
+			]
+			id: "32763EF1E02CD1CF"
+			rewards: [
+				{
+					id: "726AF44B8A030782"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "68A2D4A2E8129EA4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "富含矿物质，其果核为青金石碎，小心崩掉牙"
+			tasks: [{
+				disable_toast: true
+				id: "23089743E44EF2D4"
+				item: "bountifulfares:lapisberries"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生长于丛林，农民概率售卖，来自巴西的奇异水果，如同水汪汪的大眼睛一般"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "6EA44CE7045D8E1A"
+			rewards: [
+				{
+					id: "0758F90276C406D9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4096A4C0DA98C1E6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“我正在看着你”"
+			tasks: [{
+				disable_toast: true
+				id: "28B6D2110D894CFB"
+				item: "braziliandelight:guarana_fruit"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"远古作物，嗅探兽概率挖出种子"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "47DB55FB47B957F6"
+			rewards: [
+				{
+					id: "323CBD3DAE15969F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "38CA40001FB3AFF7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "微缩灯笼，用生命力绽放着明亮的光"
+			tasks: [{
+				disable_toast: true
+				id: "4B3E496AC41A87AE"
+				item: "trailandtales_delight:lantern_fruit"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"温带群系的香辛叶草"
+				"&a种植方式：种在耕地类方块上"
+			]
+			id: "35F6B1E0DEBC5E19"
+			rewards: [
+				{
+					id: "4A8F3E980CD6620B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3CAFD7293D1AB1D7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "香菜的亲戚，汤品的最后仪式"
+			tasks: [{
+				disable_toast: true
+				id: "5BE25B65C5FA6F6B"
+				item: "ramadandelight:parsley"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"海洋作物，少量自然生成于暖水海洋和温水海洋，海盐味，果冻的口感，这种怪异的组合带来的却是新奇而美味的感受"
+				"&a种植方式：种在泥土/沙子类方块上，上方需要至少4格深的水源才能结出果实"
+				"完成&b逐级击破-钛之心&r以解锁海洋作物的购买"
+				"{ \"text\": \"点击跳转-逐级击破-钛之心\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2790EA8271328206\" } }"
+			]
+			id: "4ED708D4E3870731"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BCF2F460FDA4756"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			subtitle: "晶莹剔透，被渔人看作海洋中的瑰宝"
+			tasks: [{
+				disable_toast: true
+				id: "44512679655A3748"
+				item: "oceanic_delight:sea_grape"
+				type: "item"
+			}]
+			title: "&b海葡萄"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"高级作物，在沼泽中发现，只有月圆时才能成熟，可以从商店购买叶片"
+				"&a种植方式：将叶片种在耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "5FC0C6EFC6E2ACE2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47494FB253E0D5D4"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "月下虚幻之香"
+			tasks: [{
+				disable_toast: true
+				id: "58B9200012A9DD3A"
+				item: "youkaisfeasts:udumbara_flower"
+				type: "item"
+			}]
+			title: "&5幻昙花"
+			x: -5.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽在平原概率挖出种子；谷类的祖宗"
+				"&a种植方式：种在耕地类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "5EDDB9463992AE6E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A9242D734B2F724"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "金色的外壳，玉石一般的种粒，诉说着沧海桑田的故事"
+			tasks: [{
+				disable_toast: true
+				id: "2715079C0B630A99"
+				item: "immortalers_delight:evolutcorn"
+				type: "item"
+			}]
+			title: "&d白垩玉黍"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古植物，由嗅探兽在森林概率挖出种子；有两种生长方式的作物，不知为何消失"
+				"&a种植方式：种在耕地类方块上，在耕地湿润时催熟可使其长成姬海棠树，过于密集则无法催生为树"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "6D88E710EAE748E7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "423E119BC73C24DA"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "细腻微酸，有清淡的酒香，其中的营养能够抵抗毒素的侵袭"
+			tasks: [{
+				disable_toast: true
+				id: "4C79A9ADDA555601"
+				item: "immortalers_delight:himekaido"
+				type: "item"
+			}]
+			title: "&d姬海棠果"
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古植物，由嗅探兽在丛林概率挖出；外壳材质细腻顺滑，种子如同珍珠"
+				"&a种植方式：种在泥土类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "0E83FEF7727335A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "432C4C7EE04EB15F"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "冰淇淋一样的口感，十分细腻，味道比香蕉浓郁不少"
+			tasks: [{
+				disable_toast: true
+				id: "6C142907E64F8EF9"
+				item: "immortalers_delight:pearlip"
+				type: "item"
+			}]
+			title: "&d棱蕉"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古作物，发现于远古三角洲；有淡淡的蓝色荧光"
+				"&a种植方式：种在耕地/泥土类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "05B98C89821D4460"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34E3BE8E0872C304"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "“浮世三千，吾爱有三，日月与卿”"
+			tasks: [{
+				disable_toast: true
+				id: "524CC4EEBCC80F7D"
+				item: "regions_unexplored:duskmelon_slice"
+				type: "item"
+			}]
+			title: "&d暮光西瓜"
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"至臻作物，作为顶级经济作物，商店限定"
+				"&a种植方式：将种子种在耕地类方块上"
+				"&l完成&6神兵宝鉴-醉星佳酿&r&l以解锁至臻作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-醉星佳酿\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"79EB951B68340B1C\" } }"
+			]
+			id: "2C89D9AE2DCF0A4A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "076927240D8A12AC"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "奢侈但无用"
+			tasks: [{
+				disable_toast: true
+				id: "3F82F7B4BF889CB3"
+				item: "midashunger:golden_beetroot"
+				type: "item"
+			}]
+			title: "&6金甜菜根"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			description: [
+				"高级作物，种子通过合成获得，或在大师级枪匠处购买，可在商店购买"
+				"&a种植方式：种在耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "4C5CD4AF0644C2EB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32A4FF6206FDD6E6"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "希望吃它的是怪物而不是你"
+			tasks: [{
+				disable_toast: true
+				id: "5D82EAF1F7077306"
+				item: "terramity:bomb_flower_item"
+				type: "item"
+			}]
+			title: "&5炸弹花"
+			x: -8.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"稀有地生长在沙漠和恶地生物群系，稀有地生长于末地浮岛的底部，建议在野果集市购买"
+				"&a种植方式：种植于沙子和红沙上"
+			]
+			id: "2B365A24AB7F24FA"
+			rewards: [
+				{
+					id: "4BC4F245164B926A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5A2C23C343FB4828"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "辣度与恶劣的生长环境相符"
+			tasks: [{
+				disable_toast: true
+				id: "6D19F257BBC80D73"
+				item: "ltc2:pepper_sahara"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"在野外发现，也可在商店购买"
+				"&a种植方式：葡萄：将&n葡萄藤&r&a种植在藤架底部，会自动向上生长，藤架可以搭建成任意形状；青提葡萄（白葡萄）是收获葡萄、冰葡萄、黄金葡萄时出现的副产物"
+			]
+			id: "010DC68D17E1F01B"
+			rewards: [
+				{
+					id: "7A70EBC808B09ECB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2F860A676C8F2F30"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "阳光在皮里打转"
+			tasks: [
+				{
+					id: "779AE7CB832E9944"
+					item: "kaleidoscope_tavern:grape"
+					type: "item"
+				}
+				{
+					id: "0CA8DCD511246624"
+					item: "kaleidoscope_tavern:green_grape"
+					type: "item"
+				}
+			]
+			title: "红葡萄/青提葡萄"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在丛林树上能偶然见到；与藤蔓混在一起，要仔细寻找"
+				"&a种植方式：与藤蔓相同"
+			]
+			id: "67F67CF032471206"
+			rewards: [
+				{
+					id: "1DB1E34C281F9298"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B1066C2B58110CB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "比葡萄更酸，更小"
+			tasks: [
+				{
+					id: "1E849C753F7595F8"
+					item: "vinery:jungle_grapes_red"
+					type: "item"
+				}
+				{
+					id: "5A4EF2B8B135D7AC"
+					item: "vinery:jungle_grapes_white"
+					type: "item"
+				}
+			]
+			title: "丛林红/白葡萄"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在热带草原上生长"
+				"&a种植方式：种在耕地/泥土类方块上，也可种植在葡萄藤杆上"
+			]
+			id: "456C059CC6407044"
+			rewards: [
+				{
+					id: "1BA07A9E94E68014"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7DD5DEB7EBBAC241"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "大多数找到的时候已经变成了葡萄干，好吃"
+			tasks: [
+				{
+					id: "301CD09E553334B1"
+					item: "vinery:savanna_grapes_red"
+					type: "item"
+				}
+				{
+					id: "24FF381C64C5F7A6"
+					item: "vinery:savanna_grapes_white"
+					type: "item"
+				}
+			]
+			title: "热带红/白葡萄"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在针叶林中发现"
+				"&a种植方式：种在耕地/泥土类方块上，也可种植在葡萄藤杆上"
+			]
+			id: "2427B887E5C92F31"
+			rewards: [
+				{
+					id: "317EF621A30F3E63"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "64DB7C71DA40DB6E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "大颗的甜"
+			tasks: [
+				{
+					id: "48FD8D8FBD03D16F"
+					item: "vinery:taiga_grapes_red"
+					type: "item"
+				}
+				{
+					id: "49D3120AC993473D"
+					item: "vinery:taiga_grapes_white"
+					type: "item"
+				}
+			]
+			title: "针叶林红/白葡萄"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"高级作物，只在&d气象沃土耕地&r上成长，可使用苔藓傀儡催熟。身上携带瓶子草荚果，被雷劈后(建议使用召雷法杖)荚果会转化成雷电果种子，注意身上不要装备免疫雷电的饰品！"
+				"&b气象沃土：由普通沃土遭受雷击转化而成，为雷电果供应能量后会变回普通沃土"
+				"&a种植方式：将种子种植在耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "3699B715492A7875"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "149A0BF3209B211A"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "盈满审判之力的珍奇异果"
+			tasks: [{
+				disable_toast: true
+				id: "2059ACD04D868128"
+				item: "delighto_flight:thunder_fruit"
+				type: "item"
+			}]
+			title: "&5雷电果"
+			x: -7.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"在森林中找到"
+				"&a种植方式：种在泥土类方块上"
+			]
+			id: "12BA13B9CAAFB3BD"
+			rewards: [
+				{
+					id: "681686AA00EF98E3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7906579B5D4C6BCE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "可以明目"
+			tasks: [{
+				disable_toast: true
+				id: "1E2D6E2960CB8915"
+				item: "biomeswevegone:blueberries"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"自然生成于森林中，分解得到种子"
+				"&a种植方式：种在耕地/泥土类方块上"
+			]
+			id: "15E597CC0511610F"
+			rewards: [
+				{
+					id: "00EE2FF8E74B9763"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "228B8EC7B176C197"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "树林里的爆浆甜莓"
+			tasks: [{
+				disable_toast: true
+				id: "2DCBB1AB5FBCDFE3"
+				item: "delightful:salmonberries"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在热带草原上生长，需要使用剪刀轻轻地采收，否则会让毒液飞溅"
+				"&a种植方式：种在原木/泥土类方块上"
+			]
+			id: "0DA66881BDB1FB43"
+			rewards: [
+				{
+					id: "02FEA33E89FE2E5D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0CC2DCCA484BA544"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "因冰淇淋多以香草味为原味，因此香草也成了“原版/原味”的代名词"
+			tasks: [{
+				disable_toast: true
+				id: "3F8EEE734599EE12"
+				item: "neapolitan:vanilla_pods"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生成于积雪的针叶林和雪林；成熟了会掉下来"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "0D716658F5FDF01C"
+			rewards: [
+				{
+					id: "64254651BD8E765C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7B6D91F7EA572C44"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "有点涩味，吃完走路都变涩了"
+			tasks: [{
+				disable_toast: true
+				id: "7238F77D76C579FC"
+				item: "fruitsdelight:persimmon"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"生成于丛林和竹林"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "7593A40262B438C3"
+			rewards: [
+				{
+					id: "43FC57189186A788"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1BB196929968817E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“一骑红尘妃子笑”"
+			tasks: [{
+				disable_toast: true
+				id: "051CC81AA98A3012"
+				item: "fruitsdelight:lychee"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"成于桦木森林与原始桦木森林"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "49A544E1EFFFC7AC"
+			rewards: [
+				{
+					id: "4F67329CCE6F1BF0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "268B4C57F5EB74F3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "生津解渴"
+			tasks: [{
+				disable_toast: true
+				id: "2FF2A740A595CC17"
+				item: "fruitsdelight:pear"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"生长在平原/森林，成熟的核桃会脱落，堆积在地上，可在商店购买树苗"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "694809798E4AD8F1"
+			rewards: [
+				{
+					id: "267B6817100476CD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "20BC9834296A038C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "补脑!"
+			tasks: [{
+				disable_toast: true
+				id: "17EAFEA69D83A016"
+				item: "bountifulfares:walnut"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"沉船、平原村庄（大/中/小）开箱获取"
+				"&a种植方式：种植在耕地类方块上"
+				""
+				"&o&l&6原版村庄无法搜索，已替换为CTOV的村庄，搜索时请注意。&r"
+			]
+			id: "7AB24D6ADF27E7FA"
+			rewards: [
+				{
+					id: "2FE7B2C873A2D5C6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1AD76707656D25CA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "身姿挺拔"
+			tasks: [{
+				disable_toast: true
+				id: "23B6332AECF0EC60"
+				item: "dumplings_delight:greenonion"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生长在猴面包热带草原，可在商店购买树苗"
+				"&a种植方式：将四个树苗2x2种植在泥土类方块上"
+			]
+			id: "4504EB2B41482592"
+			rewards: [
+				{
+					id: "1B2B2396541E9DEA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "040451734471E508"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "外皮光滑坚韧，内部则是柔软的纤维状果肉"
+			tasks: [{
+				disable_toast: true
+				id: "7A59E50932DC18F5"
+				item: "biomeswevegone:baobab_fruit"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"生成在寒冷群系的云栖岛(探险者指南针搜索Cloud Island)上，可以用骨粉催熟，推荐在野果集市购买"
+				"&a种植方式：直接种在泥土类方块上"
+			]
+			id: "2718A84AFC2397D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34DBB7B3B2A9BA56"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "云端之上的果实，吸收了日月与天空的精华"
+			tasks: [{
+				disable_toast: true
+				id: "72E0CE7027EB964A"
+				item: "delighto_flight:cloud_berries"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"生成于森林和繁花森林，软软的，不酸，可以解毒"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "6FDE005E38557EA0"
+			rewards: [
+				{
+					id: "23E78D8F6134CEC3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "41770702D89B3F58"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“我的金桔”"
+			tasks: [{
+				disable_toast: true
+				id: "3C1C2278BE4E185F"
+				item: "fruitsdelight:orange"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"在丛林和丛林边缘/稀疏的丛林中生成"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "7B329687C73665A2"
+			rewards: [
+				{
+					id: "4B78732F3F09B1FA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1642D67320D8E768"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "甜到牙疼"
+			tasks: [{
+				disable_toast: true
+				id: "59933997B92443D9"
+				item: "bountifulfares:orange"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"在河岸边有概率生成"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "75F4E1FCE4FCBFAA"
+			rewards: [
+				{
+					id: "3299614FC89149B8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6DCDE38C3236B88F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "适合夏天的清爽，让整个人都充满干劲"
+			tasks: [{
+				disable_toast: true
+				id: "26C20C9A81FC0D23"
+				item: "bountifulfares:lemon"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"在繁花森林和草甸中有概率生成"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "1478FDAFADCEC629"
+			rewards: [
+				{
+					id: "23E786731CEB0D88"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "49CC07971D7A472C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "果肉紧实，酸甜爽口"
+			tasks: [{
+				disable_toast: true
+				id: "2B7A267B31CFD568"
+				item: "bountifulfares:plum"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成于丛林、沼泽和红树林沼泽"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "592A0998A82FC622"
+			rewards: [
+				{
+					id: "74C8B7408C8DFA3F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0F20773C9BAA8B53"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "甘甜爽滑的湿地果实"
+			tasks: [{
+				disable_toast: true
+				id: "127CA7C9DC9E276D"
+				item: "fruitsdelight:mangosteen"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成于沼泽和红树林沼泽群系"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "5240DBE60E86C21A"
+			rewards: [
+				{
+					id: "552B34F0E9EA592D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58B439B1B0EE8514"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "酸到牙根发软"
+			tasks: [{
+				disable_toast: true
+				id: "33B41CDD02366E9C"
+				item: "fruitsdelight:bayberry"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成于森林和繁花森林群系，也可在商店-树苗批发购买树苗"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "155C6D39BB2419F4"
+			rewards: [
+				{
+					id: "7290D887A4F8EF1E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0D5BB8D93420B930"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "毛茸茸的酸"
+			tasks: [{
+				id: "014A9A490FABD4CE"
+				item: "fruitsdelight:kiwi"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成于森林和繁花森林群系，也可在商店-树苗批发购买树苗"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "00A50458ACE845D1"
+			rewards: [
+				{
+					id: "542F894A3D13690E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "305B5E254C31BBFB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "甜在心里的隐花"
+			tasks: [{
+				disable_toast: true
+				id: "5898D19FAD39C20E"
+				item: "fruitsdelight:fig"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"阿萨伊棕榈的果实，生长于丛林和沼泽，果味浓郁，有浓浓的梅子香味"
+				"&a种植方式：将阿萨伊棕榈树苗种在泥土类方块上"
+			]
+			id: "1AC81FEFF453B294"
+			rewards: [
+				{
+					id: "62A1F7DD17BD6414"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "483796DB1626D60B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "来自南美的抗氧化之王"
+			tasks: [{
+				disable_toast: true
+				id: "55C3E5106BB5B759"
+				item: "braziliandelight:acai_berries"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"自然生成于沙滩、丛林和恶地，椰子棕榈结的椰子在未成熟时破坏可获得椰青"
+				"&a种植方式：将棕榈树苗/椰子棕榈树苗种植于沙子上"
+			]
+			id: "50694D2272696234"
+			rewards: [
+				{
+					id: "2680025F31166B24"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4910F5D8102FE9BD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "十分坚硬，用力扔在地上才能砸开，里面的果肉很好吃"
+			tasks: [{
+				disable_toast: true
+				id: "13C16AEFAE52F3D9"
+				item: "beachparty:coconut"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"生长于森林中，村庄的箱子中也能找到；小青柠是青柠的小型变种，自然生长于繁花森林,需要蜜蜂授粉才能完全成熟"
+				"&a种植方式：青柠种植在泥土/耕地类方块上，小青柠种植在草方块、砂土、菌丝等含泥方块上"
+			]
+			id: "1F6B011F76F9D256"
+			rewards: [
+				{
+					id: "43B0AF39ADA598F2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0A85FFF2B6065B9F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "挤一滴就清醒"
+			tasks: [
+				{
+					id: "169BFBEC9F75C4C1"
+					item: "muffins_thaidelight:lime"
+					type: "item"
+				}
+				{
+					id: "4E9FA0EA9C2D0476"
+					item: "collectorsreap:lime"
+					type: "item"
+				}
+			]
+			title: "青柠/小青柠"
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"来自热带草原的水果，香气浓郁，味道有点涩，搭配青柠很不错"
+				"&a种植方式：种在泥土类方块上，用骨粉对木瓜树干右键即可产生青木瓜，成熟需要等待一段时间"
+			]
+			id: "6B29BE2FA58C46CF"
+			rewards: [
+				{
+					id: "505C8D762A92E72D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B93D3A91EB29D01"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "吃哪补哪的异域风味"
+			tasks: [{
+				disable_toast: true
+				id: "26A8D44B39CD0600"
+				item: "muffins_thaidelight:papaya"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽挖出种子或者商店购买树苗，也可以在远古城市搜刮获取。其成体过于朽老，无法自行繁殖。树形十分扭曲，希望你有留够足够的空间和时间给它"
+				"&a种植方式：种植在泥土类方块上，无法正常催熟"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "633E34892B107F28"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DBC12A81B14CA47"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "跨越时空的珍馐之味"
+			tasks: [{
+				disable_toast: true
+				id: "0A250410C23814F5"
+				item: "bountifulfares:hoary_apple"
+				type: "item"
+			}]
+			title: "&d朽老苹果"
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古作物，嗅探收兽概率挖出树苗，也可在远古城市的宝箱中找到，有梨和苹果的味道，果肉细腻，清脆可口"
+				"&a种植方式：将树苗种植在泥土类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "14BA2ADFB402F93A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2980B8B86581FA72"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "“繁华落尽，与君老”"
+			tasks: [{
+				disable_toast: true
+				id: "77744955BE70F5D2"
+				item: "quark:ancient_fruit"
+				type: "item"
+			}]
+			title: "&d远古水果"
+			x: 8.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"在稀疏丛林中生长，切开获得种子/果核"
+				"&a种植方式：将种子种植在泥土类方块上"
+			]
+			id: "245A9F49317E3FF4"
+			rewards: [
+				{
+					id: "633839D49078F2FB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B1252D988F4F0BA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "树上长的黄油"
+			tasks: [{
+				id: "1528AA11BA7A37F8"
+				item: "culturaldelights:avocado"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"榴莲树极其少量自然生成于沼泽、红树林沼泽、丛林、竹林和稀疏的丛林群系，切开得到种子，也可在商店-树苗批发购买种子"
+				"&a种植方式：将种子种植在泥土类方块上"
+			]
+			id: "0DD857290202D11D"
+			rewards: [
+				{
+					id: "68015FE33100DD57"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6F7F4FA62545FD81"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "闻起来臭吃起来香，不建议使用微波炉加热"
+			tasks: [{
+				disable_toast: true
+				id: "499B683766361A96"
+				item: "fruitsdelight:durian"
+				type: "item"
+			}]
+			title: "榴莲"
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"自然生成于稀疏的丛林群系，也可在商店-树苗批发购买树苗"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "7CED2EFCD740D171"
+			rewards: [
+				{
+					id: "00F170479BE322A0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7A165ADDC3356A2E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "清脆甘甜，多汁到咬破皮就会让甘甜的汁水四溅"
+			tasks: [{
+				disable_toast: true
+				id: "63E68DFCC01F3018"
+				item: "fruitsdelight:peach"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成于丛林和竹林群系，也可在商店-树苗批发购买树苗"
+				"&a种植方式：将树苗种在泥土类方块上"
+			]
+			id: "614AF1F211A11ADD"
+			rewards: [
+				{
+					id: "020F13376D5E7BD7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2BF8628BDE0F8E5A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "热带的金色阳光"
+			tasks: [{
+				disable_toast: true
+				id: "4D0BAA186C5C5A5F"
+				item: "fruitsdelight:mango"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"破坏丛林树叶后有概率会掉落香蕉"
+				"&a种植方式：将香蕉种植在丛林木上"
+			]
+			id: "72C3232050ED3F88"
+			rewards: [
+				{
+					id: "20B8233C9B946B8F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "57368C1817953D1A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "乔鲁诺·巴拿拿"
+			tasks: [{
+				disable_toast: true
+				id: "0B1AA91C3AD00A82"
+				item: "alexsmobs:banana"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"常见于平原，草甸，向日葵平原；流浪酿酒师概率售卖"
+				"&a种植方式：将暗樱树苗种植在泥土类方块上"
+			]
+			id: "023525EA8765EB19"
+			rewards: [
+				{
+					id: "56197A380DABEE5B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "48DD096501B0EF77"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "酒桶里的红宝石"
+			tasks: [{
+				disable_toast: true
+				id: "40AB8D4374D7B12C"
+				item: "vinery:cherry"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"破坏缠根泥土有几率获得，也可在商店购买"
+				"&a种植方式：只产于缠根泥土，无法种植"
+			]
+			id: "31B48F7D23EFB92F"
+			rewards: [
+				{
+					id: "0FCFF42343B0717F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "29A9ECFA8C3FFABE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "提供苦味的绝佳调味料"
+			tasks: [{
+				disable_toast: true
+				id: "07FA0DEF51294277"
+				item: "ltc2:bitterheart_root"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"在雨林中的树干上生长，仔细观察"
+				"&a种植方式：种在方块侧面"
+			]
+			id: "506FE1F1B56675ED"
+			rewards: [
+				{
+					id: "36A7BB0B4A9ACD14"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6419F30501667C53"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "一果百香"
+			tasks: [{
+				disable_toast: true
+				id: "612BDF9517024051"
+				item: "atmospheric:passion_fruit"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"百香果的小型变种，缠绕在丛林树上，要仔细分辨"
+				"&a种植方式：种在格架上"
+			]
+			id: "764CF2EFC436FB54"
+			rewards: [
+				{
+					id: "223771F965F55E23"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3FAF2FD1DD5C90ED"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "百香果小时候，比大时候酸"
+			tasks: [{
+				disable_toast: true
+				id: "2063B402777C7CF5"
+				item: "bountifulfares:passion_fruit"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"依附于沼泽的橡树上"
+				"&a种植方式：种在格架上"
+			]
+			id: "2F20A52888E6B4E6"
+			rewards: [
+				{
+					id: "706641CA7718EF82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0A81FF10C99FD9A3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "酸得冲鼻子"
+			tasks: [{
+				disable_toast: true
+				id: "267F74E73B473867"
+				item: "bountifulfares:elderberries"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在森林中可以找到红豆土，也可以在桦木森林、竹林、向日葵平原找到野生植株，可以在商店购买"
+				"&a种植方式：种植在泥土上会成为红豆土，之后这个方块上便会源源不断产生红豆"
+			]
+			id: "3F21B8D46A109DBB"
+			rewards: [
+				{
+					id: "241267764E88CD5D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58FEFFBBA3E5E9F2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "森林里的相思籽粒"
+			tasks: [{
+				disable_toast: true
+				id: "4B20F54AA064BCE5"
+				item: "neapolitan:adzuki_beans"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"风袭森林/繁茂的山地的池塘旁长着这种植物，也可通过头戴缀花草帽打草掉落薄荷苗"
+				"&a种植方式：将薄荷苗种在泥土/耕地类方块上"
+			]
+			id: "1E031A77C153A796"
+			rewards: [
+				{
+					id: "7B7CA7F53BF09EAF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58E1E50E62CA77A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "清凉解暑"
+			tasks: [{
+				disable_toast: true
+				id: "7C757FB62DE52929"
+				item: "neapolitan:mint_leaves"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"生长在地衣洞穴中的虫草，有清新的森林气息和蘑菇的鲜香"
+				"&a种植方式：种在方块上，上方不能有遮挡"
+				"&c注意！请不要将此作物种植在无尽沃土上"
+			]
+			id: "1A47E7597C852DB6"
+			rewards: [
+				{
+					id: "27EDFD5C08C2E5F4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "68C6B2707A3FB179"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "又是一个相依共存的美妙故事"
+			tasks: [{
+				disable_toast: true
+				id: "5E01784B86AD21C9"
+				item: "galosphere:lichen_cordyceps"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"用剪刀破坏花概率掉茶树花，将其作为种子种植获得绿茶；其余两个为破坏野生茶树获得"
+				"&a种植方式：绿茶，将茶树花种植在耕地类作物上，其余两个直接种植在耕地类方块上"
+			]
+			id: "1A960BAF2E58FAE6"
+			rewards: [
+				{
+					id: "3B98B577623AF6A6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "486813083155D606"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "微苦，回味之后有着茶独有的芳香"
+			tasks: [
+				{
+					disable_toast: true
+					id: "1634E3351B0FCAAD"
+					item: "herbalbrews:green_tea_leaf"
+					type: "item"
+				}
+				{
+					id: "7CE3B22B421AE95E"
+					item: "herbalbrews:rooibos_leaf"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7A8305A1F7AE2B0E"
+					item: "herbalbrews:yerba_mate_leaf"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "茶叶"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽在冰刺之地挖掘获得，也可在商店购买"
+				"&a种植方式：种植在仙人掌顶端"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "1A93EE840AFF656C"
+			rewards: [
+				{
+					id: "09FF4C4748DCE477"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "276579330C7FAE19"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "散发极寒气息的永冻果实"
+			tasks: [{
+				disable_toast: true
+				id: "3BB28BBFA206DC11"
+				item: "immortalers_delight:gelpitaya"
+				type: "item"
+			}]
+			title: "&d冰蛟果"
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽在草甸、冰封山峰、尖峭山峰、裸岩山峰、积雪的山坡、樱花树林挖掘获得，也可在商店购买"
+				"&a种植方式：种植在泥土类方块上，从顶端的竹叶中收获"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "25CCB0855F363001"
+			rewards: [
+				{
+					id: "66EAB15EDD18E4CD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "621B7FB91A7246BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "一柱擎天"
+			tasks: [{
+				disable_toast: true
+				id: "5249A8B61F80092A"
+				item: "immortalers_delight:travarice"
+				type: "item"
+			}]
+			title: "&d菅米"
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"玫瑰丛中的果实，需要用剪刀切下，有玫瑰的芳香，很甜，做成饼干很好吃"
+				"&a种植方式：用骨粉催熟玫瑰丛"
+			]
+			id: "3E12156A9EE99D04"
+			rewards: [
+				{
+					id: "51B19449907A6C8E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A54935BD4AD3258"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“浪漫至死不渝”"
+			tasks: [{
+				disable_toast: true
+				id: "7080EDEEBC67A848"
+				item: "farmersrespite:rose_hips"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"天际树上的苹果，似乎永远是青的，有股牛奶的味道，做成派很香"
+				"&a种植方式：将天际树苗种在泥土类方块上"
+			]
+			id: "1F89FC26D01D55EA"
+			rewards: [
+				{
+					id: "7417D65DEAEAC9F8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5F9B3DAD7EB1C11B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "亚当和夏娃"
+			tasks: [{
+				disable_toast: true
+				id: "75DF7F138A119A55"
+				item: "biomeswevegone:green_apple"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"野凤梨在商店-野果集市购得"
+				"&a种植方式：打掉野凤梨或切开凤梨果实获得凤梨芽，种植在耕地类方块上即可"
+			]
+			id: "00643077B718ED0A"
+			rewards: [
+				{
+					id: "3DD7C8AC21803BE6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7DEA67898BA10BE9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "里面没有海绵"
+			tasks: [{
+				disable_toast: true
+				id: "3CFC5DB3DE646FD9"
+				item: "pineapple_delight:pineapple"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生长在峭壁、针叶林和桦木森林，可以在商店购买"
+				"&a种植方式：直接种在耕地类方块上"
+			]
+			id: "28FDE78827AC1408"
+			rewards: [
+				{
+					id: "63EB6BE9BE2D3FD8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5EFCDBFE34061D8A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "烤地瓜！"
+			tasks: [{
+				disable_toast: true
+				id: "56784C30B28D30FD"
+				item: "veggiesdelight:sweet_potato"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"自然生成在沙丘及其变种生物群系，树枝上结着硕大的果实。吃起来很清爽，是沙漠中不错的解渴果实"
+				"&a种植方式：将丝兰树苗种植在泥土类方块上"
+			]
+			id: "172228414A37664F"
+			rewards: [
+				{
+					id: "34F54E5B5558D03A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "77797B2A52B5F497"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "干旱中的甘泉，总能引得荒漠驼队驻留小憩"
+			tasks: [{
+				disable_toast: true
+				id: "20A10B5F011206DB"
+				item: "atmospheric:yucca_fruit"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"月桂森林中罕见的果实，可以在商店购买。如果一棵月桂树上已经结了橙子，则在旁边成熟的月桂树也会100%生成橙子；血橙：月桂树在下界结出的果实，在下界的月桂树苗附近放置橙子，即可长出血橙月桂树"
+				"&a种植方式：将月桂树苗种植在泥土类方块上"
+			]
+			id: "7C20A9C1340C35F6"
+			rewards: [
+				{
+					id: "73B795F158C01782"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "12B9B9FAC71E1477"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "一瓣夕阳，一瓣晨光"
+			tasks: [
+				{
+					disable_toast: true
+					id: "15C78F269CE26410"
+					item: "atmospheric:orange"
+					type: "item"
+				}
+				{
+					id: "099423FB7C6EF16C"
+					item: "atmospheric:blood_orange"
+					type: "item"
+				}
+			]
+			title: "橙子/血橙"
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"自然生成在沙丘；生物接触到第三阶段及以上的芦荟会持续受到1伤害。第七阶段及以上的芦荟有两格高且生物在其中无法跳跃"
+				"&a种植方式：将芦荟仁种植在沙子上"
+			]
+			id: "73A1342739C0590C"
+			rewards: [
+				{
+					id: "666FD19EDCB680F6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "02E10067677583D1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "表面有刺，里面适合做成果冻"
+			tasks: [{
+				disable_toast: true
+				id: "79487EF58FE73405"
+				item: "atmospheric:aloe_leaves"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生成于河流旁"
+				"&a种植方式：将桑葚树苗种在泥土类方块上"
+			]
+			id: "4CB07B6E939A1129"
+			rewards: [
+				{
+					id: "33EE84F36C2A76BA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7E544B87EBB01CC6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "嘴巴黢黑！"
+			tasks: [{
+				disable_toast: true
+				id: "027BFBC649D9E4CE"
+				item: "upgrade_aquatic:mulberry"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"在冷冻深海中的水生植物，茎上会慢慢长出富含氧气的凝胶球，可以在主世界的雪屋或者暮色森林的极光宫殿中搜刮获取"
+				"&a种植方式：在水中种植在沙子/泥土类方块上"
+			]
+			id: "434E7731533B43CB"
+			rewards: [
+				{
+					id: "2BE0B2F33F021A96"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2D580638FECEC2B9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "冷冻深海的顽强冰花"
+			tasks: [{
+				disable_toast: true
+				id: "1EE2344162F4ADB1"
+				item: "aquamirae:oxyhelium"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"将原版蘑菇或云蘑菇种在气象沃土上，一段时间后将变成云蘑菇菌落，根据天气会变成不同外表，用剪刀右键收获即可获得不同种蘑菇"
+				"&b气象沃土：由普通沃土遭受雷击转化而成，为雷电果供应能量后会变回普通沃土"
+				"&a种植方式：种植在气象沃土上"
+			]
+			id: "62CEA8378E7BB83C"
+			rewards: [
+				{
+					id: "42AA70758C650B11"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "45F8D5CC39451CC5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "卷舒之间悄然生长"
+			tasks: [
+				{
+					id: "27C680885F43AA33"
+					item: "delighto_flight:clear_cloudshroom"
+					type: "item"
+				}
+				{
+					id: "21726A2624BB740D"
+					item: "delighto_flight:rainy_cloudshroom"
+					type: "item"
+				}
+				{
+					id: "548104EE951B1CBB"
+					item: "delighto_flight:thunder_cloudshroom"
+					type: "item"
+				}
+			]
+			title: "云蘑菇"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"有生命的洋葱，在绒球从灌丛地（推荐）或热带雨林中稀有的生成活着的奇异洋葱，击败获得奇异洋葱，也可在青蛙肚子里找到"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "539C3363B8ED7CF1"
+			rewards: [
+				{
+					id: "5DFB1121E2AB9070"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0F0B0AC82E6149EB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“禁止成精”"
+			tasks: [{
+				disable_toast: true
+				id: "297FBC7CA8A89177"
+				item: "biomeswevegone:oddion_bulb"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"沙漠的代表，顶端会结出果实，将茎切开后是多汁的茎肉"
+				"&a种植方式：种在沙子或沃土上"
+			]
+			id: "18B7E9D8188F0A74"
+			rewards: [
+				{
+					id: "2B653E36C1C2975A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "52D1EB50B197851D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "吃果别碰刺"
+			tasks: [
+				{
+					id: "2A13B09556E51CB7"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+				{
+					id: "426111506224A657"
+					item: "ecologics:prickly_pear"
+					type: "item"
+				}
+			]
+			title: "仙人掌/仙人掌果"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"自然生成于针叶林、原始云杉针叶林和原始松木针叶林群系，树苗可以在商店-树苗批发购得"
+				"&a种植方式：将树苗种植在泥土类方块上"
+			]
+			id: "6AA77CBAD17BC38D"
+			rewards: [
+				{
+					id: "04B185E796DBC333"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "37E8AD48B578B163"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "酸酸甜甜的红色果子"
+			tasks: [{
+				disable_toast: true
+				id: "7CF6F66011DFD958"
+				item: "fruitsdelight:hawberry"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"自然生成于丛林、沼泽、红树林沼泽和黑森林"
+				"&a种植方式：直接种植在泥土/耕地类方块上"
+			]
+			id: "0CE19B28143FBFD4"
+			rewards: [
+				{
+					id: "3560717B4EBEE6A6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6D463D533F428111"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "果酱比果子出名"
+			tasks: [{
+				disable_toast: true
+				id: "0A8226E7B447C1D3"
+				item: "fruitsdelight:cranberry"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"海洋作物，来自水母田，可以在沉船中发现，也可以在商店购买（推荐）"
+				"&a种植方式：种植在泥土类方块上，需要至少1格深的水源"
+				"完成&b逐级击破-钛之心&r以解锁海洋作物的购买"
+				"{ \"text\": \"点击跳转-逐级击破-钛之心\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2790EA8271328206\" } }"
+			]
+			id: "6AE0FC1D281EF80D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "146942A27A35A6F0"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			subtitle: "海盐味"
+			tasks: [{
+				disable_toast: true
+				id: "022CD9A68BDC9F12"
+				item: "jellyfishing:seanut"
+				type: "item"
+			}]
+			title: "&b海花生"
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"在枫林中自然生成，也可以在野果集市购买"
+				"&a将种子种植在泥土类方块上"
+			]
+			id: "025A5EAA913E6E77"
+			rewards: [
+				{
+					id: "43569624D15B0189"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "28DE326E9E70F623"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "几乎腐烂，但在顶级厨师手中能发挥不一样的效果"
+			tasks: [{
+				disable_toast: true
+				id: "149059EAA6085C70"
+				item: "autumnity:foul_berries"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"在冬日星盛宴上，皮埃尔的摊位也会以500金的价格随机出售1个山洞萝卜（真的吗）"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "18DB7FB7E6AE64EE"
+			rewards: [
+				{
+					id: "613FCA6B446E39A1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6F5586D0915C0ED1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "自然生长在洞穴之中，矿工的应急储备粮"
+			tasks: [{
+				disable_toast: true
+				id: "750211D4489BA4F1"
+				item: "miners_delight:cave_carrot"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"平原村庄（大/中/小）开箱获取"
+				"&a种植方式：种植在耕地类方块上"
+				""
+				"&o&l&6原版村庄无法搜索，已替换为CTOV的村庄，搜索时请注意。&r"
+			]
+			id: "6AA2A5B84293EB5C"
+			rewards: [
+				{
+					id: "17D37717A149A01A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "44A5C8818FCCACA1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "奶茶里的芋香"
+			tasks: [{
+				disable_toast: true
+				id: "0DF6E22809796BB0"
+				item: "ubesdelight:ube"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"平原村庄（大/中/小）开箱获取"
+				"&a种植方式：种植在耕地类方块上"
+				""
+				"&o&l&6原版村庄无法搜索，已替换为CTOV的村庄，搜索时请注意。&r"
+			]
+			id: "04872AED0B522035"
+			rewards: [
+				{
+					id: "32F03E37C20ACFEF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A3008D253F6EE00"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "姜还是老的辣"
+			tasks: [{
+				disable_toast: true
+				id: "012EF1CFBD3EC7C9"
+				item: "ubesdelight:ginger"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生成于主世界温和（温度 0.4 ~ 0.9 之间）生物群系"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "7743C35B42620E5A"
+			rewards: [
+				{
+					id: "6EBED19616871B6A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2E3BCEF1CC3C7D2B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "落花而生"
+			tasks: [{
+				disable_toast: true
+				id: "78E3329783FA03F8"
+				item: "vintagedelight:peanut"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"在黑森林生物群系自然生成，灌木比甜浆果更柔软，柔和的口感与味道，像暖和的抱枕一般让人沉浸其中"
+				"&a种植方式：种植在泥土/耕地类方块上"
+			]
+			id: "5493CE4E85DE3E7F"
+			rewards: [
+				{
+					id: "6C4064A447FDAE13"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4866E00EAAE826A5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "轻微的毒素让你进入心流"
+			tasks: [{
+				disable_toast: true
+				id: "47FEBD9BABC4758B"
+				item: "vintagedelight:gearo_berry"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生成在丛林/热带草原，也可通过头戴缀花草帽打草掉落"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "42CB1DCFD333346F"
+			rewards: [
+				{
+					id: "7ECCB32615DAEC1C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C1180FA06576760"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "外面糯叽叽里面粉粉的"
+			tasks: [{
+				disable_toast: true
+				id: "4F72C50F3A1F870B"
+				item: "braziliandelight:cassava_root"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"生长在所有炎热生物群系，可以在商店购买种子"
+				"&a种植方式：将种子种在耕地类方块上"
+			]
+			id: "1CE84F89271F6E66"
+			rewards: [
+				{
+					id: "5784421401767E82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6C3534CE65D49318"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "家常菜的常客"
+			tasks: [{
+				disable_toast: true
+				id: "1F07FB894AFCB4C0"
+				item: "veggiesdelight:zucchini"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"破坏两种杜鹃树叶时有概率掉落，颜色鲜艳，味道一般"
+				"&a种植方式：对杜鹃花丛使用骨粉(种植杜鹃树)"
+			]
+			id: "297151AA610983DB"
+			rewards: [
+				{
+					id: "707C831C551DFACF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A3BAC53F5027FE4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "适合吸引小动物"
+			tasks: [{
+				disable_toast: true
+				id: "1179E1A7DB533F7A"
+				item: "cosmopolitan:arbutus_berries"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生成于草甸群系，也可以在野猎商店购买"
+				"&a种植方式：种植在菌丝体方块上"
+			]
+			id: "628E56AD31C00A71"
+			rewards: [
+				{
+					id: "497B4F31651FD8B2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6A01FE685ABB9C88"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "现在白天不会摸鱼了"
+			tasks: [{
+				disable_toast: true
+				id: "7F921190A2A4F887"
+				item: "collectorsreap:portobello"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"高级作物，自然生成的繁茂至高木原木侧面偶尔会挂有门多山竹"
+				"&a种植方式：种植在繁茂至高木原木侧面"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			icon: "ars_nouveau:mendosteen_pod"
+			id: "2A34FBFC005D2C35"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "653A40BCAC33EE72"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "自然的疗愈之力"
+			tasks: [{
+				disable_toast: true
+				id: "01339F1976054A4C"
+				item: "ars_nouveau:mendosteen_pod"
+				type: "item"
+			}]
+			title: "&5门多山竹"
+			x: -1.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"高级作物，自然生成的烈焰至高木原木侧面偶尔会挂有炸弹石榴"
+				"&a种植方式：种植在烈焰至高木原木侧面"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			icon: "ars_nouveau:bombegranate_pod"
+			id: "03F07B60FD2B413E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "016A455045A74D46"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "真正的好吃到“爆”——字面意义"
+			tasks: [{
+				disable_toast: true
+				id: "0495BA545D1013E9"
+				item: "ars_nouveau:bombegranate_pod"
+				type: "item"
+			}]
+			title: "&5炸弹石榴"
+			x: -2.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"高级作物，自然生成的奔流至高木原木侧面偶尔会挂有霜木瓜"
+				"&a种植方式：种植在奔流至高木原木侧面"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "4F528530549C6DA4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14F3672B1B00110B"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "冷到胃里结冰"
+			tasks: [{
+				disable_toast: true
+				id: "7F015E7A75990632"
+				item: "ars_nouveau:frostaya_pod"
+				type: "item"
+			}]
+			title: "&5霜木瓜"
+			x: -4.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"高级作物，自然生成的恼人至高木原木侧面偶尔会挂有堡垒果"
+				"&a种植方式：种植在恼人至高木原木侧面"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "12BAAEB4285F7667"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F14B68B09B92491"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "硌牙，能让你的皮肤也变得硌牙"
+			tasks: [{
+				disable_toast: true
+				id: "55411F717180A3B6"
+				item: "ars_nouveau:bastion_pod"
+				type: "item"
+			}]
+			title: "&5堡垒果"
+			x: 0.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"将魔源宝石的粉末与种子混合，便诞生了这美丽花朵的种子，其纤维是传导魔力的绝佳材料"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "2D9A9647C163FE6C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28F901B0BAFEEF2E"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "烹饪后能让食材中的魔力更好的被吸收"
+			tasks: [{
+				disable_toast: true
+				id: "2892160BCB71A77A"
+				item: "ars_nouveau:magebloom"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽概率挖出种子"
+				"&a种植方式：种在耕地类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "1D3709993BB00B28"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D5C9BF3466A30D6"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "丝路来的牧草"
+			tasks: [{
+				disable_toast: true
+				id: "2B7FC1BEC2020444"
+				item: "immortalers_delight:alfalfa"
+				type: "item"
+			}]
+			title: "&d古苜蓿"
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古作物，由嗅探兽在河流挖掘获得。水深1格时，会逐渐生长成2格高的溪竹，待水面上竹节成熟，破坏后获得一个含茶竹节，提前破坏会获得一节竹子；水深大于1格时，只会生长成1格高的溪竹，破坏后获得一节竹子。"
+				"&a种植方式：可种植在水下的泥土或其变种方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "5FA4BF9519FA6031"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00547510821D2883"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "千古一流"
+			tasks: [{
+				disable_toast: true
+				id: "57826AEF53200CB7"
+				item: "immortalers_delight:contains_tea_leisamboo"
+				type: "item"
+			}]
+			title: "&d溪竹"
+			x: -6.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"来自原始洞穴，洞穴角龙啃食地上长出的卷叶蕨后会使其变为蕨菜。上面还留着角龙的唾液。破坏原版的蕨也会掉落。"
+				"&a种植方式：卷叶蕨可使用骨粉蔓延；佩戴草帽后破坏原始洞穴的蕨草丛可以获得远古蕨孢子，种植在苔藓块上"
+			]
+			id: "65B94253D19F48E2"
+			rewards: [
+				{
+					id: "241B50057974966D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "644C00C850401B47"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "清淡到让一切愤怒平息"
+			tasks: [{
+				disable_toast: true
+				id: "5D9302C30F8F1C05"
+				item: "alexscaves:fiddlehead"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"来自原始洞穴&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r，生长在远古树上的果实，徒手即可采摘，几乎与树叶混在一起，眼力要好才能看清"
+				"&a种植方式：将远古树苗种植在泥土类方块上"
+			]
+			id: "6F1EE4C76314BCC5"
+			rewards: [
+				{
+					id: "13C5837F482B0E02"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "647FD1CD8BF6DAAD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "掌心里的小星星"
+			tasks: [{
+				disable_toast: true
+				id: "76CBFBE33044B752"
+				item: "alexscaves:tree_star"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"来自原始洞穴，是南洋杉的种子，挖掘南洋杉树枝和南洋杉树梢有概率获得；"
+				"&a种植方式：将南洋杉树苗种植在泥土类方块上"
+			]
+			id: "577CB10E1E066C78"
+			rewards: [
+				{
+					id: "4F8E95BCEFEE57FE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6F18F7316242251F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "松香里的零嘴"
+			tasks: [{
+				disable_toast: true
+				id: "21DA8E3044B62DFB"
+				item: "alexscaves:pine_nuts"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"生长在峭壁、针叶林和桦木森林，可以在商店购买种子"
+				"&a种植方式：将种子种在耕地类方块上"
+			]
+			id: "42CABCE393D553CB"
+			rewards: [
+				{
+					id: "37B4600E04C5D749"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "65BB2F7AEF973C66"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "维C小云朵"
+			tasks: [{
+				disable_toast: true
+				id: "45E20043AE16C98B"
+				item: "veggiesdelight:cauliflower"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"生长在河边，可以在商店购买种子"
+				"&a种植方式：将种子种在耕地类方块上"
+			]
+			id: "4CCC2BF436DF44C6"
+			rewards: [
+				{
+					id: "2D1ECD07D5C3DD52"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5E1F61114B1502FE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "萝卜的好兄弟"
+			tasks: [{
+				disable_toast: true
+				id: "59DBDFC20018789F"
+				item: "veggiesdelight:turnip"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"沼泽中的野生作物，切开豆荚得到种子"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "2FDFE4824808A7DC"
+			rewards: [
+				{
+					id: "0703BD2866E2C0CC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4FD12DB9F32D9252"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "酱油，豆腐，豆浆...哪一样都离不开它"
+			tasks: [{
+				disable_toast: true
+				id: "22A5D919F1AC301C"
+				item: "youkaisfeasts:soybean"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"生长在各种沙漠群系中，在地下有着巨大的根茎，将根茎块埋藏在最下方；推荐在种子商店购买"
+				"&a种植方式：种植在耕地类方块上，会在耕地下方长出根茎，作物下方第三格会成为沙漠芜菁方块，破坏沙漠芜菁方块得到沙漠芜菁"
+			]
+			id: "010DD1B195D8FCC2"
+			rewards: [
+				{
+					id: "09563BA2CF672F2A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "40322AAFD686E31E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "芜菁的沙漠变种，地下的水分宝藏"
+			tasks: [{
+				disable_toast: true
+				id: "6A3ECA22C19357B8"
+				item: "natures_spirit:desert_turnip"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"生成于柏树平原/干燥疏灌丛平原/康乃馨原野/薰衣草原野"
+				"&a种植方式：将四个橄榄树苗2x2种植在泥土类方块上"
+			]
+			id: "1CBFE3CA0080E92B"
+			rewards: [
+				{
+					id: "48D496859924ACA7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "76D8C4C72A703F6F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "和平之枝的馈赠"
+			tasks: [{
+				disable_toast: true
+				id: "5314654CFE83D398"
+				item: "natures_spirit:olives"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"前往野果集市购买量天尺。"
+				"右击量天尺上长出的火龙果后，火龙果会掉落并向前翻滚，直到撞到方块后，火龙果会破碎，最后可以获得物品状态下的火龙果"
+				"&a种植方式：将量天尺种植在方块侧面"
+			]
+			id: "229AC0860A29DF34"
+			rewards: [
+				{
+					id: "10251AAEAFDB090B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "39767B7DE3BC80BE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "浑身带刺，脾气暴躁"
+			tasks: [{
+				disable_toast: true
+				id: "03DB8300B9FA5D8D"
+				item: "atmospheric:dragon_fruit"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"通常生长在繁花森林、向日葵平原和炎热的生物群系"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "79DB1B27896C25B3"
+			rewards: [
+				{
+					id: "75EDF5596CAA7CFD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5C29517EC596EEB2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "水果味的辣椒，连小孩都能吃！"
+			tasks: [{
+				disable_toast: true
+				id: "7403244478132F22"
+				item: "ltc2:pepper_sweet"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"通常生长在白桦树林、樱花树林、草甸、和湿润的生物群系；苦涩而辛辣"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "25928ACED1A7F2EC"
+			rewards: [
+				{
+					id: "069BC4473D434B96"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5EEBDC7A78B675AD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "一口青涩，一手生涩"
+			tasks: [{
+				disable_toast: true
+				id: "03D6AC194B7BC6ED"
+				item: "ltc2:pepper_green"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"通常生长在黑森林、沼泽、河畔和热带草原，推荐在商店-野果集市购买"
+				"&a种植方式：将白胡椒种植于耕地上，黑胡椒会在收获白胡椒时概率产出"
+			]
+			id: "37B05509FA688678"
+			rewards: [
+				{
+					id: "652BAC76C757C4D3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "62ACAAF78B630D0D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "“阿嚏！”"
+			tasks: [
+				{
+					id: "741DD784E6D314A9"
+					item: "ltc2:pepper_black"
+					type: "item"
+				}
+				{
+					id: "1FD39803AE33273D"
+					item: "ltc2:pepper_white"
+					type: "item"
+				}
+			]
+			title: "黑胡椒/白胡椒"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"通常生长在风袭森林、平原和炎热的生物群系；火爆的辣味"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "00EA6889563D6FEE"
+			rewards: [
+				{
+					id: "172FAAB7A2FDAA04"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "757FC5BAA07BD0B4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "让你的攻击变得火爆"
+			tasks: [{
+				disable_toast: true
+				id: "3142B9B9EAD91F6B"
+				item: "ltc2:pepper_red"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"通常生长在雪原等寒冷的群系"
+				"&a种植方式：种植在耕地类方块上"
+			]
+			id: "7CB26B2A9540D4E2"
+			rewards: [
+				{
+					id: "518E17643A1AA1A1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6546D7D5531264AA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "就像把你的舌头丢进冷冻室速冻后裹上面包糠炸至五分熟"
+			tasks: [{
+				disable_toast: true
+				id: "33599A54434F8699"
+				item: "ltc2:pepper_frost"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"长在梾木丛林的低矮果树，其果子落到泥土上时会变成幼苗，用剪刀才能采集，可以在商店-野果集市购买"
+				"&a种植方式：将醋栗幼苗种植在泥土类方块上"
+			]
+			id: "20A8D6A2F24A3D11"
+			rewards: [
+				{
+					id: "7E4E4FDCFB533E7E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "71B2693B2720FE1C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "只要你尝了一口，你就会知道为什么它的名字里带了个“醋”"
+			tasks: [{
+				disable_toast: true
+				id: "74820BC2F20B1AA1"
+				item: "atmospheric:currant"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"在黑森林/针叶林可找到，下界也有"
+				"&a种植方式：种在沃土上会长成菌落，后会缓慢生长，用剪刀右键剪下"
+			]
+			id: "0A42D600644466A8"
+			rewards: [
+				{
+					id: "35DD28E39D3B5404"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3ECFF231738DF751"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "经典的菌子，美味无毒"
+			tasks: [
+				{
+					id: "30B8058C08A2C8EA"
+					item: "minecraft:brown_mushroom"
+					type: "item"
+				}
+				{
+					id: "213BF15261D456B3"
+					item: "minecraft:red_mushroom"
+					type: "item"
+				}
+			]
+			title: "棕色蘑菇/红色蘑菇"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"在野猎商店购买"
+				"&a种植方式:种植在耕地类方块上面"
+			]
+			id: "6B76596D0123B4DD"
+			rewards: [
+				{
+					id: "738DF243517AC6E2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "47360653771B1D92"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "某种植物的...弹药？"
+			tasks: [{
+				disable_toast: true
+				id: "32C13A609D9424BC"
+				item: "smc:pea"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"可以在雪原村庄的箱子里面发现"
+				"&a种植方式:种植在耕地类方块上"
+			]
+			id: "577ED1C9C608B1F5"
+			rewards: [
+				{
+					id: "78094C245F1AB2A2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "286FF35B642534AB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "一棵能吃的小树"
+			tasks: [{
+				disable_toast: true
+				id: "46A3C1E2899DB4A8"
+				item: "smc:broccoli"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"不知名的小野果。击打野草的时候有概率获取，具有多种随机的纹理"
+				"&a无法种植"
+			]
+			id: "2EA1BCCDDDDEAAA8"
+			rewards: [
+				{
+					id: "18186C1638685EF6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "181BA88743254504"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "野地里的酸甜"
+			tasks: [{
+				disable_toast: true
+				id: "48B050869E049AEA"
+				item: "cosmopolitan:wildberry"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"收获未成熟的小麦获得"
+				"&a种植方式：同小麦"
+			]
+			id: "1DB01B576F3CEBD6"
+			rewards: [
+				{
+					id: "10D18B3CC28C6DE9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "32A1698AA750D603"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "这才是半生不熟"
+			tasks: [{
+				disable_toast: true
+				id: "7575B5C17B4ADA9C"
+				item: "cosmopolitan:wheatgrass"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"使用探险家指南针搜索&5腐烂地牢&r（地下结构），在此获取腐芋作物"
+				"把腐芋作物避光种植在泥土或耕地上，成熟后破坏召唤山芋怪.，击杀山芋怪掉落腐芋"
+				"&a种植方法：在耕地类或泥土上面种植，只能在黑暗的环境中生长"
+			]
+			id: "211D815F72CB3F87"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F71D9180A13D430"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "怪物之果实"
+			tasks: [{
+				disable_toast: true
+				id: "7CBC3E5B687AF4F4"
+				item: "dungeonsdelight:rotbulb"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"可以在针叶林群系和至高木森林群系找到；比一般浆果更酸，不过能让你的魔力恢复"
+				"&a种植方式：种植在泥土/耕地类方块上"
+			]
+			id: "7EA6AC3FDE984A04"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "344BBA6F453EACE7"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "事实证明，魔力并不总是让食物变得美味......"
+			tasks: [{
+				disable_toast: true
+				id: "56DAD070B6513193"
+				item: "ars_nouveau:sourceberry_bush"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"远古植物，树苗可在远古城市中找到，也可在商店购买"
+				"&a种植方式：将树苗种在泥土类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "63CB61AD68CCFB37"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C48C5B6EF8673AD"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "口感类似鸡蛋黄，营养丰富"
+			tasks: [{
+				disable_toast: true
+				id: "49D7F8B302A14E80"
+				item: "collectorsreap:lucuma"
+				type: "item"
+			}]
+			title: "&d蛋黄果"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"至臻作物，击败Boss“虚空之花”掉落"
+				"&a种植方式：将种子种植在基岩或紫水晶母岩上，种子可由水晶果实在砧板切开得到（概率低）或击败Boss后在商店购买"
+				"&l完成&6神兵宝鉴-醉星佳酿&r&l以解锁至臻作物的购买(本作物为Boss掉落，完成对应Boss任务后可购买)"
+				"{ \"text\": \"点击跳转-虚空之花\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"33DE928EE6EDE339\" } }"
+			]
+			id: "19754000ADD66D79"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24A73B3B510C09B4"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "外壳如水晶一般坚硬，内部的果肉晶莹剔透，鲜甜无比"
+			tasks: [{
+				disable_toast: true
+				id: "472160353D24B967"
+				item: "bosses_of_mass_destruction:crystal_fruit"
+				type: "item"
+			}]
+			title: "&6水晶果实"
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			description: [
+				"至臻作物，神明的果实，彩虹的光泽流转在其中，击败末影龙后必定掉落一棵星辰树苗。佩戴七咒之戒时会出现在你在末地打开的第一个战利品箱。在末地城中也有小概率搜刮到天体果实切片（可合成星辰树苗）。"
+				"&a种植方式：将星辰木树苗（击杀末影龙获得或者商店购买）种植于沃土（生长极其慢，只能由&l金坷垃&r&a催熟）或无尽沃土上"
+				"&l完成&6神兵宝鉴-醉星佳酿&r&l以解锁至臻作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-醉星佳酿\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"79EB951B68340B1C\" } }"
+			]
+			id: "4A40F7E70CF57EA4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2115E723AC98E349"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "&kdffdsd&r"
+			tasks: [{
+				disable_toast: true
+				id: "34CF3B1AB86E3EC1"
+				item: "enigmaticlegacy:astral_fruit"
+				type: "item"
+			}]
+			title: "&6天体果实"
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			description: [
+				"至臻作物，来自远古的神秘果实，有着透明的果肉，能让食用它的人失去色彩，在各种主世界的遗迹可找到它的种子"
+				"&a种植方式：将神秘种子种植于无尽沃土耕地上"
+				"&l完成&6神兵宝鉴-醉星佳酿&r&l以解锁至臻作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-醉星佳酿\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"79EB951B68340B1C\" } }"
+			]
+			id: "72D743BFFD2414F5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "543DE5756ED38FDB"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "来自神明的花园，时间让它的色彩流失，只剩下神秘的黑与白"
+			tasks: [{
+				disable_toast: true
+				id: "6A7810F2CEB7021C"
+				item: "enigmaticdelicacy:enigmatic_fruit"
+				type: "item"
+			}]
+			title: "&6神秘果"
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			description: [
+				"远古作物，通过附魔装置获取种子(既望莲子)，生长时会吸收周围作物和方块的养分"
+				"&a种植方式：将既望莲子种植在耕地、沃土耕地上，自然生长缓慢，可以使用骨粉催熟，连续催熟需间隔2.5秒及以上；催熟时保底生长一个阶段，根据吞噬到的养分多少，额外生长 1~6 个阶段。"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买&e(既望莲子合成获取，无法购买)"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "26A73655311AFEC8"
+			rewards: [
+				{
+					id: "47415BA50CEB5751"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "169E5A5B3B74BF77"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "吞噬养分的月之果实"
+			tasks: [{
+				disable_toast: true
+				id: "192720621F21F362"
+				item: "immortalers_delight:sextlotus_root"
+				type: "item"
+			}]
+			title: "&d既望莲"
+			x: 11.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"远古作物，海葡萄的祖先，自然生成于海底神殿(海底遗迹)"
+				"&a种植方式：可以种植在方块底部，且植株需生长于水中，可以使用骨粉催熟"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "1516F9490B3C4F0A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34A1CF12AC296CEA"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "是时候做些有氧运动了"
+			tasks: [{
+				disable_toast: true
+				id: "021D707D86C7DCE0"
+				item: "immortalers_delight:oxygrape"
+				type: "item"
+			}]
+			title: "&d氧葡萄"
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"将葡萄藤种植在底部方块为冰块、浮冰、蓝冰、雪块的藤架上时，会收获这种作物。作物成熟后会倒挂在没有阻挡的水平藤架的下方。"
+				"&a种植方式：见“红葡萄/青提葡萄”"
+			]
+			id: "5493D09F8FA4D2BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "329DE8448978D368"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "冰酿的起点"
+			tasks: [{
+				disable_toast: true
+				id: "0701C035304D705D"
+				item: "kaleidoscope_tavern:ice_grape"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"将葡萄藤种植在底部方块为岩浆块或地狱岩的藤架上时，会收获这种作物。作物成熟后会倒挂在没有阻挡的水平藤架的下方。"
+				"&a种植方式：见“红葡萄/青提葡萄”"
+			]
+			id: "1B7D0FFE9AD53FA3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D5B6945C380C388"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "金色的酒引子"
+			tasks: [{
+				disable_toast: true
+				id: "5FF894B7C2FEE968"
+				item: "kaleidoscope_tavern:gold_grape"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"弹弹莓丛会在丛林生物群系自然生成，打破即可掉落。可以在野果集市购买"
+				"&a种植方式：放置弹弹莓丛，弹弹莓会自然生长"
+			]
+			id: "6883FD7F8AD14FDA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02205E506F15D9E1"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "比起食用似乎更适合用来解压"
+			tasks: [{
+				disable_toast: true
+				id: "26CD958DD03222D0"
+				item: "more_critters:bounceberry"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"可以在霜冻锻造坊、森林客栈里找到。"
+				"&a种植方式：种植在冰、浮冰、蓝冰上，种植于雪原、冰刺之地、冻洋、积雪针叶林 、冻河、积雪沙滩 、冰封山峰、尖峭山峰、积雪的山坡、雪林群系时，生长速度增加"
+			]
+			id: "633977CB3EA683C5"
+			rewards: [
+				{
+					id: "43AEFCB47BBC138B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2D6C267C218E0CDF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "美丽冻人的果实"
+			tasks: [{
+				disable_toast: true
+				id: "22DC2AEC80D35D10"
+				item: "smc:frost_berries"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"凋灵死亡时会将附近10格内的野生辣椒转化为野生凋零辣椒"
+				"&a种植方式：无法量产"
+			]
+			id: "7FA1D02405975209"
+			rewards: [
+				{
+					id: "499896E353222090"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7E2F224226E7091F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "凋谢...或是新生？"
+			tasks: [{
+				disable_toast: true
+				id: "60618D58D555235B"
+				item: "ltc2:pepper_wither"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"可以在野果集市购买"
+				"&a种植方式：对野生红辣椒右击使用火药后，有 60% 的概率会获得"
+			]
+			id: "23CF749DC494168A"
+			rewards: [
+				{
+					id: "4952A592D2AAD3E7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1DDDB5696D1749C3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "可以烧死一整排的僵尸！……或许吧"
+			tasks: [{
+				id: "332EF5A088A97D34"
+				item: "ltc2:pepper_jalapeno"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"高级作物，使用丰收弯刀破坏草，高草丛或甜菜植株概率掉落紫晶甜菜种子。村庄教堂（原版）/红树林小屋的箱子中也有概率找到"
+				"&a种植方式：将种子种植在方解石、紫水晶块、紫水晶母岩的任意面。"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "14F7B58B8E0C9662"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18D4904C31202CB8"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "甜菜的稀有变种，蕴含着魔力"
+			tasks: [{
+				disable_toast: true
+				id: "2DA00103D69BB1F0"
+				item: "farmers_spell:amethyst_beetroot"
+				type: "item"
+			}]
+			title: "&5紫晶甜菜"
+			x: 1.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"高级作物，击杀蔓生巨像后掉落在砧板上切开小概率获取种子"
+				"&a种植方式：种子可种植于方块底面，生长机制同发光浆果，仅在藤蔓末端生成果实"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（&a此作物为Boss掉落&r，&e&l仅在&r完成Boss料理任务后在【商店-虹彩密域】购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "6D63E4645DE21AB6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13173F503926DF58"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "你感到生命力焕发"
+			tasks: [{
+				disable_toast: true
+				id: "6E1FA8200F36651B"
+				item: "legendary_delicacies:life_fruit"
+				type: "item"
+			}]
+			title: "&5生命果"
+			x: 3.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"高级作物，食用后获得瞬间治疗和5秒德鲁医效果（使玩家免疫中毒效果，清除最新获得的负面效果）"
+				"&a种植方式：无法种植，使用【神莓术】法术（丰收弯刀自带）必定获取1个"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "3F28D6B8CCBA95F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11037D382498F8F5"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "你感到魔力充沛"
+			tasks: [{
+				disable_toast: true
+				id: "24FF6CE8F1EA71A2"
+				item: "farmers_spell:goodberry"
+				type: "item"
+			}]
+			title: "&5神莓"
+			x: 4.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"击杀流浪者、雪花蜘蛛概率掉落；击杀霜冻蜘蛛必定掉落。"
+				"&a种植方式：直接种在泥土/耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "4A5B49E5C8C1B35A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13FED94B24E1FC35"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "霜打了的...皮蛋"
+			tasks: [{
+				disable_toast: true
+				id: "1D903B7A1350EFF4"
+				item: "farmers_spell:icy_egg"
+				type: "item"
+			}]
+			title: "&5霜皮蛋"
+			x: 6.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"在花椒树上收获，花椒树会以较低的概率自然生成于森林类生物群系中"
+				"&a种植方式：将花椒树苗种植在泥土类方块上"
+			]
+			id: "687FED7BE2EDAB2B"
+			rewards: [
+				{
+					id: "59D69BAF3363DAF7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "65506B3224D81312"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "调制烧烤调料的原料之一"
+			tasks: [{
+				disable_toast: true
+				id: "41F97C2731272892"
+				item: "kaleidoscope_grilling:sichuan_pepper"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"在下界要塞中的箱子中获取或在下界要塞的楼梯间获取，解锁下界任务后也可在商店购买"
+				"&a种植方式：直接种植在耕地类方块上，也可种植在灵魂沙上"
+			]
+			id: "19B5FB51EB7ED278"
+			rewards: [
+				{
+					id: "36E0250A448E2114"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1CA8FC155CBC70D2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "用于制作烤串及相关物品"
+			tasks: [{
+				disable_toast: true
+				id: "17F858D569C2606E"
+				item: "kaleidoscope_grilling:houttuynia"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"嗅探兽挖掘时有概率找到种子（也可在商店购买）。树叶生长一段时间后，会产生青绿色果实，使用剪刀右键后会掉落未成熟的水晶海棠果；绿色果实再生长一段时间最终会变成红色果实，徒手右键后会掉落水晶海棠果"
+				"&a种植方式：将种子种植在耕地方块上可成长为水晶树苗，水晶树苗继续生长或者种植在泥土类方块上"
+			]
+			icon: "trailandtales_delight:crystal_crabapple"
+			id: "2967302BC5974A1D"
+			rewards: [
+				{
+					id: "4755326351898100"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6906094E09B05BBD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "晶莹剔透"
+			tasks: [
+				{
+					disable_toast: true
+					id: "509A74EFDB6BA6C6"
+					item: "trailandtales_delight:unripe_crystal_crabapple"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "627CA2B0F8A49F2F"
+					item: "trailandtales_delight:crystal_crabapple"
+					type: "item"
+				}
+			]
+			title: "水晶海棠果"
+			x: 13.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"在渡渡鸟岛、热带岛屿、火山岛可以找到野生椰枣树，破坏椰枣串即可获得"
+				"&a种植方式：将种子种在泥土类方块上"
+			]
+			id: "6BAD304C0FE60C9D"
+			rewards: [
+				{
+					id: "1215CE75ACBDE2A3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6E81EFBB2D08AB3B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "海岛的馈赠"
+			tasks: [{
+				disable_toast: true
+				id: "4880A04579301952"
+				item: "spawn:dates"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"发光浆果在太空转化而来，制成的冰沙仿佛星空一样"
+				"&b太空转化：制作一个&d竹篮&r&b，口朝上放置，将要转化的物品放入，再手持&d幻翼膜气球&r&b潜行右键竹篮，即可将其送上太空（需要在夜晚）！等待片刻后，转化后的物品就会掉落下来。"
+				"&a种植方式：种在方块的下方，需要骨粉催熟"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "42E9A5BCB7D90E0B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B9CF9AF2F00495C"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "天空与群星的味道"
+			tasks: [{
+				disable_toast: true
+				id: "579DB95FE38DC7B2"
+				item: "delighto_flight:astral_berries"
+				type: "item"
+			}]
+			title: "&5星辉浆果"
+			x: 7.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"下界之星在太空转化而来，来自另一个位面的果实，凝结着社区的爱和辛勤劳作的能量"
+				"&b太空转化：制作一个&d竹篮&r&b，口朝上放置，将要转化的物品放入，再手持&d幻翼膜气球&r&b潜行右键竹篮，即可将其送上太空（需要在夜晚）！等待片刻后，转化后的物品就会掉落下来。"
+				"&a种植方式：无法种植"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "2000FAA173153633"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "415BFA3A22562A89"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "很奇怪，但那个味道让你想起……"
+			tasks: [{
+				disable_toast: true
+				id: "2BE14F6BCE0CAFAD"
+				item: "delighto_flight:stardrop"
+				type: "item"
+			}]
+			title: "&5星之果实"
+			x: 9.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"手持金胡萝卜望向满月获得，口感清甜"
+				"&b查看月相：装备&d六分仪&r&b来显示月相。六分仪：任务书章节【财富宝典-钓鱼生活】，制作捕星者钓竿即可获取"
+				"&a种植方式：直接种在耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "3F5333FA1961AFB0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37497F69D2AEEC1C"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "它在微笑，似乎是个不错的零食"
+			tasks: [{
+				disable_toast: true
+				id: "07BFE81190558D47"
+				item: "delighto_flight:moon_rabbish"
+				type: "item"
+			}]
+			title: "&5玉兔萝卜"
+			x: 10.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"手持凋零玫瑰望向新月获得。在夜间会向周围散布月影玫瑰花瓣"
+				"&b查看月相：装备&d六分仪&r&b来显示月相。六分仪：任务书章节【财富宝典-钓鱼生活】，制作捕星者钓竿即可获取"
+				"&a种植方式：直接种在泥土/耕地类方块上"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "69504151768F71A4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64B8B3674D321CF8"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "月光下的华尔兹"
+			tasks: [{
+				disable_toast: true
+				id: "3E9AD5362CDA4C6F"
+				item: "delighto_flight:moonshade"
+				type: "item"
+			}]
+			title: "&5月影玫瑰"
+			x: 12.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"手持生命果种子望向弦月获得弦月种子。映月瓜是弦月种子依附泥土类方块侧面生长的藤茎作物，茎上端结上弦映月瓜、下端结下弦映月瓜，两端同时结果则合并为满盈映月瓜"
+				"&b查看月相：装备&d六分仪&r&b来显示月相。六分仪：任务书章节【财富宝典-钓鱼生活】，制作捕星者钓竿即可获取"
+				"&a种植方式：将弦月种子种在泥土类方块的侧面"
+				"完成&5指引-灌注合成&r以解锁高级作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-指引-灌注合成\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			id: "3E0FA7710DF7EA08"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "117C424954FFC787"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "月是故乡明"
+			tasks: [
+				{
+					disable_toast: true
+					id: "205361F8F33C80A6"
+					item: "delighto_flight:waxing_crescent_silvermelon"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4341A118725E15F9"
+					item: "delighto_flight:mixing_crescent_silvermelon"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "127D7FF387B020A7"
+					item: "delighto_flight:waning_crescent_silvermelon"
+					type: "item"
+				}
+				{
+					id: "74DDD53B7FD8E3D3"
+					item: "delighto_flight:waxing_crescent_silvermelon_slice"
+					type: "item"
+				}
+				{
+					id: "09AC7953B41CDEB9"
+					item: "delighto_flight:waning_crescent_silvermelon_slice"
+					type: "item"
+				}
+			]
+			title: "&5映月瓜"
+			x: 13.75d
+			y: 5.5d
+		}
+		{
+			description: [
+				"海洋作物，来自渊海陷窟的奇妙生命体。在渊海陷窟维度找到深潜者厨师，在附近的渊海祭坛上放珍珠或海洋之心 ，厨师会来取走并回礼，有几率获得木鱼花。"
+				"&a种植方式：可种植在水中的丰沃海壤上，与鱼类、海猪共养可加速生长"
+				"完成&b逐级击破-钛之心&r以解锁海洋作物的购买（此作物无法购买）"
+				"{ \"text\": \"点击跳转-逐级击破-钛之心\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2790EA8271328206\" } }"
+			]
+			id: "69CB89370872ABD1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C82817141B03E49"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			subtitle: "真的是花吗？"
+			tasks: [{
+				disable_toast: true
+				id: "1201086B360CE3CB"
+				item: "kaleidoscope_cavescookery:bonito_flower"
+				type: "item"
+			}]
+			title: "&b木鱼花"
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"主世界地下深处的&5沙砾墓穴&r群系中，会生成&5墓穴&r（Catacombs）结构，使用探险家指南针也可直接搜索；开启其中的宝箱有概率获得。持于副手时右键点击，可为工具或武器超载充能"
+				"&a种植方式：无法种植"
+			]
+			id: "2A4C4518E6751D25"
+			rewards: [
+				{
+					id: "4C61C259224DA4FD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7137EF128776BE0C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			subtitle: "工具们的充电宝"
+			tasks: [{
+				disable_toast: true
+				id: "434E0DD57A2FB157"
+				item: "darkerdepths:crystal_melon"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"由嗅探兽在玄武岩三角洲挖掘获得，也可在商店购买。"
+				"&a种植方式：直接种植在下界岩、灵魂沙和灵魂土上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "79063D8B1F4445C5"
+			rewards: [
+				{
+					id: "69AD907054F9201C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "67D751DE2D10AC67"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "易燃易爆"
+			tasks: [{
+				disable_toast: true
+				id: "1767343F4DBF02DC"
+				item: "immortalers_delight:obsidian_walnut"
+				type: "item"
+			}]
+			title: "&d曜石胡桃"
+			x: 13.0d
+			y: 7.0d
+		}
+	]
+	subtitle: [
+		"大部分种子可直接从种子商店中购买，其中&5高级作物&r、&b海洋作物&r、&d远古作物&r、&6至臻作物&r需要推进任务解锁"
+		"完成&5指引-灌注合成&r以解锁高级作物的购买"
+		"完成&b逐级击破-钛之心&r以解锁海洋作物的购买"
+		"完成&d神兵宝鉴-阶段顺序-获取绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+		"完成&6神兵宝鉴-获取醉星佳酿&r以解锁至臻作物的购买"
+	]
+	title: "主世界作物"
+}

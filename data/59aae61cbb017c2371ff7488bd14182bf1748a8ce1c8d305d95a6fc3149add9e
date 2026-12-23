@@ -1,0 +1,21 @@
+{
+  "type": "kaleidoscope_cavescookery:rice_container_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "alexscaves:pine_nuts"
+    },
+    "R": {
+      "tag": "forge:cooked_rice"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PRP",
+    "   "
+  ],
+  "result": {
+    "item": "kaleidoscope_cavescookery:pine_nut_rice"
+  },
+  "show_notification": true
+}

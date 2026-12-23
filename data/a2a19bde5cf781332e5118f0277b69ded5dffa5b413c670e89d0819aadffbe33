@@ -1,0 +1,160 @@
+{
+	"content": {
+
+		"equip_rew_shield": {
+			"type": "item",
+			
+			"content": "nethers_exoticism:rambutan_shield",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 1000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_pickaxe": {
+			"type": "item",
+			
+			"content": "smc:carrot_pickaxe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_seagull_wand": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "alexsmobsdelight:seagull_wand",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_whale_tooth_pickaxe": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:whale_tooth_pickaxe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_crocodile_scute_sword": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:crocodile_scute_sword",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_banana_bow": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:banana_bow",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_crocodile_knife": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:crocodile_knife",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_lobster_dart": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:lobster_dart",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_lobster_knife": {
+			"type": "item",
+			
+			"content": "alexsmobsdelight:lobster_knife",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_fiery_sword": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "twilightforest:fiery_sword",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 6000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_fiery_pickaxe": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "twilightforest:fiery_pickaxe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_everlasting_beef": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "artifacts:everlasting_beef",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 10000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_rew_eternal_cooked_seagull": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "alexsmobsdelight:eternal_cooked_seagull",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000,
+			"nbt": "{Damage:0}"
+		},
+		"equip_gold_pickaxe": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "smc:golden_carrot_pickaxe",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 7000,
+			"nbt": "{Damage:0}"
+		}
+
+	}
+}

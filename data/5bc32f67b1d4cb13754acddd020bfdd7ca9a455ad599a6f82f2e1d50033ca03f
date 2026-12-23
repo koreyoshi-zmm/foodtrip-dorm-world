@@ -1,0 +1,18 @@
+{
+  "type": "bielgg_spells:controlled_bowels",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:plains",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        {
+          "height": 256,
+          "block": "witherstormmod:hardened_flesh_block"
+        }
+      ]
+    }
+  }
+}

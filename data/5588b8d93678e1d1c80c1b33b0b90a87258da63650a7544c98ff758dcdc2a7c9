@@ -1,0 +1,161 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3CA433392DC51526"
+	group: "7A5FD5EA889A4DC5"
+	id: "3CA433392DC51526"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6A19D69E9DDEA060"]
+			id: "3DB2D5FC47ADAA9D"
+			rewards: [{
+				ftb_money: 200000L
+				id: "621176E26F69669B"
+				type: "sdmshop:money"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "76EBC9BFAC6CC890"
+				title: "完成末地作物收集"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C38B1735A5F7432"]
+			id: "77B0CE4EDE725F85"
+			rewards: [
+				{
+					ftb_money: 200000L
+					id: "070FE16B62C3A70D"
+					type: "sdmshop:money"
+				}
+				{
+					id: "3D3764E737907BE8"
+					item: {
+						Count: 1
+						id: "nsprefab:structure_spawner"
+						tag: {
+							RepairCost: 0
+							Size: [
+								81
+								81
+								81
+							]
+							StructureName: "MIXKINE恶魔大剑地狱门"
+							display: {
+								Name: "{\"text\":\"恶魔大剑地狱门\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "620842C33FF62590"
+				title: "完成下界作物收集"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E72BAAD81C37DCB"]
+			id: "1BF3480E3A9CB718"
+			rewards: [{
+				ftb_money: 800000L
+				id: "4F47A3025D00346B"
+				type: "sdmshop:money"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "590DBD18FB342F33"
+				title: "完成主世界图鉴收集"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"01FE872220869C13"
+				"31C3F188F3C2ACBF"
+				"3F0BF5DCCB19D9DB"
+			]
+			id: "6B9C1DC01A78CA87"
+			rewards: [
+				{
+					ftb_money: 5000L
+					id: "5412C42DCA4706A6"
+					type: "sdmshop:money"
+				}
+				{
+					id: "160EB75387626347"
+					item: {
+						Count: 1
+						id: "nsprefab:structure_spawner"
+						tag: {
+							CenterOffset: {
+								X: -14
+								Y: 0
+								Z: 0
+							}
+							ClickPos: {
+								X: 23752
+								Y: 124
+								Z: 9505
+							}
+							RepairCost: 0
+							Rotation: "none"
+							Size: [
+								21
+								41
+								29
+							]
+							StructureName: "幽匿之塔"
+							display: {
+								Name: "{\"text\":\"幽匿之塔\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "14C542A64631DE97"
+				title: "其他作物收集"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6B9C1DC01A78CA87"
+				"1BF3480E3A9CB718"
+				"77B0CE4EDE725F85"
+				"3DB2D5FC47ADAA9D"
+			]
+			id: "3DBC186444EDE91B"
+			rewards: [{
+				id: "35B525371917CF17"
+				item: "vefc:the_ash"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			tasks: [{
+				id: "57E9BACA75B9AF20"
+				title: " 完成作物全收集！"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+	]
+	title: "图鉴收集"
+}

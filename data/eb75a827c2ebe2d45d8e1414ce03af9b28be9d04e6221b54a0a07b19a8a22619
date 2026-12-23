@@ -1,0 +1,864 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4795CD892489CE26"
+	group: "130A53A3296FF5C0"
+	icon: "touhou_little_maid_spell:wind_seeking_bell"
+	id: "4795CD892489CE26"
+	order_index: 5
+	quest_links: [{
+		id: "1F6560F3F4CB87CC"
+		linked_quest: "56CAC8EA792AF1FB"
+		x: 11.0d
+		y: 6.0d
+	}]
+	quests: [
+		{
+			description: [
+				"    &e《记忆中的幻想乡》&r是女仆线的完整游戏内指导手册，涵盖御币、祭坛、召唤、女仆工作与饰品等全部机制，疑难时随时翻开查阅。"
+				""
+				"    &6本线共分两大分支：&r上方为女仆收服与工作，下方为女仆相关结构的探索与Boss战。请先学习上面线路的内容，能让你尽早利用女仆工作来减少前期的重复劳作，加快发展。"
+				""
+				"    点击本任务左上角链接可直接跳转至对应章节来查看具体分支。"
+			]
+			id: "7E2B441A23CFF74B"
+			rewards: [{
+				id: "1326A83595747CE7"
+				item: "touhou_little_maid:smart_slab_init"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "<rainb f=0.5>车万女仆指导书"
+			tasks: [{
+				id: "1000000000000001"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "touhou_little_maid:memorizable_gensokyo"
+					}
+				}
+				type: "item"
+			}]
+			title: "<bounce a=0.25 f=1>记忆中的幻想乡"
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7E2B441A23CFF74B"]
+			description: [
+				"    首次进入存档时会自动获得一道&b魂符&r。"
+				""
+				"    它是贯穿女仆养成全程的&6契约之符&r：可重复使用，右击女仆即可将其&a捕捉/装入&r符中随身携带，再次右击地面即可释放。"
+			]
+			icon: "touhou_little_maid:smart_slab_init"
+			id: "0000000000000002"
+			subtitle: "女仆的契约之符"
+			tasks: [{
+				id: "1000000000000002"
+				item: "touhou_little_maid:smart_slab_init"
+				type: "item"
+			}]
+			title: "魂符"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000002"]
+			description: [
+				"    夜晚的任意群系会生成&b女仆妖精&r，她们飞行并以弹幕攻击玩家或铁傀儡，击杀后掉落&6P点&r；P点也常出现在地牢战利品箱中。"
+				""
+				"    手持御币可在屏幕左上角查看&ePower值&r，上限为&65&r。P点是搭建祭坛与合成女仆的核心资源。"
+			]
+			icon: "touhou_little_maid:power_point"
+			id: "0000000000000003"
+			rewards: [
+				{
+					count: 3
+					id: "2000000000000003"
+					item: "touhou_little_maid:power_point"
+					type: "item"
+				}
+				{
+					id: "5FE12306D0E068E9"
+					item: "touhou_little_maid:scarecrow"
+					type: "item"
+				}
+			]
+			subtitle: "核心资源"
+			tasks: [{
+				id: "1000000000000003"
+				item: "touhou_little_maid:power_point"
+				type: "item"
+			}]
+			title: "P点与女仆妖精"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000003"]
+			description: [
+				"    御币既是近战武器，也是搭建祭坛的&c必需工具&r。最简做法：&63根木棍 + 3张纸&r在工作台即可合成（JEI可查两种御币配方）。"
+				""
+				"    女仆手持御币在弹幕模式下会朝敌对生物发射弹幕；玩家手持御币可查看Power值。"
+			]
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:hakurei_gohei"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0000000000000004"
+			rewards: [{
+				id: "2000000000000004"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			subtitle: "祭坛之钥"
+			tasks: [{
+				id: "1000000000000004"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:hakurei_gohei"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "博丽的御币"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000004"]
+			description: [
+				"    用御币右击祭坛&6第四层中间偏左的红色羊毛正面&r，即可搭建多方块祭坛。(完整预览可详见手册&6记忆中的幻想乡&r)"
+				""
+				"    合成时，在&6六个橡木柱子顶端&r放置材料（空手Shift右击可取下）；材料就位且Power足够即自动触发。因Power不足中断的合成，攒够后再右击即可重试。"
+				""
+				"    所有祭坛配方可在JEI的「祭坛」标签中查询。"
+			]
+			icon: "minecraft:red_wool"
+			id: "0000000000000005"
+			rewards: [{
+				count: 64
+				id: "40842D44C1D1CA39"
+				item: "touhou_little_maid:power_point"
+				type: "item"
+			}]
+			subtitle: "多方块合成"
+			tasks: [{
+				id: "1000000000000005"
+				title: "搭建多方块祭坛"
+				type: "checkmark"
+			}]
+			title: "多方块祭坛"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000005"]
+			description: [
+				"    最早的女仆合成配方：&6钻石 + 青金石 + 金锭 + 红石粉 + 铁锭 + 煤炭&r（六格柱子各放一个），消耗&60.5&r Power。"
+				""
+				"    成功后得到一只&b蛋糕盒&r。右击蛋糕盒三次逐步打开，最终它会散落，蹦出你的第一只&6小女仆&r。"
+			]
+			icon: "touhou_little_maid:maid_spawn_egg"
+			id: "0000000000000006"
+			rewards: [
+				{
+					id: "004493C2B6286141"
+					item: "touhou_little_maid:kappa_compass"
+					type: "item"
+				}
+				{
+					id: "4607792F954D0811"
+					item: "touhou_little_maid:wireless_io"
+					type: "item"
+				}
+			]
+			subtitle: "祭坛·生成女仆"
+			tasks: [{
+				id: "1000000000000006"
+				title: "从蛋糕盒中召唤女仆"
+				type: "checkmark"
+			}]
+			title: "蛋糕盒"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000006"]
+			description: [
+				"    手持&6蛋糕&r右击女仆即可驯服（驯服物品可在配置文件中更改）。"
+				""
+				"    驯服后的女仆会跟随你，右击即可打开她的GUI进行设定。"
+			]
+			icon: "minecraft:cake"
+			id: "0000000000000007"
+			subtitle: "以蛋糕为契"
+			tasks: [{
+				id: "1000000000000007"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			title: "驯服女仆"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000007"]
+			description: [
+				"    女仆默认会主动拾取周围的物品、箭矢、经验球与P点；Shift空手右击可切换&6待命模式&r。"
+				""
+				"    她的GUI里有&6工作模式&r与&6日程表&r按钮，可在种植、养殖、剪羊毛、采集、喂食、繁殖等多种工作间切换，并安排工作/休息/睡觉的时间段。"
+				""
+				"    &e✶ 此处为女仆工作线的核心枢纽：&r向下是&b田园生活&r，向上是&d外观装备&r，向右是&6法术战斗&r。下方延伸出的另一条线路为&a结构探索与魔女足迹&r。"
+				""
+				"    女仆工作的区块需要进行&d强加载&r。"
+				"{ \"text\": \"点击跳转 区块与强加载\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"259298CBC0DD8B73\" } }"
+			]
+			icon: "touhou_little_maid:maid_backpack_small"
+			id: "0000000000000008"
+			rewards: [{
+				id: "2000000000000008"
+				item: "touhou_little_maid:maid_backpack_small"
+				type: "item"
+			}]
+			subtitle: "工作与日程"
+			tasks: [{
+				id: "1000000000000008"
+				title: "打开女仆GUI并切换工作模式"
+				type: "checkmark"
+			}]
+			title: "女仆基础与工作模式"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000008"]
+			description: [
+				"    把工作模式切到农业类，再给女仆备好种子、工具，她就能自动耕地、播种、收割成熟的作物。"
+				""
+				"    种植范围与作物种类可在日程与工作设定里调整，配合&b作物绑定器&r（tlm-berry-harvest-compat）还能扩展更多模组作物。"
+			]
+			icon: "minecraft:wheat"
+			id: "0000000000000009"
+			subtitle: "农业工作模式"
+			tasks: [{
+				id: "1000000000000009"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "女仆种田"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000000009"]
+			description: [
+				"    切换养殖类工作模式，女仆能自动喂食、繁殖牛/羊/猪/鸡等牲畜，并收集产物。"
+				""
+				"    给女仆准备好对应饲料（小麦、种子、胡萝卜等）与容器，再划定工作区域，即可打造一条&6全自动养殖产线&r。"
+				""
+				"    &c注意：本整合包为生物繁殖设置了上限以优化性能。"
+			]
+			icon: "minecraft:hay_block"
+			id: "000000000000000A"
+			subtitle: "畜牧工作模式"
+			tasks: [{
+				id: "100000000000000A"
+				title: "让女仆繁殖并喂养牲畜"
+				type: "checkmark"
+			}]
+			title: "女仆畜牧"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0000000000000009"]
+			description: [
+				"    女仆可被指派去&6剪羊毛、采摘作物、砍伐/种植树木、拾取掉落物&r等杂活，是农场里最省心的劳动力。"
+				""
+				"    在日程表中为不同时间段分配不同工作，就能让有限的女仆把一整片农场打理得井井有条。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shears"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "000000000000000B"
+			subtitle: "杂活工作模式"
+			tasks: [{
+				id: "100000000000000B"
+				title: "让女仆完成剪羊毛或采集任务"
+				type: "checkmark"
+			}]
+			title: "采集与剪羊毛"
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0000000000000009"]
+			description: [
+				"    手持&b作物绑定器&r（tlm-berry-harvest-compat 插件），潜行＋点击作物，可教会女仆如何采摘该模组作物。"
+				""
+				"    借此可把「烹饪制作线」用到的大量模组作物（浆果、蔬菜、药材等）也纳入女仆的自动化农场，解放你的双手。"
+			]
+			icon: "minecraft:carrot"
+			id: "000000000000000C"
+			subtitle: "模组作物自动化"
+			tasks: [{
+				id: "100000000000000C"
+				title: "用作物绑定器教会女仆一种模组作物"
+				type: "checkmark"
+			}]
+			title: "作物绑定器拓展"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000000008"]
+			description: ["    女仆可自由切换皮肤模型，游戏内可&6直接下载模型包&r，或导入自定义 &8model&r 文件改变外观。"]
+			icon: "touhou_little_maid:model_switcher"
+			id: "000000000000000D"
+			rewards: [{
+				id: "5B259AB7B2D281B8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "外观"
+			tasks: [{
+				id: "3BB776B6AF2C5538"
+				type: "checkmark"
+			}]
+			title: "换肤与模型"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["000000000000000D"]
+			description: [
+				"    女仆可装备&6背包&r扩充容量：小/中/大背包，以及工作台背包、熔炉背包、末影箱背包、储罐背包等特殊变体。"
+				""
+				"    给主力女仆配一个大背包，她就能帮你搬运海量资源；生产型背包还能让女仆随处合成与烧炼。"
+			]
+			icon: "minecraft:chest"
+			id: "000000000000000E"
+			rewards: [{
+				id: "2AA0BE542F0027A4"
+				item: "touhou_little_maid:maid_backpack_middle"
+				type: "item"
+			}]
+			subtitle: "扩充容量"
+			tasks: [{
+				id: "100000000000000E"
+				title: "为女仆装备一个背包"
+				type: "checkmark"
+			}]
+			title: "背包扩容"
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["000000000000000D"]
+			description: [
+				"    女仆可佩戴各类&6保护饰品&r：防火、防爆、防摔、防溺水、防药水、防弹射物等，让深入地狱与遗迹的她更耐打。"
+				""
+				"    饰品在女仆的GUI或 Curios 栏中装备，与「法术战斗」线的饰品并不冲突，可叠加佩戴。"
+				""
+				"    &d在JEI搜索框中输入“女仆饰品”（拼音也可）即可查看所有可装备的女仆饰品。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "000000000000000F"
+			subtitle: "生存防护"
+			tasks: [{
+				id: "100000000000000F"
+				title: "为女仆装备一件保护饰品"
+				type: "checkmark"
+			}]
+			title: "保护饰品"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0000000000000008"]
+			description: [
+				"    万法皆通为女仆新增两个工作模式：&6法术战斗&r（贴近敌人近战＋施法）与&6远程法术&r（保持距离游走＋施法）。"
+				""
+				"    只要女仆背包/Curios里有含法术的&b法术书&r、含聚晶的&b法杖/聚晶包&r等，她便能自动施展其中的全部法术，且&e无需消耗法力&r。"
+			]
+			icon: "touhou_little_maid_spell:melee_task_icon"
+			id: "0000000000000010"
+			subtitle: "新工作模式"
+			tasks: [{
+				id: "1000000000000010"
+				title: "给女仆装备法术道具并切换法术工作模式"
+				type: "checkmark"
+			}]
+			title: "法术战斗与远程法术"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000010"]
+			description: [
+				"    联动&6铁魔法&r：女仆背包/Curios 有含法术卷轴的&b法术书&r即可施法；手持&b法杖&r增伤；穿&b法师套装&r再增伤。"
+				""
+				"    一本含多种卷轴的法术书，女仆可用尽书内&e全部&r法术。法术书放在 Curios 的书本栏也同样生效。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "0000000000000011"
+			subtitle: "铁魔法·法术书"
+			tasks: [{
+				id: "1000000000000011"
+				title: "让女仆使用一本铁魔法法术书施法"
+				type: "checkmark"
+			}]
+			title: "铁魔法·法术施法"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000011"]
+			description: [
+				"    万法皆通新增大量&6女仆饰品&r：法术强化核心、流转核心、时痕之戒、双心之链、混沌之书、魂之书、紫荆银冠等，成倍强化女仆的法术强度、冷却与施法频率。"
+				""
+				"    饰品在 Curios 栏佩戴；终局的&d梦云水晶&r更能取消法术冷却、翻倍铁魔法属性。"
+				""
+				"    &d在JEI搜索框中输入“女仆饰品”（拼音也可）即可查看所有可装备的女仆饰品。"
+			]
+			icon: "touhou_little_maid_spell:spell_enhancement_core"
+			id: "0000000000000013"
+			subtitle: "强化战力"
+			tasks: [{
+				id: "1000000000000013"
+				item: "touhou_little_maid_spell:spell_enhancement_core"
+				type: "item"
+			}]
+			title: "法术饰品"
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0000000000000011"]
+			description: [
+				"    &b法术白名单&r可右键打开收集界面，标记铁魔法的特定法术为&6对主人释放&r——让女仆同时化身为你的移动增益机。"
+				""
+				"    这是「偏辅助流」女仆的核心组件，配合治疗、护盾、持续增益类法术效果拔群。"
+				""
+				"    &d在JEI搜索框中输入“女仆饰品”（拼音也可）即可查看所有可装备的女仆饰品。"
+			]
+			icon: "touhou_little_maid_spell:blue_note"
+			id: "0000000000000014"
+			subtitle: "辅助流玩法"
+			tasks: [{
+				id: "1000000000000014"
+				item: "touhou_little_maid_spell:blue_note"
+				type: "item"
+			}]
+			title: "法术白名单与进阶"
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E2B441A23CFF74B"]
+			description: [
+				"    世界中新增诸多&b结构&r，散布于主世界、下界与末地的不同群系。"
+				""
+				"    部分结构还驻守着&d自带初始技能与装备的酒狐&r——喂她们吃蛋糕即可收服！"
+			]
+			icon: "touhou_little_maid_spell:blue_note"
+			id: "0000000000000015"
+			subtitle: "探索与招募总览"
+			tasks: [{
+				id: "1000000000000015"
+				title: "外出探索一处自然结构"
+				type: "checkmark"
+			}]
+			title: "自然结构探索总览"
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			description: [
+				"    &6【寻风之铃】&r合成获取。"
+				""
+				"    &6【归隐之地】&r在主世界手持&d寻风之铃&r右键即可进入归隐之地，在归隐之地潜行右击返回。"
+			]
+			id: "0000000000000016"
+			subtitle: "樱花秘境"
+			tasks: [{
+				id: "68DE15FCBF91481E"
+				item: "touhou_little_maid_spell:wind_seeking_bell"
+				type: "item"
+			}]
+			title: "隐世之境"
+			x: -3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			description: [
+				"    &6【妖精女仆咖啡厅】&r生成于&b樱花树林、竹林、繁花森林、草甸、稀疏丛林&r等和美群系。"
+				""
+				"    吧台，&6小酒狐&r在这里静静守候。"
+			]
+			icon: "touhou_little_maid_spell:fragrant_ingenuity"
+			id: "0000000000000017"
+			subtitle: "林中咖啡厅"
+			tasks: [{
+				id: "1000000000000017"
+				title: "造访妖精女仆咖啡厅"
+				type: "checkmark"
+			}]
+			title: "妖精女仆咖啡厅"
+			x: -5.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000016"]
+			description: ["    &6【隐世樱花树】&r随机生成于主世界&b樱花树林&r，也会生成在维度&d归隐之地&r，是一处静谧的小型地标。"]
+			icon: "minecraft:cherry_sapling"
+			id: "0000000000000018"
+			subtitle: "樱花秘境·地标"
+			tasks: [{
+				id: "1000000000000018"
+				title: "找到隐世樱花树"
+				type: "checkmark"
+			}]
+			title: "隐世樱花树"
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000016"]
+			description: [
+				"    &6【阴阳祭坛】&r生成于维度&b归隐之地&r。"
+				""
+				"    居所内，&6精灵酒狐&r在这里静静守候。"
+			]
+			icon: "minecraft:lantern"
+			id: "0000000000000019"
+			subtitle: "樱花秘境·居所"
+			tasks: [{
+				id: "1000000000000019"
+				title: "探查阴阳祭坛"
+				type: "checkmark"
+			}]
+			title: "隐世之境"
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			description: [
+				"    &6【圣遗礼拜堂】&r生成于&b生成在风袭森林 / 繁茂的山地群系&r，是一座神圣遗迹。"
+				""
+				"    第一层由被命名为&c“迷途者”&r的远古骑士驻守，本层大厅内分布有数株&d净墟幽兰&r，可以采摘；第二层潜伏着隐身的被命名为&c“异端暗杀者”&r的暗影刺客；第三层由身覆深渊庇佑的&c圣素构造体&r把守，可通过法术反制或&d净墟幽兰&r等手段消除其身上的buff。"
+				""
+				"    顶层，&6圣女酒狐&r在这里静静守候，其身后的基座上还放置有一个&6幻化项链&r。"
+			]
+			icon: "touhou_little_maid_spell:arc_cross"
+			id: "000000000000001A"
+			subtitle: "神圣遗迹"
+			tasks: [{
+				id: "100000000000001A"
+				title: "肃清圣遗礼拜堂并搜刮"
+				type: "checkmark"
+			}]
+			title: "圣遗礼拜堂"
+			x: -7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			description: [
+				"    &6【堕天圣堂】&r生成于&b下界·绯红森林&r，是堕落的圣堂废墟。"
+				""
+				"    第一层由&c入魔骑士&r驻守，同时藏有两个&c收割者刷怪笼&r，大厅内分布有数株&d猩红朱华&r，可采摘；从侧方的楼梯向上进入上方阁楼，内有&c远古骑士&r把守，再向上可通往天花板；击败&c入魔骑士&r后根据其掉落的日记指引，凿开巨树树根，可开辟隐藏道路，顺着楼梯向下即可来到地下祭坛。"
+				" "
+				"    祭坛之上，&6堕天圣女酒狐&r在这里静静守候。"
+			]
+			icon: "touhou_little_maid_spell:bleeding_heart"
+			id: "000000000000001B"
+			subtitle: "堕落遗迹（下界）"
+			tasks: [{
+				id: "100000000000001B"
+				title: "深入堕天圣堂"
+				type: "checkmark"
+			}]
+			title: "堕天圣堂"
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			icon: "touhou_little_maid_spell:starwatch_compass"
+			id: "000000000000001C"
+			subtitle: "“这是......你愿意和我缔结契约，成为与我命运相系的那个人吗？”"
+			tasks: [{
+				id: "100000000000001C"
+				title: "探索星落之庭"
+				type: "checkmark"
+			}]
+			title: "启程：寻找星之魔女酒狐"
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000001C"]
+			description: [
+				"    &6【观星塔】&r生成于&b末地高地&r，是观星术士们用来研究星空的场所。"
+				""
+				"    在观星塔的最上层房间，会固定生成一个可交易的中立NPC&d观星术士&r。同时此房间上方的箱子里可找到&a仪式剑柄&r。"
+				""
+				"    &e提示：&r仪式剑柄是「星芒短剑」的必需材料，务必取得。"
+			]
+			icon: "touhou_little_maid_spell:ritual_hilt"
+			id: "000000000000001D"
+			subtitle: "星之遗迹·末地高地"
+			tasks: [{
+				id: "100000000000001D"
+				item: "touhou_little_maid_spell:ritual_hilt"
+				type: "item"
+			}]
+			title: "观星塔"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0000000000000027"]
+			description: [
+				"    &6【星途终岸】&r生成于&b末地小岛&r，是前文明留下的空港遗迹，也是&d星之魔女酒狐&r的居所。"
+				""
+				"    使用&b观星罗盘&r进行定位。观星罗盘：可在&b星落之庭&r找到，点击下方跳转。"
+				""
+				"{ \"text\": \"点击跳转-星落之庭\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"02C9E58144E29787\" } }"
+			]
+			icon: {
+				Count: 1
+				id: "touhou_little_maid_spell:star_witch_hat"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "000000000000001E"
+			subtitle: "星之遗迹·末地小岛"
+			tasks: [{
+				id: "100000000000001E"
+				title: "抵达星途终岸"
+				type: "checkmark"
+			}]
+			title: "星途终岸"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000000015"]
+			description: [
+				"    &6【精灵秘境】&r生成于&b繁花森林&r，是精灵族的隐秘居所；可以通过&d月铃兰&r散发的指引光尘找到。。"
+				""
+				"    大厅内生长有众多&d月铃兰&r，同时还有一名&c精灵守卫&r。顺着大厅垂下的藤蔓向上爬，可以发现一个隐藏房间。"
+				""
+				"    隐藏房间内，&6精灵酒狐&r在这里静静守候。"
+			]
+			icon: "touhou_little_maid_spell:spring_bloom_return"
+			id: "000000000000001F"
+			subtitle: "精灵居所"
+			tasks: [{
+				id: "100000000000001F"
+				title: "造访精灵秘境"
+				type: "checkmark"
+			}]
+			title: "精灵秘境"
+			x: -6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹·蘑菇岛屋】&r生成于&b蘑菇岛&r，是星之魔女旅途中留下的小屋。"]
+			icon: "minecraft:red_mushroom"
+			id: "0000000000000020"
+			subtitle: "魔女足迹·六"
+			tasks: [{
+				id: "1000000000000020"
+				title: "探访蘑菇岛屋并取得旅行日记"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·蘑菇岛屋"
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹·林间栖所】&r生成于&b繁花森林、森林&r。四周生长&b月铃兰&r与盆栽月铃兰。"]
+			icon: "minecraft:oak_sapling"
+			id: "0000000000000021"
+			subtitle: "魔女足迹·一"
+			tasks: [{
+				id: "1000000000000021"
+				title: "探访林间栖所"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·林间栖所"
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹·绿洲】&r生成于&b沙漠&r，是荒漠中的补给点。"]
+			icon: "minecraft:sand"
+			id: "0000000000000023"
+			subtitle: "魔女足迹·二"
+			tasks: [{
+				id: "1000000000000023"
+				title: "探访沙漠绿洲"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·绿洲"
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹·雪原冰屋】&r生成于&b积雪平原、雪坡、雪针叶林&r等寒冷群系。"]
+			icon: "minecraft:snow_block"
+			id: "0000000000000024"
+			subtitle: "魔女足迹·三"
+			tasks: [{
+				id: "1000000000000024"
+				title: "探访雪原冰屋"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·雪原冰屋"
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹·掠夺者前哨站】&r生成于&b平原、针叶林、沙漠、樱花树林&r群系，由瞭望塔与村庄房屋组成。"]
+			icon: {
+				Count: 1
+				id: "minecraft:crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0000000000000025"
+			subtitle: "魔女足迹·五"
+			tasks: [{
+				id: "1000000000000025"
+				title: "探访掠夺者前哨站"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·掠夺者前哨站"
+			x: 5.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"000000000000001D"
+				"02C9E58144E29787"
+			]
+			description: [
+				"    找到或购买&b星陨石&r，再与观星塔得到的&b仪式剑柄&r合成，即可打造&6星芒短剑&r。"
+				""
+				"    星芒短剑是向星之魔女发起切磋的&c邀请信物&r：向她出示即可决斗，潜行右键可配置下一场挑战（至少击败一次后解锁自定义）。"
+			]
+			icon: "touhou_little_maid_spell:starglint_dagger"
+			id: "0000000000000027"
+			subtitle: "“流溢着黯淡星光的仪式短剑，在过去曾用作决斗与切磋的信物。”"
+			tasks: [{
+				id: "1000000000000027"
+				item: "touhou_little_maid_spell:starglint_dagger"
+				type: "item"
+			}]
+			title: "星芒短剑"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["56CAC8EA792AF1FB"]
+			description: [
+				"    以&6星云核心&r合成的&d梦云水晶&r，是女仆战力的顶点。"
+				""
+				"    它能&e取消法术冷却&r、翻倍铁魔法属性，并赋予女仆多重祝福——让你的女仆成为真正的「星海舞者」。"
+				""
+				"    &l&6女仆法术线，至此圆满。&r"
+			]
+			icon: "touhou_little_maid_spell:dream_cat_crystal"
+			id: "000000000000002A"
+			subtitle: "女仆线终局"
+			tasks: [{
+				id: "100000000000002A"
+				item: "touhou_little_maid_spell:dream_cat_crystal"
+				type: "item"
+			}]
+			title: "梦云水晶"
+			x: 12.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000001C"]
+			description: [
+				"    &6【星落之庭】&r生成于&b主世界任意群系&r，是一片被星辉笼罩的遗迹群，是一个坐落于浮空岛上的白色建筑也是星之魔女酒狐诞生与启程的地方。"
+				""
+				"    第一层中央有一个女仆祭坛遗迹，从遗迹中央的水潭往下可以发现隐藏的地下洞穴；第二层存放着许多附魔书；第三层可开出&b观星罗盘&r、蛋糕和空魂符。"
+				""
+				"    &e提示：&r星陨石是「星芒短剑」的必需材料，务必取得。"
+				""
+				"    &c备注：此结构一般生成在出生点附近，但有概率会遇到问题不生成，若未生成，&d星陨石&r&c和&r&d观星罗盘&r&c可在击败末影龙后于&d【商店-下一世代】&r&c购买。"
+			]
+			id: "02C9E58144E29787"
+			subtitle: "星之遗迹·主世界"
+			tasks: [{
+				id: "694A4BF737B58C70"
+				item: "touhou_little_maid_spell:star_meteorite"
+				type: "item"
+			}]
+			title: "星落之庭"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1FF88D1F625A7644"]
+			description: ["    &6【魔女足迹-村庄】&r分别生成在&b主世界平原、热带草原、针叶林、沙漠、冰原&r五大群系村庄内部的特殊小屋，是魔法女仆曾在此旅居过的房子，不同群系村庄的魔女小屋都有不同的主题与战利品。"]
+			icon: "minecraft:oak_log"
+			id: "2845525B802301A5"
+			subtitle: "魔女足迹·四"
+			tasks: [{
+				id: "2788262D004F513D"
+				title: "探访雪原冰屋"
+				type: "checkmark"
+			}]
+			title: "魔女足迹·村庄"
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			id: "1FF88D1F625A7644"
+			subtitle: "“传说有一位美丽而强大的魔法女仆，在和玩家相遇前便独自踏上了环游世界的旅途，其在所到之处都会留下自己生活过的痕迹。”"
+			tasks: [{
+				id: "0003ACFE922C370B"
+				title: "魔女足迹"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+	]
+	title: "幻想乡札记"
+}

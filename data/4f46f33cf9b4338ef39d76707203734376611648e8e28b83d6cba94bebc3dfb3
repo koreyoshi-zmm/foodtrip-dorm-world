@@ -1,0 +1,983 @@
+{
+	autofocus_id: "74770C9FBBE78BE8"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0857D6B93ECD4993"
+	group: "5D0E5C1B9C47EF62"
+	icon: "bakery:bundt_cake"
+	id: "0857D6B93ECD4993"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6E003FB0F32F723B"
+			shape: "gear"
+			subtitle: "用于烘焙"
+			tasks: [{
+				id: "7C35439E695F59E1"
+				item: "farm_and_charm:stove"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "385DAE34A482A688"
+			shape: "gear"
+			subtitle: "用于制作果酱和巧克力，也可以制作菜品"
+			tasks: [{
+				id: "5429158C98DAF224"
+				item: {
+					Count: 1
+					id: "bakery:small_cooking_pot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "60030D8EFB55E705"
+			shape: "gear"
+			subtitle: "将蛋糕面团置于烘焙台之上以制作蛋糕！"
+			tasks: [{
+				id: "444CBC83EBBF1276"
+				item: "bakery:baker_station"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"    蛋糕：直接将果酱倒在蛋糕坯上。"
+				"    纸杯蛋糕：将蛋糕坯用刀切成四份，再加入果酱即可得到对应的纸杯蛋糕。"
+				"    曲奇饼干：将蛋糕坯用刀切成四份，再使用擀面杖将其压缩成饼，再加入果酱即可得到对应的曲奇。"
+			]
+			id: "655436CD2403E2B2"
+			shape: "gear"
+			subtitle: "制作蛋糕及其衍生的必须工具"
+			tasks: [
+				{
+					id: "36BF2735C6C2444F"
+					item: {
+						Count: 1
+						id: "bakery:bread_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40E0C7F24342411F"
+					item: {
+						Count: 1
+						id: "bakery:rolling_pin"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "蛋糕师"
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			id: "63817E0B2F49704B"
+			rewards: [{
+				id: "16ACBAC3937FCBF0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "用于制作蛋糕面团"
+			tasks: [{
+				id: "5E6FCEDF65B47ED7"
+				item: "farm_and_charm:crafting_bowl"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63817E0B2F49704B"]
+			id: "7146E93B97A1E7B4"
+			rewards: [
+				{
+					id: "791AA7B5C555972A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4800F3FF1921B468"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "336158FB52323653"
+				item: "bakery:cake_dough"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			id: "1B4459E3FB94427E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "765A9174A5A297F2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "6A8C6EFFB2F58532"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "581B71CA4AB4D5B4"
+				item: "bakery:chocolate_gateau"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["60030D8EFB55E705"]
+			id: "19E91190CE04A4E3"
+			rewards: [
+				{
+					count: 16
+					id: "7407EA5AE877DD57"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "74A3C3254C610E36"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2BD65820E6DD3590"
+				item: "bakery:sweetberry_cake"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["60030D8EFB55E705"]
+			id: "72F02EB131F4DC34"
+			rewards: [
+				{
+					count: 16
+					id: "02A35DFE4BAC6DDD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "19DD161D511F5A17"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "41078073131317F6"
+				item: "bakery:strawberry_cake"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["60030D8EFB55E705"]
+			id: "74770C9FBBE78BE8"
+			rewards: [
+				{
+					count: 16
+					id: "545B0650E68E416C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "6EE18AA6F46B96D2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "019908B60D1C1F1B"
+				item: "bakery:chocolate_cake"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "2F606E3C8AA6E3C9"
+			rewards: [
+				{
+					count: 16
+					id: "76312AC72A929DEB"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "30FF614C750B8A0C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7BCAF6C2BABD9AA6"
+				item: "bakery:strawberry_jam"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "5F4F09882784A388"
+			rewards: [
+				{
+					count: 16
+					id: "07EAAE806DF750BF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "57F15FF1504597ED"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "36BBB8B24A42FA84"
+				item: "bakery:sweetberry_jam"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "1999E6D72C02DB74"
+			rewards: [
+				{
+					count: 16
+					id: "73F369EE3FC50DF8"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "0143A228ABFA0EFA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7ED2BF91CDF1754B"
+				item: "bakery:glowberry_jam"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "34F805B908571E47"
+			rewards: [
+				{
+					count: 16
+					id: "039327E639C309BD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "739F7544EE32F07F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40AE423346129F83"
+				item: "bakery:apple_jam"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "4AE273AD03631FD1"
+			rewards: [
+				{
+					count: 16
+					id: "23B69B6F202AD58A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "4BE1E4DB3CDC7FF6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4AA026227DC9D569"
+				item: "bakery:chocolate_jam"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "32E05DEB3110ABC1"
+			rewards: [
+				{
+					count: 16
+					id: "78E1876E1AE76532"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "2282800DC1E3635C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "09CAB4D687A2E6B2"
+				item: "bakery:chocolate_truffle"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["655436CD2403E2B2"]
+			id: "6D1EE78A4DF49244"
+			rewards: [
+				{
+					count: 16
+					id: "55AF5EEC4E97B7F5"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "21B736218BB12C61"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "57D3F7A0DD1641FF"
+				item: "bakery:strawberry_cupcake"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["655436CD2403E2B2"]
+			id: "44B007ED45B4373B"
+			rewards: [
+				{
+					count: 16
+					id: "1E37B2AB99B18121"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "3698216016223E2F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7813AB55F29A30FA"
+				item: "bakery:apple_cupcake"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["655436CD2403E2B2"]
+			id: "3C978F4B71530895"
+			rewards: [
+				{
+					count: 16
+					id: "528E03C8E68677B6"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "6E7FCEB18DFD3215"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "02624A838E9B6C90"
+				item: "bakery:sweetberry_glazed_cookie"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["655436CD2403E2B2"]
+			id: "11E70CD9713A7374"
+			rewards: [
+				{
+					count: 16
+					id: "5E0601A02D80B026"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "5E59B5D2F55554FF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "25A4CD3E0C0ABF09"
+				item: "bakery:strawberry_glazed_cookie"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["655436CD2403E2B2"]
+			id: "4CA6863AA947EDC2"
+			rewards: [
+				{
+					count: 16
+					id: "59D9ECE904977ED2"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "38651183EF61C44F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F19F3073F53BEF2"
+				item: "bakery:chocolate_glazed_cookie"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "4979FF8D80E8A624"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F4AC87790A98161"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "283A2E968D60B8C8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "09A47222EA11DFBD"
+				item: "bakery:chocolate_box"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["385DAE34A482A688"]
+			id: "0F0B189FC6EBF625"
+			rewards: [
+				{
+					count: 16
+					id: "217FDEA3022B2E7E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "4287DA6685D2E930"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A4725950EC775A9"
+				item: "bakery:pudding"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			id: "671F949636F6A8D6"
+			rewards: [
+				{
+					count: 16
+					id: "6F4F2839874D32C0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "53EFA832C42D0FAE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00AB49D87B24BCDA"
+				item: "bakery:linzer_tart"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			id: "56434DD957E12E4D"
+			rewards: [
+				{
+					count: 16
+					id: "30904138B701D27D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1338D7F27D112D2F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "61DEDA3CD631BC69"
+				item: "bakery:bundt_cake"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			id: "02839BA65B7F0605"
+			rewards: [
+				{
+					count: 16
+					id: "4E61B79836FD3C50"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "2B9278998366AA5B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4CF03C0111BCDE59"
+				item: "bakery:bun"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			id: "514B51285DE73D4F"
+			rewards: [
+				{
+					count: 16
+					id: "45A8D9A3D0AC369C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "11B626628629DC00"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B85A8015291C603"
+				item: "bakery:braided_bread"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			id: "1CF68C54D2ED452D"
+			rewards: [
+				{
+					count: 16
+					id: "60DDCEEE3FD1D74A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "23E3D6B3DA5CEDD6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "424B1485A10EF811"
+				item: "bakery:toast"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			id: "776ACF67283D5CE2"
+			rewards: [
+				{
+					count: 16
+					id: "7D62FEAEE23416BC"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "5593AF9B6B5F61F0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A9C631151460FF9"
+				item: "bakery:baguette"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			id: "1C0548DD3787F9EF"
+			rewards: [
+				{
+					count: 16
+					id: "2DF027BDCB16F421"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "33DF6FEF3F993EF0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4DE8001223385B7A"
+				item: "bakery:bread"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "3FE215789FAB87F8"
+			rewards: [
+				{
+					count: 16
+					id: "78A6598D847297B0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "654C77C3EE001911"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1DAD868BF5F11EC7"
+				item: "bakery:misslilitu_biscuit"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			id: "43D52882A3CB1B8D"
+			rewards: [
+				{
+					count: 16
+					id: "7B6F873B4B39337A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "2900B1E03F07909F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "23FD66D04620633F"
+				item: "bakery:waffle"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			id: "5CF954EA61E563CA"
+			rewards: [
+				{
+					count: 16
+					id: "6376A03BD49234F6"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "72D714D9EE5F76FF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "52E0815C8AFC5E82"
+				item: "bakery:apple_pie"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			id: "570878627A9496EF"
+			rewards: [
+				{
+					count: 16
+					id: "0127E7B9AEA24D02"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "68E102097EC14D25"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "41F391DA7DBFF5C2"
+				item: "bakery:glowberry_tart"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			id: "730839B79DB6572E"
+			rewards: [
+				{
+					count: 16
+					id: "23E951310EDFFBBA"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "710E951F7F916A0D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4B9D1842A1C23E7F"
+				item: "bakery:chocolate_tart"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "600409A092475A18"
+			rewards: [
+				{
+					count: 16
+					id: "5FEBB7D01B350A80"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "0188150AA2CF3979"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2E7BC307CA52D32E"
+				item: "bakery:crusty_bread"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "55296955582898AD"
+			rewards: [
+				{
+					count: 16
+					id: "7882D0647C1E98DF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "110689D6103BD672"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6D88CC545689D5DA"
+				item: "bakery:croissant"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			id: "02FF26F3CE27DBA9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08F345E58F0DEDA3"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "043076AFCE18A98B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "31113FD9AAD22846"
+				item: "bakery:bread_crate"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			id: "6BC1F3C033DE71EB"
+			rewards: [{
+				count: 2
+				id: "53AF697B0B4750ED"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FE8D972E4A23FF4"
+				item: "bakery:breadbox"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			id: "67012B1DD06DE715"
+			rewards: [{
+				count: 2
+				id: "61D6F34AC5C9BE29"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A13A15E2C66DC8D"
+				item: "bakery:cake_stand"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "05BA77556C10AA8D"
+			rewards: [{
+				count: 2
+				id: "220583B307D9DC22"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6BE7FAC14BB27D00"
+				item: "bakery:wall_display"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "0FC5D3ACD685E22A"
+			rewards: [{
+				count: 2
+				id: "432A53A25A9D4890"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2393CAE894B12854"
+				item: "bakery:cake_display"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "49118FD28534128D"
+			rewards: [{
+				count: 2
+				id: "35555CC884D34C7E"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6723164916763F58"
+				item: "bakery:cupcake_display"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "4369BECA0C84A923"
+			rewards: [{
+				count: 2
+				id: "2AA1C2478230578F"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1E6702D5BACF5836"
+				item: "bakery:street_sign"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"&l&n鼠标悬停在食材上面按B键即可跳转到百科页面！"
+		"&l&n部分食材若任务书有具体的获取说明，请先以任务书为准！"
+	]
+	title: "温馨烘焙"
+}

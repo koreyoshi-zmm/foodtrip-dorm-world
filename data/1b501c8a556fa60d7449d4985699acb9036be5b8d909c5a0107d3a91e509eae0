@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": [
+    {
+      "type": "minecraft:glow_squid",
+      "weight": 10,
+      "minCount": 4,
+      "maxCount": 6
+    }
+  ]
+}

@@ -1,0 +1,4041 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "meat"
+	group: "5D0E5C1B9C47EF62"
+	icon: "minecraft:cooked_beef"
+	id: "25822C9D60AD1AB6"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f肉类食材树的第一环·生肉。"
+				"&7获取：击杀牛掉落（平原/森林/草原常见）。"
+			]
+			id: "1482689D76720CDD"
+			rewards: [{
+				id: "70829C8BBE267E9E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·牛"
+			tasks: [{
+				id: "4FA5A130FD65A595"
+				item: "minecraft:beef"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B81871F1CF3F4EF"]
+			description: [
+				"&7获取：&f砧板&7+&f小刀&7切生牛肉，1块生牛肉得2份肉馅。"
+				"&eKJS改：&f牛肉粒&7(kaleidoscope_grilling:beef_chunks)也可切出肉馅。"
+			]
+			id: "03854C7258A10FC6"
+			rewards: [{
+				id: "745551A6D72C5216"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "4C6F229C9A1B4EE7"
+				item: "farmersdelight:minced_beef"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			description: ["&f烹饪方式：&b炒锅&r合成。"]
+			id: "0FDDDA6EB8A784DE"
+			rewards: [
+				{
+					id: "2B494BD2FF786EDF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1CA1141F472B1F88"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "0F22A92AE9E13789"
+				item: "kaleidoscope_cookery:braised_beef"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "4E2D1F758FA4EC59"
+			rewards: [
+				{
+					id: "7FC4418405F562C6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "28CB8F15E1D2B060"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "60C12527AF5AE67E"
+				item: "farmersdelight:beef_stew"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "2FDFABD66E22290B"
+			rewards: [
+				{
+					id: "184D27EDA2BBFBDA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3AA929F16B1540AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎炒·牛排"
+			tasks: [{
+				id: "59CCDEBEA0584EA9"
+				item: "farmersdelight:steak_and_potatoes"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "51F8F3118FBE423F"
+			rewards: [
+				{
+					id: "23DA1FACD59C6D52"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "07B1C512ADC3CA5C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "填塞·烤制"
+			tasks: [{
+				id: "7C030EAD3FA79361"
+				item: "farmersdelight:stuffed_potato"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "07738754338EAAE9"
+			rewards: [
+				{
+					id: "52ABC1CDA9ED11ED"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2361A581823B6E87"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·意面"
+			tasks: [{
+				id: "6F922ECBD25A7266"
+				item: "farmersdelight:pasta_with_meatballs"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·猪"
+				"&7获取：击杀猪掉落（平原/森林常见）。"
+			]
+			id: "1FC657A0983AD17C"
+			rewards: [{
+				id: "06727CA37A38FE95"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·猪"
+			tasks: [{
+				id: "1137B6771AAA37F2"
+				item: "minecraft:porkchop"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FC657A0983AD17C"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切生猪排，1块生猪排得2份培根。"]
+			id: "5BA3EA629CBC8DFE"
+			rewards: [{
+				id: "1401BF036555EC69"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "3C7B95033BE9986E"
+				item: "farmersdelight:bacon"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1FC657A0983AD17C"]
+			description: [
+				"&7获取：用&f小刀&7击杀猪(未着火)有50%概率额外掉落整条火腿；也可击杀疣猪兽获得。"
+				"&7熏炉烤制火腿可得烟熏火腿。"
+			]
+			id: "7EBE3F59FBC36F05"
+			rewards: [{
+				id: "08FC5B553701009D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材·刀杀掉落"
+			tasks: [{
+				id: "2A5082600DE34975"
+				item: "farmersdelight:ham"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "56166AAD82433CD6"
+			rewards: [
+				{
+					id: "6D5E4BAF91A59FC3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5F1D1E57E33CBAB8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎炒"
+			tasks: [{
+				id: "75F56881554682AA"
+				item: "farmersdelight:bacon_and_eggs"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "23F66D25FE4E01FA"
+			rewards: [
+				{
+					id: "62E306DD608B9FFC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0E1491A800AC749A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "三明治"
+			tasks: [{
+				id: "15F64692A98F43D8"
+				item: "farmersdelight:bacon_sandwich"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7EBE3F59FBC36F05"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "4958036515722FE6"
+			rewards: [
+				{
+					id: "7093F983F0AB4764"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3A33318C7EC0E042"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "蜜汁·大餐"
+			tasks: [{
+				id: "49849A85A3E95F52"
+				item: "farmersdelight:honey_glazed_ham_block"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "754E58837E060805"
+			rewards: [
+				{
+					id: "746AF2AFC5BDB2BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "193105A5BB011F73"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·汤面"
+			tasks: [{
+				id: "01507DB283D9A541"
+				item: "farmersdelight:noodle_soup"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·羊"
+				"&7获取：击杀羊掉落（平原/山地常见）。"
+			]
+			id: "0A278C9DFB870547"
+			rewards: [{
+				id: "5AE698FBB0A97CA9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·羊"
+			tasks: [{
+				id: "7397C4573DBE2316"
+				item: "minecraft:mutton"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			description: ["&7获取：&f砧板&7+&f小刀&7切生羊肉，1块生羊肉得2份羊排。"]
+			id: "2A7BD501A1DC5E34"
+			rewards: [{
+				id: "5EFD270C61F6127A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6D02414A4F28E234"
+				item: "farmersdelight:mutton_chops"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6AFF532EDEA14384"
+			rewards: [
+				{
+					id: "02150726F83615C2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0772F930F12A3850"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制·羊排"
+			tasks: [{
+				id: "4E243374EFFA0706"
+				item: "farmersdelight:roasted_mutton_chops"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "41942918FD18C91B"
+			rewards: [
+				{
+					id: "23E210EE2F7E90BE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4BBD83C88F8A08C5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷饼"
+			tasks: [{
+				id: "16D48D5829DCB5CC"
+				item: "farmersdelight:mutton_wrap"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6B40C3CF759273EA"
+			rewards: [
+				{
+					id: "32D3365653BE5FD3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2C443B8E9EC3330E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·意面"
+			tasks: [{
+				id: "4EBDBEC47A1FC98B"
+				item: "farmersdelight:pasta_with_mutton_chop"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "2EAE7714CB2F4C7C"
+			rewards: [
+				{
+					id: "06C62903217BB720"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68A89E18CB955CF5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制·土豆泥"
+			tasks: [{
+				id: "3FAC8F5C9A2BA58B"
+				item: "farmersdelight:shepherds_pie_block"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·鸡"
+				"&7获取：击杀鸡掉落（多数生物群系）。"
+			]
+			id: "2414A5A35118162A"
+			rewards: [{
+				id: "3E53376A71BEC56F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鸡"
+			tasks: [{
+				id: "4AE91E0239C6D820"
+				item: "minecraft:chicken"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			description: ["&7获取：&f砧板&7+&f小刀&7切生鸡肉，得2份鸡块+骨粉。"]
+			id: "1A40C8B7CDDB2941"
+			rewards: [{
+				id: "7374908FA09202E5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "32017EE0C732DF03"
+				item: "farmersdelight:chicken_cuts"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "093470919F50263B"
+			rewards: [
+				{
+					id: "2BB9B80BAF692602"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "56233E20BC4AED52"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "733BB7823F6ABC0C"
+				item: "farmersdelight:chicken_soup"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "589FA661CF90DEC4"
+			rewards: [
+				{
+					id: "7899047852C5383B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "287AD2085BA95A63"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "烤制·大餐"
+			tasks: [{
+				id: "7D9B039B07B6598D"
+				item: "farmersdelight:roast_chicken_block"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "164639D1CD72DEDF"
+			rewards: [
+				{
+					id: "5722D60367D33093"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "692A6456910751CE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮·饺子"
+			tasks: [{
+				id: "3D27D366391D1BFE"
+				item: "farmersdelight:dumplings"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "6A9B3C5E7D8F01A2"
+			rewards: [
+				{
+					id: "7BAC4D6F8E902B13"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "66D831C94B4C0DF8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "墨西哥卷"
+			tasks: [{
+				id: "5AF265369A4E090B"
+				item: "culturaldelights:chicken_taco"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·野牛"
+				"&7获取：击杀野牛(alexs mobs)掉落，平原地区常见。"
+			]
+			id: "16663DB8BC281D8C"
+			rewards: [{
+				id: "51042C31DA770743"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·野牛"
+			tasks: [{
+				id: "0EA2585AADE8E1E8"
+				item: "alexsmobsdelight:raw_bison_meat"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["16663DB8BC281D8C"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切生野牛肉，1块得2粒野牛肉粒。"]
+			id: "7F6CD52D5CA97C26"
+			rewards: [{
+				id: "06325BA8A0E1C9B9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "358D26AD5B2B0A3A"
+				item: "alexsmobsdelight:raw_bison_meat_cubes"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["16663DB8BC281D8C"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "4BC6D32271ABE619"
+			rewards: [
+				{
+					id: "02BBE789BE7B5094"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "182666B2440BE822"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "生拌·前菜"
+			tasks: [{
+				id: "4CB609D933DC7E6F"
+				item: "alexsmobsdelight:bison_tartare"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·熊"
+				"&7获取：击杀灰熊(alexs mobs)掉落，森林地区常见。"
+			]
+			id: "46387FDDD24988BD"
+			rewards: [{
+				id: "5F2DB4F4B3D454B6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·熊"
+			tasks: [{
+				id: "5B804FDE08BD9E9C"
+				item: "alexsmobsdelight:raw_bear_meat"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			description: ["&7获取：&f砧板&7+&f小刀&7切生熊肉，1块得2片熊肉片。"]
+			id: "38C72A1590ED6A59"
+			rewards: [{
+				id: "3F1F61FD7345A985"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "55ACA4CCEFD22218"
+				item: "alexsmobsdelight:raw_bear_meat_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·鳄鱼"
+				"&7获取：击杀鳄鱼(alexs mobs)掉落鳄鱼爪、鳄鱼尾；&f砧板&7+&f小刀&7切割：爪→2份肉(+50%鳄鱼鳞甲)，尾→3份肉。"
+			]
+			id: "26907DDC6669A0D9"
+			rewards: [{
+				id: "061B22C912575A48"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鳄鱼"
+			tasks: [{
+				id: "206CAE6195A9737A"
+				item: "alexsmobsdelight:raw_crocodile_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26907DDC6669A0D9"]
+			description: ["&f烹饪方式：&b熔炉/熏炉/营火&r烤制。"]
+			id: "654844C1CBB1739F"
+			rewards: [
+				{
+					id: "119140266DBABA6D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D5CEEDE975310BA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "77E46069FE2A7949"
+				item: "alexsmobsdelight:cooked_crocodile_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["26907DDC6669A0D9"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "30F80FC8CA98A607"
+			rewards: [
+				{
+					id: "3BE4B4284A1D2870"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "08D9FC7EB32994CA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "填塞·烤制"
+			tasks: [{
+				id: "6DA671F17C34E67D"
+				item: "alexsmobsdelight:raw_whole_crocodile"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0D957A705E43996E"]
+			description: [
+				"&f肉类食材树·驼鹿"
+				"&7获取：击杀驼鹿(alexs mobs)掉落生驼鹿排；&f砧板&7+&f小刀&7切1份生驼鹿排得2块肋排切块。"
+			]
+			id: "0504596FD3DE8181"
+			rewards: [{
+				id: "70BC8F30FADD4ED5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·驼鹿"
+			tasks: [{
+				id: "539506FF14CC958A"
+				item: "alexsmobsdelight:raw_moose_rib_piece"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1482689D76720CDD"]
+			description: [
+				"&7获取：&f砧板&7+&f小刀&7切生牛肉，1块生牛肉得2份肉馅。"
+				"&eKJS改：&f牛肉粒&7(kaleidoscope_grilling:beef_chunks)也可切出肉馅。"
+			]
+			id: "4B81871F1CF3F4EF"
+			rewards: [{
+				id: "2431027B5FBE7A1E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6526D80305FA62FB"
+				item: "kaleidoscope_grilling:beef_chunks"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1482689D76720CDD"]
+			description: ["&7获取：&f菜板&7+&f菜刀&7切生牛肉，1块生牛肉得2份牛杂。"]
+			id: "7F1F000000000001"
+			rewards: [{
+				id: "7F2F000000000002"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F000000000003"
+				item: "kaleidoscope_cookery:raw_cow_offal"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1FC657A0983AD17C"]
+			description: ["&7获取：&f菜板&7+&f菜刀&7切生猪排，得2份五花肉。"]
+			id: "7F1F000000000008"
+			rewards: [{
+				id: "7F2F000000000009"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F00000000000A"
+				item: "kaleidoscope_cookery:raw_pork_belly"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000000F"
+			rewards: [
+				{
+					id: "7F2F000000000010"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000011"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切制·冷盘"
+			tasks: [{
+				id: "7F4F000000000012"
+				item: "kaleidoscope_cookery:cold_cut_ham_slices"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2414A5A35118162A"]
+			description: ["&7获取：&f菜板&7+&f菜刀&7切生鸡肉/生兔肉，得2份小肉。"]
+			id: "7F1F000000000013"
+			rewards: [{
+				id: "7F2F000000000014"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F000000000015"
+				item: "kaleidoscope_cookery:raw_cut_small_meats"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			description: ["&f烹饪方式：&b炒锅&r(或压力锅)烹制。"]
+			id: "7F1F00000000001E"
+			rewards: [
+				{
+					id: "7F2F00000000001F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000020"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿制·煸炒"
+			tasks: [{
+				id: "7F4F000000000021"
+				item: "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0A278C9DFB870547"]
+			description: ["&7获取：&f绞肉机&7(farm_and_charm)加工生羊肉，得羔羊肉火腿。"]
+			id: "7F1F000000000022"
+			rewards: [{
+				id: "7F2F000000000023"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F000000000024"
+				item: "farm_and_charm:lamb_ham"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7F1F000000000022"]
+			description: ["&f烹饪方式：&b烤炉&r(farm_and_charm:roaster)烤制。"]
+			id: "7F1F000000000029"
+			rewards: [
+				{
+					id: "7F2F00000000002A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000002B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炉烤·配菜"
+			tasks: [{
+				id: "7F4F00000000002C"
+				item: "farm_and_charm:lamb_with_corn"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0A278C9DFB870547"]
+			description: ["&7获取：&f菜板&7+&f菜刀&7切生羊肉，得2份羊排。"]
+			id: "7F1F00000000002D"
+			rewards: [{
+				id: "7F2F00000000002E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F00000000002F"
+				item: "kaleidoscope_cookery:raw_lamb_chops"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·驴"
+				"&7获取：击杀驴掉落。"
+			]
+			id: "7F1F000000000034"
+			rewards: [{
+				id: "7F2F000000000035"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·驴"
+			tasks: [{
+				id: "7F4F000000000036"
+				item: "casualness_delight:raw_donkey_meat"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F000000000034"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000003B"
+			rewards: [
+				{
+					id: "7F2F00000000003C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000003D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·面食"
+			tasks: [{
+				id: "7F4F00000000003E"
+				item: "casualness_delight:donkey_burger"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·兔"
+				"&7获取：击杀兔子掉落。"
+			]
+			id: "7F1F00000000003F"
+			rewards: [{
+				id: "7F2F000000000040"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·兔"
+			tasks: [{
+				id: "7F4F000000000041"
+				item: "minecraft:rabbit"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000042"
+			rewards: [
+				{
+					id: "7F2F000000000043"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000044"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F000000000045"
+				item: "minecraft:cooked_rabbit"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000046"
+			rewards: [
+				{
+					id: "7F2F000000000047"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000048"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·煲"
+			tasks: [{
+				id: "7F4F000000000049"
+				item: "minecraft:rabbit_stew"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b炒锅&r(或压力锅)烹制。"]
+			id: "7F1F00000000004A"
+			rewards: [
+				{
+					id: "7F2F00000000004B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000004C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "爆炒·麻辣"
+			tasks: [{
+				id: "7F4F00000000004D"
+				item: "kaleidoscope_cookery:spicy_rabbit_head"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b汤锅&r(或压力汤锅)烹制。"]
+			id: "7F1F00000000004E"
+			rewards: [
+				{
+					id: "7F2F00000000004F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000050"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·汤"
+			tasks: [{
+				id: "7F4F000000000051"
+				item: "kaleidoscope_cookery:wild_mushroom_rabbit_soup"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b炉灶&r(farm_and_charm:stove)烤制。"]
+			id: "7F1F000000000052"
+			rewards: [
+				{
+					id: "7F2F000000000053"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000054"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炉烤·填馅"
+			tasks: [{
+				id: "7F4F000000000055"
+				item: "farm_and_charm:stuffed_rabbit"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·火鸡"
+				"&7获取：击杀火鸡掉落(秋色mod)。"
+			]
+			id: "7F1F000000000056"
+			rewards: [{
+				id: "7F2F000000000057"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·火鸡"
+			tasks: [{
+				id: "7F4F000000000058"
+				item: "autumnity:turkey"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F000000000056"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000059"
+			rewards: [
+				{
+					id: "7F2F00000000005A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000005B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F00000000005C"
+				item: "autumnity:cooked_turkey"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 14.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·袋鼠"
+				"&7获取：击杀袋鼠掉落(alexsmobs)。"
+			]
+			id: "7F1F00000000005D"
+			rewards: [{
+				id: "7F2F00000000005E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·袋鼠"
+			tasks: [{
+				id: "7F4F00000000005F"
+				item: "alexsmobs:kangaroo_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000060"
+			rewards: [
+				{
+					id: "7F2F000000000061"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000062"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F000000000063"
+				item: "alexsmobsdelight:raw_kangaroo_meat_slice"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000064"
+			rewards: [
+				{
+					id: "7F2F000000000065"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000066"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "红烧·丸子"
+			tasks: [{
+				id: "7F4F000000000067"
+				item: "alexsmobsdelight:braised_kangaroo_meatballs"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000068"
+			rewards: [
+				{
+					id: "7F2F000000000069"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000006A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·肉酱"
+			tasks: [{
+				id: "7F4F00000000006B"
+				item: "alexsmobsdelight:gravy_kangaroo_meat"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000006C"
+			rewards: [
+				{
+					id: "7F2F00000000006D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000006E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "7F4F00000000006F"
+				item: "alexsmobsdelight:kangaroo_meat_stew"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000070"
+			rewards: [
+				{
+					id: "7F2F000000000071"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000072"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·汉堡"
+			tasks: [{
+				id: "7F4F000000000073"
+				item: "alexsmobs:kangaroo_burger"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·野猪"
+				"&7获取：击杀野猪掉落(幻月乡)。"
+			]
+			id: "7F1F000000000074"
+			rewards: [{
+				id: "7F2F000000000075"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·野猪"
+			tasks: [{
+				id: "7F4F000000000076"
+				item: "youkaishomecoming:raw_boarchop"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F000000000074"]
+			description: ["&7获取：&f菜刀&7切生野猪肉，得2份肉丁。"]
+			id: "7F1F00000000007B"
+			rewards: [{
+				id: "7F2F00000000007C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F00000000007D"
+				item: "youkaishomecoming:raw_boarchop_bits"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["7F1F000000000074"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000007E"
+			rewards: [
+				{
+					id: "7F2F00000000007F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000080"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·酱汁"
+			tasks: [{
+				id: "7F4F000000000081"
+				item: "youkaishomecoming:cumberland_loin"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000074"]
+			description: ["&f烹饪方式：&b无序烹饪锅&r烹制。"]
+			id: "7F1F000000000082"
+			rewards: [
+				{
+					id: "7F2F000000000083"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000084"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "炖煮·乱炖"
+			tasks: [{
+				id: "7F4F000000000085"
+				item: "youkaishomecoming:power_soup"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·驼鹿"
+				"&7获取：击杀驼鹿掉落(alexsmobs)。"
+			]
+			id: "7F1F000000000086"
+			rewards: [{
+				id: "7F2F000000000087"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·驼鹿"
+			tasks: [{
+				id: "7F4F000000000088"
+				item: "alexsmobs:moose_ribs"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&7获取：&f菜刀&7切生驼鹿排，得驼鹿肋排切块。"]
+			id: "7F1F00000000008D"
+			rewards: [{
+				id: "7F2F00000000008E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7F4F00000000008F"
+				item: "alexsmobsdelight:raw_moose_rib_piece"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000090"
+			rewards: [
+				{
+					id: "7F2F000000000091"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000092"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "7F4F000000000093"
+				item: "alexsmobsdelight:moose_stew"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000094"
+			rewards: [
+				{
+					id: "7F2F000000000095"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000096"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蜜汁·烤制"
+			tasks: [{
+				id: "7F4F000000000097"
+				item: "alexsmobsdelight:honey_glazed_moose_ribs"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000098"
+			rewards: [
+				{
+					id: "7F2F000000000099"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000009A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "7F4F00000000009B"
+				item: "alexsmobsdelight:moose_pie"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000009C"
+			rewards: [
+				{
+					id: "7F2F00000000009D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000009E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·香肠"
+			tasks: [{
+				id: "7F4F00000000009F"
+				item: "alexsmobsdelight:moose_sausage_with_salmon"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000086"]
+			description: ["&f烹饪方式：&b菜刀&r切片。"]
+			id: "7F1F0000000000A0"
+			rewards: [
+				{
+					id: "7F2F0000000000A1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切制·冷盘"
+			tasks: [{
+				id: "7F4F0000000000A3"
+				item: "alexsmobsdelight:slice_of_moose_pie"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·水牛(官方误译为熊肉)"
+				"&7获取：击杀水牛掉落(meadow)。"
+			]
+			id: "7F1F0000000000A4"
+			rewards: [{
+				id: "7F2F0000000000A5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·水牛"
+			tasks: [{
+				id: "7F4F0000000000A6"
+				item: "meadow:raw_buffalo_meat"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F0000000000A4"]
+			description: ["&f烹饪方式：&b烹饪锅&r(meadow:cooking)。"]
+			id: "7F1F0000000000AB"
+			rewards: [
+				{
+					id: "7F2F0000000000AC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000AD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·奶酪"
+			tasks: [{
+				id: "7F4F0000000000AE"
+				item: "meadow:sausage_with_cheese"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F0000000000A4"]
+			description: ["&f烹饪方式：&b烹饪锅&r(meadow:cooking)。"]
+			id: "7F1F0000000000AF"
+			rewards: [
+				{
+					id: "7F2F0000000000B0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000B1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制·火腿"
+			tasks: [{
+				id: "7F4F0000000000B2"
+				item: "meadow:roasted_ham"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·獠牙兽"
+				"&7获取：击杀獠牙兽掉落(alexsmobs)。"
+			]
+			id: "7F1F0000000000B3"
+			rewards: [{
+				id: "7F2F0000000000B4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·獠牙兽"
+			tasks: [{
+				id: "7F4F0000000000B5"
+				item: "alexsmobsdelight:raw_tusklin_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F0000000000B3"]
+			description: ["&7获取：&f工作台&r合成生獠牙兽香肠(可再熏制成烟熏香肠)。"]
+			id: "7F1F0000000000BA"
+			rewards: [{
+				id: "7F2F0000000000BB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材·灌肠"
+			tasks: [{
+				id: "7F4F0000000000BC"
+				item: "alexsmobsdelight:raw_tusklin_sausage"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F0000000000B3"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000BD"
+			rewards: [
+				{
+					id: "7F2F0000000000BE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸"
+			tasks: [{
+				id: "7F4F0000000000C0"
+				item: "alexsmobsdelight:fried_tusklin_meat"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F0000000000B3"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000C1"
+			rewards: [
+				{
+					id: "7F2F0000000000C2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000C3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·盖饭"
+			tasks: [{
+				id: "7F4F0000000000C4"
+				item: "alexsmobsdelight:katsudon"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F0000000000B3"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000C5"
+			rewards: [
+				{
+					id: "7F2F0000000000C6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000C7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烟熏·三明治"
+			tasks: [{
+				id: "7F4F0000000000C8"
+				item: "alexsmobsdelight:smoked_tusklin_sandwich"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F0000000000B3"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000C9"
+			rewards: [
+				{
+					id: "7F2F0000000000CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000CB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·热狗"
+			tasks: [{
+				id: "7F4F0000000000CC"
+				item: "alexsmobsdelight:tusklin_hot_dog"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·寒霜潜伏者"
+				"&7获取：击杀寒霜潜伏者掉落(alexsmobs)。"
+			]
+			id: "7F1F0000000000CD"
+			rewards: [{
+				id: "7F2F0000000000CE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·寒霜潜伏者"
+			tasks: [{
+				id: "7F4F0000000000CF"
+				item: "alexsmobsdelight:raw_froststalker_meat"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F0000000000D0"
+			rewards: [
+				{
+					id: "7F2F0000000000D1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000D2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F0000000000D3"
+				item: "alexsmobsdelight:cooked_froststalker_meat"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000D4"
+			rewards: [
+				{
+					id: "7F2F0000000000D5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000D6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·凝冻"
+			tasks: [{
+				id: "7F4F0000000000D7"
+				item: "alexsmobsdelight:froststalker_meat_jelly"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000D8"
+			rewards: [
+				{
+					id: "7F2F0000000000D9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "7F4F0000000000DB"
+				item: "alexsmobsdelight:froststalker_meat_stew"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000DC"
+			rewards: [
+				{
+					id: "7F2F0000000000DD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000DE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·夹馍"
+			tasks: [{
+				id: "7F4F0000000000DF"
+				item: "alexsmobsdelight:froststalker_rougamo"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000E0"
+			rewards: [
+				{
+					id: "7F2F0000000000E1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000E2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F0000000000E3"
+				item: "alexsmobsdelight:froststalker_meat_skewers"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000000CD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000E4"
+			rewards: [
+				{
+					id: "7F2F0000000000E5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000E6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切制·冷盘"
+			tasks: [{
+				id: "7F4F0000000000E7"
+				item: "alexsmobsdelight:sliced_froststalker_meat_jelly"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·森蚺"
+				"&7获取：击杀森蚺掉落(alexsmobs)。"
+			]
+			id: "7F1F0000000000E8"
+			rewards: [{
+				id: "7F2F0000000000E9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·森蚺"
+			tasks: [{
+				id: "7F4F0000000000EA"
+				item: "alexsmobsdelight:raw_anaconda"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F0000000000EB"
+			rewards: [
+				{
+					id: "7F2F0000000000EC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000ED"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F0000000000EE"
+				item: "alexsmobsdelight:cooked_anaconda"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000EF"
+			rewards: [
+				{
+					id: "7F2F0000000000F0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000F1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·粥"
+			tasks: [{
+				id: "7F4F0000000000F2"
+				item: "alexsmobsdelight:anaconda_congee"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000F3"
+			rewards: [
+				{
+					id: "7F2F0000000000F4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000F5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·芝士"
+			tasks: [{
+				id: "7F4F0000000000F6"
+				item: "alexsmobsdelight:cheese_mashed_potatoes_with_anaconda"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000F7"
+			rewards: [
+				{
+					id: "7F2F0000000000F8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000F9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙"
+			tasks: [{
+				id: "7F4F0000000000FA"
+				item: "alexsmobsdelight:grilled_turtle_and_anaconda"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000000FB"
+			rewards: [
+				{
+					id: "7F2F0000000000FC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000000FD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炉烤·填馅"
+			tasks: [{
+				id: "7F4F0000000000FE"
+				item: "alexsmobsdelight:stuffed_grilled_anaconda"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F0000000000E8"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000000FF"
+			rewards: [
+				{
+					id: "7F2F000000000100"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000101"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F000000000102"
+				item: "alexsmobsdelight:anaconda_catfish_stick"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·滴水石怪"
+				"&7获取：击杀尖刺蠕虫(滴水石怪)后菜刀切取。"
+			]
+			id: "7F1F000000000103"
+			rewards: [{
+				id: "7F2F000000000104"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·滴水石怪"
+			tasks: [{
+				id: "7F4F000000000105"
+				item: "legendary_delicacies:raw_dripstone_mobs_meat"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000106"
+			rewards: [
+				{
+					id: "7F2F000000000107"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000108"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F000000000109"
+				item: "legendary_delicacies:cooked_dripstone_mobs_meat"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000010A"
+			rewards: [
+				{
+					id: "7F2F00000000010B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000010C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "7F4F00000000010D"
+				item: "legendary_delicacies:dripstone_mobs_meat_stew"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000010E"
+			rewards: [
+				{
+					id: "7F2F00000000010F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000110"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·排餐"
+			tasks: [{
+				id: "7F4F000000000111"
+				item: "legendary_delicacies:dripstone_mobs_steak_with_mushroom"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000112"
+			rewards: [
+				{
+					id: "7F2F000000000113"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000114"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·卷饼"
+			tasks: [{
+				id: "7F4F000000000115"
+				item: "legendary_delicacies:dripstone_mobs_meat_wrap"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000116"
+			rewards: [
+				{
+					id: "7F2F000000000117"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000118"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F000000000119"
+				item: "legendary_delicacies:dripstone_mobs_meat_kebabs"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F000000000103"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000011A"
+			rewards: [
+				{
+					id: "7F2F00000000011B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000011C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "烤制·大餐"
+			tasks: [{
+				id: "7F4F00000000011D"
+				item: "legendary_delicacies:ancient_kebab_stand"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·蝌蚪"
+				"&7获取：捕捉蝌蚪(extrameat)。"
+			]
+			id: "7F1F00000000011E"
+			rewards: [{
+				id: "7F2F00000000011F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蝌蚪"
+			tasks: [{
+				id: "7F4F000000000120"
+				item: "extrameat:raw_tadpole"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F00000000011E"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000121"
+			rewards: [
+				{
+					id: "7F2F000000000122"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000123"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F000000000124"
+				item: "extrameat:cooked_tadpole"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·骆驼"
+				"&7获取：击杀骆驼掉落(untameddelight)。"
+			]
+			id: "7F1F000000000125"
+			rewards: [{
+				id: "7F2F000000000126"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·骆驼"
+			tasks: [{
+				id: "7F4F000000000127"
+				item: "untameddelight:camel_meat"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F1F000000000125"]
+			description: ["&f烹饪方式：&b熔炉/营火/熏炉&r烤制。"]
+			id: "7F1F000000000128"
+			rewards: [
+				{
+					id: "7F2F000000000129"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000012A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F00000000012B"
+				item: "untameddelight:cooked_camel_meat"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7F1F000000000125"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000012C"
+			rewards: [
+				{
+					id: "7F2F00000000012D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000012E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·咖喱"
+			tasks: [{
+				id: "7F4F00000000012F"
+				item: "untameddelight:camel_meat_karahi"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·排骨"
+				"&7获取：击杀马等掉落排骨(extrameat)。"
+			]
+			id: "7F1F000000000130"
+			rewards: [{
+				id: "7F2F000000000131"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·排骨"
+			tasks: [{
+				id: "7F4F000000000132"
+				item: "extrameat:raw_ribs"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F1F000000000130"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000137"
+			rewards: [
+				{
+					id: "7F2F000000000138"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000139"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·三明治"
+			tasks: [{
+				id: "7F4F00000000013A"
+				item: "extrameat:rib_sandwich"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·监守者"
+				"&7获取：击杀监守者掉落(silentsdelight)。"
+			]
+			id: "7F1F00000000013B"
+			rewards: [{
+				id: "7F2F00000000013C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·监守者"
+			tasks: [{
+				id: "7F4F00000000013D"
+				item: "crockpot:frog_legs"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F00000000013B"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000013E"
+			rewards: [
+				{
+					id: "7F2F00000000013F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000140"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "拼盘·大餐"
+			tasks: [{
+				id: "7F4F000000000141"
+				item: "toward_deeper_abyss:frog_zongzi"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·海鸥"
+				"&7获取：击杀海鸥掉落(alexsmobs)。"
+			]
+			id: "7F1F000000000142"
+			rewards: [{
+				id: "7F2F000000000143"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·海鸥"
+			tasks: [{
+				id: "7F4F000000000144"
+				item: "alexsmobsdelight:raw_seagull"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F000000000142"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000149"
+			rewards: [
+				{
+					id: "7F2F00000000014A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000014B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·薯条"
+			tasks: [{
+				id: "7F4F00000000014C"
+				item: "alexsmobsdelight:fried_seagull_with_fries"
+				type: "item"
+			}]
+			x: 37.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000142"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000014D"
+			rewards: [
+				{
+					id: "7F2F00000000014E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000014F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·汤"
+			tasks: [{
+				id: "7F4F000000000150"
+				item: "alexsmobsdelight:seagull_soup"
+				type: "item"
+			}]
+			x: 38.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000142"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000151"
+			rewards: [
+				{
+					id: "7F2F000000000152"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000153"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "7F4F000000000154"
+				item: "alexsmobsdelight:roast_seagull"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000142"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000155"
+			rewards: [
+				{
+					id: "7F2F000000000156"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000157"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "腌制·发酵"
+			tasks: [{
+				id: "7F4F000000000158"
+				item: "alexsmobsdelight:coastal_kiviak"
+				type: "item"
+			}]
+			x: 40.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000142"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000159"
+			rewards: [
+				{
+					id: "7F2F00000000015A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000015B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "腌制·发酵"
+			tasks: [{
+				id: "7F4F00000000015C"
+				item: "alexsmobsdelight:polar_kiviak"
+				type: "item"
+			}]
+			x: 41.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·蘑菇兔"
+				"&7获取：击杀蘑菇兔掉落(alexsmobs)。"
+			]
+			id: "7F1F00000000015D"
+			rewards: [{
+				id: "7F2F00000000015E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蘑菇兔"
+			tasks: [{
+				id: "7F4F00000000015F"
+				item: "alexsmobsdelight:raw_bunfungus_ear"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F1F00000000015D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000164"
+			rewards: [
+				{
+					id: "7F2F000000000165"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000166"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮·卷"
+			tasks: [{
+				id: "7F4F000000000167"
+				item: "alexsmobsdelight:bunfungus_ear_roll"
+				type: "item"
+			}]
+			x: 44.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F00000000015D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000168"
+			rewards: [
+				{
+					id: "7F2F000000000169"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000016A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·汤"
+			tasks: [{
+				id: "7F4F00000000016B"
+				item: "alexsmobsdelight:bunfungus_ear_stew"
+				type: "item"
+			}]
+			x: 45.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F00000000015D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000016C"
+			rewards: [
+				{
+					id: "7F2F00000000016D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000016E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·大杂烩"
+			tasks: [{
+				id: "7F4F00000000016F"
+				item: "alexsmobsdelight:bunfungus_hodgepodge"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F00000000015D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000170"
+			rewards: [
+				{
+					id: "7F2F000000000171"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000172"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "7F4F000000000173"
+				item: "alexsmobsdelight:mushroom_bunfungus_ear_pie"
+				type: "item"
+			}]
+			x: 47.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·鸸鹋"
+				"&7获取：击杀鸸鹋掉落(alexsmobs)。"
+			]
+			id: "7F1F000000000174"
+			rewards: [{
+				id: "7F2F000000000175"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鸸鹋"
+			tasks: [{
+				id: "7F4F000000000176"
+				item: "alexsmobsdelight:raw_emu"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F1F000000000174"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000017B"
+			rewards: [
+				{
+					id: "7F2F00000000017C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000017D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "裹烤·叫花"
+			tasks: [{
+				id: "7F4F00000000017E"
+				item: "alexsmobsdelight:beggars_emu_in_the_mud"
+				type: "item"
+			}]
+			x: 47.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F000000000174"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000017F"
+			rewards: [
+				{
+					id: "7F2F000000000180"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000181"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·芝士"
+			tasks: [{
+				id: "7F4F000000000182"
+				item: "alexsmobsdelight:cheese_fried_emu_leg"
+				type: "item"
+			}]
+			x: 45.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F000000000174"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000183"
+			rewards: [
+				{
+					id: "7F2F000000000184"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000185"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "拼盘·盖饭"
+			tasks: [{
+				id: "7F4F000000000186"
+				item: "alexsmobsdelight:handtorn_emu_meat_with_rice"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·蜂鸟"
+				"&7获取：击杀蜂鸟掉落(alexsmobs)。"
+			]
+			id: "7F1F000000000187"
+			rewards: [{
+				id: "7F2F000000000188"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蜂鸟"
+			tasks: [{
+				id: "7F4F000000000189"
+				item: "alexsmobsdelight:raw_hummingbird"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F000000000187"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F00000000018E"
+			rewards: [
+				{
+					id: "7F2F00000000018F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000190"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·瓦罐"
+			tasks: [{
+				id: "7F4F000000000191"
+				item: "alexsmobsdelight:pot_of_hummingbird_stew"
+				type: "item"
+			}]
+			x: 45.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F000000000187"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000192"
+			rewards: [
+				{
+					id: "7F2F000000000193"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000194"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F000000000195"
+				item: "alexsmobsdelight:cooked_hummingbird_stick"
+				type: "item"
+			}]
+			x: 47.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·美西螈"
+				"&7获取：击杀美西螈掉落(extrameat)。"
+			]
+			id: "7F1F000000000196"
+			rewards: [{
+				id: "7F2F000000000197"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·美西螈"
+			tasks: [{
+				id: "7F4F000000000198"
+				item: "extrameat:raw_axolotl_chop"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F000000000196"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000019D"
+			rewards: [
+				{
+					id: "7F2F00000000019E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000019F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切制·寿司"
+			tasks: [{
+				id: "7F4F0000000001A0"
+				item: "extrameat:axolotl_sushi"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·嗅探兽(多部位)"
+				"&7获取：击杀嗅探兽后拆解各部位。"
+			]
+			id: "7F1F0000000001A1"
+			rewards: [{
+				id: "7F2F0000000001A2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·嗅探兽(多部位)"
+			tasks: [
+				{
+					id: "7F4F0000000001A3"
+					item: "sniffer:s_1"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001A4"
+					item: "immortalers_delight:raw_sniffer_tail"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001A5"
+					item: "dungeonsdelight:sniffer_shank"
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000001AA"
+			rewards: [
+				{
+					id: "7F2F0000000001AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·汉堡"
+			tasks: [{
+				id: "7F4F0000000001AD"
+				item: "sniffer:s_4"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000001AE"
+			rewards: [
+				{
+					id: "7F2F0000000001AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001B0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·排骨"
+			tasks: [{
+				id: "7F4F0000000001B1"
+				item: "sniffer:s_5"
+				type: "item"
+			}]
+			x: 33.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&7获取：&f菜刀&7切生嗅探兽尾，得肉排+骨头。"]
+			id: "7F1F0000000001B6"
+			rewards: [{
+				id: "7F2F0000000001B7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "加工食材·切片"
+			tasks: [{
+				id: "7F4F0000000001B8"
+				item: "immortalers_delight:raw_sniffer_steak"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F0000000001B9"
+			rewards: [
+				{
+					id: "7F2F0000000001BA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮·粽子"
+			tasks: [{
+				id: "7F4F0000000001BC"
+				item: "immortalers_delight:sniffer_trava_zongzi"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r(dungeonsdelight)。"]
+			id: "7F1F0000000001C1"
+			rewards: [
+				{
+					id: "7F2F0000000001C2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001C3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "灌制·发酵"
+			tasks: [{
+				id: "7F4F0000000001C4"
+				item: "dungeonsdelight:snifferwurst"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F0000000001A1"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F0000000001C9"
+			rewards: [
+				{
+					id: "7F2F0000000001CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001CB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·热狗"
+			tasks: [{
+				id: "7F4F0000000001CC"
+				item: "dungeonsdelight:snuffledog"
+				type: "item"
+			}]
+			x: 34.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·昆虫(多类)"
+				"&7获取：击杀各类节肢类怪物掉落其可食用部位。"
+			]
+			id: "7F1F0000000001CD"
+			rewards: [{
+				id: "7F2F0000000001CE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·昆虫(多类)"
+			tasks: [
+				{
+					id: "7F4F0000000001CF"
+					item: "dungeonsdelight:silverfish_abdomen"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001D0"
+					item: "dungeonsdelight:spider_meat"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001D1"
+					item: "alexsmobsdelight:raw_tarantula_hawk_abdomen"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001D2"
+					item: "alexsmobsdelight:raw_centipede_body"
+					type: "item"
+				}
+				{
+					id: "7F4F0000000001D3"
+					item: "extrameat:raw_bee"
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7F1F0000000001CD"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F0000000001D8"
+			rewards: [
+				{
+					id: "7F2F0000000001D9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·薯条"
+			tasks: [{
+				id: "7F4F0000000001DB"
+				item: "dungeonsdelight:silverfish_and_chips_block"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F0000000001CD"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F0000000001E4"
+			rewards: [
+				{
+					id: "7F2F0000000001E5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001E6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·浇汁"
+			tasks: [{
+				id: "7F4F0000000001E7"
+				item: "dungeonsdelight:poisonous_poutine"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F0000000001CD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F0000000001F8"
+			rewards: [
+				{
+					id: "7F2F0000000001F9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F0000000001FA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切制·刺身"
+			tasks: [{
+				id: "7F4F0000000001FB"
+				item: "alexsmobsdelight:tarantula_hawk_sashimi"
+				type: "item"
+			}]
+			x: 33.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F0000000001CD"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000208"
+			rewards: [
+				{
+					id: "7F2F000000000209"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000020A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "红烩·炖煮"
+			tasks: [{
+				id: "7F4F00000000020B"
+				item: "alexsmobsdelight:mushrooms_braised_with_centipede"
+				type: "item"
+			}]
+			x: 34.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F0000000001CD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000214"
+			rewards: [
+				{
+					id: "7F2F000000000215"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000216"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·玛芬"
+			tasks: [{
+				id: "7F4F000000000217"
+				item: "extrameat:buzzy_muffin"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·蠕虫(多类)"
+				"&7获取：击杀/拾取蛆、蟑螂、切叶蚁等。"
+			]
+			id: "7F1F000000000218"
+			rewards: [{
+				id: "7F2F000000000219"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蠕虫(多类)"
+			tasks: [
+				{
+					id: "7F4F00000000021A"
+					item: "alexsmobs:maggot"
+					type: "item"
+				}
+				{
+					id: "7F4F00000000021B"
+					item: "alexsmobsdelight:cockroach"
+					type: "item"
+				}
+				{
+					id: "7F4F00000000021C"
+					item: "alexsmobsdelight:leafcutter_ant"
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F1F000000000218"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000225"
+			rewards: [
+				{
+					id: "7F2F000000000226"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000227"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "7F4F000000000228"
+				item: "alexsmobsdelight:maggot_salad"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000218"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F000000000229"
+			rewards: [
+				{
+					id: "7F2F00000000022A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000022B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "腌制·泡制"
+			tasks: [{
+				id: "7F4F00000000022C"
+				item: "alexsmobsdelight:pickled_maggots"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000218"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F1F00000000022D"
+			rewards: [
+				{
+					id: "7F2F00000000022E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000022F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F000000000230"
+				item: "alexsmobsdelight:cooked_maggot_stick"
+				type: "item"
+			}]
+			x: 33.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000218"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000235"
+			rewards: [
+				{
+					id: "7F2F000000000236"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000237"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸制·蛋白"
+			tasks: [{
+				id: "7F4F000000000238"
+				item: "alexsmobsdelight:protein_block"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7F1F000000000218"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000241"
+			rewards: [
+				{
+					id: "7F2F000000000242"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000243"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "爆炒·蚂蚁上树"
+			tasks: [{
+				id: "7F4F000000000244"
+				item: "alexsmobsdelight:true_ants_climbing_a_tree"
+				type: "item"
+			}]
+			x: 34.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·腐肉(多类)"
+				"&7获取：击杀僵尸(腐肉)、怪物掉落沙粒肉/盐水肉。"
+			]
+			id: "7F1F000000000245"
+			rewards: [{
+				id: "7F2F000000000246"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·腐肉(多类)"
+			tasks: [
+				{
+					id: "7F4F000000000247"
+					item: "minecraft:rotten_flesh"
+					type: "item"
+				}
+				{
+					id: "7F4F000000000248"
+					item: "dungeonsdelight:gritty_flesh"
+					type: "item"
+				}
+				{
+					id: "7F4F000000000249"
+					item: "dungeonsdelight:brined_flesh"
+					type: "item"
+				}
+			]
+			x: 39.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000252"
+			rewards: [
+				{
+					id: "7F2F000000000253"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000254"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "灌制·发酵"
+			tasks: [{
+				id: "7F4F000000000255"
+				item: "immortalers_delight:bizarre_sausage"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "7F1F000000000256"
+			rewards: [
+				{
+					id: "7F2F000000000257"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000258"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧制·丸子"
+			tasks: [{
+				id: "7F4F000000000259"
+				item: "immortalers_delight:braised_spider_eyes_block"
+				type: "item"
+			}]
+			x: 41.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F000000000266"
+			rewards: [
+				{
+					id: "7F2F000000000267"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000268"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "盖饭·丼"
+			tasks: [{
+				id: "7F4F000000000269"
+				item: "dungeonsdelight:gyudon"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F00000000026A"
+			rewards: [
+				{
+					id: "7F2F00000000026B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F00000000026C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·饼汤"
+			tasks: [{
+				id: "7F4F00000000026D"
+				item: "dungeonsdelight:rubaboo"
+				type: "item"
+			}]
+			x: 40.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F000000000272"
+			rewards: [
+				{
+					id: "7F2F000000000273"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000274"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸制·冻包"
+			tasks: [{
+				id: "7F4F000000000275"
+				item: "dungeonsdelight:terrine_loaf"
+				type: "item"
+			}]
+			x: 38.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F000000000245"]
+			description: ["&f烹饪方式：&b怪物烹饪锅&r。"]
+			id: "7F1F000000000276"
+			rewards: [
+				{
+					id: "7F2F000000000277"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7F3F000000000278"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤·串"
+			tasks: [{
+				id: "7F4F000000000279"
+				item: "dungeonsdelight:soaked_skewer"
+				type: "item"
+			}]
+			x: 37.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F1F00000000003F"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "042A55CBE9EE5635"
+			rewards: [
+				{
+					id: "0113F11624F89651"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "437073F8FADD117C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·水饺"
+			tasks: [{
+				id: "64DA065AA136BF4F"
+				item: "dumplings_delight:rabbit_meat_boiled_dumpling"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F1F00000000005D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "753511B6F4A0119A"
+			rewards: [
+				{
+					id: "49302C636404C24C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6BDC7CB24CEEF5C6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙·汉堡"
+			tasks: [{
+				id: "5FD250A0C871AC70"
+				item: "alexsmobsdelight:wild_stew"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f肉类食材树·驼鹿"
+				"&7获取：击杀驼鹿(alexs mobs)掉落生驼鹿排；&f砧板&7+&f小刀&7切1份生驼鹿排得2块肋排切块。"
+			]
+			id: "0D957A705E43996E"
+			rewards: [{
+				id: "63602087934EF845"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·驼鹿"
+			tasks: [{
+				id: "6DDC1FC1647F3C4B"
+				item: "alexsmobs:moose_ribs"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["46387FDDD24988BD"]
+			id: "4A1AC987865AEB0B"
+			shape: "irontier"
+			tasks: [{
+				id: "21B5122B330F3816"
+				item: "untameddelight:doner_kebab_block"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["46387FDDD24988BD"]
+			id: "65B60A6EA2F10334"
+			shape: "irontier"
+			tasks: [{
+				id: "53891BDF4F94454D"
+				item: "alexsmobsdelight:sea_bear_stew"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["46387FDDD24988BD"]
+			id: "6EF4CA11419B0E56"
+			shape: "irontier"
+			tasks: [{
+				id: "197B9320B3E327C8"
+				item: "untameddelight:vietnamese_black_bear_pate_chaud"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["46387FDDD24988BD"]
+			id: "26C16A4275ECBD0C"
+			shape: "irontier"
+			tasks: [{
+				id: "7CCA90D6552C6DDD"
+				item: "alexsmobsdelight:canned_bear_meat"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["46387FDDD24988BD"]
+			id: "5F41760FB072C0CB"
+			shape: "irontier"
+			tasks: [{
+				id: "741D53A2BD31A563"
+				item: "alexsmobsdelight:cooked_bear_meat"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0504596FD3DE8181"]
+			id: "23ECC6706EF1A39C"
+			shape: "irontier"
+			tasks: [{
+				id: "6B8B358DE11D4A84"
+				item: "alexsmobsdelight:moose_stew"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7F1F000000000059"]
+			id: "22CE311D131FF17E"
+			shape: "irontier"
+			tasks: [{
+				id: "5669D7E51FEA4FD7"
+				item: "autumnity:cooked_turkey_piece"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 16.0d
+		}
+		{
+			id: "001F4CBBD5B751D6"
+			shape: "irontier"
+			tasks: [{
+				id: "188856A1BDCC6C52"
+				item: "alexsmobsdelight:raw_bunfungus_leg"
+				type: "item"
+			}]
+			x: 45.0d
+			y: 1.0d
+		}
+		{
+			id: "1721507F3F9B54A3"
+			shape: "irontier"
+			tasks: [{
+				id: "2259D581560B2955"
+				item: "alexsmobsdelight:mushroom_hat"
+				type: "item"
+			}]
+			x: 47.0d
+			y: 1.0d
+		}
+		{
+			id: "5EA046C9F1BBFDC9"
+			shape: "irontier"
+			tasks: [{
+				id: "6A19943F474C0799"
+				item: "alexsmobsdelight:mushroom_big_max"
+				type: "item"
+			}]
+			x: 48.0d
+			y: 4.0d
+		}
+		{
+			id: "64DEB997D41395EF"
+			shape: "irontier"
+			tasks: [{
+				id: "4AD63B12D71D0788"
+				item: "alexsmobs:mungal_spores"
+				type: "item"
+			}]
+			x: 46.0d
+			y: 2.0d
+		}
+	]
+	title: "肉类"
+}

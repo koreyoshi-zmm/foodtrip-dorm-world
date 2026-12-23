@@ -1,0 +1,31 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "item": "minecraft:gold_block"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "item": "terramity:ruby"
+    },
+    {
+      "item": "terramity:ruby"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_nether:ruby_steak"
+  },
+  "stir_fry_count": 5,
+  "time": 550
+}

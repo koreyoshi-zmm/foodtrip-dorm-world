@@ -1,0 +1,93 @@
+{
+	icon: {
+		Count: 1
+		id: "minecraft:iron_sword"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "78F28B4E63C8379E"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			command: "/function minecraft:damage_1_0"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X1.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:damage_1_5"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X1.5"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:damage_2_0"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X2.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:damage_2_5"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X2.5"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:damage_3_0"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X3.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:damage_15_0"
+			elevate_perms: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			title: "伤害X15.0"
+			type: "command"
+		}
+	]
+	title: "敌怪伤害倍率"
+}

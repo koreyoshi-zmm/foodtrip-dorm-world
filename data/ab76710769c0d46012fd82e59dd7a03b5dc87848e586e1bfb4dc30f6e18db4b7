@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": {
+      "item": "terramity:gilded_feather"
+    },
+    "b": {
+      "item": "terramity:reverium"
+    },
+    "c": {
+      "item": "makit_better:void_scrap"
+    },
+    "d": {
+      "item": "makit_better:ender_scale"
+    }
+  },
+  "result": {
+    "item": "terramity:fragile_divinity",
+    "count": 1
+  }
+}

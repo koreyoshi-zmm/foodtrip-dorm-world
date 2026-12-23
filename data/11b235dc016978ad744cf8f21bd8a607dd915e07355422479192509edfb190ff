@@ -1,0 +1,1534 @@
+{
+	autofocus_id: "3A5DEB63971FE9E7"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6F01358C51C2532D"
+	group: "35073D240BEA65B2"
+	icon: "exposure:camera"
+	id: "6F01358C51C2532D"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Youkais' Feasts&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r妖怪之山脚下的林间兽径，草木被看不见的足迹压出弯曲小路，雾气深处总像有谁在打量来客。"
+				"&b【特色物产】&r"
+				"1.&a红豆&r：兽径旁成片生成，可采集。"
+				"2.&a橡木&r：兽径两侧的橡树，可取得原木与树苗。"
+				"3.&a高草与野花&r：沿路可采集。"
+				"&b【代表生物】&r"
+				"1.&e&l野猪&r&r（Youkais' Feasts）：在林间游荡。"
+				"2.&e&l鹿&r&r（Youkais' Feasts）：成群出现在兽径与林间空地。"
+				"3.&e&l妖精&r&r（Youkais' Feasts）：白天在林间出现，入夜后活动频率提高。"
+				"&b【玩法指引】&r"
+				"1.沿兽径行进可采集红豆、高草与野花。"
+				"2.兽径由草木被踩踏形成，可作为林间路线参照。"
+				"3.夜间妖精活动频率提高。"
+				"&b【备注】&r"
+				"1.红豆也可在向日葵平原、竹树林、白桦森林与樱花白桦森林生成。"
+			]
+			disable_toast: true
+			icon: "minecraft:tall_grass"
+			id: "5F2449ED7DE7B33C"
+			rewards: [
+				{
+					id: "1F44AFB4B6A44C11"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1CFFC5753FF06010"
+					item: "terra_curio:life_form_analyzer"
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "youkaisfeasts:animal_path"
+				icon: "minecraft:tall_grass"
+				id: "157E0AC73C71BC94"
+				title: "抵达 兽道"
+				type: "biome"
+			}]
+			title: "自然之道"
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Nature's Spirit&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r风把整片原野染成紫罗兰色，花穗一波波翻涌，空气里带着安静的甜味。"
+				"&b【特色物产】&r"
+				"1.&a薰衣草&r：成片生成，可合成紫色染料。"
+				"2.&a柏木原木与柏树树苗&r：原野边缘的柏树。"
+				"3.&a高岭土&r：高岭土崖上的白色黏土类方块。"
+				"4.&a高草&r：原野草甸可采集。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在草甸活动。"
+				"2.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"&b【玩法指引】&r"
+				"1.薰衣草成片生成，采集后可合成紫色染料。"
+				"2.高岭土崖沿原野边缘分布，可挖取高岭土。"
+				"3.柏树生长在原野外缘，可采集柏木与树苗。"
+			]
+			disable_toast: true
+			id: "49E2810E08856571"
+			rewards: [{
+				id: "7BB45581C8C30504"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "natures_spirit:lavender_fields"
+				icon: "natures_spirit:lavender"
+				id: "087B6167D1D9F1EA"
+				title: "抵达薰衣草原野"
+				type: "biome"
+			}]
+			title: "紫海无垠"
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r山谷两侧立着高得离谱的紫叶巨木，树冠在山风里翻出银紫色的浪，抬头几乎看不见天。"
+				"&b【特色物产】&r"
+				"1.&a天际木原木与天际树树苗&r：紫叶巨木的木材与树苗。"
+				"2.&a天际树藤&r：垂在巨木枝干上的藤。"
+				"3.&a开花的天际树叶、青苹果天际树叶&r：特殊叶方块。"
+				"4.&a毛地黄、番红花、布袋兰&r：谷地花丛。"
+				"5.&a蘑菇&r：林下阴湿处生长。"
+				"6.&a苔石巨岩&r：谷地散落的巨石。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在谷地草坡活动。"
+				"2.&e&l兔子、狐狸&r&r（Minecraft）：在林下与草坡出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树冠与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.天际木原木与树苗可在林间获取。"
+				"2.巨木树冠高度大，伐木从下层开始。"
+				"3.谷地高处可俯瞰整片紫叶林。"
+			]
+			disable_toast: true
+			id: "143BD7A881AB1831"
+			rewards: [{
+				id: "6A45F9DCBB8E2D9A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:skyrise_vale"
+				icon: "biomeswevegone:skyris_sapling"
+				id: "1D12097B26EB5810"
+				title: "抵达天际山谷"
+				type: "biome"
+			}]
+			title: "尘外仙居"
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r整条山谷像被人提前过完了万圣节，橙色南瓜滚得到处都是，藤蔓爬满坡地。"
+				"&b【特色物产】&r"
+				"1.&a南瓜与大型南瓜&r：坡地成片生成，可制作南瓜灯与南瓜派。"
+				"2.&a空洞的南瓜&r：可藏身的南瓜方块。"
+				"3.&a粉红色银莲花、白色银莲花、番红花&r：谷地花丛。"
+				"4.&a三叶草簇、落叶堆&r：地表植被。"
+				"5.&a绿色蘑菇、多汁乳菇、紫丁香菇&r：林下与坡地生长。"
+				"&b【代表生物】&r"
+				"1.&e&l南瓜守卫&r&r（Biomes We've Gone）：会拾取南瓜、雕刻南瓜、南瓜灯与南瓜派。"
+				"2.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在坡地和平地活动。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"&b【玩法指引】&r"
+				"1.南瓜在坡地成片生成，可采集。"
+				"2.南瓜可制作南瓜灯与南瓜派。"
+				"3.坡地藤蔓密集，地表起伏明显。"
+			]
+			disable_toast: true
+			id: "123E189B57385E8F"
+			rewards: [{
+				id: "01EDDD65E841332E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "biomeswevegone:pumpkin_valley"
+				icon: "minecraft:pumpkin"
+				id: "2FDF1E9A44952589"
+				title: "抵达南瓜山谷"
+				type: "biome"
+			}]
+			title: "秋季原野"
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r树冠密得漏不下几缕光，地上铺着厚厚的落叶与被遗忘的花，这里像被世界悄悄跳过的角落。"
+				"&b【特色物产】&r"
+				"1.&a远古树与遗忘树&r：林中巨木，可取得对应木材。"
+				"2.&a布袋兰、蓝色玫瑰花丛、白芷、粉红色水仙花、小蓬草&r：林下花卉。"
+				"3.&a白色马勃菌&r：可取得菌盖与孢子。"
+				"4.&a蘑菇&r：林下阴湿处生长。"
+				"5.&a腐木与落叶&r：倒木与枯木。"
+				"&b【代表生物】&r"
+				"1.&e&l悦灵&r&r（Minecraft）：在林中游荡。"
+				"2.&e&l兔子、狐狸&r&r（Minecraft）：在地被与倒木间活动。"
+				"3.&e&l洞穴蜘蛛&r&r（Minecraft）：在阴暗处结网。"
+				"&b【玩法指引】&r"
+				"1.布袋兰等稀有花卉生成在落叶与倒木附近。"
+				"2.蘑菇与腐木在林下阴湿处生成。"
+				"3.树冠密度高，白天光照不足。"
+			]
+			disable_toast: true
+			id: "71817BBAA7E68221"
+			rewards: [{
+				id: "0E8C8BCAFC22F586"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "biomeswevegone:forgotten_forest"
+				icon: "biomeswevegone:fairy_slipper"
+				id: "233C6483C27FCDC0"
+				title: "抵达遗忘之森"
+				type: "biome"
+			}]
+			title: "雾隐仙踪"
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r银白色的树干成排站着，枝条像帘子一样垂下，风一过就有细碎的光在林间跳动。"
+				"&b【特色物产】&r"
+				"1.&a银桦原木、银桦树苗、银桦树叶、银桦树枝&r：银白树干的桦木。"
+				"2.&a银桦落叶堆&r：林下堆积的落叶。"
+				"3.&a吊穗花&r：林间垂穗状花卉。"
+				"4.&a橙色松果菊&r：林缘花丛。"
+				"5.&a白杨&r：与银桦混生的白杨树。"
+				"6.&a泥炭土、淤泥&r：林下地表方块。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"2.&e&l狼&r&r（Minecraft）：在林中出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.银桦原木与树苗可在林间获取。"
+				"2.吊穗花与橙色松果菊生长在林下与林缘。"
+				"3.泥炭土与淤泥分布在地表低洼处。"
+			]
+			disable_toast: true
+			id: "394A23615D162315"
+			rewards: [{
+				id: "44888A5901172638"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "regions_unexplored:silver_birch_forest"
+				icon: "regions_unexplored:silver_birch_sapling"
+				id: "1C39C7C784AB5F79"
+				title: "抵达垂枝桦林"
+				type: "biome"
+			}]
+			title: "黄金树林"
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Autumnity&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r红枫与黄枫层层叠叠，风一吹就下起缓慢的火烧云，脚下是软软的落叶。"
+				"&b【特色物产】&r"
+				"1.&a枫木原木、枫树树苗&r：红枫、黄枫、橙枫的木材与树苗。"
+				"2.&a满溢树液的枫木原木&r：可采集枫树液。"
+				"3.&a枫叶地毯&r：地面落叶层。"
+				"4.&a枫树液瓶、枫糖瓶、枫糖煎饼&r：由树液加工的food链。"
+				"5.&a污秽浆果丛、污秽浆果、秽莓汤&r：林下浆果。"
+				"6.&a秋番红花&r：林间花卉。"
+				"&b【代表生物】&r"
+				"1.&e&l蜗牛&r&r（Autumnity）：在林地爬行，可取得蜗牛粘液与壳碎片。"
+				"2.&e&l火鸡&r&r（Autumnity）：在林间活动，掉落生火鸡肉与火鸡蛋。"
+				"3.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"&b【玩法指引】&r"
+				"1.枫树液瓶由满溢树液的枫木原木取得，可加工为枫糖瓶与枫糖煎饼。"
+				"2.污秽浆果丛可采集污秽浆果，用于秽莓汤。"
+				"3.蜗牛壳碎片可制作蜗牛壳胸甲。"
+			]
+			disable_toast: true
+			id: "66EA2DABE78A74DE"
+			rewards: [{
+				id: "6221B5F79F9318AC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "autumnity:maple_forest"
+				icon: "autumnity:red_maple_sapling"
+				id: "3A1C5117619972C4"
+				title: "抵达枫树林"
+				type: "biome"
+			}]
+			title: "枫叶飘零"
+			x: -6.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Atmospheric&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r月桂的香气贴着地面流动，树影斑驳，走在林子里像被一层温柔的绿意包住。"
+				"&b【特色物产】&r"
+				"1.&a月桂原木、月桂树苗&r：林中月桂树。"
+				"2.&a干燥月桂树苗、干燥月桂树叶&r：干燥变种。"
+				"3.&a龙舌兰&r：林下与空旷处生长。"
+				"4.&a大型蕨&r：林下植被。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"2.&e&l狼&r&r（Minecraft）：在林中出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.月桂原木与树苗可在林间获取。"
+				"2.干燥月桂变种生长在较干燥的地段。"
+				"3.龙舌兰与大型蕨分布在林下与林间空地。"
+			]
+			disable_toast: true
+			id: "3A5DEB63971FE9E7"
+			rewards: [{
+				id: "06D308B4CB219203"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "atmospheric:laurel_forest"
+				icon: "atmospheric:laurel_sapling"
+				id: "532FB2391A3B3A66"
+				title: "抵达月桂森林"
+				type: "biome"
+			}]
+			title: "月桂婆娑"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Atmospheric&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r白杨的树干笔直发白，林地疏朗，阳光能一路洒到草地上，远处一眼就能望穿。"
+				"&b【特色物产】&r"
+				"1.&a白杨原木、白杨树苗、绿色白杨树苗&r：林地主体树种。"
+				"2.&a白杨树叶堆、白杨树叶地毯&r：地面落叶层。"
+				"3.&a地衣结壳土、地衣结壳原木&r：覆有地衣的地表与倒木。"
+				"4.&a金色苗&r：地衣结壳土上的金色植被。"
+				"5.&a龙舌兰&r：林地空旷处生长。"
+				"&b【代表生物】&r"
+				"1.&e&l狼&r&r（Minecraft）：在林地活动。"
+				"2.&e&l兔子&r&r（Minecraft）：在草地与落叶间出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.白杨原木与树苗可在林地获取。"
+				"2.地衣结壳土与金色苗分布在林地地表。"
+				"3.倒下的地衣结壳原木可作为木材来源。"
+			]
+			disable_toast: true
+			id: "332F1AA87E6842AB"
+			rewards: [{
+				id: "7E0CC26040830BF7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "atmospheric:aspen_parkland"
+				icon: "atmospheric:aspen_sapling"
+				id: "4D3FA586E2300EC7"
+				title: "抵达白杨林地"
+				type: "biome"
+			}]
+			title: "隔树有眼"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r藤蔓在树与树之间织成一张网，叶隙里透出不自然的蓝光，走进去像误闯了谁的梦境。"
+				"&b【特色物产】&r"
+				"1.&a蓝色附魔树、绿色附魔树&r：林中的附魔树。"
+				"2.&a秋海棠、拳参、星花凤梨、六出花、阿尔泰贝母、彩穗花&r：林下花卉。"
+				"3.&a布袋兰、青色玫瑰&r：稀有花卉。"
+				"4.&a白色马勃菌&r：可取得菌盖与孢子。"
+				"5.&a蘑菇&r：林下阴湿处生长。"
+				"&b【代表生物】&r"
+				"1.&e&l熊猫&r&r（Minecraft）：在林间活动。"
+				"2.&e&l豹猫、鹦鹉&r&r（Minecraft）：在树冠与藤蔓间出没。"
+				"3.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"&b【玩法指引】&r"
+				"1.附魔树木材与树苗可在林间获取。"
+				"2.林下花卉成片分布，可在藤蔓间采集。"
+				"3.树冠与藤蔓遮挡光照，林下偏暗。"
+			]
+			disable_toast: true
+			id: "676D2A3FAEF06C28"
+			rewards: [{
+				id: "04EBA0DD9847A1C4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "biomeswevegone:enchanted_tangle"
+				icon: "biomeswevegone:blue_enchanted_sapling"
+				id: "7D5024B7788E65F1"
+				title: "抵达魔法蔓林"
+				type: "biome"
+			}]
+			title: "奇幻迷离"
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r木兰花先于叶子开满枝头，粉白的花团把林地照得发亮，鸟叫从花影里一层层传出来。"
+				"&b【特色物产】&r"
+				"1.&a木兰原木、木兰树苗&r：林地主体树种。"
+				"2.&a粉花木兰、白花木兰&r：花与灌木变种。"
+				"3.&a樱花&r：与木兰混生的樱花树。"
+				"4.&a山茶花&r：林下花丛。"
+				"5.&a萱草&r：林缘花卉。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"2.&e&l狐狸&r&r（Minecraft）：在林下出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.木兰原木与树苗可在林地获取。"
+				"2.粉花木兰与白花木兰可用骨粉催成灌木。"
+				"3.山茶花与萱草分布在林下与林缘。"
+			]
+			disable_toast: true
+			id: "0348F5D0D2D04765"
+			rewards: [{
+				id: "5DAC4CA9FA858F6E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "regions_unexplored:magnolia_woodland"
+				icon: "regions_unexplored:pink_magnolia_shrub"
+				id: "5F943E2099565059"
+				title: "抵达木兰林地"
+				type: "biome"
+			}]
+			title: "鸟语花香"
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r猴面包树把胖胖的树干举在草原上，像一群沉默的巨人；旱季的风吹过，草浪一直推到天边。"
+				"&b【特色物产】&r"
+				"1.&a猴面包原木、猴面包树苗&r：草原主体树种。"
+				"2.&a猴面包果实&r：树上结出的果实。"
+				"3.&a开花的猴面包树叶&r：开花变种叶方块。"
+				"4.&a热带花卉&r：草原花丛。"
+				"5.&a蘑菇&r：树荫下生长。"
+				"&b【代表生物】&r"
+				"1.&e&l马、驴、羊驼&r&r（Minecraft）：在草原成群活动。"
+				"2.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在草原草地活动。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"&b【玩法指引】&r"
+				"1.猴面包原木与树苗可在草原获取。"
+				"2.猴面包果实长在树冠上，可采集。"
+				"3.草原视野开阔，巨木树干可作地标。"
+				"&b【备注】&r"
+				"1.伏特羊也可在猴面包热带草原生成。"
+			]
+			disable_toast: true
+			id: "63C1A8B95952087E"
+			rewards: [
+				{
+					id: "498B816BE5663C79"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A57FC9FAF761C2B"
+					item: "terra_curio:dunerider_boots"
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "biomeswevegone:baobab_savanna"
+				icon: "biomeswevegone:baobab_fruit"
+				id: "5A33766C9AE23B9E"
+				title: "抵达猴面包热带草原"
+				type: "biome"
+			}]
+			title: "奇形怪状"
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r苋菜花把草原染成一层层色带，蓝花楹的蓝紫树冠浮在花海上方，风一过颜色就整片晃动。"
+				"&b【特色物产】&r"
+				"1.&a苋菜花&r：草原主体花丛，另有青色、品红色、橙色、紫色变种。"
+				"2.&a蓝花楹原木与蓝花楹树苗&r：草原上的蓝紫色树冠。"
+				"3.&a蓝花楹灌丛&r：低矮的蓝花楹变种。"
+				"4.&a三叶草&r：地表草被。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在花海草地活动。"
+				"2.&e&l马、驴&r&r（Minecraft）：在草原开阔处活动。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"&b【玩法指引】&r"
+				"1.苋菜花有五种颜色，成片分布于草原。"
+				"2.蓝花楹原木与树苗可在草原获取。"
+				"3.草原地势平缓，视野开阔。"
+				"&b【备注】&r"
+				"1.风转草、星宝石兽、德格米、弹簧灵、鼾涕兽也可在苋菜花原野生成。"
+			]
+			disable_toast: true
+			id: "477139978AF4EB30"
+			rewards: [{
+				id: "48F2ED3E968B72E7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "biomeswevegone:amaranth_grassland"
+				icon: "biomeswevegone:purple_amaranth"
+				id: "7B2CA2C514ABC0AA"
+				title: "抵达苋菜花原野"
+				type: "biome"
+			}]
+			title: "姹紫嫣红"
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r绒球葱开成一片粉白，球状花序比人还高，走在里面像穿过一场停住的烟花。"
+				"&b【特色物产】&r"
+				"1.&a绒球葱、粉红色绒球葱、白色绒球葱&r：灌丛主体花丛。"
+				"2.&a高绒球葱、绒球葱花丛、巨型绒球葱&r：高大的绒球葱变种。"
+				"3.&a绒球葱块、粉红色绒球葱方块&r：由绒球葱压制而成。"
+				"4.&a奇异洋葱&r：击败活体奇异洋葱后取得球茎，可烤熟食用。"
+				"&b【代表生物】&r"
+				"1.&e&l奇异洋葱&r&r（Biomes We've Gone）：活体洋葱在灌丛间移动，击败后掉落奇异洋葱球茎。"
+				"2.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在灌丛草地活动。"
+				"3.&e&l马、驴&r&r（Minecraft）：在开阔处活动。"
+				"4.&e&l蝙蝠&r&r（Minecraft）：在洞穴与花丛阴影下出现。"
+				"&b【玩法指引】&r"
+				"1.巨型绒球葱高出人头顶，可作为灌丛地标。"
+				"2.绒球葱可压制为绒球葱块与粉红色绒球葱方块。"
+				"3.奇异洋葱球茎可烤熟后食用，也可制作奇异葱油汤。"
+				"&b【备注】&r"
+				"1.奇异洋葱也可在热带雨林稀有生成。"
+				"{ \"text\": \"点击跳转-作物图鉴\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1E72BAAD81C37DCB\" } }"
+			]
+			id: "6A054FFD0140941E"
+			rewards: [{
+				id: "2AA6F384D8F67980"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:allium_shrubland"
+				icon: "biomeswevegone:pink_allium"
+				id: "5F86E97D95CCF8A3"
+				title: "抵达绒球葱灌丛地"
+				type: "biome"
+			}]
+			title: "粉圆玉润"
+			x: -11.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Jellyfishing&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r海底堆着废铜烂铁，海葵在暗处一明一灭，水母成群从头顶飘过。"
+				"&b【特色物产】&r"
+				"1.&a废旧金属块&r：海底散落的金属残骸。"
+				"2.&a深海沙&r：海底表层沙。"
+				"3.&a深海芽&r：海底生长的芽状植被。"
+				"4.&a霓虹海葵&r：会发光的海葵。"
+				"&b【代表生物】&r"
+				"1.&e&l水母、蓝色水母、泡泡水母&r&r（Jellyfishing）：成群漂浮，触碰会受伤。"
+				"2.&e&l双拳跳跃水母、油脂水母&r&r（Jellyfishing）：在海底活动。"
+				"3.&e&l鳕鱼、河豚、热带鱼&r&r（Minecraft）：在海底游动。"
+				"4.&e&l溺尸&r&r（Minecraft）：在水下生成。"
+				"&b【玩法指引】&r"
+				"1.废旧金属块埋在海底，可挖取回收。"
+				"2.霓虹海葵可采集，用于照明装饰。"
+				"3.水母触碰会造成伤害，可用桶捕获。"
+			]
+			disable_toast: true
+			id: "62C5A13C9D52843B"
+			rewards: [{
+				id: "736696C5D8D6450A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "jellyfishing:rock_bottom"
+				icon: "jellyfishing:lantern_plant"
+				id: "476BF06A5603E84C"
+				title: "抵达岩底（石头滩）"
+				type: "biome"
+			}]
+			title: "海底奇观"
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Galosphere&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r峡谷两壁嵌满晶簇，幽蓝与荧黄的光在岩面上来回反射，越往深处越亮。"
+				"&b【特色物产】&r"
+				"1.&a幽蓝晶簇、荧黄晶簇&r：岩壁上成簇生长的发光晶体。"
+				"2.&a幽蓝晶碎片、荧黄晶碎片&r：开采晶簇获得。"
+				"3.&a幽蓝晶灯、荧黄晶灯&r：由晶簇与灯类方块合成。"
+				"4.&a银矿石、深层银矿石、银锭&r：峡谷内的银矿脉。"
+				"5.&a地衣苔藓块、地衣根索、壁生地衣、地衣菇&r：岩壁与地面的地衣植被。"
+				"&b【代表生物】&r"
+				"1.&e&l晶莹螈&r&r（Galosphere）：在峡谷水域活动。"
+				"2.&e&l发光鱿鱼&r&r（Minecraft）：在峡谷水中发光。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在峡谷顶部出现。"
+				"&b【玩法指引】&r"
+				"1.幽蓝晶簇与荧黄晶簇长在岩壁上，开采可得晶碎片。"
+				"2.银矿石用铁镐开采，可烧炼为银锭。"
+				"3.晶灯可作为峡谷内的主光源。"
+			]
+			disable_toast: true
+			id: "452A855D8F313169"
+			rewards: [{
+				id: "74AE9E5643F3ACDC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "galosphere:crystal_canyons"
+				icon: "galosphere:allurite_cluster"
+				id: "5A097E452F3ADA26"
+				title: "抵达水晶峡谷"
+				type: "biome"
+			}]
+			title: "晶莹剔透"
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r玫瑰开着各种不真实的颜色，红、蓝、青、黑挤在一处，花香浓得能拧出水。"
+				"&b【特色物产】&r"
+				"1.&a玫瑰、奥西利亚玫瑰、玫瑰灌木&r：花田主体花卉。"
+				"2.&a蓝色玫瑰花丛、青色玫瑰、黑色玫瑰、冬生玫瑰&r：稀有玫瑰变种。"
+				"3.&a玫瑰花瓣方块&r：由玫瑰花瓣压制。"
+				"4.&a蓝莓灌木&r：可采集蓝莓。"
+				"5.&a红色云杉、蓝色云杉&r：花田边缘的云杉。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在花田草地活动。"
+				"2.&e&l马、驴&r&r（Minecraft）：在开阔处活动。"
+				"3.&e&l狐狸&r&r（Minecraft）：在花丛与林缘出没。"
+				"&b【玩法指引】&r"
+				"1.玫瑰有红、蓝、青、黑、冬生等多种变种。"
+				"2.玫瑰花瓣可压制为玫瑰花瓣方块。"
+				"3.蓝莓灌木可采集蓝莓。"
+			]
+			disable_toast: true
+			id: "24B09CCD8103B94E"
+			rewards: [{
+				id: "3D2D6B74C6DD412A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:rose_fields"
+				icon: "biomeswevegone:osiria_rose"
+				id: "17F895C18DDB5758"
+				title: "抵达玫瑰原野"
+				type: "biome"
+			}]
+			title: "爱的证明"
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r红色云杉稀稀落落地插在苔原上，雪被风刮出硬壳，天地间只剩红与白。"
+				"&b【特色物产】&r"
+				"1.&a红色云杉原木、红色云杉树苗&r：苔原上的红色云杉。"
+				"2.&a橙色云杉树苗、橙色云杉树叶&r：橙色变种。"
+				"3.&a三叶草&r：雪下的地被。"
+				"4.&a玫瑰&r：苔原边缘零星生长。"
+				"&b【代表生物】&r"
+				"1.&e&l兔子、狐狸&r&r（Minecraft）：在苔原活动。"
+				"2.&e&l北极熊&r&r（Minecraft）：在雪原游荡。"
+				"3.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在苔原草地活动。"
+				"4.&e&l流浪者&r&r（Minecraft）：夜间生成，箭矢带迟缓效果。"
+				"&b【玩法指引】&r"
+				"1.红色与橙色云杉可在苔原采集。"
+				"2.地表积雪，视野开阔。"
+				"3.夜间流浪者会远程攻击。"
+			]
+			id: "0C0893B3746AB80C"
+			rewards: [{
+				id: "5C0F902D967FF1F9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:crimson_tundra"
+				icon: "biomeswevegone:rose"
+				id: "2DD73D521FCBD0FD"
+				title: "抵达绯红苔原"
+				type: "biome"
+			}]
+			title: "红霞满天"
+			x: -11.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r冰川像被什么从内部撑裂，蓝色冰墙一块块立着，裂口深得看不见底。"
+				"&b【特色物产】&r"
+				"1.&a冬生玫瑰&r：冰原上零星生长的耐寒花卉。"
+				"2.&a冰、浮冰、蓝冰&r：冰川主体方块。"
+				"3.&a雪块与细雪&r：冰原表层。"
+				"&b【代表生物】&r"
+				"1.&e&l流浪者&r&r（Minecraft）：夜间生成，箭矢带迟缓效果。"
+				"2.&e&l蝙蝠&r&r（Minecraft）：在冰隙与洞穴中出现。"
+				"&b【玩法指引】&r"
+				"1.蓝冰可在冰面上滑行。"
+				"2.冰墙之间有落差，攀爬需要方块或梯子。"
+				"3.冬生玫瑰生长在冰雪间隙。"
+			]
+			disable_toast: true
+			id: "45E4815E51C0AB31"
+			rewards: [{
+				id: "1F104BA5182C1A1A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:shattered_glacier"
+				icon: "biomeswevegone:black_ice"
+				id: "5BABE259B162BA98"
+				title: "抵达破碎冰川"
+				type: "biome"
+			}]
+			title: "黑色冰川"
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Jellyfishing&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r海面下漂着大片水母，珊瑚石拱一座接一座，光穿过伞盖落成一片碎金。"
+				"&b【特色物产】&r"
+				"1.&a珊瑚石拱&r：海底立起的珊瑚石结构。"
+				"2.&a花海葵、管海葵&r：海底成片的海葵。"
+				"3.&a海花生灌木丛&r：可采集海花生。"
+				"&b【代表生物】&r"
+				"1.&e&l水母、蓝色水母&r&r（Jellyfishing）：成群漂浮，触碰会受伤。"
+				"2.&e&l奶牛水母、双拳跳跃水母&r&r（Jellyfishing）：在珊瑚石拱间活动。"
+				"3.&e&l鳕鱼、河豚、热带鱼&r&r（Minecraft）：在海底游动。"
+				"4.&e&l溺尸&r&r（Minecraft）：在水下生成。"
+				"&b【玩法指引】&r"
+				"1.珊瑚石拱可作为海底路线参照。"
+				"2.海花生灌木丛可采集海花生。"
+				"3.水母密度高，穿行时会被蜇伤。"
+			]
+			disable_toast: true
+			id: "7FBBC6DC762B358E"
+			rewards: [
+				{
+					id: "1D84AA0C7FCB4C00"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1960F401C3E95C78"
+					item: "collectorsreap:lunar_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "jellyfishing:jellyfish_fields"
+				icon: "jellyfishing:coral_plant"
+				id: "25E23792C5CFBAC5"
+				title: "抵达水母田"
+				type: "biome"
+			}]
+			title: "软软弹弹"
+			x: -6.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r海蚀柱一根根从浪里立起，柱顶却长满青苔和草，像被谁在海面上摆了一片盆景。"
+				"&b【特色物产】&r"
+				"1.&a圆石、苔藓圆石&r：海蚀柱的石质结构。"
+				"2.&a草方块与高草&r：柱顶植被。"
+				"3.&a海草、海带&r：柱底浅水处生长。"
+				"&b【代表生物】&r"
+				"1.&e&l僧帽水母&r&r（Biomes We've Gone）：漂浮在柱间水域，触碰会受伤。"
+				"2.&e&l鱿鱼、海豚&r&r（Minecraft）：在柱间游动。"
+				"3.&e&l热带鱼&r&r（Minecraft）：在浅水处成群。"
+				"4.&e&l溺尸&r&r（Minecraft）：在水中生成。"
+				"&b【玩法指引】&r"
+				"1.海蚀柱顶部可落脚，柱间水面较浅。"
+				"2.苔藓圆石与圆石可在柱体采集。"
+				"3.僧帽水母漂浮在水面附近。"
+			]
+			disable_toast: true
+			id: "6EF0F510C47BFFDE"
+			rewards: [{
+				id: "3104982C715B4A7F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:lush_stacks"
+				icon: "minecraft:mossy_cobblestone"
+				id: "465EB1E812EB01DB"
+				title: "抵达繁茂石拱林"
+				type: "biome"
+			}]
+			title: "鬼斧神工"
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r沙滩不是一种颜色，蓝、粉、紫、白一层层铺开，浪一冲就像打翻了颜料盘。"
+				"&b【特色物产】&r"
+				"1.&a蓝沙、粉红沙、紫沙、白沙&r：四种彩色沙滩。"
+				"2.&a滨草、高滨草&r：沙滩上的禾草。"
+				"&b【代表生物】&r"
+				"1.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"2.&e&l发光鱿鱼&r&r（Minecraft）：在近岸水中发光。"
+				"&b【玩法指引】&r"
+				"1.四种彩色沙可烧制为对应颜色的玻璃。"
+				"2.滨草与高滨草生长在沙丘上。"
+				"3.沙滩沿水线铺开，颜色分层明显。"
+				"&b【备注】&r"
+				"1.海潮蛤、海胆、螳螂虾也可在彩虹沙滩生成。"
+			]
+			disable_toast: true
+			id: "7C23444D770F9828"
+			rewards: [{
+				id: "0F32B5000F77B701"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:rainbow_beach"
+				icon: "biomeswevegone:blue_sand"
+				id: "5D9E7A50D22E6385"
+				title: "抵达彩虹沙滩"
+				type: "biome"
+			}]
+			title: "五彩斑斓"
+			x: -9.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r洞穴深处藏着一片被遗忘的湿地，荧光菌与垂叶藤从岩顶挂下，水面静得没有一丝波纹。"
+				"&b【特色物产】&r"
+				"1.&a暮光西瓜&r：三角洲水面与岸边结出的瓜，可切片食用。"
+				"2.&a垂叶藤&r：从岩顶垂下的藤蔓。"
+				"3.&a暮光陷阱草&r：会合拢的食虫植物。"
+				"4.&a腐尸花&r：散发腐臭气味的大型花。"
+				"5.&a剑叶草&r：水边生长的草。"
+				"6.&a矿物池&r：沉积矿物的水池。"
+				"7.&a泥炭土、淤泥&r：湿地表层方块。"
+				"&b【代表生物】&r"
+				"1.&e&l美西螈&r&r（Minecraft）：在三角洲水域游动。"
+				"2.&e&l热带鱼&r&r（Minecraft）：在水中成群。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在洞顶活动。"
+				"&b【玩法指引】&r"
+				"1.暮光西瓜结在水面与岸边，可切片食用。"
+				"2.垂叶藤从岩顶垂下，可攀爬或采集。"
+				"3.暮光陷阱草靠近会合拢。"
+				"&b【备注】&r"
+				"{ \"text\": \"点击跳转-作物图鉴\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1E72BAAD81C37DCB\" } }"
+			]
+			id: "0539B42661C054E4"
+			rewards: [{
+				count: 8
+				id: "5FDF3C4B80B89EAC"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				biome: "regions_unexplored:ancient_delta"
+				icon: "regions_unexplored:dropleaf"
+				id: "15679B06CE0199A3"
+				title: "抵达远古三角洲"
+				type: "biome"
+			}]
+			title: "史前遗迹"
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r海底开满了锆蓝色的花，花瓣在洋流里轻轻摆，光线透过水面碎成一片蓝。"
+				"&b【特色物产】&r"
+				"1.&a锆蓝花簇、锆蓝花植株&r：海底成片生长的锆蓝色花。"
+				"2.&a高锆蓝花茎&r：高大的锆蓝花变种。"
+				"3.&a锆蓝花灯&r：由海晶石台阶与锆蓝花合成，可发光。"
+				"4.&a锆蓝岩石、海石&r：海底岩层。"
+				"&b【代表生物】&r"
+				"1.&e&l鳕鱼、鲑鱼&r&r（Minecraft）：在花丛间游动。"
+				"2.&e&l鱿鱼&r&r（Minecraft）：在水中活动。"
+				"3.&e&l溺尸&r&r（Minecraft）：在水下生成。"
+				"&b【玩法指引】&r"
+				"1.锆蓝花簇长在海底，可徒手采集。"
+				"2.锆蓝花灯由海晶石台阶与锆蓝花合成。"
+				"3.深海光线较暗，可通过夜视药水获得视野。"
+			]
+			id: "7860B83E2CDB2690"
+			rewards: [{
+				count: 8
+				id: "05D8BA2ABBAF8156"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				biome: "regions_unexplored:hyacinth_deeps"
+				icon: "regions_unexplored:hyacinth_flowers"
+				id: "617BA910D5DC8705"
+				title: "抵达锆蓝深海（Hyacinth Deeps）"
+				type: "biome"
+			}]
+			title: "闪烁之海"
+			x: -11.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r裂隙里长满棱光苔，晶簇从洞顶倒挂下来，光在晶体里折射出细碎的彩虹。"
+				"&b【特色物产】&r"
+				"1.&a棱光苔、棱光苔芽&r：裂隙地面的发光苔藓。"
+				"2.&a洞穴海索草&r：岩壁与地面生长的洞穴植物。"
+				"3.&a棱光晶簇&r：分大型、小型与悬挂三种形态，可采得棱光晶。"
+				"&b【代表生物】&r"
+				"1.&e&l蝙蝠&r&r（Minecraft）：在裂隙顶部活动。"
+				"2.&e&l发光鱿鱼&r&r（Minecraft）：在裂隙水域发光。"
+				"&b【玩法指引】&r"
+				"1.棱光晶簇分大型、小型与悬挂三种，开采可得棱光晶。"
+				"2.棱光苔与棱光苔芽铺在裂隙地面。"
+				"3.洞穴海索草生长在岩壁上。"
+			]
+			id: "060B36751B8CCAC0"
+			rewards: [{
+				count: 8
+				id: "6383D6DE0912F172"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				biome: "regions_unexplored:prismachasm"
+				icon: "regions_unexplored:prismarite_cluster"
+				id: "2E68A12718E76BE5"
+				title: "抵达虹晶洞穴"
+				type: "biome"
+			}]
+			title: "遇见彩虹"
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Nature's Spirit&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r紫藤从树冠一直垂到地面，风一吹整片林子里都是缓慢摆动的花帘，光线被滤成淡紫色。"
+				"&b【特色物产】&r"
+				"1.&a紫藤树原木、紫藤树苗&r：林中紫藤树。"
+				"2.&a蓝花紫藤、粉花紫藤、紫藤、白花紫藤&r：四种花色变种及其藤蔓。"
+				"3.&a莲花、莲梗&r：林中水面生长的莲花。"
+				"4.&a洞石&r：洞石崖上的石材。"
+				"5.&a高草&r：林下草被。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"2.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下活动。"
+				"&b【玩法指引】&r"
+				"1.紫藤藤蔓可攀爬，垂落的花帘会遮挡视线。"
+				"2.莲花生长在林间水面，可采集莲梗。"
+				"3.洞石崖沿林地边缘分布。"
+				"&b【备注】&r"
+				"1.螳螂虾、迷你莲、走路莲、花蟹也可在紫藤树林生成。"
+			]
+			id: "75E92EAE256A8D43"
+			rewards: [{
+				count: 8
+				id: "778DEE56A948EE6A"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				biome: "natures_spirit:wisteria_forest"
+				icon: "natures_spirit:purple_wisteria_vines"
+				id: "23721E07C7211D18"
+				title: "抵达紫藤树林"
+				type: "biome"
+			}]
+			title: "绽紫瀑布"
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			description: ["    将望远镜和玻璃板放入其中，并置入胶卷，记录下旅途中的美丽风景吧！"]
+			id: "26C5ECEE4A7FA6FF"
+			rewards: [
+				{
+					id: "6C09AFFF07728021"
+					item: "minecraft:spyglass"
+					type: "item"
+				}
+				{
+					id: "21BB7A7DAEF20AD4"
+					item: "minecraft:glass_pane"
+					type: "item"
+				}
+				{
+					id: "15BBB66BEB6F9542"
+					item: "terra_curio:energy_bar"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "5F777E94BCF475C1"
+				item: {
+					Count: 1
+					id: "exposure:camera"
+					tag: {
+						Active: 0b
+						Zoom: 18.0d
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26C5ECEE4A7FA6FF"]
+			id: "20068D41B52B187E"
+			rewards: [{
+				id: "4B8C178172FD7368"
+				item: "exposure:album"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "70BF931E4DA4B979"
+				item: "exposure:lightroom"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26C5ECEE4A7FA6FF"]
+			id: "1703D4FDBA2FEF3A"
+			rewards: [{
+				count: 2
+				id: "7BF636F496C5A181"
+				item: "exposure:color_film"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "1C642CB2F9BC4A4E"
+				item: "exposure:photograph_frame"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["26C5ECEE4A7FA6FF"]
+			id: "453A5018819D2E84"
+			rewards: [{
+				count: 2
+				id: "4C60BDEA78D37900"
+				item: "exposure:black_and_white_film"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "3F1DF7E4B0DF186E"
+				item: "exposure:aged_photograph"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26C5ECEE4A7FA6FF"]
+			id: "448838F83A327221"
+			rewards: [{
+				id: "478225352E9E64AE"
+				item: "exposure:color_film"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "34518328ED2308E0"
+				item: "exposure:black_and_white_film"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["26C5ECEE4A7FA6FF"]
+			id: "71B299F3E7686137"
+			rewards: [{
+				id: "76B70BA91664BC47"
+				item: "exposure:black_and_white_film"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "0DC6E5C894BFC222"
+				item: "exposure:color_film"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Biomes We've Gone&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r草浪一直铺到地平线，扁穗雀麦在风里弯成一片金绿，偶尔一棵孤树把影子拉得很长。"
+				"&b【特色物产】&r"
+				"1.&a扁穗雀麦、高扁穗雀麦&r：草原主体禾草。"
+				"2.&a草原灌木&r：低矮灌木。"
+				"3.&a花菱草&r：草原花丛。"
+				"4.&a白色马勃菌&r：可取得菌盖与孢子。"
+				"5.&a大型橡树、橡树&r：草原上的孤树。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在草原成群活动。"
+				"2.&e&l马、驴&r&r（Minecraft）：在开阔草地活动。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在洞穴与树荫下出现。"
+				"&b【玩法指引】&r"
+				"1.扁穗雀麦可徒手采集。"
+				"2.白色马勃菌可取得菌盖与孢子。"
+				"3.草原几乎无遮挡，孤树可作地标。"
+			]
+			disable_toast: true
+			id: "14D67CD1E2B484D3"
+			rewards: [{
+				id: "492E139D3237380D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "biomeswevegone:prairie"
+				icon: "biomeswevegone:tall_prairie_grass"
+				id: "1356E396463543AE"
+				title: "金色波浪"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Minecraft（原版）&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r樱花把山谷染成粉色，花瓣顺着温泉水汽飘，落进池子里打着转。"
+				"&b【特色物产】&r"
+				"1.&a樱花树、樱花原木、樱花树苗&r：山谷主体树种。"
+				"2.&a牡丹&r：樱花树下的花丛。"
+				"3.&a甘蔗&r：温泉边的水田。"
+				"4.&a睡莲&r：池面漂浮的莲叶。"
+				"5.&a浮灯&r：挂在樱花树间的灯笼。"
+				"6.&a发光地衣&r：岩壁与树上的发光地衣。"
+				"7.&a紫水晶晶洞、方解石&r：地下晶洞与温泉钙华。"
+				"&b【代表生物】&r"
+				"1.&e&l兔子、绵羊、狐狸&r&r（Minecraft）：在山谷草地活动。"
+				"2.&e&l熊猫&r&r（Minecraft）：在樱花林间出没。"
+				"3.&e&l蝙蝠&r&r（Minecraft）：在树荫与洞穴下出现。"
+				"4.&e&l发光鱿鱼&r&r（Minecraft）：在地下水中发光。"
+				"&b【玩法指引】&r"
+				"1.樱花原木可制樱花木板与樱花树苗。"
+				"2.浮灯挂在樱花树上，可采集。"
+				"3.紫水晶晶洞分布在地下岩层中。"
+			]
+			disable_toast: true
+			id: "68C110DF83AB55F3"
+			rewards: [{
+				id: "1C2296373637D270"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "minecraft:cherry_grove"
+				icon: "minecraft:pink_petals"
+				id: "3BBF7073267FB8CD"
+				title: "抵达樱花树林"
+				type: "biome"
+			}]
+			title: "落英缤纷"
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Spawn&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r巨大的蚁丘从地面隆起，四周被啃出细密的小径，落叶堆下不时有东西在动。"
+				"&b【特色物产】&r"
+				"1.&a蚁丘&r：地表隆起的巨大蚁巢。"
+				"2.&a腐木、腐木树桩&r：林间的朽木。"
+				"3.&a落叶堆&r：地面堆积的落叶。"
+				"&b【代表生物】&r"
+				"1.&e&l蚂蚁&r&r（Spawn）：在蚁丘与落叶堆间成群活动。"
+				"2.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在草地活动。"
+				"3.&e&l马、驴&r&r（Minecraft）：在开阔处活动。"
+				"&b【玩法指引】&r"
+				"1.蚁丘可挖开，内部为蚁巢结构。"
+				"2.腐木与腐木树桩可采集。"
+				"3.蚂蚁沿蚁丘周边的小径活动。"
+			]
+			disable_toast: true
+			id: "7370741E48EDAD05"
+			rewards: [{
+				id: "34475726ACE771E5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "spawn:ant_gardens"
+				icon: "spawn:anthill"
+				id: "463EB12D032992FB"
+				title: "抵达蚂蚁花园"
+				type: "biome"
+			}]
+			title: "千里之堤"
+			x: -11.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Spawn&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r退潮后的礁池一个挨一个，红藻在水里摇，小蟹横着从石缝里钻出来。"
+				"&b【特色物产】&r"
+				"1.&a潮池&r：礁石间积水的浅池。"
+				"2.&a红藻&r：潮池中生长的红色藻类。"
+				"3.&a冷岛巨石、小巨石&r：礁石与散落石块。"
+				"4.&a藻礁石、礁石&r：构成潮池的岩石。"
+				"5.&a泥&r：潮池底部的淤泥。"
+				"6.&a潮池花&r：潮池边缘的花。"
+				"&b【代表生物】&r"
+				"1.&e&l蜘蛛蟹&r&r（Spawn）：在礁石间横行。"
+				"2.&e&l热带鱼、鲑鱼&r&r（Minecraft）：在潮池水中游动。"
+				"3.&e&l溺尸&r&r（Minecraft）：在水中生成。"
+				"&b【玩法指引】&r"
+				"1.潮池水浅，可直接下水采集红藻。"
+				"2.藻礁石与礁石构成潮池边缘。"
+				"3.蜘蛛蟹在礁石缝隙间活动。"
+			]
+			disable_toast: true
+			id: "0E1FC3E4DC6F7AAB"
+			rewards: [{
+				id: "6943C5B655A74B3C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "spawn:tide_pool"
+				icon: "spawn:sea_bunny"
+				id: "3FC9380477491A39"
+				title: "抵达潮池"
+				type: "biome"
+			}]
+			title: "海水洼地"
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Spawn&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r黑色火山岩被海浪削出尖锐的棱角，热气从石缝里冒出来，岛上却长着成片的绿。"
+				"&b【特色物产】&r"
+				"1.&a日曜石&r：火山岩中的发光石材。"
+				"2.&a椰枣树、椰枣原木、椰枣串&r：岛上的椰枣树。"
+				"3.&a椰枣&r：椰枣串上的果实。"
+				"4.&a热带野花&r：岛上的花丛。"
+				"&b【代表生物】&r"
+				"1.&e&l海滨蟹&r&r（Spawn）：在海岸活动。"
+				"2.&e&l鬣蜥&r&r（Spawn）：在火山岩上晒太阳。"
+				"3.&e&l倒刺者&r&r（Spawn）：夜间生成。"
+				"4.&e&l热带鱼&r&r（Minecraft）：在近岸水中游动。"
+				"5.&e&l溺尸&r&r（Minecraft）：在水中生成。"
+				"&b【玩法指引】&r"
+				"1.椰枣串长在椰枣树上，可用投射物打落。"
+				"2.椰枣可食用，也可制成椰枣种子。"
+				"3.日曜石可在火山岩间采集。"
+			]
+			disable_toast: true
+			id: "2D228D0D6BFFBBB6"
+			rewards: [{
+				id: "5364708E81534A11"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "spawn:volcanic_island"
+				icon: "spawn:heliostone"
+				id: "166EC43FA149B280"
+				title: "抵达火山岛"
+				type: "biome"
+			}]
+			title: "热土新生"
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Minecraft（原版）&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r海面浮着断裂的冰盖，水下是深不见底的蓝黑，冰层下面偶尔传来鲸歌一样的回响。"
+				"&b【特色物产】&r"
+				"1.&a浮冰、蓝冰、冰&r：海面冰盖。"
+				"2.&a鲑鱼&r：寒冷水域的鱼群。"
+				"3.&a墨囊&r：鱿鱼掉落。"
+				"&b【代表生物】&r"
+				"1.&e&l北极熊&r&r（Minecraft）：在冰盖上行走。"
+				"2.&e&l鲑鱼、鱿鱼&r&r（Minecraft）：在冷水中游动。"
+				"3.&e&l溺尸&r&r（Minecraft）：在水下生成。"
+				"4.&e&l发光鱿鱼&r&r（Minecraft）：在深水中发光。"
+				"&b【玩法指引】&r"
+				"1.冰盖可凿开，下方即深水。"
+				"2.水下光线较暗，可通过夜视药水获得视野。"
+				"3.蓝冰可在冰面上滑行。"
+				"&b【备注】&r"
+				"1.冰雪迷阵（Aquamirae）也可在深层冰冻海洋生成。"
+			]
+			id: "7EA96534575D5FBF"
+			rewards: [{
+				id: "1BF843CB279B07A5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "minecraft:deep_frozen_ocean"
+				icon: "minecraft:packed_ice"
+				id: "404E4B8E03B37D22"
+				title: "抵达冰冻深海"
+				type: "biome"
+			}]
+			title: "极地史诗"
+			x: -9.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Regions Unexplored&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r桉树细高的树干泛着灰白，树冠稀疏，林下灌木却密得插不进脚，红火球花像一簇簇小火焰。"
+				"&b【特色物产】&r"
+				"1.&a桉树原木、桉树树苗、桉树树叶、桉树枝&r：林地主体树种。"
+				"2.&a小型桉树&r：低矮的桉树变种。"
+				"3.&a红火球花&r：林间成簇的红花。"
+				"4.&a海芋&r：林下大叶植物。"
+				"5.&a桉树灌木、灌木&r：林下密集灌木。"
+				"&b【代表生物】&r"
+				"1.&e&l绵羊、猪、鸡、牛&r&r（Minecraft）：在林间草地活动。"
+				"2.&e&l鹦鹉、豹猫&r&r（Minecraft）：在树冠与灌木间出没。"
+				"&b【玩法指引】&r"
+				"1.桉树原木与树苗可在林地获取。"
+				"2.林下灌木密集，穿行需要清理。"
+				"3.红火球花成簇生长在林间。"
+				"&b【备注】&r"
+				"1.弹弹蜥蜴也可在桉树林生成。"
+			]
+			disable_toast: true
+			id: "621C69AC70081236"
+			rewards: [{
+				id: "52ADA26CEA341511"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				biome: "regions_unexplored:eucalyptus_forest"
+				icon: "regions_unexplored:eucalyptus_log"
+				id: "3E7C59C6F9927756"
+				title: "抵达桉树林"
+				type: "biome"
+			}]
+			title: "彩虹桉林"
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Minecraft（原版）&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r红沙与陶瓦被水切成一层层刀锋般的山脊，日头下整片地貌像烧红的铁。"
+				"&b【特色物产】&r"
+				"1.&a红沙&r：恶地表层沙。"
+				"2.&a陶瓦、染色陶瓦&r：山脊分层中的陶瓦。"
+				"3.&a金矿石&r：恶地矿脉。"
+				"4.&a仙人掌、枯灌木&r：旱地植被。"
+				"5.&a红砂岩&r：恶地岩层。"
+				"&b【代表生物】&r"
+				"1.&e&l蝙蝠&r&r（Minecraft）：在洞穴与岩缝中出现。"
+				"2.&e&l蜘蛛、骷髅、苦力怕&r&r（Minecraft）：夜间生成。"
+				"&b【玩法指引】&r"
+				"1.陶瓦按层分布，可挖取多种颜色。"
+				"2.金矿石可在恶地矿脉中开采。"
+				"3.地表缺水，仙人掌与枯灌木稀疏分布。"
+				"&b【备注】&r"
+				"1.颤栗兽、食尸鬼、气球鼠、绽花怕也可在恶地生成。"
+			]
+			disable_toast: true
+			id: "49B523DD7EC63669"
+			rewards: [{
+				id: "48EB2CBE2028EAB9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "minecraft:badlands"
+				icon: "minecraft:dead_bush"
+				id: "0F54C49D641AD675"
+				title: "抵达恶地"
+				type: "biome"
+			}]
+			title: "沟壑纵横"
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Minecraft（原版）&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r洞顶垂下发光浆果藤，苔藓铺满地面，杜鹃花丛从岩缝里探出来，整座洞穴像一座地下花园。"
+				"&b【特色物产】&r"
+				"1.&a发光浆果&r：洞顶藤蔓上的发光果实。"
+				"2.&a苔藓块、苔藓地毯&r：洞穴地面覆盖层。"
+				"3.&a杜鹃花丛、盛开的杜鹃花丛&r：岩缝中的花丛。"
+				"4.&a洞穴藤蔓&r：垂下的藤蔓。"
+				"5.&a黏土、繁茂洞穴黏土&r：洞穴水池底部。"
+				"&b【代表生物】&r"
+				"1.&e&l美西螈&r&r（Minecraft）：在洞穴水中游动。"
+				"2.&e&l热带鱼&r&r（Minecraft）：在洞穴水池成群。"
+				"3.&e&l发光鱿鱼&r&r（Minecraft）：在水中发光。"
+				"4.&e&l蝙蝠&r&r（Minecraft）：在洞顶活动。"
+				"&b【玩法指引】&r"
+				"1.发光浆果可食用，也可用于照明。"
+				"2.美西螈可用铁桶捕获。"
+				"3.苔藓块可用骨粉催生。"
+				"&b【备注】&r"
+				"1.怒目怪也可在繁茂洞穴生成。"
+			]
+			disable_toast: true
+			icon: "minecraft:tall_grass"
+			id: "1454005C928D5212"
+			rewards: [{
+				id: "63F421F396CA22E6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				icon: "minecraft:glow_berries"
+				id: "38BBD1A22A0A78E8"
+				title: "抵达繁茂洞穴"
+				type: "biome"
+			}]
+			title: "别有洞天"
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&b【群系隶属模组】&r&9 Minecraft（原版）&r"
+				"&b【维度】&r&4主世界&r"
+				"&b【群系特征】&r巨型蘑菇撑着红白伞盖，菌丝铺成一片灰白，连空气里都带着潮湿的孢子味。"
+				"&b【特色物产】&r"
+				"1.&a红色巨型蘑菇、棕色巨型蘑菇&r：岛上的巨型蘑菇。"
+				"2.&a蘑菇方块、蘑菇柄&r：巨型蘑菇的构成方块。"
+				"3.&a菌丝&r：岛屿地表方块。"
+				"4.&a蘑菇&r：地面和小型蘑菇。"
+				"5.&a蘑菇煲&r：由两种蘑菇合成。"
+				"&b【代表生物】&r"
+				"1.&e&l哞菇&r&r（Minecraft）：在菌丝上活动，可用碗取得蘑菇煲。"
+				"2.&e&l蝙蝠&r&r（Minecraft）：在洞穴与蘑菇伞盖下出现。"
+				"&b【玩法指引】&r"
+				"1.巨型蘑菇可用剪刀或斧头分解为蘑菇方块。"
+				"2.对哞菇使用碗可取得蘑菇煲。"
+				"3.菌丝上不会生成其他被动生物。"
+				"&b【备注】&r"
+				"1.蘑菇君、蘑菇兔也可在蘑菇岛生成。"
+			]
+			disable_toast: true
+			id: "7CF78F2D914AA2C2"
+			rewards: [{
+				id: "2605E21790E9EC78"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				icon: "minecraft:mycelium"
+				id: "469C8F2CCB1C2CCF"
+				title: "抵达蘑菇岛"
+				type: "biome"
+			}]
+			title: "菌丝温床"
+			x: -11.0d
+			y: -0.5d
+		}
+	]
+	title: "奇妙生态"
+}

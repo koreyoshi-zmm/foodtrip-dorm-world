@@ -1,0 +1,247 @@
+
+{
+	"content": {
+
+		"butcher_obj_chicken": {
+			"type": "item",
+			"content": "farmersdelight:chicken_cuts",
+			"amount": {
+				"min": 2,
+				"max": 32
+			},
+			"unitWorth": 70
+		},
+
+		"butcher_obj_porkchop": {
+			"type": "item",
+			"content": "farmersdelight:bacon",
+			"amount": {
+				"min": 2,
+				"max": 32
+			},
+			"unitWorth": 200
+		},
+
+		"butcher_obj_rabbit": {
+			"type": "item",
+			"content": "kaleidoscope_cookery:raw_cut_small_meats",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 70
+		},
+
+		"butcher_obj_smoker": {
+			"type": "item",
+			
+			"content": "farmersdelight:ham",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 250
+		},
+
+		"butcher_obj_mutton": {
+			"type": "item",
+			
+			"content": "farmersdelight:mutton_chops",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 145
+		},
+
+		"butcher_obj_beef": {
+			"type": "item",
+			
+			"content": "farmersdelight:minced_beef",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 100
+		},
+
+		"butcher_obj_small_turtle_meat": {
+			"type": "item",
+			
+			"content": "aquaculturedelight:small_turtle_meat",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 200
+		},
+		
+  "butcher_obj_land_no_1": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "farmers_spell:energized_candy",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1500
+  },
+  "butcher_obj_pack_of_guang_s": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "farmers_spell:wine_rice",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 2500
+  },
+  "butcher_obj_poison_rum": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "farmers_spell:ink_beer",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1500
+  },
+  "butcher_obj_lucky_cactus": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "farmers_spell:catacombs_wine",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1500
+  },
+  "butcher_obj_fly_whiskey": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "brewery:whiskey_lilitusinglemalt",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1500
+  },
+  "butcher_obj_ferry_whiskey": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "kaleidoscope_world_liquor:maotai",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1000
+  },
+  "butcher_obj_blazewhiskey": {
+    "type": "item",
+    "rarity": "UNCOMMON",
+    "timeMult": 10.0,
+    "content": "kaleidoscope_world_liquor:lafite_1982",
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 1500
+  },
+
+		"butcher_obj_dinosaur_chop": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"timeMult": 10.0,
+			"content": "alexscaves:dinosaur_chop",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 6000,
+			"weightMult": 0.1
+		},
+
+		"butcher_obj_chicken_nugget": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"timeMult": 10.0,
+			"content": "additionaladditions:chicken_nugget",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1500
+		},
+
+		"butcher_obj_manga_meat": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"timeMult": 10.0,
+			"content": "legendary_delicacies:fried_spiky_bug",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 3000
+		},
+
+		"butcher_obj_fried_chicken_leg": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"timeMult": 10.0,
+			"content": "kaleidoscope_world_liquor:kwas_chlebowy",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		},
+
+		"butcher_obj_chunky_smoked_salmon": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"timeMult": 10.0,
+			"content": "species:cracked_wraptor_egg",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000
+		},
+
+		"doodle_pillager": {
+			"type": "entity",
+			"rarity": "UNCOMMON",
+			"timeMult": 30.0,
+			"content": "mischief_illagers:doodle_pillager",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"weightMult": 0.1
+		},
+
+		"royale_zombie": {
+			"type": "entity",
+			"rarity": "RARE",
+			"timeMult": 30.0,
+			"content": "royalvariations:royal_zombie",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"weightMult": 0.1
+		}
+
+	}
+
+
+}

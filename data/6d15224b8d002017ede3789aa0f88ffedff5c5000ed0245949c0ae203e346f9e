@@ -1,0 +1,21 @@
+{
+  "type": "toward_deeper_abyss:fermenting",
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "enigmaticlegacy" },
+    { "type": "forge:mod_loaded", "modid": "enigmaticdelicacy" }
+  ],
+  "ingredients": [
+    { "item": "toward_deeper_abyss:astral_flower", "count": 1 },
+    { "item": "toward_deeper_abyss:chenxing_dew", "count": 2 },
+    { "item": "enigmaticdelicacy:astral_fruit_slice", "count": 3 },
+    { "item": "toward_deeper_abyss:astral_goblet", "count": 1 },
+    { "item": "enigmaticdelicacy:astral_leaf", "count": 3 }
+  ],
+  "catalyst": { "item": "enigmaticlegacy:astral_dust" },
+  "results": [
+    { "item": "toward_deeper_abyss:starry_vintage", "count": 1, "weight": 1 }
+  ],
+  "time": 300,
+  "fluid": "",
+  "fluid_amount": 0
+}

@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:blue_mogmoss"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:mogmoss_slice",
+      "count": 2
+    },
+	{
+      "item": "minecraft:cyan_dye",
+      "count": 1,
+      "chance": 0.33
+    }
+  ],
+  "sound": "minecraft:block.grass.break",
+  "tool":
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

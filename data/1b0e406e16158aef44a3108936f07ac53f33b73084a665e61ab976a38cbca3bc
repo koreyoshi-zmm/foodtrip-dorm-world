@@ -1,0 +1,2392 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "295A657C147BFEFC"
+	group: "62F43E3FAF2D030C"
+	icon: "farmers_spell:foodgeist_seasoning"
+	id: "295A657C147BFEFC"
+	images: [
+		{
+			height: 9.0d
+			image: "starcatcher:textures/gui/guide/background/background_last_page.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			height: 14.0d
+			image: "ftb:textures/issbookshelf.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: 11.75d
+			y: 16.0d
+		}
+		{
+			height: 16.0d
+			image: "ftb:textures/isscenter.png"
+			order: -1
+			rotation: 0.0d
+			width: 16.0d
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			height: 9.0d
+			image: "herbalbrews:block/cauldron_top"
+			rotation: 0.0d
+			width: 9.0d
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			height: 14.0d
+			image: "ftb:textures/issbookshelf.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: -7.25d
+			y: 16.0d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "6BC99CE97E5FC9B3"
+			linked_quest: "2D426DF3251E93A4"
+			shape: "none"
+			x: -3.75d
+			y: 3.0d
+		}
+		{
+			id: "591AF6A504BD8ECB"
+			linked_quest: "523094283D269673"
+			x: 2.0d
+			y: 15.5d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"{image:ftb:textures/iss0.png width:200 height:130 align:center}"
+				"    在上方格子放入&6法术书&r，下方放入法术卷轴，点击中间的羽毛笔按钮，在右侧选择要写入的槽位，即可将该法术写入法术书。"
+				"    在右侧选择已经写入法术的槽位，可将对应的法术卷轴再取下来，并清空该槽位。"
+			]
+			id: "3490307075D957F5"
+			subtitle: "用于编辑玩家的法术书内含的法术"
+			tasks: [{
+				id: "3D93D26755EF0A72"
+				item: "irons_spellbooks:inscription_table"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"516171D24F2B9870"
+				"5CE9060391A958FC"
+			]
+			description: [
+				"1.左侧槽位放置&a墨水&r，墨水的品质决定了卷轴的品质，撰写出来的法术的等级将会是该品质中最低的。"
+				"2.中间槽位放置&b纸&r，右侧槽位则放置法术流派对应的&6核心素材&r。"
+				"{image:ftb:textures/iss3.png width:200 height:150 align:center}"
+				"3.放置核心素材后，会显示出可撰写的法术。部分法术可能会显示问号图样，可尝试使用更高等级的墨水来撰写。"
+				"                                     &n点击右下角查看下一页：法术的释放"
+				"{@pagebreak}"
+				"&l&a法术的释放"
+				"法术共有&l四种&r释放方式："
+				"1.&a&l直接释放&r&r：手持&b法术卷轴&r右键释放（一次性）"
+				"2.&d&l法术书释放&r&r：装备&b法术书&r后，&d按V（默认施法键）&r释放，&d按R&r切换法术"
+				"3.&6&l法杖释放&r&r：装备&b法术书&r后，&d手持法杖右键&r即可释放，&d按R&r切换法术"
+				"4.&e&l法术注入&r&r：手持注入了法术的武器，&d按V（默认施法键）&r释放"
+				""
+				"    &7提示：JEI 中每个法术卷轴只展示&d最高等级&7的合成配方，其余等级以此类推。"
+				"{ \"text\": \"如何将法术注入武器？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"74A3B6C81AD78EF1\" } }"
+			]
+			id: "56B42763072A4F4A"
+			rewards: [{
+				id: "31262F1D6283C722"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "制作法术卷轴"
+			tasks: [{
+				id: "579CC725B45A04AC"
+				item: "irons_spellbooks:scroll_forge"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"{image:ftb:textures/iss2.png width:160 height:150 align:center}"
+				"使用对应等级的墨水来升级法术卷轴"
+				"    &7提示：JEI 中奥术铁砧的升级配方只展示&d最高等级&7一档，低等级以此类推。"
+				"{image:ftb:textures/iss1.png width:160 height:130 align:center}"
+				"    可以将&d法术卷轴&r敲在武器上（法术注入）；使用&d忏悔石&r将武器上的法术消除。"
+				"    使用&d升级法球&r进行盔甲/法杖的强化，有强化次数上限。"
+				"{@pagebreak}"
+			]
+			id: "74A3B6C81AD78EF1"
+			subtitle: "升级法术卷轴，也可将法术卷轴敲在武器上"
+			tasks: [{
+				id: "23A0151BED2DB12E"
+				item: "irons_spellbooks:arcane_anvil"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1459B387E32989C7"]
+			description: [
+				"    墨水是&l制作、升级&r法术卷轴的关键材料。"
+				"    在制作法术卷轴前，准备好充足的墨水！"
+				"    &7提示：JEI 中每个法术卷轴只展示&d最高等级&7的合成配方，其余等级以此类推。"
+			]
+			id: "516171D24F2B9870"
+			rewards: [{
+				id: "24DBF267AB87E023"
+				type: "xp"
+				xp: 100
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "3C7F9F1D3A336270"
+				type: "checkmark"
+			}]
+			title: "基础材料"
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			id: "03A9A65268784451"
+			shape: "none"
+			size: 1.5d
+			subtitle: "在各类战利品箱中均可找到，流浪商人也可能会出售"
+			tasks: [{
+				id: "3DAF25806E665B4A"
+				item: "irons_spellbooks:common_ink"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			id: "115CE2A869031F40"
+			shape: "none"
+			size: 1.5d
+			subtitle: "在各类战利品箱中均可找到，流浪商人也可能会出售"
+			tasks: [{
+				id: "66D7908555709BA1"
+				item: "irons_spellbooks:uncommon_ink"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"击败Boss&d薄暮之锋，罗莎琳&r之后掉落16个"
+				"也可通过厨锅烹饪制取：&b水瓶+任意海洋作物"
+			]
+			id: "0AF06C04E7D8446E"
+			shape: "none"
+			size: 1.5d
+			subtitle: "在各类战利品箱中均可找到，流浪商人也可能会出售"
+			tasks: [{
+				id: "691BA490ECC2736B"
+				item: "irons_spellbooks:rare_ink"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"击败Boss&d薄暮之锋，罗莎琳&r之后获取&d暮光紫罗兰&r，在灌注室&d灌注稀有墨水&r即可制取"
+				"{ \"text\": \"点击跳转-薄暮之锋，罗莎琳\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"74A75E06C22A8B18\" } }"
+			]
+			id: "02F3F59AD69CE1A5"
+			shape: "none"
+			size: 1.5d
+			subtitle: "在各类战利品箱中均可找到，流浪商人也可能会出售"
+			tasks: [{
+				id: "6A2ADE1E72773FCC"
+				item: "irons_spellbooks:epic_ink"
+				type: "item"
+			}]
+			title: "<grad from=F0A0FF to=C060FF>史诗墨水"
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"可在星辰发酵罐处由史诗墨水制取，需要&d紫水晶碎片&r（作为催化剂）和&6任意远古作物&r（材料）"
+				"{ \"text\": \"点击跳转-星辰发酵罐\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5D099AFCFEB2F032\" } }"
+			]
+			id: "70607E61F3DF8D11"
+			shape: "none"
+			size: 1.5d
+			subtitle: "在各类战利品箱中均可找到，流浪商人也可能会出售"
+			tasks: [{
+				id: "5C8543487A46504E"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>传说墨水"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1459B387E32989C7"]
+			description: [
+				"    每个法术都有其流派，法术的流派决定了其&a特性及伤害类型&r，以及受到的对应流派的&a法术强度加成&r。"
+				"    每个法术流派都有对应的&c&l核心素材&r&r，这些标志可以用于制作对应学派的物品，也可以用于在&b卷轴撰写台&r上撰写对应流派的法术卷轴。"
+				"    目前整合包内共有&c15种法术流派&r。"
+			]
+			id: "5CE9060391A958FC"
+			rewards: [{
+				id: "06738AA99229A11F"
+				type: "xp"
+				xp: 100
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "5FD727EBD4396606"
+				title: "法术流派"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["56B42763072A4F4A"]
+			id: "66A61E6D8FE77864"
+			rewards: [{
+				id: "067D2A6C617BFBA5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "415DA94A5577B99B"
+				title: "法术书"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			description: ["击杀烈焰人获取（下界）"]
+			id: "7ADCC6B033EDF6DC"
+			shape: "none"
+			size: 1.5d
+			subtitle: "伤害和持续伤害"
+			tasks: [{
+				id: "2C1816902440AFC8"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			title: "&c炽焰流派"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			description: ["击杀流浪者获取（寒冷群系）"]
+			id: "6ED0F911C570D4BA"
+			shape: "none"
+			size: 1.5d
+			subtitle: "伤害和群体控制"
+			tasks: [{
+				id: "5876EA99B1B2DBB4"
+				item: "irons_spellbooks:frozen_bone"
+				type: "item"
+			}]
+			title: "&b冰霜流派"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			description: ["对闪电苦力怕使用玻璃瓶"]
+			id: "579D33A0D7ACAACE"
+			shape: "none"
+			size: 1.5d
+			subtitle: "单体爆发"
+			tasks: [{
+				id: "2FBADDE1C74A61F8"
+				item: "irons_spellbooks:lightning_bottle"
+				type: "item"
+			}]
+			title: "&3雷霆流派"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "3740A26B0C358BC6"
+			shape: "none"
+			size: 1.5d
+			subtitle: "恢复和增益"
+			tasks: [{
+				id: "5E34EC19C14A9796"
+				item: "irons_spellbooks:divine_pearl"
+				type: "item"
+			}]
+			title: "&e神圣流派"
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			description: ["击杀末影人获取"]
+			id: "2B26A065875785BE"
+			shape: "none"
+			size: 1.5d
+			subtitle: "群体伤害和机动性"
+			tasks: [{
+				id: "253D25DB7FC3E91A"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "&9末影流派"
+			x: 7.5d
+			y: 0.75d
+		}
+		{
+			description: ["熔炼活物获取"]
+			id: "78A6307DAC2CFA73"
+			shape: "none"
+			size: 1.5d
+			subtitle: "邪恶法术和强化自身"
+			tasks: [{
+				id: "113E410D7DB33869"
+				item: "irons_spellbooks:blood_vial"
+				type: "item"
+			}]
+			title: "&4猩红流派"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			description: ["挖矿或村民交易获取"]
+			hide_until_deps_complete: false
+			id: "2A5911950F4F0B3C"
+			shape: "none"
+			size: 1.5d
+			subtitle: "攻防法术和实用法术"
+			tasks: [{
+				id: "0C5A3E73509B888B"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "唤魔流派"
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			description: ["成熟的马铃薯有小概率额外掉落 1 个毒马铃薯"]
+			id: "1EDE068BE8AD67B6"
+			shape: "none"
+			size: 1.5d
+			subtitle: "减益效果和元素法术"
+			tasks: [{
+				id: "5DAFEF6C1EEF3B0D"
+				item: "minecraft:poisonous_potato"
+				type: "item"
+			}]
+			title: "&a自然流派"
+			x: 9.0d
+			y: 0.75d
+		}
+		{
+			description: [
+				"从远古城市的箱子内获取，也可在商店购买"
+				"此流派法术&c需要解锁&r"
+				"在&b远古城市&r的战利品箱中获取&a远古知识碎片&r，合成为&b邪术手稿&r方可逐步解锁邪术。"
+			]
+			hide_until_deps_complete: false
+			id: "75D9559222F92485"
+			shape: "none"
+			size: 1.5d
+			subtitle: "古老神秘的法术"
+			tasks: [{
+				id: "534502DCD534BB88"
+				item: "minecraft:echo_shard"
+				type: "item"
+			}]
+			title: "&8邪术流派"
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"击杀珊瑚傀儡获得（在利维坦被首次击杀后，在任意海洋类生物群系中稀有地自然生成，也可在【商店-虹彩密域】购买）"
+				"{ \"text\": \"点击跳转-利维坦\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4273EBBB0B3A5BCA\" } }"
+			]
+			id: "7BE9B5F49621C753"
+			shape: "none"
+			size: 1.5d
+			subtitle: "来自渊海的强大力量"
+			tasks: [{
+				id: "4C933C0ECB05F978"
+				item: "cataclysm:crystallized_coral"
+				type: "item"
+			}]
+			title: "<neon><grad from=00F2FE to=4FACFE>深渊流派"
+			x: 11.25d
+			y: -1.0d
+		}
+		{
+			description: [
+				"挖矿获取"
+				"此流派法术&c需要解锁&r"
+				"击败Boss先驱者，获得奇怪的光盘，将其放在物品栏即可解锁该派系所有法术。"
+			]
+			id: "71400E2DE636FBF3"
+			shape: "none"
+			size: 1.5d
+			subtitle: "召唤机械造物与强化"
+			tasks: [{
+				id: "37E9C50B16E90D07"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			title: "&5<shake a=0.3 f=1.5>械术流派"
+			x: 11.25d
+			y: 0.75d
+		}
+		{
+			description: ["为食灵提供本模组的非食材食物后，当食灵满意时给予2个（查找本模组物品：在jei下方搜索框内输入@+模组名，此处即为@farmersspell）"]
+			id: "0D3A9AC9BFC418C8"
+			shape: "none"
+			size: 1.5d
+			subtitle: "厨神的技艺"
+			tasks: [{
+				id: "75C43035CDB5D3E4"
+				item: "farmers_spell:foodgeist_seasoning"
+				type: "item"
+			}]
+			title: "&6<wave a=0.3 f=2>饕魔流派"
+			x: 11.25d
+			y: 2.5d
+		}
+		{
+			description: [
+				"由BOSS破碎脚本(THE BROKENSCRIPT)的掉落物合成。"
+				"{ \"text\": \"点击跳转-破碎脚本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"693D7D247FFD374E\" } }"
+			]
+			id: "39C6DEF7D28B6174"
+			shape: "none"
+			size: 1.5d
+			subtitle: "&kdffdsd&r&kdffdsd&r"
+			tasks: [{
+				id: "385F2C814F594567"
+				item: "bielgg_spells:unstable_rune"
+				type: "item"
+			}]
+			title: "<grad from=E100FF to=7F00FF><glitch>不稳定流派"
+			x: 14.25d
+			y: -1.0d
+		}
+		{
+			description: [
+				"击杀界域守卫/遗迹歼灭者/遗迹撼地者获得"
+				"{ \"text\": \"点击跳转-界域守卫\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6120F8A0B7651373\" } }"
+			]
+			id: "7DA39AEDDC2C8A18"
+			shape: "none"
+			size: 1.5d
+			subtitle: "广域毁灭的古代科技"
+			tasks: [{
+				id: "6209172D07E7738D"
+				item: "eeeabsmobs:ancient_drive_crystal"
+				type: "item"
+			}]
+			title: "&d<fade a=0.6 f=1.5>遗迹流派"
+			x: 14.25d
+			y: 0.75d
+		}
+		{
+			description: ["击杀流焰重炮、飘荡魔眼（末地，湮灭空间站）获得，也可合成获取"]
+			id: "64A3F694EDDE5A04"
+			shape: "none"
+			size: 1.5d
+			subtitle: "搜索，歼灭"
+			tasks: [{
+				id: "6AE0F2914DA7BEEC"
+				item: "legendary_monsters:bottle_of_annihilation"
+				type: "item"
+			}]
+			title: "<grad from=11998E to=38EF7D><shake a=0.3 f=1.5>湮灭流派"
+			x: 14.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["56B42763072A4F4A"]
+			description: ["    &d法术强度&r是对于法师来说最重要的属性，决定了你施放法术的强度，提升&d法术强度&r至关重要。"]
+			id: "5AA21940ECED0C1A"
+			rewards: [{
+				id: "094060C92DC25CF3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "644F251440A7698A"
+				title: "装备与升级"
+				type: "checkmark"
+			}]
+			title: "强化、注入与法杖"
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"    使用水桶或四瓶水可将炼金锅装满，此时："
+				""
+				"&l熬煮猩红精华&r"
+				"将生物推入其中会生成&4血&r。使用玻璃瓶右击收集可获得&c猩红精华&r。"
+				""
+				"&l酿造冰霜毒液&r"
+				"每往炼金锅中放入1个&b冰霜尖牙&r，可将四分之一的水转化为冰霜毒液。使用玻璃瓶右击收集可获得&3冰霜毒液瓶&r。"
+				""
+				"&l酿造永恒浆液&r"
+				"每往炼金锅中放入1块&9回响碎片&r，可将四分之一的平凡的药水转化为永恒浆液。使用玻璃瓶右击收集可获得&e永恒浆液&r。"
+				""
+				"&l合成血腥羊皮纸&r"
+				"装满血时，可将&6疣猪皮&r转化为&c血腥羊皮纸&r。"
+				""
+				"&l法术卷轴还原为墨水&r"
+				"将&b法术卷轴&r放入，法术卷轴会消耗并有50%的概率生成对应品质&d墨水&r，成功时伴随液体颜色变浓。使用玻璃瓶可取出墨水。"
+				""
+				"&l升级墨水"
+				"四瓶低阶药水+对应材料可升级为更高级的墨水。部分墨水还有其独特的额外配方。"
+			]
+			id: "2CED4BC828D11589"
+			shape: "none"
+			size: 3.0d
+			subtitle: "用于炼制药剂、制作墨水及特殊合成"
+			tasks: [{
+				id: "6E611870C0DAE2DA"
+				item: "irons_spellbooks:alchemist_cauldron"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["56B42763072A4F4A"]
+			id: "5C41263E8B8BFE55"
+			size: 2.0d
+			tasks: [{
+				id: "3848AE9C603EEB1A"
+				title: "共鸣"
+				type: "checkmark"
+			}]
+			title: "<rainb f=0.5>共鸣"
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			description: [
+				"    魔法路线中常见且重要的材料。它可以在本模组中的结构中找到，也可以通过击杀&b亡灵术士&r掉落；击败Boss&d暗夜巫妖&r后即可在商店购买。使用奥术源质和铜锭/羊毛即可合成&d奥术锭/布匹&r。"
+				"{ \"text\": \"点击跳转-暗夜巫妖\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2A0E98EDE54892E9\" } }"
+			]
+			icon: "irons_spellbooks:arcane_essence"
+			id: "70EFC2833EAD5F73"
+			shape: "none"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5DA8534113001F93"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					id: "0DFE1926271DBF39"
+					item: "irons_spellbooks:arcane_ingot"
+					type: "item"
+				}
+				{
+					id: "15D2E742CC58F93C"
+					item: "irons_spellbooks:magic_cloth"
+					type: "item"
+				}
+			]
+			title: "奥术源质"
+			x: -6.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3D1549FF813CC8FF"]
+			description: ["合成获取"]
+			id: "29520E2C3479147E"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "40B736B8543BEAAA"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:netherite_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 15.0d
+		}
+		{
+			description: ["合成获取"]
+			id: "3F7BBF750FA087F8"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "33F52C04C91161EA"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:diamond_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 15.0d
+		}
+		{
+			description: ["合成获取"]
+			id: "1A76CC17DBB2924C"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "1EC45D9CDFD1ABFB"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:gold_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 8
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "4662C7B449CD077A"
+			shape: "irontier"
+			subtitle: "普通"
+			tasks: [{
+				id: "2EB10E8257392BF4"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:iron_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 6
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "5A8E144AFFC62384"
+			shape: "irontier"
+			subtitle: "普通"
+			tasks: [{
+				id: "70BFA3CD0DC25AC0"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:copper_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 5
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 13.5d
+		}
+		{
+			description: ["在古城中搜刮获取"]
+			id: "3D1549FF813CC8FF"
+			shape: "gear"
+			tasks: [{
+				id: "0435ED2F0FA884E7"
+				item: "irons_spellbooks:ruined_book"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 9.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3D1549FF813CC8FF"]
+			description: ["合成获取"]
+			id: "543FD032BA57FD5C"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "1D3F062A9891429D"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:ice_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3D1549FF813CC8FF"]
+			description: ["合成获取"]
+			id: "0628A730AE54F1BF"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "5D5F6F64E8D5567F"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:cursed_doll_spell_book"
+					tag: {
+						"irons_spellbooks:affinity_data": {
+							bonuses: {
+								"irons_spellbooks:blood_slash": 1
+								"irons_spellbooks:blood_step": 1
+							}
+						}
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3D1549FF813CC8FF"]
+			description: ["击败Boss末影龙掉落材料，合成获取"]
+			id: "5DD2892303983358"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "3EE24E58FAAD770C"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:dragonskin_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["3D1549FF813CC8FF"]
+			description: ["击败Boss利维坦掉落材料，合成获取"]
+			id: "58FE31DBB69AF566"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "4235F8119C8ECBAC"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:abyss_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["29520E2C3479147E"]
+			description: ["击败Boss监守者掉落材料，合成获取"]
+			id: "75CB30BF3A3F9EF0"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "3050CD4C7FAEF913"
+				item: {
+					Count: 1
+					id: "darkermagic:volume_of_the_deep"
+					tag: {
+						"irons_spellbooks:affinity_data": {
+							bonuses: {
+								"irons_spellbooks:sculk_tentacles": 1
+								"irons_spellbooks:sonic_boom": 1
+							}
+						}
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["29520E2C3479147E"]
+			description: ["击败Boss咒翼灵骸掉落材料，合成获取"]
+			id: "246EB03C76E30EAE"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "3535F8B2DEEB3167"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:codex_of_malice_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["29520E2C3479147E"]
+			description: ["击败Boss先驱者掉落材料，合成获取"]
+			id: "26E73FB2129A7AB9"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "058A21C38EA255B5"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:disc_driver"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 15
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3F7BBF750FA087F8"]
+			description: ["击败Boss界域守卫掉落材料，合成获取"]
+			id: "2EC68E240D732837"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "6E238230283C38BB"
+				item: {
+					Count: 1
+					id: "bielgg_spells:tome_of_relics"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3F7BBF750FA087F8"]
+			description: ["击败Boss破碎脚本掉落材料，合成获取"]
+			id: "618BC636D5B74243"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "1E47CF2F22DDA581"
+				item: {
+					Count: 1
+					id: "bielgg_spells:unstable_spellbook"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 8
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 16.0d
+		}
+		{
+			description: ["由烈焰人低概率掉落"]
+			id: "0876CD1255A01112"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "6AA48D787E6F0205"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:blaze_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["0876CD1255A01112"]
+			description: ["击败Boss焰魔掉落材料，合成获取"]
+			id: "63C221206AB3435A"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "0FA1BCD389146D85"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:ignis_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 19.5d
+		}
+		{
+			description: ["击杀亡灵类怪物极低概率掉落。地牢战利品箱中有低概率开出"]
+			id: "253384A0CD1B412D"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "023339C8C2316600"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:rotten_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 8
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["253384A0CD1B412D"]
+			description: ["合成获取"]
+			id: "6A524B6A13ED2D09"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "499AC04911B800C5"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:druidic_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 18.5d
+		}
+		{
+			description: ["击败死者之王获取"]
+			id: "1EEF2ABA42945C58"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "6334C526C1237B3B"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:necronomicon_spell_book"
+					tag: {
+						"irons_spellbooks:affinity_data": {
+							bonuses: {
+								"irons_spellbooks:raise_dead": 2
+							}
+						}
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "irons_spellbooks:blood_slash"
+									index: 0
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blood_step"
+									index: 1
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:ray_of_siphoning"
+									index: 2
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blaze_storm"
+									index: 3
+									level: 5
+									locked: 1b
+								}
+							]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 13.5d
+		}
+		{
+			description: ["击败湮灭构造体获取"]
+			id: "3FE27E60BA023C97"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "0AD7A8AF0AB36F94"
+				item: {
+					Count: 1
+					id: "legendary_spellbooks:annihilators_protocol"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "legendary_spellbooks:annihilation_geyser"
+									index: 0
+									level: 1
+									locked: 1b
+								}
+								{
+									id: "legendary_spellbooks:annihilation_beam"
+									index: 1
+									level: 3
+									locked: 1b
+								}
+							]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.5d
+			y: 13.5d
+		}
+		{
+			description: ["击败云傀获取"]
+			id: "7E92F2FEDA8D3B7A"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "72348EEC0A3ACC31"
+				item: {
+					Count: 1
+					id: "legendary_spellbooks:stormbound_grimoire"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.5d
+			y: 13.5d
+		}
+		{
+			description: ["击败远古遗魂获取"]
+			id: "749E5F23E745A435"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "312D00249C3EA825"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:desert_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "cataclysm_spellbooks:monolith_crash"
+									index: 0
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "cataclysm_spellbooks:desert_winds"
+									index: 1
+									level: 3
+									locked: 1b
+								}
+								{
+									id: "cataclysm_spellbooks:sandstorm"
+									index: 2
+									level: 3
+									locked: 1b
+								}
+								{
+									id: "cataclysm_spellbooks:thoths_witness"
+									index: 3
+									level: 1
+									locked: 1b
+								}
+								{
+									id: "cataclysm_spellbooks:pharaohs_wrath"
+									index: 4
+									level: 3
+									locked: 1b
+								}
+							]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 16.5d
+			y: 13.5d
+		}
+		{
+			description: ["有概率在掠夺者前哨站/任意群系村庄房屋中的战利品箱找到"]
+			id: "3989374885222221"
+			shape: "irontier"
+			subtitle: "普通"
+			tasks: [{
+				id: "3AEBB9EC4769B3C9"
+				item: {
+					Count: 1
+					id: "farmers_spell:wheat_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 6
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3989374885222221"]
+			description: ["合成获取"]
+			id: "24F355327EF0F84E"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "3B68D35F2D14C1A9"
+				item: {
+					Count: 1
+					id: "farmers_spell:lasagnowledge"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 17.5d
+		}
+		{
+			description: ["令食灵满意10次后达成进度 【食是巫者】，自动获取"]
+			id: "60B69A0A7098ED27"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "51AA9E565CE59542"
+				item: {
+					Count: 1
+					id: "farmers_spell:tiramisu"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "farmers_spell:phantom_loot"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: 13.5d
+		}
+		{
+			description: ["需要在唤魔者要塞中获得未翻译的研究日志，随后与召唤师塔院子中有概率生成的流浪商人交易得到已翻译的研究日志，并使用已翻译的研究日志与牧师交换获得"]
+			id: "4DCFF1D582E627BF"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "797E60CF59C441E2"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:villager_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 9.5d
+			y: 13.5d
+		}
+		{
+			description: ["由唤魔者、高位唤魔者小概率掉落，受抢夺影响；在地下墓穴的劫掠兽房间中的战利品箱内也有极低概率刷出"]
+			id: "4E1418CBB5EC99B2"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "00911B57556CB580"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:evoker_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "irons_spellbooks:fang_strike"
+									index: 0
+									level: 6
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:fang_ward"
+									index: 1
+									level: 4
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:summon_vex"
+									index: 2
+									level: 4
+									locked: 1b
+								}
+							]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "1DFF915CD8111544"
+			shape: "irontier"
+			subtitle: "普通"
+			tasks: [{
+				id: "2AEA29D2B5735976"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:ironwood_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 6
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 15.5d
+			y: 15.0d
+		}
+		{
+			description: ["击败暮色森林Boss娜迦获取"]
+			id: "4D4E33CC9D929F37"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "76B3C0F2E7CEAFB0"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:nagas_grimoire"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 15.5d
+			y: 16.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "1D03D896E2D59A3A"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "399974F475C1EFCE"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:fiery_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 8
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 16.5d
+			y: 15.0d
+		}
+		{
+			description: ["击败暮色森林Boss巫妖获取"]
+			id: "473FF681CB968E21"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "01888095087CACA5"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:lichs_secret"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.5d
+			y: 16.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "49E752539A851DFF"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "11ED391BF9D90533"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:steeleaf_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.5d
+			y: 15.0d
+		}
+		{
+			description: ["击败暮色森林Boss米诺菇获取"]
+			id: "2C3825F5D76B2BAF"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "399949DFC0677416"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:minoshroom_fury"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.5d
+			y: 18.0d
+		}
+		{
+			description: ["击败暮色森林Boss九头蛇获取"]
+			id: "0ED25B5F8A8B8CD8"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "5B361D8240B753E3"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:hydra_codex"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 15.5d
+			y: 18.0d
+		}
+		{
+			description: ["击败暮色森林Boss幻影骑士获取"]
+			id: "6FAAE2CE50FBF8EB"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "7123F6D5EDC3DD43"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:knights_memories"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 16.5d
+			y: 18.0d
+		}
+		{
+			description: ["击败暮色森林Boss暮初恶魂获取"]
+			id: "0717A11AF2737D5B"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "2F2740754EDC15B9"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:urghast_chronicle"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 15.5d
+			y: 19.5d
+		}
+		{
+			description: ["击败暮色森林Boss雪人首领获取"]
+			id: "65E8BBDDBA26FB61"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "28AE52CB6B9AF392"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:yetis_scream"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 12
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 16.5d
+			y: 19.5d
+		}
+		{
+			description: ["击败暮色森林Boss冰雪女王获取"]
+			id: "6A5B784E9E7DB848"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "19DB6469D45F97BA"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:queens_diary"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 15
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.5d
+			y: 19.5d
+		}
+		{
+			description: [
+				"    &a对应流派的符文&r＋&b空白升级法球&r可合成对应流派的升级法球。"
+				"    带有流派的升级法球可以放在&d奥术铁砧&r中给装备进行升级，每次升级可&b+5%该流派法术强度&r，最多3次。"
+				"    目前共有&a15种流派对应法球&r和&a1种法术冷却缩减升级法球&r。"
+				""
+				"    空白升级法球：由法术路线的&a基础材料&r合成获取"
+				"    空白符文：初期可通过&a无暇宝石&r和秘银锭合成，但&c耗材量大&r。在主世界地下和末地可找到&b靛锌矿&r，制作&d靛锌锤&r，可用来大量制作空白符文（&d靛锌锤&r会消耗耐久）"
+			]
+			id: "743EE4B1B80E7864"
+			subtitle: "用于提高属性"
+			tasks: [
+				{
+					id: "49218EBA41B64E59"
+					item: "irons_spellbooks:upgrade_orb"
+					type: "item"
+				}
+				{
+					id: "3641BED75B163ADE"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+			]
+			title: "法球与符文"
+			x: -2.5d
+			y: 12.0d
+		}
+		{
+			description: [
+				"    下方展示了目前所有的法术书。"
+				"    目前法术书共分为四种获取方式：&a合成获取&r，&c击杀特定生物掉落&r、&b搜刮获取&r和&e特殊获取(村民圣典、提拉米书)"
+				"    其中&c击杀特定生物获取&r中，有些需要击杀Boss获取，这类魔法书也可以通过完成对应Boss料理任务获取；有些通过击杀小怪低概率获取，这类魔法书也可以通过本整合包新增的配方&c合成获取&r。"
+				"{@pagebreak}"
+			]
+			icon: "minecraft:writable_book"
+			id: "66B80DEE0E81D7D0"
+			tasks: [{
+				id: "60E2FD3D2CF393BA"
+				type: "checkmark"
+			}]
+			title: "法术书的获取"
+			x: 6.5d
+			y: 12.0d
+		}
+		{
+			description: ["挖矿获取，可以在商店购买"]
+			id: "223D9C62E7995CF5"
+			shape: "none"
+			tasks: [{
+				id: "13BDDFDFC1CC77B1"
+				item: "irons_spellbooks:mithril_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			description: ["击杀&b冰霜蜘蛛、雪花蜘蛛&r概率掉落。前者是精英怪，潜藏在&b冰霜蜘蛛巢穴&r地下深处；后者在雪原类群系自然生成。"]
+			id: "1163FA02A13C59B8"
+			shape: "none"
+			tasks: [{
+				id: "689FA75FE9D533E9"
+				item: "irons_spellbooks:icy_fang"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			description: ["合成获取"]
+			id: "4FA9BAB3826AEF75"
+			shape: "irontier"
+			subtitle: "普通"
+			tasks: [{
+				id: "71C47B0BABE4235E"
+				item: "irons_spellbooks:graybeard_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "6C0EA29226689C95"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "5AFC163F8398F5A5"
+				item: "irons_spellbooks:ice_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.5d
+			y: 16.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "0E3B3DC7B2C55097"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "4D15BC60CE856512"
+				item: "irons_spellbooks:artificer_cane"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "169E3E7DCA821C72"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "115E629DACBB4106"
+				item: "irons_spellbooks:pyrium_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.5d
+			y: 16.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "3D8DC9F8595F9C26"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "59CD889E73862473"
+				item: "farmers_spell:iris_fork"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "412C72D78E7E6A3F"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "0A2BC21727676699"
+				item: "farmers_spell:cherry_spoon"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"合成获取"
+				"{ \"text\": \"材料来源\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"53515B2D3DF53A64\" } }"
+			]
+			id: "2F35E4E904083FD6"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "6FB3667986509E17"
+				item: "darkermagic:whisper_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.5d
+			y: 19.5d
+		}
+		{
+			description: ["流浪商人几率出售"]
+			id: "1D7F79C1348C4F3B"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "0A09781C792005F8"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:hither_thither_wand"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:portal"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.5d
+			y: 19.5d
+		}
+		{
+			description: ["击败死者之王获取"]
+			id: "748D3F8BF723E187"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "735912FCDB84A730"
+				item: "irons_spellbooks:blood_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 16.5d
+		}
+		{
+			description: ["通过在切磋中击败星之魔女酒狐后解锁与其的交易获得"]
+			id: "061F9C96467AF930"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "3352774811F65741"
+				item: {
+					Count: 1
+					id: "touhou_little_maid_spell:star_shadow_staff"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: 16.5d
+		}
+		{
+			description: ["击杀蛇形妖骸掉落"]
+			id: "6BE490591161BA36"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "0CEC238E07045DD7"
+				item: "cataclysm_spellbooks:fake_wudjets_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.5d
+			y: 13.5d
+		}
+		{
+			description: ["击败Boss末影傀儡掉落材料，合成获取"]
+			id: "6A44A08FDB8A8008"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "3068196F8D367475"
+				item: "cataclysm_spellbooks:void_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.0d
+			y: 16.5d
+		}
+		{
+			description: ["击败Boss咒翼灵骸、远古遗骸掉落材料，合成获取"]
+			id: "5F220B8DCCE2954B"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "121CCB185C538A3E"
+				item: "cataclysm_spellbooks:spirit_sunderer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 16.5d
+		}
+		{
+			description: ["击败Boss咒翼灵骸掉落材料，合成获取"]
+			id: "546A635CD166650B"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "64DF5C7E2A4843A9"
+				item: "cataclysm_spellbooks:soul_brazier"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.5d
+			y: 16.5d
+		}
+		{
+			description: ["击败支线Boss：紫水晶巨蟹掉落材料，合成获取"]
+			id: "5DA84F2A84E5C20B"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "4C8953A47302A457"
+				item: "cataclysm_spellbooks:bloom_stone_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"合成获取"
+				"&b晶化珊瑚&r：击杀珊瑚傀儡获得（在利维坦被首次击杀后，在任意海洋类生物群系中稀有地自然生成，也可在【商店-虹彩密域】购买）"
+				"{ \"text\": \"点击跳转-利维坦\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4273EBBB0B3A5BCA\" } }"
+			]
+			id: "25B46FBF8860796A"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "4096F9CC13F20D15"
+				item: "cataclysm_spellbooks:coral_staff"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.0d
+			y: 13.5d
+		}
+		{
+			description: ["合成获取"]
+			id: "25FF2C6B4076E629"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "34E5CAB45E637C9E"
+				item: "cataclysm_spellbooks:engineers_power_glove"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 19.5d
+		}
+		{
+			description: ["击败Boss先驱者掉落材料，合成获取"]
+			id: "1F78106D444D709E"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "139AC010D73DAB6B"
+				item: "cataclysm_spellbooks:gauntlet_of_power"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.5d
+			y: 19.5d
+		}
+		{
+			description: ["由苦难升级而来"]
+			id: "6ABF48AA1E0E0BBF"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "603CDB60912F9947"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:gauntlet_of_gattling"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "cataclysm_spellbooks:parting_shot"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.5d
+		}
+		{
+			description: ["击败Boss咒翼灵骸掉落材料，由征服者合成获取"]
+			id: "06498BFB6CD1AB95"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "46C5B5A90305695A"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:the_berserker"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "cataclysm_spellbooks:cryopiercer"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: 19.5d
+		}
+		{
+			description: ["击败Boss焰魔掉落材料，由征服者合成获取"]
+			id: "34088F580A50E739"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "1B49CAF2F93F4595"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:the_combuster"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "cataclysm_spellbooks:scorched_earth"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 19.5d
+		}
+		{
+			description: ["击败支线Boss遗弃者掉落材料，由征服者合成获取"]
+			id: "0258D4668F193CA6"
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "5A9EDD24BFDB977C"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:the_nightstalker"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "cataclysm_spellbooks:hemorrhaging_impact"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 19.5d
+		}
+		{
+			description: ["在雷暴天气中手持&6充能核心&r右键避雷针后获得"]
+			id: "152FE5E1C14CD74C"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "732EC0E4A9A61BCE"
+				item: "irons_spellbooks:lightning_rod"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -12.5d
+			y: 19.5d
+		}
+		{
+			description: [
+				"合成获取。陨金锭、玫瑰金锭：点击下方跳转"
+				"{ \"text\": \"点击跳转-阶段顺序\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"15626D1B98616EA1\" } }"
+			]
+			id: "4BAAD771EDF9E6D0"
+			shape: "none"
+			tasks: [{
+				id: "5620EB9B0D0FFB8D"
+				item: "irons_spellbooks:pyrium_ingot"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			description: [
+				"&b魔法路线&r是本整合包新增的一条以&d&l法术&r&r为核心的探索与养成线路。它把&9铁魔法（Iron's Spells）&r的施法体系、旧版整合包的饰品体系，连同它们的附属模组、材料与Boss串联起来，选择不同的&d法术学派&r，让你在做菜之余也能成为一名真正的&d&l大法师&r&r。"
+				""
+				"&b【核心玩法】&r"
+				"&a铁魔法&r：装备&b法术书&r后按&dV&r释放、按&dR&r切换；或手持&b法杖&r右键释放。法术按&b学派&r划分，各学派有专属的&a核心素材&r与法强/抗性属性。"
+				""
+				"&b【如何上手（详见神兵宝鉴-魔法篇）】&r"
+				"1.&d获取法术书&r：合成、击杀特定生物掉落、搜刮战利品、或特殊获取。"
+				"2.&d写入法术&r：在&b卷轴撰写台&r上把&b法术卷轴&r写入法术书。"
+				"3.&d释放法术&r：装备法术书按V释放，或手持法杖右键释放。"
+				"4.&d强化成长&r：用&b升级法球&r强化盔甲/法杖，用学派核心素材撰写更强卷轴。"
+				"5.&d挑战Boss&r：攻略Boss（如&b原初受火者&r、&b暗夜巫妖&r等），把它们做成料理，获取更强装备与材料。"
+				""
+				"&b【分流指引】&r"
+				"点击左上方链接即可跳转至对应章节任务"
+			]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:diamond_spell_book"
+				tag: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 10
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "1459B387E32989C7"
+			rewards: [{
+				id: "015C652322AC0FA0"
+				item: "irons_spellbooks:concentration_amulet"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "<rainb f=0.5>探索魔法路线！"
+			tasks: [{
+				id: "381A650B775B8E0C"
+				title: "法术初探"
+				type: "checkmark"
+			}]
+			title: "<fade a=0.6 f=1.5><grad>法术初探"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"可在星辰发酵罐处由传说墨水制取，需要&d下界合金碎片&r（作为催化剂）和&6任意至臻作物&r（材料）"
+				"{ \"text\": \"点击跳转-星辰发酵罐\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5D099AFCFEB2F032\" } }"
+			]
+			id: "3543834CFA767A02"
+			shape: "none"
+			size: 1.5d
+			subtitle: "合成获取"
+			tasks: [{
+				id: "247C96C48B7457CF"
+				item: "forbidden_tiers:mythic_ink"
+				type: "item"
+			}]
+			title: "<grad from=FF6B6B to=E03030><neon>神话墨水"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			description: ["{ \"text\": \"点击跳转-星辰发酵罐\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5D099AFCFEB2F032\" } }"]
+			id: "2E07CED4B938A83B"
+			shape: "none"
+			size: 1.5d
+			subtitle: "合成获取"
+			tasks: [{
+				id: "4D3EA96D179F61CF"
+				item: "forbidden_tiers:ancient_ink"
+				type: "item"
+			}]
+			title: "<rainb f=0.5>远古墨水"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			description: ["合成获取"]
+			id: "1E66746D0DAF0E10"
+			shape: "goldtier"
+			subtitle: "卓越"
+			tasks: [{
+				id: "4ECE318059B7E88A"
+				item: {
+					Count: 1
+					id: "galosphere_spellbooks:sterling_spell_book"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 5
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 16.0d
+		}
+		{
+			description: [
+				"在原始洞穴维度的原始人小屋结构（无法定位前往）中搜刮获取"
+				"也可合成获取（建议）"
+			]
+			id: "5DABFC629A01C642"
+			shape: "diamondtier"
+			subtitle: "史诗"
+			tasks: [{
+				id: "510DAD0E62C093B3"
+				item: {
+					Count: 1
+					id: "alexs_caves_spellbooks:dinosaurium"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "alexs_caves_spellbooks:summon_grottoceratops"
+									index: 0
+									level: 2
+									locked: 1b
+								}
+								{
+									id: "alexs_caves_spellbooks:aspect_of_tremorsaurus"
+									index: 1
+									level: 6
+									locked: 1b
+								}
+							]
+							maxSpells: 11
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 15.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"最终魔法书，使用&d仙灵合金&r合成获取"
+				"佩戴后按下U键可打开加点界面，身上携带传说墨水时可以换取点数，点数用于加点"
+				""
+				"&o“想要多少属性自己填。”"
+			]
+			id: "4B1EC400802421B2"
+			rewards: [{
+				count: 2
+				id: "443EFD2D647BFA2F"
+				item: "lethality:pixie_alloy"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "传说"
+			tasks: [{
+				id: "115A2C3B5B1F528C"
+				item: {
+					Count: 1
+					id: "toward_deeper_abyss:where_my_heart_points"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 15
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 19.5d
+		}
+	]
+	title: "魔法篇"
+}

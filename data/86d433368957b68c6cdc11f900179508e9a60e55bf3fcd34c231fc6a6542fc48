@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "farm_and_charm:tomato"
+    },
+    {
+      "item": "alexscaves:fiddlehead"
+    },
+    {
+      "item": "alexscaves:tree_star"
+    },
+    {
+      "item": "alexscaves:pine_nuts"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cavescookery:tomato_serene_salad"
+  }
+}

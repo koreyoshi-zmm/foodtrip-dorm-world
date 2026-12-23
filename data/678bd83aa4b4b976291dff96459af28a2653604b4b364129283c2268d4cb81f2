@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:river",
+    {
+      "id": "regions_unexplored:tropical_river",
+      "required": false
+    }
+  ]
+}

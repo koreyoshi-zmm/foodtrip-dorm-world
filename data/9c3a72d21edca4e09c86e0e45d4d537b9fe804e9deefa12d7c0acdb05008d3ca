@@ -1,0 +1,1010 @@
+StartupEvents.registry("item",event=>{
+    event.create("vefc:missing_food","basic")
+    .tooltip('§d？？锟斤拷烫烫烫烫烫烫烫烫烫？？')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(4)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:regeneration",20*120,4,1.0)
+    })
+    event.create("vefc:rift_seared_steak","basic")
+    .tooltip('§d并非用凡火烹饪，而是利用撕裂维度时产生的狂暴摩擦力烤制而成的肉')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(40)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("legendary_monsters:fear",20*15,0,1.0)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*120,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:moon_cake","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(4)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:moon_stone_cake","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:mooncake","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:stuffed_driftwood","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:noway_bro","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.6)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("netmusic:computer")
+            }
+        })
+    })
+    event.create("vefc:guagua_jelly","basic")
+    .tooltip('§6By HUACAI114')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:jump_boost",20*30,2,1.0)
+        foodBuilder.effect("smc:poison_resistance",20*180,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:heart_of_pagan_stew_bowl","basic")
+    .containerItem('minecraft:bowl')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(8)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:resistance",20*90,4,1.0)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("eeeabsmobs:frenzy_effect",20*120,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:bowl_of_gqkj_char_siu_pork_knuckle_rice","basic")
+    .containerItem('minecraft:bowl')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:resistance",20*90,4,1.0)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*120,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_fruit_medley","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:resistance",20*90,4,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_fish_stew","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:night_vision",20*120,0,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_noodle_soup","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:glowing",20*40,1,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_beef_stew","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_stewed_randomly","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:fire_resistance",20*120,0,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    event.create("vefc:golden_mashed_food","basic")
+    .tooltip('§d食用后短时获得不祥之兆IV效果')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:absorption",20*120,4,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:bad_omen",20*20,3,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:yellow_bowl")
+            }
+        })
+    })
+    //
+    event.create("vefc:gnome_cornflower_ice_cream","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("terramity:blue_gnome_hat_helmet")
+            }
+        })
+    })
+    event.create("vefc:gnome_sweet_berry_ice_cream","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("terramity:red_gnome_hat_helmet")
+            }
+        })
+    })
+    event.create("vefc:gob_king_vanilla_ice_cream","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:glowing",20*40,1,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("terramity:gobs_gilded_hat_helmet")
+            }
+        })
+    })
+    event.create("vefc:egg_tart","basic")
+    .tooltip('§6By 辰逸_kpbF')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.5)
+    })
+    event.create("vefc:luxury_colorful_egg_tart","basic")
+    .tooltip('§6By 辰逸_kpbF')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:glowing",20*40,1,1.0)
+        foodBuilder.effect("minecraft:regeneration",20*40,2,1.0)
+        foodBuilder.effect("minecraft:absorption",20*120,3,1.0)
+    })
+    event.create("vefc:end_rod_candy","basic")
+    .tooltip('§6By BF_Meow')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:glowing",20*90,1,1.0)
+    })
+    event.create("vefc:super_bone_broth","basic")
+    .tooltip('§6超级大补！')
+    .tooltip('§6By 绯星')
+    .useAnimation('drink')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:resistance",20*90,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:googoo_stew","basic")
+    .tooltip('“骨菇古”')
+    .tooltip('§6By FN57')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(8)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:slowness",20*30,1,1.0)
+        foodBuilder.effect("minecraft:resistance",20*30,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:chopped_chili_fish_head","basic")
+    .tooltip('“大夫我还有救吗”')
+    .tooltip('§6By BF_Meow')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(13)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:water_breathing",20*60,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:strawberry_mapo_tofu","basic")
+    .tooltip('§6By Usami Renko')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:rage",20*30,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:immortal_soul_pasta","basic")
+    .tooltip('§4这块金属仍在散发着幽冥气息...')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(19)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("eeeabsmobs:frenzy_effect",20*120,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("eeeabsmobs:ghost_steel_ingot")
+            }
+        })
+    })
+    event.create("vefc:immortal_soulspores_with_rice","basic")
+    .tooltip('§4这块金属仍在散发着幽冥气息...')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(25)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("eeeabsmobs:frenzy_effect",20*120,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("eeeabsmobs:ghost_steel_ingot")
+            }
+        })
+    })
+    event.create("vefc:dark_drink","basic")
+    .tooltip('§4这里面到底是什么...')
+    .useAnimation('drink')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("alexscaves:darkness_incarnate",20*10,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:glass_bottle")
+            }
+        })
+    })
+    event.create("vefc:dark_cuisine","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(15)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("alexscaves:darkness_incarnate",20*10,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("farmersdelight:cooking_pot")
+            }
+        })
+    })
+    event.create("vefc:moth_stew","basic")
+    .tooltip('§4凝视我...')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:nausea",20*10,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("miners_delight:copper_cup")
+            }
+        })
+    })
+    event.create("vefc:secret_burger","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:nausea",20*10,0,1.0)
+    })
+    event.create("vefc:soulspores","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(1)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:underzealot_nose","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.8)
+    })
+    event.create("vefc:sweet_darkness_apple","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("alexscaves:darkness_incarnate",20*5,0,1.0)
+    })
+    event.create("vefc:gloomoth","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(1)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:nausea",20*10,0,1.0)
+    })
+    event.create("vefc:8_burger","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:rage",20*30,0,1.0)
+        foodBuilder.effect("minecraft:nausea",20*10,0,1.0)
+    })
+    event.create("vefc:magnet_candy","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:magnetizing",20*5,0,1.0)
+    })
+    event.create("vefc:tesla_popsicle","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(2)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:magnetizing",20*10,0,1.0)
+    })
+    event.create("vefc:ferrouslime_ball_popsicle","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:fire_resistance",20*30,0,1.0)
+    })
+    event.create("vefc:magnet_popsicle","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("terramity:electric_shock_effect",20*1,0,0.5)
+    })
+    event.create("vefc:tesla_burger","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("terramity:electric_shock_effect",20*1,0,1.0)
+    })
+    event.create("vefc:coral_titaniumed_stew","basic")
+    .tooltip('§b海洋能量在其中喷涌！')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:conduit_power",20*120,0,1.0)
+        foodBuilder.effect("terramity:electric_shock_effect",20*1,0,0.5)
+        foodBuilder.effect("minecraft:fire_resistance",20*120,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bucket")
+            }
+        })
+    })
+    event.create("vefc:waste_can","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:night_vision",20*60,0,1.0)
+        foodBuilder.effect("alexscaves:irradiated",20*60,0,1.0)
+    })
+    event.create("vefc:toxicfish_soup","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:night_vision",20*120,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:rotten_brain","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(4)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:irradiated",20*30,0,1.0)
+    })
+    event.create("vefc:tremorzilla_meat","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("alexscaves:irradiated",20*30,0,1.0)
+    })
+    event.create("vefc:radiant_stew","basic")
+    .tooltip('§d身在辐中不知辐')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(13)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:night_vision",20*120,0,1.0)
+        foodBuilder.effect("alexscaves:irradiated",20*30,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("alexscaves:waste_drum")
+            }
+        })
+    })
+    event.create("vefc:worm_stew","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.5)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("miners_delight:copper_cup")
+            }
+        })
+    })
+    event.create("vefc:deepsea_stew","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("cataclysm:wetness",20*30,0,1.0)
+        foodBuilder.effect("minecraft:conduit_power",20*120,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("miners_delight:copper_cup")
+            }
+        })
+    })
+    event.create("vefc:abyss_medley","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("cataclysm:wetness",20*30,0,1.0)
+        foodBuilder.effect("minecraft:conduit_power",20*120,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:white_plate")
+            }
+        })
+    })
+    event.create("vefc:steamed_magic_conch","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(16)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("oceanic_delight:instant_breath",20*30,0,1.0)
+        foodBuilder.effect("alexsmobsdelight:extended_touch",20*120,1,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("alexscaves:magic_conch")
+            }
+        })
+    })
+    event.create("vefc:steamed_tube_worm","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("oceanic_delight:instant_breath",20*30,0,1.0)
+    })
+    //
+    event.create("vefc:magnet_powder","basic")
+    event.create("vefc:coin_fish","basic")
+    .tooltip('§b出售鱼类可获得，可在每日商店购买独特物资')
+    .tooltip('§b注意是在【出售箱】售出而不是出货箱')
+    event.create("vefc:immortal_badge","basic")
+    .tooltip('§b隽永')
+    .tooltip('§d• §d授予尝遍这片天地每一道滋味的旅人的证明')
+    .tooltip('§d• §d徽面纹路铭刻着旅途中复刻过的每一份菜谱')
+    event.create("vefc:the_ash","basic")
+    .tooltip('§d• §d某个宇宙燃尽后仅存的余烬，至今仍未冷却')
+    .tooltip('§d• §d握在掌心时，能听见旧世界崩塌的回响')
+    .tooltip('§d• §d“烬中无火，却比火更烫”')
+    .glow(true)
+    event.create("vefc:immortal_medal","basic")
+    .tooltip('§b完成厨神之证料理任务以领取，用于兑换厨神魂晶')
+    .tooltip('§b完成【厨神证章】任务后，在商店【下一世代】兑换魂晶')
+    .glow(true)
+    event.create("vefc:immortal_crystal","basic")
+    .tooltip('§b荒古秘药的材料之一，也可用于合成仙灵附魔合金，由厨神证章兑换')
+    .tooltip('§b完成【厨神证章】任务后，在商店【下一世代】进行兑换')
+    .glow(true)
+    event.create("vefc:immortal_heart","basic")
+    .tooltip('§b感谢您游玩香草纪元：食旅纪行')
+    .tooltip('§d• §d无数次烹饪、探索与旅途沉淀成的结晶，至今仍在轻微震颤')
+    .tooltip('§d• §d每一次律动里，都有灶火的温度与锅铲的声响')
+    .tooltip('§d• §d“愿每一位旅人，都能在料理的香气中找回出发的理由”')
+    .glow(true)
+
+    event.create("vefc:blood_sausage","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:strength",20*20,0,1.0)
+    })
+    event.create("vefc:hemolymph_sausage","basic")
+    .tooltip('§d更加富含蛋白质')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(8)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:strength",20*20,2,1.0)
+    })
+    event.create("vefc:high_protein_package","basic")
+    .tooltip('§d真的有人能吃的下去吗？')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(9)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:nausea",20*10,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:super_shrimp_fried_rice","basic")
+    .tooltip('§6“黄金蛋白”')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(28)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:strength",20*200,5,1.0)
+        foodBuilder.effect("minecraft:fire_resistance",20*120,0,1.0)
+    })
+
+    event.create("vefc:wormfood","basic")
+    .tooltip('§d在你的腹中搅动！')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(20)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:speed",20*10,0,0.5)
+        foodBuilder.effect("alexsmobs:ender_flu",20*30,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("alexsmobs:capsid")
+            }
+        })
+    })
+    event.create("vefc:ignisfood","basic")
+    .tooltip('§6“人类的赞歌就是勇气的赞歌！”')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(35)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:strength",20*120,4,1.0)
+        foodBuilder.effect("cataclysm:blazing_brand",20*30,0,1.0)
+        foodBuilder.effect("minecraft:fire_resistance",20*120,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bucket")
+            }
+        })
+    })
+    event.create("vefc:spinefish","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(3)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("oceanic_delight:instant_breath",20*3,0,1.0)
+    })
+    event.create("vefc:mosqfood","basic")
+    .tooltip('这一口似乎充满肌肉和力量')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(10)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:strength",20*60,4,1.0)
+    })
+    event.create("vefc:guardfood","basic")
+    .tooltip('§6麻辣鲜香，爽脆弹牙')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("ltc2:rage",20*30,3,1.0)
+        foodBuilder.effect("ltc2:hot",20*30,3,1.0)
+        foodBuilder.effect("bosses_delight:intangible",20*30,4,1.0)
+    })
+//
+    event.create("vefc:sandfood","basic")
+    .tooltip('§2海市蜃楼')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(6)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:absorption",20*30,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:cloud_bread_slice","basic")
+    .tooltip('§a云朵外衣，闪电馅！')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:absorption",20*30,2,1.0)
+        foodBuilder.effect("minecraft:slow_falling",20*30,2,1.0)
+        foodBuilder.effect("terramity:electric_shock_effect",20*1,0,0.5)
+        foodBuilder.alwaysEdible()
+    })
+    event.create("vefc:icefood","basic")
+    .tooltip('§2你感到彻骨的寒冷，以及剧烈的牙疼')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(7)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:slowness",20*30,0,1.0)
+    })
+    event.create("vefc:dropfood","basic")
+    .tooltip('§a鲜美的酋长蟹肉浸润了远古的香味，回味无穷')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:slowness",20*30,0,1.0)
+        foodBuilder.effect("minecraft:absorption",20*30,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("legendary_monsters:chiseled_ancient_dripstone_shard")
+            }
+        })
+    })
+    event.create("vefc:dragonsfood","basic")
+    .tooltip('§d你是怎么把金甜菜炖出硫磺的味道的？')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(30)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:fire_resistance",20*120,0,1.0)
+        foodBuilder.effect("minecraft:strength",20*60,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:knightfood","basic")
+    .tooltip('§d“你的灵魂仍是我的盛宴！”')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:haste",20*120,2,1.0)
+        foodBuilder.effect("minecraft:strength",20*60,4,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:white_plate")
+            }
+        })
+    })
+    event.create("vefc:endfood","basic")
+    .tooltip('§d蛋液如同紫颂花般蓬松开来，充斥着紫颂果的鲜甜，末地土著的经典菜式')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:invisibility",20*120,0,1.0)
+        foodBuilder.effect("minecraft:jump_boost",20*30,2,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("legendary_monsters:large_shulker_shell")
+            }
+        })
+    })
+//
+    event.create("vefc:zongzi","basic")
+    .food(foodBuilder=>{
+        foodBuilder.hunger(5)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("smc:peace",20*60,0,1.0)
+    })
+    event.create("vefc:snifood","basic")
+    .tooltip('§6巨龙都为此垂涎')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(40)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:regeneration",20*60,3,1.0)
+        foodBuilder.effect("minecraft:speed",20*120,2,1.0)
+        foodBuilder.effect("minecraft:strength",20*120,5,1.0)
+        foodBuilder.effect("minecraft:haste",20*120,3,1.0)
+    })
+    event.create("vefc:seafood","basic")
+    .tooltip('§d老少皆宜的经典菜式，但来自渊海')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(16)
+        foodBuilder.saturation(0.5)
+        foodBuilder.effect("minecraft:water_breathing",20*60,0,1.0)
+        foodBuilder.effect("minecraft:night_vision",20*60,0,1.0)
+        foodBuilder.effect("minecraft:instant_damage",2,0,0.8)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:white_plate")
+            }
+        })
+    })
+    event.create("vefc:captainfood","basic")
+    .tooltip('§9真的好吃吗？')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(18)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("oceanic_delight:instant_breath",20*30,0,1.0)
+        foodBuilder.effect("alexsmobsdelight:extended_touch",20*120,1,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("handcrafted:white_plate")
+            }
+        })
+    })
+    event.create("vefc:lichfood","basic")
+    .tooltip('§2已注入巫妖的诡异魔法')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("immortalers_delight:magical_reverse",20*120,4,1.0)
+        foodBuilder.effect("minecraft:poison",20*30,2,1.0)
+        foodBuilder.effect("minecraft:glowing",20*60,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:angelfood","basic")
+    .tooltip('§d好吃到升天！')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(12)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:levitation",20*20,0,1.0)
+        foodBuilder.effect("terramity:divine_flight",20*120,0,1.0)
+        foodBuilder.effect("minecraft:glowing",20*60,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("minecraft:bowl")
+            }
+        })
+    })
+    event.create("vefc:shadowfood","basic")
+    .tooltip('§6影魔法与巨炮轰击下的稀世珍馐')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(24)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("terramity:lifesteal",20*120,0,1.0)
+        foodBuilder.effect("terramity:divergency",20*30,0,1.0)
+        foodBuilder.effect("terramity:nyxium_fire",20*5,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("terramity:occult_fabric")
+            }
+        })
+    })
+    event.create("vefc:swordfood","basic")
+    .tooltip('§d暮色森林深处的仙酿，备受骑士们的青睐')
+    .glow(true)
+    .useAnimation('drink')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(8)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:resistance",20*60,4,1.0)
+        foodBuilder.effect("brewery:drunk",20*30,1,1.0)
+        foodBuilder.effect("minecraft:night_vision",20*60,0,1.0)
+        foodBuilder.eaten(foodEaten=>{
+            /**
+             * @type {$Player}
+             */
+            let player = foodEaten.getPlayer()
+            if (player!=null){
+                player.give("twilightforest:knightmetal_sword")
+            }
+        })
+    })
+    event.create("vefc:tsunamifood","basic")
+    .tooltip('§a来自雅典的经典美食')
+    .food(foodBuilder=>{
+        foodBuilder.hunger(18)
+        foodBuilder.saturation(0.8)
+        foodBuilder.effect("minecraft:speed",20*120,1,1.0)
+        foodBuilder.effect("cataclysm:wetness",20*30,0,1.0)
+        foodBuilder.effect("minecraft:conduit_power",20*120,0,1.0)
+    })
+})
+ItemEvents.modification(event => {
+    event.modify('legendary_delicacies:oasis_in_the_dust', item => {
+        item.foodProperties = food => {
+            food.hunger(4)
+            food.saturation(0.6)
+        }
+    })
+})

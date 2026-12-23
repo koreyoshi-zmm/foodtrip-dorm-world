@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "terramity:dimlite_pickaxe",
+    "terramity:cosmilite_pickaxe",
+    "terramity:iridium_pickaxe",
+    "terramity:virentium_pickaxe",
+    "terramity:hellspec_pickaxe",
+    "terramity:void_pickaxe",
+    "terramity:nyxium_pickaxe",
+    "terramity:reverium_pickaxe",
+    "terramity:exodium_pickaxe",
+    "terramity:conductite_pickaxe",
+    "terramity:devastation",
+    "deeperdarker:warden_pickaxe",
+    "dragonloot:dragon_pickaxe",
+    "ltc2:hotaurum_pickaxe",
+    "enigmaticlegacy:etherium_pickaxe",
+    "enigmaticlegacy:astral_breaker",
+    "composite_material:primitive_pickaxe",
+    "composite_material:echoium_pickaxe",
+    "smc:god_pickaxe",
+    "composite_material:etherite_pickaxe",
+    "composite_material:vanitatium_pickaxe"
+  ]
+}

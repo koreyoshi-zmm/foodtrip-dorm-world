@@ -1,0 +1,30 @@
+{
+  "type": "touhou_little_maid:altar_crafting",
+  "output": {
+    "type": "minecraft:item",
+    "nbt": {
+      "Item": {
+        "id": "touhou_little_maid_spell:soul_book",
+        "Count": 1
+      }
+    }
+  },
+  "power": 0.4,
+  "ingredients": [
+    {
+      "item": "makit_better:soul_berries"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "terramity:lost_soul"
+    },
+    {
+      "item": "minecraft:totem_of_undying"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "main_shelter",
+      "type": "item",
+      "line": "main",
+      "title": "建立避难所",
+      "description": "累计获得 16 个原木",
+      "weight": 15.0,
+      "target": 16,
+      "item": "minecraft:oak_log"
+    },
+    {
+      "id": "main_iron",
+      "type": "item",
+      "line": "main",
+      "title": "掌握铁器",
+      "description": "累计获得 8 个铁锭",
+      "weight": 15.0,
+      "target": 8,
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "id": "main_nether",
+      "type": "quest",
+      "line": "main",
+      "title": "踏入下界",
+      "description": "完成进入下界的 FTB Quests 任务",
+      "weight": 20.0,
+      "target": 1,
+      "quest": "example:enter_nether"
+    },
+    {
+      "id": "side_farm",
+      "type": "item",
+      "line": "side",
+      "title": "稳定粮食来源",
+      "description": "避难所建立后累计获得 32 个小麦",
+      "weight": 10.0,
+      "target": 32,
+      "item": "minecraft:wheat",
+      "requires": [
+        "main_shelter"
+      ]
+    },
+    {
+      "id": "side_tools",
+      "type": "item",
+      "line": "side",
+      "title": "铁制工具准备",
+      "description": "避难所建立且掌握铁器后累计获得 1 把铁镐",
+      "weight": 10.0,
+      "target": 1,
+      "item": "minecraft:iron_pickaxe",
+      "requires": [
+        "main_shelter",
+        "main_iron"
+      ]
+    },
+    {
+      "id": "side_nether",
+      "type": "quest",
+      "line": "side",
+      "title": "下界勘探",
+      "description": "进入下界后完成指定 FTB Quests 任务",
+      "weight": 15.0,
+      "target": 1,
+      "quest": "example:nether_exploration",
+      "handbook_title": "下界勘探记录",
+      "handbook_text": "完成指定任务后解锁这段探险记录",
+      "hidden": true,
+      "reveal_on_complete": false,
+      "requires": [
+        "main_nether"
+      ],
+      "reveal_after": [
+        "main_nether"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "threshold": 25,
+      "commands": [
+        "say Congratulations @s reached 25% completion"
+      ],
+      "items": [
+        {
+          "item": "minecraft:diamond",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "173CF34D6E2CB23A"
+	group: "3E080546E785CD75"
+	icon: "ars_nouveau:spell_turret"
+	id: "173CF34D6E2CB23A"
+	order_index: 4
+	quest_links: [{
+		id: "674ABEC46D3CA878"
+		linked_quest: "747BBEFBA7B7C6ED"
+		shape: "diamondtier"
+		x: -3.5d
+		y: -9.5d
+	}]
+	quests: [
+		{
+			dependencies: ["747BBEFBA7B7C6ED"]
+			description: [
+				"    附魔装置能利用基座和附近的魔源进行合成。需要&c附魔装置&r、附魔装置下方一格的&c奥术核心&r和以附魔装置为中心7×7×7范围内的&c奥术基座&r（不限数量）来组成该结构。"
+				"    在奥术基座上放置配方对应物品后，对附魔装置使用兼容配方附魔的物品即可开始合成，合成时附魔装置会抽取魔源，播放动画，结构会出现粒子效果。"
+				"&e（由于检测范围较宽，所以当你发现一直显示找不到配方的时候，不妨检查一下是不是有其它放了东西的基座被检测到了，把它上面的东西取下。并检查自己的材料有没有拿错）&r    "
+				"    请注意区分此装置和&d灌注合成装置"
+			]
+			id: "6CBE1BEF350B22C3"
+			rewards: [{
+				id: "47F57A75185733A4"
+				item: "ars_nouveau:drygmy_shard"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "5765CD53A8C3D555"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+				{
+					id: "5ED9E231CE9CFEA1"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+				{
+					id: "639166EC57094FBC"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+			]
+			title: "附魔装置"
+			x: -3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["142B5CFE6D7FD3B0"]
+			description: [
+				"    在以农艺魔源通道为圆心，15格为半径的球内，&b任意作物或树苗自然生长时&r产生魔源，使用骨粉或法术催熟则无法产生。如果在此范围内有两个或以上农艺魔源通道，只有一个生效，其余将失效。"
+				"    魔法植物，包括法师之花、魔源浆果丛和至高木树苗的生长会产生额外魔源。一株魔源浆果丛从被采摘后到完全成熟能产生90魔源（即一个魔源罐的0.9%）。"
+			]
+			id: "6FC4948E5791B738"
+			rewards: [
+				{
+					id: "38FBCA5E95196B3F"
+					item: "ars_nouveau:starbuncle_shades"
+					type: "item"
+				}
+				{
+					id: "0AF006BBC315B000"
+					item: "ars_nouveau:starbuncle_shards"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "将作物生长的能量转化为魔源，并存储在附近的魔源罐中"
+			tasks: [{
+				id: "2B24E96D1035A9B1"
+				item: "ars_nouveau:agronomic_sourcelink"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"2C84B9478227B4AA"
+				"0BA82965D872D79D"
+			]
+			description: [
+				"    由基础法术炮塔升级而来，能定时释放法术(可用拉杆控制)，消耗魔源进行工作。"
+				"    &b在法术书上配置完成法术后，右击炮台即可写入。"
+				"    左键减少间隔，右键增加间隔，将其间隔设定为0会使得炮塔不工作，你可以使用支配之杖潜行并右键炮塔锁定或解锁炮台的施法间隔。"
+				""
+				"作物收集产生的掉落物建议使用装配堆叠升级与磁铁升级的精妙背包收集"
+				""
+				"{@pagebreak}"
+				""
+				"    满配炮塔的范围比仪式火盆要大，但是炮塔在认领区块内不会工作"
+				"    解决方案如下："
+				"1.按“ 单引号”进入配置界面"
+				"2.按顺序："
+				"Player Config Menu"
+				"→Default Player Config"
+				"→Next"
+				"→找到Protect Blocks From Players，点击，把Every改成OFF即可"
+				"&c【改为OFF的话，会解除认领区块对其它玩家的限制，请酌情考虑】&r"
+			]
+			id: "5D2773D6CBE99C46"
+			rewards: [
+				{
+					id: "03C408658DB33418"
+					item: "ars_nouveau:drygmy_shard"
+					type: "item"
+				}
+				{
+					id: "78EAEB7E433B6673"
+					item: "ars_nouveau:starbuncle_shards"
+					type: "item"
+				}
+				{
+					id: "01A6A307D8286AD8"
+					item: "ars_nouveau:whirlisprig_shards"
+					type: "item"
+				}
+				{
+					id: "424A45E480B81D8C"
+					item: "ars_nouveau:wixie_shards"
+					type: "item"
+				}
+				{
+					id: "6C2EBF9759C1B6FD"
+					item: "ars_nouveau:bookwyrm_charm"
+					type: "item"
+				}
+				{
+					id: "443F63E58A8EE21A"
+					item: "ars_nouveau:amethyst_golem_charm"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "请注意摆放方向（同漏斗）"
+			tasks: [{
+				id: "190F303CC93B447E"
+				item: "ars_nouveau:timer_spell_turret"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"    魔源罐能存储附近魔源通道收集到的魔源，而这些魔源能用于给灌注室和附魔装置供能，进一步制作魔符和饰品。"
+				"    要使用魔源罐中的魔源，只需要将其放在魔源消耗设备附近。罐中的魔源可以使用桶来运输，魔源罐本身也能被破坏并带走，不会导致魔源流失。"
+			]
+			id: "076E8B79DA4A3FBE"
+			rewards: [{
+				id: "4D0B1BFCFC27F692"
+				item: "ars_nouveau:worn_notebook"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "2866CB8E2504F0F9"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"    &b制作&r：使用法术书右击抄写台可以选择需要制作的魔符，之后手持材料右击抄写台来提供原料。如果抄写台旁的容器中有需要的材料，会自动从容器中抽取材料进行魔符制作。"
+				"    &e掌握&r：手持魔符右键空气，即可认为已学习此魔符，可以在法术书里进行配置"
+				"    &a绑定&r：给法术羊皮纸（而不是空白羊皮纸）以及施法法杖、附魔师之弓、附魔师之剑写入由魔符构成的法术。方法为：将需要写入法术的物品右击摆在抄写台上，然后在法术书内制作一个法术，接着用法术书潜行右击抄写台，就能将法术写入，这个过程不消耗魔源。"
+			]
+			id: "43DDCA1DB02B45F5"
+			shape: "woodtier"
+			subtitle: "用于制作和绑定魔符"
+			tasks: [{
+				id: "306F92ECA12CDC6F"
+				item: "ars_nouveau:scribes_table"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["076E8B79DA4A3FBE"]
+			id: "142B5CFE6D7FD3B0"
+			shape: "irontier"
+			tasks: [{
+				id: "4F6D9734571B066E"
+				title: "魔源产出"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["142B5CFE6D7FD3B0"]
+			description: [
+				"    火山魔源通道能通过&b燃烧可燃物&r产生魔源。燃烧至高木原木能产生更多魔源，其中烈焰至高木产生得比率最多。可以燃烧一切熔炉能作为燃料的可燃物。"
+				"    掉落在通道以自身为中心3×3×3空间的可燃物会被燃烧为少量魔源和中等数量的热量。"
+				"    火山魔源通道还会从周围一格内的奥术基座上获取物品。火山魔源通道不时会将通道下方的 3 x 3 空间内的石头转换为岩浆块，将岩浆块转换为熔岩。这个转换的快慢取决于通道近期产生热量的多寡。火山魔源通道正下方 3x3 空间内的熔岩会被动地生成魔力。每个熔岩源都会提供少量魔力输出及热量。生成火山魔源通道会在相邻的无覆盖熔岩上生成熔岩睡莲。熔岩睡莲可以被采集，并可用于装饰。"
+			]
+			id: "354CCC5B6A2CC347"
+			rewards: [{
+				id: "6263EF68A0DA4D58"
+				item: "ars_nouveau:wixie_shards"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "将燃烧的能量转化为魔源，并存储在附近的魔源罐中"
+			tasks: [{
+				id: "1005AD908E42DF95"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["142B5CFE6D7FD3B0"]
+			description: [
+				"    从&b附近的生物死亡和动物繁殖&r中产生中等数量的魔源。"
+				"    除此之外，生死魔源通道还会以一秒/次的频率从幼年动物中被动地产生魔源，并加速它们的成长。每个生死魔源通道的每次从附近的幼年动物中产生魔源时，都会加快该幼年动物25秒的生长时间。范围为半径15格。"
+			]
+			id: "0968B7568879E69E"
+			rewards: [{
+				id: "6C6B0A2A2028ED7E"
+				item: "ars_nouveau:whirlisprig_shards"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "将生命的能量转化为魔源，并存储在附近的魔源罐中"
+			tasks: [{
+				id: "0C9AA2E28336DE90"
+				item: "ars_nouveau:vitalic_sourcelink"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["142B5CFE6D7FD3B0"]
+			description: [
+				"    利用&b附近掉落的食物&r产生中等数量的魔源，食物营养越多，产生的魔源越多。魔源浆果产生的魔源比其他一般食物多得多。"
+				"    另外，菌丝魔源通道还会将其下方 3 x 3 空间内的草方块或泥土转换为菌丝，空间足够的话甚至还会在其上种植蘑菇。最后，菌丝魔源通道会从周围一格的奥术基座自动抽取食物。"
+			]
+			id: "457F5BD4534D08AC"
+			rewards: [{
+				id: "220CB08112B1A83A"
+				item: "ars_nouveau:drygmy_shard"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "将食物的能量转化为魔源，并存储在附近的魔源罐中"
+			tasks: [{
+				id: "6A73C2A98245C536"
+				item: "ars_nouveau:mycelial_sourcelink"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["142B5CFE6D7FD3B0"]
+			id: "2C84B9478227B4AA"
+			shape: "goldtier"
+			tasks: [{
+				id: "5110913121A812D9"
+				title: "魔源利用"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["0BA82965D872D79D"]
+			description: ["    建议搭配范围魔符一起使用。"]
+			id: "6E102A629AD9A5EF"
+			shape: "diamondtier"
+			subtitle: "批量收获作物"
+			tasks: [{
+				id: "05C3F123C9C8116B"
+				item: "ars_nouveau:glyph_harvest"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["43DDCA1DB02B45F5"]
+			description: [
+				"法术的配置顺序一般为"
+				"&5形态类&r——&2效果类&r——&6若干增强类&r"
+				"有的搭配没这么严格，可以自行尝试"
+			]
+			id: "72A2C15345CE0B25"
+			rewards: [{
+				id: "6A91CE5BDE2F117D"
+				item: "ars_nouveau:starbuncle_shards"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "默认按C打开，与瞬身术相同，可以去按键控制里修改"
+			tasks: [{
+				id: "780B99D271672077"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["72A2C15345CE0B25"]
+			description: [
+				"注意：生长魔符已被禁用"
+				""
+				"    若你准备使用炮塔作为收菜装置，可参考此法术设置："
+				"&5弹射物&r  &2滞留&r &66个范围  敏感&r &2 收获&r"
+				"    并查看炮塔任务第2页内容。"
+			]
+			id: "0BA82965D872D79D"
+			shape: "goldtier"
+			tasks: [{
+				id: "24CA868B305AF93B"
+				title: "法术配置"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0BA82965D872D79D"]
+			id: "79D10E74FA405880"
+			rewards: [{
+				id: "0600A376DB138CAB"
+				item: "ars_nouveau:amethyst_golem_charm"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "可增加法术作用的范围"
+			tasks: [{
+				id: "23336C11BAA47641"
+				item: "ars_nouveau:glyph_aoe"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"1.使用&b星宝石兽碎片&r制作&d星宝石兽护符&r，手持右键地面即可召唤（星宝石兽碎片可通过完成任务/给予野生星宝石兽金粒获得）"
+				"2.使用&c支配之杖&r可设定星宝石兽的工作（先右击星宝石兽，再潜行右击容器可让其存储物品；先潜行右击容器，再右击星宝石兽可让其取出物品；潜行右击星宝石兽可清空其任务）"
+				"&e以奥术核心为工作方块的村民（暗影导师）也会售卖星宝石兽碎片"
+				"&r"
+			]
+			id: "2A45A305F58A6BAB"
+			rewards: [{
+				id: "7F6952C51F6E25C6"
+				item: "dream_relics:elven_boots"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "炫彩松鼠"
+			tasks: [
+				{
+					id: "7D99492B5E6DEE4A"
+					item: "ars_nouveau:starbuncle_charm"
+					type: "item"
+				}
+				{
+					id: "08CBA50A19799CAD"
+					item: {
+						Count: 1
+						id: "ars_nouveau:dominion_wand"
+						tag: {
+							an_dominion_wand: {
+								entityID: -1
+								mode: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "仅作了解-星宝石兽"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0BA82965D872D79D"]
+			id: "4E1C1D432358F294"
+			shape: "diamondtier"
+			tasks: [{
+				id: "1EDA4A188B5CA032"
+				item: "ars_nouveau:glyph_touch"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"仪式火盆用的道具一般称为&9XX之板（如收获之板）&r，一般操作方法为："
+				""
+				"&o1.手持XX之板右键仪式火盆"
+				"&o2.（有的仪式不需要此步骤）手持需要的材料右键火盆或Q键丢入"
+				"&r&o3.空手右键仪式火盆以允许执行仪式"
+				""
+				"&r&r部分仪式需要魔源以正式启动（尝试配合农艺魔源通道和魔源罐？）"
+				""
+				"更多各种仪式板可按需探索使用"
+			]
+			id: "0FCE597857794877"
+			shape: "woodtier"
+			tasks: [{
+				id: "225E7E9A808F3A9A"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0FCE597857794877"]
+			id: "08975C458A549918"
+			rewards: [
+				{
+					count: 10
+					id: "19E52C2BBEA7A691"
+					item: "arsdelight:flourishing_bark"
+					type: "item"
+				}
+				{
+					id: "5F2087C3D667A588"
+					item: "ars_nouveau:whirlisprig_charm"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				id: "37A558841440DCDA"
+				item: "ars_nouveau:ritual_harvest"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0FCE597857794877"]
+			id: "0C0648023A88FF63"
+			rewards: [{
+				count: 10
+				id: "452436299716AA6C"
+				item: "arsdelight:cascading_bark"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "7FEA15DC5B91B6E2"
+				item: "ars_nouveau:ritual_cloudshaping"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"    在野生的风转草附近使一棵树生长可以向它们表示友好，此时她们会掉落&a风转草碎片&r ，风转草碎片可以制作为风转草护符。&a对着任意一株花使用风转草护符，该花就会变为风转草之花并生成一只以此为家园的风转草。&r"
+				"&e以奥术核心为工作方块的村民（暗影导师）也会售卖风转草碎片"
+				"&r（风转草之花的地位类似于德格米的德格米石阵）"
+				""
+				"    风转草会检测以家园为中心，向下延伸 1 格、向上延伸 30 格以及东南西北各延伸 10 格所组成的立方体范围内的作物、花朵、木头等方块，并消耗魔源产出这些物品的掉落物。使用某种物品与风转草交互即可得知是否可以产出这种物品。"
+				""
+				"    相关物品的产量不仅与其在范围内被放置（或终止）的数量有关，还与风转草的心情有关，范围内的物品种类越多风转草的心情越好，产量越高。"
+			]
+			id: "1E9963D92C3CE843"
+			shape: "diamondtier"
+			subtitle: "你也收菜？"
+			tasks: [{
+				id: "5906A28A1081A8B2"
+				item: "ars_nouveau:whirlisprig_charm"
+				type: "item"
+			}]
+			title: "仅作了解-风转草"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"————<物品准备>————"
+				"野生德格米可以在很多群系见到，推荐去草原"
+				"1.靠近野生德格米，丢一个荒野之角给它，它捡起来后会消失，并给你一个德格米碎片"
+				"&e（更推荐找以奥术核心为工作方块的村民（暗影导师）买德格米碎片）"
+				"&r2.将德格米碎片制成德格米护符，备用"
+				"3.准备仪式火盆、收容之板、收容罐、装有魔源的魔源罐或创造魔源罐、创造套索（最好）（用来移动生物）"
+				"4.将仪式火盆、收容罐、装有魔源的魔源罐放置，放入收容之板，右键启动收容仪式"
+				"5.把你想抓的生物弄来来，放到仪式火盆附近，等待生物被关进收容罐"
+				"6.挖掘抓了生物的收容罐，备用"
+				"7.准备以下物品"
+				"一块苔石"
+				"一个有魔源的魔源罐（最好是创造魔源罐）"
+				"一个容器（普通箱子到装载了堆叠升级的下界合金背包均可）"
+				""
+				"{@pagebreak}"
+				"————<搭建>————"
+				"1.把苔石放下，魔源罐放近一些，容器紧挨苔石"
+				"2.用德格米护符右键苔石，等待一会，苔石会变成德格米石阵，即可召唤出德格米"
+				"（德格米石阵不是一次性的，继续用德格米护符右键可以召唤出更多德格米）"
+				"3.&e德格米会开始偷取石阵（由苔石变化）周围半径10格内所有生物及收容罐内生物的正常掉落物&r"
+				"&a（像潜影贝肉这样的小刀击杀才可获取的物品属于特殊掉落物，可以在石阵旁边放一个奥术基座，上面放需要用到的特殊工具，德格米就可以偷取此工具产生的特殊掉落物）&r"
+				"4.把你刚刚抓了生物的收容罐放在石阵附近即可"
+				""
+				"（德格米偷取掉落物的速度与德格米数量、生物数量有关，尽量多弄一些德格米）"
+				""
+				"    收容罐内生物/实体释放方法：手持装载了弹射物之魔符与解除之魔符的法术书，Shift右键发射法术击中收容罐，即可释放生物。当然你也可以连罐直接丢岩浆以销毁生物，这个方法也可以用来销毁一些bug实体，如意外产生的无敌不朽者。"
+				"（收容了生物的收容罐最好随用随抓，不要大量堆积在终端）"
+				""
+				"{@pagebreak}"
+				""
+				"注意事项："
+				"1.&e收容罐内生物会被视作实体，放多了会造成卡顿&r"
+				"2.当你把游戏模式改为和平，收容罐内敌对生物不会消失"
+				"3.&e下界之星不属于凋灵掉落物，而可以认为是凋灵的亡语，无法偷取&r"
+				"4.收容罐可以收容几乎一切实体（不是所有），少量生物较为特殊，需要用特殊手段收容——用刷怪蛋右键收容罐也可收容生物，当你买到名为噬魂者的武器，其击杀的生物会有概率变为刷怪蛋，可用此方法获取生物刷怪蛋。也可以尝试用镜像图腾，手持镜像图腾左键血量小于玩家最大生命值20%的生物可变刷怪蛋。"
+				"5.&a当你手持物品右键空的收容罐时，物品会被放进去，Shift右键即可取出，会以掉落物形式掉出来&r"
+				"6.收容仪式作用范围为仪式火盆为中心半径3格的范围，如果生物跑出去了，抓回来"
+				"7.收容某些多节生物（如骨蟒等）时，注意收容到的是不是头部，如果不是的话算收容失败，把身体释放出去，空出收容罐继续抓"
+			]
+			id: "2AFDBC0991080559"
+			rewards: [{
+				id: "0AC2C2E0B6C21B94"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "请输入文本"
+			tasks: [
+				{
+					id: "3970F2BD3658108D"
+					item: "ars_nouveau:drygmy_charm"
+					type: "item"
+				}
+				{
+					id: "1A21142B14D6DCAE"
+					item: "ars_nouveau:mob_jar"
+					type: "item"
+				}
+			]
+			title: "仅作了解-德格米"
+			x: 2.0d
+			y: -6.5d
+		}
+	]
+	title: "新生魔艺与农田"
+}

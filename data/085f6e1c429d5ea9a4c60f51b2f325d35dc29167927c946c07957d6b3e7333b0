@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern":
+  [
+    "C C",
+    " C ",
+    " P "
+  ],
+  "key":
+  {
+    "C":
+    {
+      "item": "galosphere:silver_ingot"
+    },
+    "P":
+    {
+      "item": "galosphere:allurite_shard"
+    }
+  },
+  "result":
+  {
+    "item": "galosphere_spellbooks:allurite_pendant",
+    "count": 1
+  }
+}

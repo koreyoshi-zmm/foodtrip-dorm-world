@@ -1,0 +1,510 @@
+#Internal server-config schema version. Do not edit manually.
+#Range: 1 ~ 11
+configSchemaVersion = 11
+
+#模组兼容
+[integrations]
+	#书签匹配时锁定村民交易
+	#当前村民交易结果已在 JEI 收藏时锁定交易刷新；支持 Retraining 和 Trade Cycling。
+	enableVillagerTradeLock = true
+	#启用普通、高级和次元磁铁升级采集龙蛋
+	#磁铁会将范围内、符合物品过滤器的原版龙蛋方块转为掉落物，遵循玩家破坏权限。
+	enableMagnetDragonEgg = true
+	#FTB 任务批量确认黑名单
+	#使用任务节点的十六进制 ID，不加 0x，不能使用内部子任务 ID；仅排除批量确认，仍可手动确认。
+	ftbQuestCheckmarkBlacklist = []
+	#烹饪锅默认填充物
+	#配方必要材料未占满输入槽时使用此物品补齐；填写 modid:item_id，默认 minecraft:stick。
+	crockpotFillerItem = "minecraft:stick"
+	#烹饪锅燃料优先级
+	#填写物品 ID，优先使用靠前且库存充足的燃料。没有匹配时使用安全的批量燃料，跳过工具、弓、容器燃料及带 NBT 的物品；合成结束后回收未使用的自动补充燃料。
+	crockpotFuelPriority = ["minecraft:coal", "minecraft:charcoal", "minecraft:coal_block"]
+	#熔炉燃料优先级
+	#适用于熔炉、高炉、烟熏炉及炽炉。空槽按列表选燃料，非空槽只补同类燃料；跳过工具、返还容器的燃料及带 NBT 的物品。
+	vanillaFurnaceFuelPriority = ["minecraft:coal", "minecraft:charcoal"]
+	#启用原版熔炉输入预载
+	#熔炉、高炉和烟熏炉每周期仍消耗一份输入，实际批次受输入输出堆叠容量和派发上限限制。
+	enableVanillaFurnaceInputBuffer = true
+	#原版熔炉输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。熔炉、高炉和烟熏炉每周期仍消耗一份输入，实际批次受输入输出堆叠容量和派发上限限制。
+	#Range: 1 ~ 64
+	vanillaFurnaceInputBufferLimit = 64
+	#启用砖制熔炉输入预载
+	#熔炼、烧炼和烟熏仍每周期消耗一份输入，实际批次受槽位容量限制。
+	enableBrickFurnaceInputBuffer = true
+	#砖制熔炉输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。熔炼、烧炼和烟熏仍每周期消耗一份输入，实际批次受槽位容量限制。
+	#Range: 1 ~ 64
+	brickFurnaceInputBufferLimit = 64
+	#启用更多熔炉输入预载
+	#普通熔炉和工厂每通道仍每周期处理一份输入，彩虹熔炉保持原有倍率；批次受槽位容量和通道数限制。
+	enableIronFurnaceInputBuffer = true
+	#更多熔炉输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。普通熔炉和工厂每通道仍每周期处理一份输入，彩虹熔炉保持原有倍率；批次受槽位容量和通道数限制。
+	#Range: 1 ~ 64
+	ironFurnaceInputBufferLimit = 64
+	#启用诡厄巫法注入器输入预载
+	#仍每周期处理一个放置物品，世界产物统一结算；批次受空配方槽和机器等级限制。
+	enableGoetyInfuserInputBuffer = true
+	#诡厄巫法注入器输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。仍每周期处理一个放置物品，世界产物统一结算；批次受空配方槽和机器等级限制。
+	#Range: 1 ~ 64
+	goetyInfuserInputBufferLimit = 64
+	#启用学徒法典精华熏制炉输入预载
+	#最多预载一个催化剂及八份材料；催化剂按实体熏制周期只预留一次，不随材料数量翻倍。
+	enableApprenticeCodexInputBuffer = true
+	#学徒法典精华熏制炉输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。最多预载一个催化剂及八份材料；催化剂按实体熏制周期只预留一次，不随材料数量翻倍。
+	#Range: 1 ~ 8
+	apprenticeCodexInputBufferLimit = 8
+	#启用精魂坩埚输入预载
+	#可堆叠预载精魂，每次仍只执行一份；可复用催化剂只预留一次，消耗耐久或转换催化剂的配方仍走原路径。
+	enableMalumCrucibleInputBuffer = true
+	#精魂坩埚输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。可堆叠预载精魂，每次仍只执行一份；可复用催化剂只预留一次，消耗耐久或转换催化剂的配方仍走原路径。
+	#Range: 1 ~ 64
+	malumCrucibleInputBufferLimit = 64
+	#启用精魂祭坛输入预载
+	#可堆叠预载中央、基座及精魂材料；每次完成一份配方后开始下一份，批次受各槽位容量限制。
+	enableMalumAltarInputBuffer = true
+	#精魂祭坛输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。可堆叠预载中央、基座及精魂材料；每次完成一份配方后开始下一份，批次受各槽位容量限制。
+	#Range: 1 ~ 64
+	malumAltarInputBufferLimit = 64
+	#启用天境冷冻器和祭坛输入预载
+	#每周期仍只处理一份输入，批次受输入输出槽容量限制；孵化器仍使用单次操作。
+	enableAetherFurnaceInputBuffer = true
+	#天境冷冻器和祭坛输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。每周期仍只处理一份输入，批次受输入输出槽容量限制；孵化器仍使用单次操作。
+	#Range: 1 ~ 64
+	aetherFurnaceInputBufferLimit = 64
+	#启用炽炉输入预载
+	#在空闲通道预载材料，每次仍完成一份配方；批次受槽位容量和派发上限限制。
+	enableClibanoInputBuffer = true
+	#炽炉输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。在空闲通道预载材料，每次仍完成一份配方；批次受槽位容量和派发上限限制。
+	#Range: 1 ~ 64
+	clibanoInputBufferLimit = 64
+	#启用魔凝机输入预载
+	#预载材料后仍按原有机器周期处理，实际批次受槽位容量限制。
+	enableEnchantalCoolerInputBuffer = true
+	#魔凝机输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。预载材料后仍按原有机器周期处理，实际批次受槽位容量限制。
+	#Range: 1 ~ 64
+	enchantalCoolerInputBufferLimit = 64
+	#启用农夫乐事烹饪锅输入预载
+	#预载食材和盛装容器，每周期仍只烹饪一份；有材料返还的配方及奥术烹饪锅仍走原路径。
+	enableFarmersDelightCookingPotInputBuffer = true
+	#农夫乐事烹饪锅输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。预载食材和盛装容器，每周期仍只烹饪一份；有材料返还的配方及奥术烹饪锅仍走原路径。
+	#Range: 1 ~ 64
+	farmersDelightCookingPotInputBufferLimit = 64
+	#启用地牢乐事怪物锅输入预载
+	#预载食材和盛装容器，保留原生烹饪周期与怪物热源要求；有材料返还的配方按单次操作执行。
+	enableMonsterPotInputBuffer = true
+	#怪物锅输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数，实际批次受食材、容器和输出槽容量限制。
+	#Range: 1 ~ 64
+	monsterPotInputBufferLimit = 64
+	#启用矿工乐事铜锅输入预载
+	#预载食材和铜杯，有材料返还的配方仍走原路径；批次和结算使用原生铜杯双倍产量，受四个输入槽及容器输出槽限制。
+	enableMinersDelightCopperPotInputBuffer = true
+	#矿工乐事铜锅输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。预载食材和铜杯，有材料返还的配方仍走原路径；批次和结算使用原生铜杯双倍产量，受四个输入槽及容器输出槽限制。
+	#Range: 1 ~ 64
+	minersDelightCopperPotInputBufferLimit = 64
+	#启用暮色乐事炽铁锅输入预载
+	#预载食材和盛装容器，每周期仍只烹饪一份；有材料返还的配方仍走原路径。
+	enableTwilightDelightFieryPotInputBuffer = true
+	#暮色乐事炽铁锅输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数，实际批次受食材、容器与输出槽容量限制。
+	#Range: 1 ~ 64
+	twilightDelightFieryPotInputBufferLimit = 64
+	#启用妖怪归家烹饪锅输入预载
+	#一次把食材与盛装容器铺满锅，锅按原生逐份烹饪、逐份产生成品；批次数按配方耗时折算，避免长时间占满单台机器。
+	enableYoukaisHomecomingCookingPotInputBuffer = true
+	#妖怪归家烹饪锅输入预载操作上限
+	#单台机器一次预载的最大逻辑份数上限，实际批次还会被配方耗时、原料槽容量与产物槽容量进一步压低。
+	#Range: 1 ~ 64
+	youkaisHomecomingCookingPotInputBufferLimit = 64
+	#启用妖怪归家蒸锅输入预载
+	#一次把同一食材铺满蒸笼的多个格子，每个格子在原生 tick 中独立蒸熟；格子数按蒸笼层数动态计算，批次数还会被单份蒸制耗时折算压低。
+	enableYoukaisHomecomingSteamerInputBuffer = true
+	#妖怪归家蒸锅输入预载操作上限
+	#单台蒸锅一次预载的最大逻辑份数上限，实际批次受蒸笼格数与单份蒸制耗时限制。
+	#Range: 1 ~ 64
+	youkaisHomecomingSteamerInputBufferLimit = 64
+	#启用妖怪归家摩卡壶输入预载
+	#预载材料和容器，每周期仍只冲泡一份；有材料返还的配方走原路径，容器与材料在同一存储事务中预留。
+	enableMokaPotInputBuffer = true
+	#妖怪归家摩卡壶输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。预载材料和容器，每周期仍只冲泡一份；有材料返还的配方走原路径，容器与材料在同一存储事务中预留。
+	#Range: 1 ~ 64
+	mokaPotInputBufferLimit = 64
+	#启用 Let's Do 锅具输入预载
+	#烛火晚宴的大汤锅与田园乐事的烹饪锅一次预载多份，整批一起烹饪。
+	enableLetsDoCookingPotInputBuffer = true
+	#Let's Do 锅具输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。食材占 0-5 槽，盛装容器占 6 槽，每份成品在 7 槽产出；每份成品各消耗一个容器，与本机原生扣容器的数量一致。
+	#Range: 1 ~ 64
+	letsDoCookingPotInputBufferLimit = 64
+	#启用 BOMD 乐事灵魂锅输入预载
+	#预载食材与盛装容器，整批一起烹饪；常规配方每份成品在输出槽产出，有材料返还的配方走原路径。
+	enableBossesDelightSoulCookingPotInputBuffer = true
+	#灵魂锅输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。食材占 0-5 槽，盛装容器占 6 槽，每份成品在输出槽产出；每份成品各消耗一个容器，与本机原生扣容器的数量一致。
+	#Range: 1 ~ 64
+	bossesDelightSoulCookingPotInputBufferLimit = 64
+	#启用随意乐事炸锅输入预载
+	#炸锅只有单槽，预载即一次投入整叠原料，成品作为世界掉落物逐份弹出并被自动回收。
+	enableCasualnessDelightDeepFryingPanInputBuffer = true
+	#炸锅输入预载操作上限
+	#单台炸锅一次投入原料的最大份数上限，实际数量受该原料的堆叠上限限制。
+	#Range: 1 ~ 64
+	casualnessDelightDeepFryingPanInputBufferLimit = 64
+	#启用魔力池批量转化
+	#一次投入多份相同物品；每份仍消耗配方原有魔力，等待整批处理完后结算。
+	enableBotaniaManaPoolBatch = true
+	#魔力池批量转化操作上限
+	#一次实体批次最多投入的逻辑操作数，实际数量还受当前可用魔力限制。
+	#Range: 1 ~ 1024
+	botaniaManaPoolBatchLimit = 1024
+	#启用精灵门交易输入预载
+	#每次仍完成一份配方并消耗 500 魔力，所有声明的产物统一结算。
+	enableBotaniaElvenTradeInputBuffer = true
+	#精灵门交易输入预载操作上限
+	#单台机器一次预载的最大逻辑操作数。每次仍完成一份配方并消耗 500 魔力，所有声明的产物统一结算。
+	#Range: 1 ~ 64
+	botaniaElvenTradeInputBufferLimit = 64
+	#余烬炼金最大推断次数
+	#推断模式最多尝试的次数；失败会按余烬原有机制消耗部分材料。
+	#Range: 5 ~ 200
+	embersInferMaxAttempts = 20
+	#余烬炼金连续零黑针上限
+	#连续达到该次数的零黑针结果时提前终止推断；零黑针表示没有任何要素位置正确。
+	#Range: 3 ~ 50
+	embersInferZeroBlackLimit = 5
+	#余烬炼金锁超时（分钟）
+	#炼金台锁超过此时间后自动释放，避免玩家中途断线导致永久占用。
+	#Range: 1 ~ 60
+	embersLockTimeoutMinutes = 10
+	#余烬炼金加工超时（tick）
+	#等待炼金台完成加工的最长时间；20 tick 为 1 秒。
+	#Range: 100 ~ 2400
+	embersProgressTimeoutTicks = 600
+
+#自动合成
+[autoCrafting]
+	#免费补水的机器类型
+	#允许免费补水的机器类型列表。清空列表可关闭所有免费补水。
+	#未列出的机器从 RS 流体存储扣除补入的水；已有的水可以继续使用。
+	#Supported: farmersrespite_kettle, youkaishomecoming_kettle, youkaishomecoming_ferment,
+	#youkaishomecoming_moka, youkaishomecoming_steamer, irons_spellbooks_alchemist_cauldron,
+	#eidolon_crucible, botania_petal_apothecary, wizards_reborn_alchemy, goety_witch_cauldron.
+	#女巫坩埚按一桶水 1000 mB 计算，补齐当前缺少的水位；也可使用水桶或水瓶。
+	#摩卡壶、蒸锅和花药台每次从无水变为有水时消耗 1000 mB，其余机器按缺水量扣除。
+	freeWaterMachines = ["farmersrespite_kettle", "youkaishomecoming_kettle", "youkaishomecoming_ferment", "youkaishomecoming_moka", "youkaishomecoming_steamer", "irons_spellbooks_alchemist_cauldron", "eidolon_crucible", "botania_petal_apothecary", "wizards_reborn_alchemy", "goety_witch_cauldron"]
+	#优先可重复使用催化剂配方
+	#自动识别 CraftTweaker 的 .reuse() 输入；无法解析催化剂路线时仍可使用普通配方。
+	enableCatalystRecipePreference = true
+	#催化剂配方评分加成
+	#给可复用催化剂配方及其直接下游配方增加评分；其他自定义评分仍压过该路线时可调高。
+	#Range: 0 ~ 100000
+	catalystRecipePreferenceBonus = 1000
+	#优先配方
+	#填写配方 ID；同一产物的优先配方获得 10000 分加成。
+	preferredRecipes = []
+	#优先材料变体
+	#填写物品 ID，按顺序优先选择配方接受的变体；已有可用库存优先于新合成，明确锁定的材料仍是硬性限制。
+	preferredIngredientVariants = ["minecraft:white_wool", "minecraft:white_carpet", "minecraft:white_bed", "minecraft:glass", "minecraft:glass_pane", "minecraft:white_stained_glass", "minecraft:white_stained_glass_pane", "minecraft:terracotta", "minecraft:white_terracotta", "minecraft:white_concrete", "minecraft:white_concrete_powder", "minecraft:candle", "minecraft:white_dye", "minecraft:oak_log", "minecraft:oak_wood", "minecraft:stripped_oak_log", "minecraft:stripped_oak_wood", "minecraft:oak_planks", "minecraft:oak_slab", "minecraft:oak_stairs", "minecraft:oak_fence", "minecraft:oak_fence_gate", "minecraft:oak_door", "minecraft:oak_trapdoor", "minecraft:oak_pressure_plate", "minecraft:oak_button", "minecraft:oak_sign", "minecraft:oak_hanging_sign", "minecraft:oak_boat", "minecraft:oak_chest_boat", "minecraft:oak_sapling", "minecraft:oak_leaves", "minecraft:chest", "minecraft:barrel", "minecraft:cobblestone", "minecraft:stone", "minecraft:dirt", "minecraft:sand", "minecraft:charcoal", "minecraft:iron_ingot", "minecraft:copper_ingot", "minecraft:gold_ingot", "minecraft:netherite_ingot", "minecraft:iron_nugget", "minecraft:gold_nugget", "minecraft:raw_iron", "minecraft:raw_copper", "minecraft:raw_gold", "minecraft:diamond", "minecraft:emerald", "minecraft:lapis_lazuli", "minecraft:quartz", "minecraft:amethyst_shard", "minecraft:redstone", "minecraft:glowstone_dust", "minecraft:iron_block", "minecraft:copper_block", "minecraft:gold_block", "minecraft:diamond_block", "minecraft:emerald_block", "minecraft:lapis_block", "minecraft:redstone_block", "minecraft:coal_block", "minecraft:netherite_block"]
+	#多方块合成无进展超时（秒）
+	#新增产物或完成操作会重置计时；等待其他订单释放机器不计入，持续加工的大订单不受总时长限制。
+	#Range: 10 ~ 600
+	multiblockCraftTimeoutSeconds = 300
+	#合成链无进展超时（秒）
+	#完成操作、发布产物及完成节点会重置计时；持续有进展的长任务可超过此时长。终止时只退回尚未派发或已结算的材料，不退款已投入机器的材料。
+	#Range: 60 ~ 3600
+	craftingChainGlobalTimeoutSeconds = 900
+	#多方块配方黑名单
+	#填写 modid:recipe_id；名单中的配方禁止参与自动合成。
+	multiblockRecipeBlacklist = []
+	#多方块配方白名单
+	#非空时仅允许这些配方；空列表表示允许所有不在黑名单中的配方。
+	multiblockRecipeAllowlist = []
+	#普通合成与可重复 FTB 任务提交共用的次数上限
+	#提高上限允许更大的请求，也会增加服务端负载。
+	#Range: > 1
+	repeatCountMax = 10000
+	#兼容规划依赖深度上限
+	#限制需要原生配方语义的子配方层数；纯规划不受此限制。服务端严格限流时可降低。
+	#Range: 4 ~ 1024
+	craftingMaxDepth = 1024
+	#单次计划步骤上限
+	#限制单个计划的总步骤；可配置到配方图协议允许的节点上限。
+	#超过 4096 步的计划会截取进度明细，但总进度仍显示完整数量；大图同时受 craftingMaxGraphNodes 限制。
+	#Range: 256 ~ 65536
+	craftingMaxSteps = 4096
+	#单次计划配方图节点上限
+	#限制网络响应中的配方图节点数；大型压缩/递归整合包可提高，但应低于分页载荷和客户端解码硬上限。
+	#Range: 256 ~ 65536
+	craftingMaxGraphNodes = 16384
+	#兼容预览在服务器主线程每 tick 共用的基础预算（毫秒）；单个原生配方回调不可抢占。
+	#不限制只读快照的后台规划。
+	#Range: 1 ~ 50
+	craftingPlanningSliceMs = 5
+	#服务器 tick 有余量时，兼容预览可使用的总预算上限（毫秒），不是额外增加的时间。
+	#保留 12ms 余量；来不及或已落后时使用基础预算。0 关闭空闲加速。
+	#Range: 0 ~ 50
+	craftingTypedIdleSliceMs = 20
+	#后台规划每个计算通道每 50ms 的预算（毫秒）。
+	#默认 50ms，无人为停顿；检查点仍会让给排队任务，服务器主线程预算不变。
+	#Range: 1 ~ 50
+	craftingPlanningBackgroundSliceMs = 50
+	#后台规划总超时（毫秒，包含时间片等待）；0 表示持续计算到完成、取消或搜索状态上限。
+	#Background planning total timeout in milliseconds; 0 disables the wall-clock timeout.
+	#Range: > 0
+	craftingPlanningBackgroundTimeoutMs = 0
+	#后台规划线程数
+	#只执行不可变预览规划，世界、方块实体和 RS 修改仍在服务端线程；配置重载后生效。
+	#Range: 1 ~ 8
+	craftingPlanningWorkers = 4
+	#后台规划等待队列上限
+	#等待后台线程的预览数量；满队列时返回可重试的繁忙提示。
+	#Range: 8 ~ 1024
+	craftingPlanningQueueCapacity = 64
+	#纯规划搜索状态上限
+	#单次回溯搜索最多展开的状态数量；耗尽后返回未知结果，不回退到其他规划器。
+	#Range: 256 ~ 262144
+	craftingPureSearchMaxStates = 65536
+	#纯规划失败缓存上限
+	#缓存已证实失败的状态，减少重复回溯；增大将占用更多临时内存，0 表示关闭。
+	#Range: 0 ~ 65536
+	craftingPureSearchMaxMemoizedFailures = 8192
+	#纯需求树检查节点上限
+	#库存感知路线检查最多访问的节点数量；达到上限时转交类型化解析器。
+	#Range: 64 ~ 4096
+	craftingPureDemandMaxNodes = 512
+	#非分片纯规划调用的搜索预算（毫秒）；超时返回未知。
+	#后台预览采用 craftingPlanningSliceMs 续算和 craftingPlanningBackgroundTimeoutMs 总超时。
+	#Range: 50 ~ 5000
+	craftingPurePlanningTimeoutMs = 1500
+	#配方排序估算和失败诊断的辅助展开深度
+	#不限制主求解器的配方链长度。降低可减少辅助开销，但排序和缺料说明可能不完整；
+	#辅助过程仍使用递归，因此最高保持原有栈保护范围。
+	#Range: 1 ~ 512
+	craftingPureAuxiliaryMaxDepth = 512
+	#候选配方的局部原料可达性探测节点预算
+	#仅用于候选排序和筛选；预算耗尽视为未知，交给主求解器继续验证。
+	#Range: 1 ~ 512
+	craftingPureSeedProbeMaxNodes = 64
+	#主求解超时后补充缺料说明的操作预算
+	#仅限制诊断展开工作量，不会把超时改成缺料，也不限制成功计划规模。
+	#Range: > 1
+	craftingPureDiagnosticMaxOperations = 32768
+	#同一次预览因相关库存变化而自动重算的次数
+	#所需材料被取走，或缺料期间补入原料/中间产物时，读取新库存重算；无关物品进出不触发。
+	#达到次数后仍显示最近一次完整结果并提示库存变化，不反复取消；确认合成时始终严格复验材料。
+	#0 表示只显示本次检查结果；默认 1 次，重算仍受现有规划超时和队列预算限制。
+	#Range: > 0
+	craftingPreviewInventoryRefreshes = 1
+	#打开合成预览时订阅相关库存，增量更新材料提示，保持当前路线。
+	#有材料分配图的预览不再因库存变化在发布前重复规划；无图旧入口仍使用原刷新配置。
+	#增量提示不预留材料，执行前仍严格检查和提取；改变路线需要重新规划。
+	craftingPreviewLiveInventory = true
+	#预览订阅的连接/权限检查、背包对账及不支持通知的后端轮询间隔（tick）。
+	#原生网络数量通知在 tick 末合并发送，不受此间隔延迟。默认 20 tick（正常 TPS 下 1 秒）。
+	#Range: > 1
+	craftingPreviewInventoryPollTicks = 20
+	#尚未打开或已关闭的预览保留时间（tick）；过期释放服务端展示数据。
+	#默认 1200 tick（正常 TPS 下 60 秒），不限制正在查看的预览。
+	#Range: > 1
+	craftingPreviewInventoryPendingTicks = 1200
+	#类型化预览执行预算（毫秒）
+	#跨 tick 累计求解时间，不包括排队；每 tick 仍受服务端预算限制。超时不当作缺料。
+	#Range: 10 ~ 10000
+	craftingTypedPreviewTimeoutMs = 4000
+	#类型化预览排队人数上限
+	#每位玩家只保留最新请求。
+	#Range: 1 ~ 256
+	craftingTypedPreviewQueueCapacity = 32
+	#每 tick 接收类型化预览上限
+	#类型化解析会读取实时世界和网络状态，建议保持较小的值。
+	#Range: 1 ~ 8
+	craftingTypedPreviewAdmissionsPerTick = 1
+	#类型化预览排队超时（毫秒）
+	#排队请求的过期宽限时间，不是额外等待或执行预算；过期返回规划器繁忙提示。
+	#Range: 100 ~ 10000
+	craftingTypedPreviewQueueTimeoutMs = 3000
+	#防止材料变体循环转换
+	#跳过对宽泛标签需求没有净收益的颜色和材质转换；明确目标产物的转换仍可使用。
+	enableCraftingVariantConversionGuard = true
+	#合成预览最小间隔（毫秒）
+	#限制同一玩家发送合成预览请求的频率。
+	#Range: 10 ~ 2000
+	craftingPreviewRateLimitMs = 100
+	#合成预览缓存有效期（毫秒）
+	#相同预览请求去重的有效期；已发布任务的执行凭据另受缓存数量和节点预算约束。
+	#确认已有计划仍检查其实际材料及网络、机器状态。
+	#Range: 50 ~ 120000
+	craftingPlanCacheTtlMs = 30000
+	#合成预览缓存数量上限
+	#分别限制可复用预览、已发布任务执行凭据及库存订阅的保留数量；
+	#当前打开的库存订阅不因其他任务完成而淘汰。
+	#Range: 8 ~ 1024
+	craftingPlanCacheMaxEntries = 64
+	#合成预览缓存节点预算
+	#分别限制预览缓存和任务执行凭据的图节点数；库存订阅还计入材料行数。
+	#小计划可保留更多条目，大计划会优先淘汰旧条目。
+	#Range: 4096 ~ 1048576
+	craftingPlanCacheMaxNodes = 131072
+	#递归解析预算（毫秒）
+	#单次计划解析的最长实际时间。深层或互相依赖配方可提高，但解析在服务端线程进行，过大会造成短暂卡顿。
+	#Range: 200 ~ 10000
+	craftingResolveTimeoutMs = 2000
+	#材料递归调用上限
+	#限制单个计划的递归材料解析次数；与解析超时共同防止失控递归。
+	#Range: 1000 ~ 100000
+	craftingMaxEnsureCalls = 10000
+	#已核实为被动观测的机器在持续加工时，两次完整材料检查的最大间隔（tick）。
+	#机器剩余加工时间归零时立即检查完成；1 恢复逐 tick 完整检查。
+	#Audited passive machine validation interval; completion wakes immediately.
+	#Range: 1 ~ 20
+	craftingPassiveObservationTicks = 5
+	#每台机器单次投料的可选操作数上限。0 = 按机器原生容量、材料变体和数量范围决定。
+	#订单材料按总量预留，此项不是订单上限；仅在需要额外限制某次投料工作量时设为正数。
+	#Range: > 0
+	craftingExecutionWindow = 0
+	#单条合成链每 tick 原版工作预算
+	#稳定批量配方按一次批事务计费；动态或无法安全批量的配方继续按逐次操作计费。
+	#Range: 1 ~ 256
+	craftingVanillaOperationsPerTick = 8
+	#全局每 tick 原版工作预算
+	#所有活动合成链共享；稳定批事务与逐次动态配方共同消耗该预算。
+	#Range: 1 ~ 1024
+	craftingGlobalVanillaOperationsPerTick = 24
+	#稳定批处理库存重试时间（秒）
+	#大型工作台批处理遇到库存快照暂时不可读或可用量变化时，在这段时间内每 tick 重新检查；超时后终止并退款。
+	#Range: 1 ~ 60
+	craftingStableBatchRetrySeconds = 5
+	#合成推进预算（毫秒 / tick）
+	#达到时间预算后剩余任务延到后续 tick；无法中断已开始的第三方接口调用。
+	#Range: 1 ~ 40
+	craftingServerTickBudgetMs = 8
+	#单条合成链每 tick 结算堆叠上限
+	#已完成产物分多个 tick 送回，避免大任务阻塞终端交互。
+	#Range: 1 ~ 256
+	craftingSettlementStacksPerTick = 16
+	#每 tick 完成回调上限
+	#限制完成回调及其后续批次调度，维持服务端响应。
+	#Range: 1 ~ 32
+	craftingCompletionCallbacksPerTick = 1
+	#纯兑换单批操作上限
+	#0 表示不限，按当前步骤剩余次数一次倍增并分片投递；大于 0 时限制单次虚拟兑换的配方执行次数。
+	#Range: 0 ~ 1000000
+	craftingVirtualExchangeBatchLimit = 0
+	#概率材料尝试次数倍数
+	#递归概率材料的最大尝试次数倍数，以最初计划的执行次数为基数。
+	#达到上限时终止并保留真实产物，不退还已消耗材料。
+	#Range: 1 ~ 1024
+	craftingProbabilisticAttemptMultiplier = 16
+	#概率材料尝试次数绝对上限
+	#每个递归概率材料目标的绝对尝试次数上限，同时受全任务操作预算限制。
+	#Range: 1 ~ 65536
+	craftingProbabilisticMaxAttempts = 4096
+	#配方树数量防抖（毫秒）
+	#批次数量滚动停止后等待的时间；越短越灵敏，越长服务端请求越少。
+	#Range: 100 ~ 2000
+	recipeTreeBatchDebounceMs = 300
+	#配方树预览要求 RS 网络
+	#关闭后可仅用玩家背包预览，无需无线终端；实际合成仍进行正常网络校验。
+	requireRsNetworkForRecipeTree = false
+	#递归合成保留物品
+	#填写物品 ID；配方消耗这些物品前先补足，确保合成后仍保留指定数量。
+	protectedItems = []
+	#普通补货材料（物品 ID）。未锁定路线且严格制作失败时，优先显示还要补多少该材料；不禁止任何制作配方。
+	#仅匹配单一、无 NBT 的普通需求。清空列表可恢复展开替代配方的提示。
+	restockBoundaries = ["minecraft:iron_ingot", "minecraft:raw_iron", "minecraft:gold_ingot", "minecraft:copper_ingot", "minecraft:diamond"]
+	#保留物品最低数量
+	#对保留物品列表中的每种物品设置最低保有数量。
+	#Range: 1 ~ 1024
+	protectedReserve = 2
+
+#容器传输
+[containerTransfer]
+	#容器传输按键码
+	#使用 GLFW 按键码，默认 F 为 70。
+	#Range: 32 ~ 348
+	containerTransferKey = 70
+
+#侧边面板
+[sidePanel]
+	#侧边面板按键码
+	#使用 GLFW 按键码，默认 Y 为 89。
+	#Range: 32 ~ 348
+	rsSidePanelKey = 89
+	#侧边面板最大显示槽位
+	#降低可减少网络流量和客户端内存占用。
+	#Range: 36 ~ 1024
+	rsSidePanelMaxSlots = 256
+	#侧边面板完整同步间隔（tick）
+	#默认 300 tick 为 15 秒；越短响应越快，网络流量越大。
+	#Range: 20 ~ 1200
+	sidePanelSyncInterval = 300
+	#侧边面板取出超时（毫秒）
+	#从网络取出物品操作的最长等待时间。
+	#Range: 500 ~ 10000
+	sidePanelExtractionTimeout = 2000
+
+#铁砧记忆
+[anvilMemory]
+	#启用铁砧记忆
+	#为支持的铁砧提供按玩家保存的材料记忆及补货。
+	enabled = true
+	#铁砧自动补货目标数量
+	#点击记忆条目时的材料目标数量，实际数量不超过物品堆叠上限。
+	#Range: 1 ~ 64
+	restockTarget = 64
+	#记忆物品 NBT
+	#将物品相同但 NBT 不同的材料记为不同条目。
+	rememberNbt = true
+	#优先使用玩家背包物品
+	#先使用玩家背包中的匹配材料，再从网络取出。
+	preferPlayerInventory = true
+	#自动收藏缺少的物品
+	#通知客户端把仍缺少的材料加入 JEI 书签。
+	bookmarkMissing = true
+	#兼容 IPN 快速重命名
+	#IPN 快速重命名恢复玩家背包后，从 RS 补足材料槽的剩余缺口。
+	ipnFastRenameCompat = true
+	#启用的铁砧适配器
+	#填写启用的适配器 ID；模组兼容可在代码中注册更多适配器。
+	adapters = ["minecraft_anvil", "goety_dark_anvil", "irons_spellbooks_arcane_anvil"]
+
+#请求限流
+[rateLimits]
+	#远程界面请求最小间隔（毫秒）
+	#按玩家限制机器和支持的背包远程打开请求频率。
+	#Range: 50 ~ 5000
+	guiOpenRateLimitMs = 500
+
+#远程机器
+[remoteMachineGui]
+	#机器快捷页签折叠阈值
+	#有 GUI 的机器超过该数量时使用终端机器中心；0 表示始终使用机器中心。
+	#Range: 0 ~ 64
+	machineTabThreshold = 5
+
+#魔法资源
+[magicResources]
+	#指名的权威后端
+	#留空表示不指名。填 "命名空间:路径"（例如 beyonddimensions:network）
+	#只在没有后端声明管辖当前链路时生效；不会覆盖空间管辖，
+	#也就是说玩家站在 RS 终端前时，这里填 BD 也不会把库存搬去 BD。
+	pinnedBackend = ""
+	#创造魔法容器单次卸货量
+	#手持 ars_nouveau:creative_source_jar 或 botania:creative_pool，
+	#右键混合终端的魔法资源时，尝试一次充入的数量。
+	#默认 2100000000；RSI 与 BD 使用 long，原生 int 接口按实际容量接收。
+	#Range: 1 ~ 9223372036854775807
+	creativeMagicDepositAmount = 2100000000
+

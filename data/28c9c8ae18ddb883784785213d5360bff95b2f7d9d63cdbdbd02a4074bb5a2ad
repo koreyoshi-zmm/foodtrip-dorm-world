@@ -1,0 +1,11 @@
+# 全服作物规则 / Global crop rules. GUI saves also update this file.
+# harvest: right_click | break | break_replant
+# maturity: {age: 7} matches exact mature properties; {} matches every state.
+# break_replant requires seed. Optional tool, plant_from (below by default).
+# Example / 示例（取消注释并放入 crops 列表）:
+# - block: minecraft:wheat
+#   maturity: {age: 7}
+#   harvest: break_replant
+#   seed: minecraft:wheat_seeds
+version: 1
+crops: []

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:depthrock"
+    }
+  ],
+  "tool": {
+      "tag": "minecraft:pickaxes"
+    },
+  "result": [
+    {
+      "item": "undergarden:depthrock_pebble",
+      "count": 9
+    }
+  ]
+}

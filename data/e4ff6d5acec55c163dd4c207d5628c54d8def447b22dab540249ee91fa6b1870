@@ -1,0 +1,16 @@
+{
+  "type": "toward_deeper_abyss:fermenting",
+  "ingredients": [
+    { "item": "minecraft:diamond_block", "count": 1 },
+    { "item": "minecraft:gold_block", "count": 1 },
+    { "item": "minecraft:iron_block", "count": 1 },
+    { "item": "minecraft:emerald_block", "count": 1 },
+    { "item": "minecraft:crying_obsidian", "count": 1 },
+    { "item": "minecraft:obsidian", "count": 1 }
+  ],
+  "catalyst": { "item": "enigmaticaddons:earth_heart_fragment" },
+  "results": [
+    { "item": "enigmaticlegacy:earth_heart", "count": 5, "weight": 1 }
+  ],
+  "time": 1200
+}

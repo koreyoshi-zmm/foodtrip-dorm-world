@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:dream_balance",
+          "weight": 3,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "dream_balance"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "dream_balance"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:years_amber",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "years_amber"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "years_amber"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:icarus_wings",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "icarus_wings"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "icarus_wings"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:royal_lens",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "royal_lens"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "royal_lens"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

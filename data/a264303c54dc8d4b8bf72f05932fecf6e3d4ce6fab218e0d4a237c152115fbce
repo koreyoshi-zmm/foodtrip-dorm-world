@@ -1,0 +1,25 @@
+#Internal fuel/wear bypasses Unbreakable and durability-removal mods. False uses vanilla durability instead.
+internalDurability = true
+#Only unopened natural loot containers can receive locks. Player-placed containers never do.
+lockNaturalContainers = true
+#Chance that an unopened natural loot container receives a special lock. Existing assigned locks are preserved. Lock types: 65% vines, 30% lockpick, 5% skeleton.
+#Range: 0.0 ~ 1.0
+specialContainerLockChance = 0.1
+#Range: 0.0 ~ 1.0
+naturalContainerItemChance = 0.2
+#Flashlights, Bulklights, equipped Straplights and Lanterns can briefly flicker, sometimes switching off. Fuel is not removed by a fault.
+randomLightFailures = true
+#Chance per second for each active equipped eligible light to begin flickering.
+#Range: 0.0 ~ 1.0
+lightFlickerChancePerSecond = 0.002
+#Chance that a flicker ends with the light switching off. It can be switched on again normally.
+#Range: 0.0 ~ 1.0
+lightFlickerSwitchOffChance = 0.15
+#Structure search radius in chunks. Native structure lookup may load metadata, like /locate. Repeated searches use a short server-side queue; biome scans are incremental.
+#Range: 8 ~ 256
+compassStructureRadiusChunks = 64
+#Moonlight items work in these dimensions, at any time of day.
+moonlightDimensions = ["minecraft:overworld", "twilightforest:twilight_forest", "midnight:midnight", "roaring:dark_world", "bielgg_spells:dark_world"]
+#Arena-dependent or unsafe entities excluded from Glitch challenges. Entity IDs.
+glitchChallengeBlacklist = ["minecraft:ender_dragon", "draconicevolution:guardian", "witherstormmod:wither_storm", "bielgg_spells:game_master", "bielgg_spells:mae", "bielgg_spells:shada", "bielgg_spells:malaki"]
+

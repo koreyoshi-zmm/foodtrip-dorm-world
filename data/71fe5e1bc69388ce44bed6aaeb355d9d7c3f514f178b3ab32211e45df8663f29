@@ -1,0 +1,58 @@
+{
+	icon: "touhou_little_maid:favorability_tool_full"
+	id: "645A5555522FF701"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			command: "/function minecraft:bosshealth_1_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X1.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_2_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X2.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_3_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X3.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_4_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X4.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_5_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X5.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_10_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X10.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:bosshealth_50_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_full"
+			title: "BOSS血量X50.0"
+			type: "command"
+		}
+	]
+	title: "BOSS血量倍率"
+}

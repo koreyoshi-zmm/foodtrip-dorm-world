@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:veil_mushroom_colony"
+    }
+  ],
+  "result": [
+    {
+      "count": 5,
+      "item": "undergarden:veil_mushroom"
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+}

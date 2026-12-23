@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:gloomper_leg"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:cooked_gloomper_cuts",
+      "count": 2
+    },
+	{
+      "item": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

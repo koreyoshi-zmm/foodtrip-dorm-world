@@ -1,0 +1,381 @@
+{
+	autofocus_id: "6A8F464D8FF3E12F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "77FEEFCEF1B0D17B"
+	group: ""
+	icon: "solcarrot:food_book"
+	id: "77FEEFCEF1B0D17B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"使用方法："
+				"    右键地面开启预览（建议关闭光影），按住Alt+滚轮即可轻松调整位置！"
+				"    右键空气可切换调整模式为水平/垂直，潜行右键地面即可完成放置。"
+				"    &d每种小屋都有自己的独特优势！"
+			]
+			icon: "starcatcher:missingno"
+			id: "7FAC7B71B61AFF81"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DD4BFDC0A15FF19"
+				table_id: 7639291876049807673L
+				type: "choice"
+			}]
+			shape: "goldtier"
+			size: 5.0d
+			subtitle: "<bounce a=0.25 f=1>领取你的新手小屋蓝图"
+			tasks: [{
+				id: "77DA0738B8ED5875"
+				type: "checkmark"
+			}]
+			title: "<grad from=F0A0FF to=C060FF>新手小屋"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"1.空手可以抱起生物或某些方块（默认使用X+右键，&c抱起某些植物会产生bug&r，请注意！）"
+				"2.物品栏中对某个物品&a按R查看来源，按U查看用途&r（任务书中仍适用）"
+				"3.在饱食度满后可继续进食获得生命上限"
+				"4.按住波浪键“~”可以连锁挖掘"
+				"5.装备&b七咒之戒&r以&a解锁特殊强力物品的使用权限&r，注意其&c负面效果均被移除只剩燃烧&r"
+				"6.ctrl+滚轮可以缩放任务书界面"
+				"7.农田不再会被踩坏！"
+				"8.怪奇宝典：将众多指南书编为一册，可将怪奇宝典与你手中的指南书&a合成&r，手持怪奇宝典&d右键选择指南书，左键空气取消"
+				"&l&n9.若某种食材难以获取，记得去<grad>野猎商店</grad>看看"
+				"10.&c作物的获取方式部分经过魔改，请以【作物图鉴】为准"
+				"11.物品栏的左上角可以打开商店（按O键也可以打开），其中包括了&b绝大部分材料&r，少部分需要&e推进任务&r来解锁，通过JEI可以直接跳转到对应的商品页面"
+				"12.大部分可获得食材的生物，&b用小刀类工具击杀都会产生特殊掉落！&r所以如果某种食材获取不了，试着换小刀击杀对应的生物"
+				"13.&l&n&a将鼠标指针放在物品栏、JEI 的物品列表、或者任意的地方上面，只要能显示物品信息即可；按键盘 B 键（可以在设置里修改），会自动打开&dMC百科&r&l&n&a的物品介绍页面；如果无法直接打开物品介绍界面，则会在 MC百科 里进行搜索。"
+				"                                    &l&o点击右下角翻页=》"
+				"{@pagebreak}"
+				"14.战斗动作模组为&bBetter Combat【更好的战斗】&r，若影响游玩可自主删除"
+				"15.&a注意！在本包中推进Boss任务线的方式，由传统的“击杀Boss”改为制作出Boss专属菜肴。&r因此推进Boss任务线的基本方式为：&6击败Boss——制作料理——领取任务——解锁商店——再次购买Boss掉落物——制作其他物品"
+			]
+			icon: "starcatcher:missingno"
+			id: "2F3AFDEAEB10DC43"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FEF8457CCA9D148"
+				table_id: 4613976537724896682L
+				type: "random"
+			}]
+			shape: "goldtier"
+			size: 5.0d
+			subtitle: "<shake a=0.3 f=1.5>新增特性"
+			tasks: [{
+				id: "53F98E52732FEC8D"
+				type: "checkmark"
+			}]
+			title: "<grad from=6BFF6B to=2FCB2F>必看提示"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"    这是一个以旅行，冒险，烹饪，休闲为主题的整合包！"
+				"    旨在保留原版mc的风格，在许多老面孔模组之外，我选择了许多精致的新颖模组，进行了大量的魔改与定制，兼顾丰富内容和良好观感的同时，将各类模组进行配置/优化，只为让你眼前一亮，沉浸在属于自己的美食与冒险世界中。"
+				"    在这里，你可以在田垄之间定居养老，或是在花海之中仰望星空；可以抽刀迎战强大怪物，或是啃着Boss料理游览异界；可以手搓飞行器游山玩水，或是为冒险归来的小伙伴准备怪物大餐！"
+				"    总之，玩的开心！"
+				"                                         ——b站 勾圈剋尖326"
+			]
+			icon: "ars_nouveau:starby_gift"
+			id: "6A8F464D8FF3E12F"
+			rewards: [
+				{
+					id: "1E84FDCC0B38ACBB"
+					item: {
+						Count: 1
+						id: "makit_better:resilient_nature_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "609F38585B7F0ADE"
+					item: {
+						Count: 1
+						id: "makit_better:resilient_nature_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C7BBB3C3D993BE7"
+					item: {
+						Count: 1
+						id: "makit_better:resilient_nature_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06D5873722DEF2A2"
+					item: {
+						Count: 1
+						id: "makit_better:resilient_nature_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59DFC2EFFCAE2C94"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:enigmatic_amulet"
+						tag: {
+							AssignedColor: 0.1f
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 6.0d
+			subtitle: "<grad>欢迎来到香草纪元：食旅纪行！"
+			tasks: [{
+				id: "5632A67A7458E8BA"
+				title: "新手礼包！"
+				type: "checkmark"
+			}]
+			title: "<rainb>新手礼包！"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"玩家将可出售的作物放入出货箱，等待片刻即可将作物直接转化成财产点数，财产点数可以按O键打开商店查看；"
+				"{image:ftb:textures/ftb4.png width:150 height:100 align:center}"
+				"出货箱可与存储终端相连实现自动化！"
+				"{ \"text\": \"点击跳转-自动出货\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C8AD4A7F6100F69\" } }"
+				"{@pagebreak}"
+				"将鼠标悬在作物上方可以显示作物目前的价格，此时长按W可预览其种植形态，长按Shift+W即可跳转至作物图鉴查看作物的具体信息。"
+				"{image:ftb:textures/ftb2.png width:100 height:130 align:center}"
+				"{image:ftb:textures/ftb3.png width:120 height:80 align:center}"
+				"怎样增加赚钱效率？"
+				"前往任务书-财富宝典以学习"
+				"{@pagebreak}"
+				"&n香草纪元：食旅纪行专属动态经济系统："
+				"&r"
+				"&l游戏内一天为一个周期，在一个周期内："
+				"&l· 某种作物&2长时间未售卖&r，其价格会逐渐&4上涨&r"
+				"&l· 某种作物&4短时间内售卖多组&r，其价格会逐渐&a下跌&r"
+				"&l· 一次性出售&c4组以上作物&r可享受价格加成"
+				"&l· 一次性出售&d3种以上不同作物&r可享受价格加成"
+				"&l· 可以通过睡觉来快速度过一个周期，一个周期结束后，&e上个周期的价格变动将会衰减一半&r"
+				"&l· 此外，每天所有作物还存在着&b±5%的随机价格浮动&r"
+				"（提示：本经济系统鼓励玩家种植多种作物并轮流售卖）"
+				""
+				"此经济系统&6完全可自定义&r，可在模组配置页面进行修改！初次游玩不建议自行修改！"
+			]
+			icon: "starcatcher:missingno"
+			id: "103848CD040A7BBE"
+			rewards: [
+				{
+					id: "57B13FBD08F84908"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "06A9A9BCA72B8102"
+					item: {
+						Count: 1
+						id: "sunflowerdelight:flower_wreath_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/xiangcaomengjia refreshPrice"
+					elevate_perms: true
+					id: "5013AD5F4F3DA1B9"
+					type: "command"
+				}
+				{
+					id: "7D3AFD12224643F8"
+					item: "terramity:xp_remedy_ring"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 5.0d
+			subtitle: "<pend f=0.5 maxAngle=10>白手起家的异世界生活"
+			tasks: [{
+				id: "212E696C15CA44D1"
+				type: "checkmark"
+			}]
+			title: "<grad from=00F2FE to=4FACFE>经济系统"
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"    关于七咒之戒：为了让本次mc的冒险更加偏向休闲，对非硬核玩家更加友好，作者对这两种物品进行了一定的改动。"
+				"    七咒之戒debuff基本不复存在，仅作为装备神秘遗物其他饰品的一个前置。"
+				"    因此请&c不要&r摘下七咒之戒，也&c不要&r走救赎路线，后期的强力装备对七咒之戒的【佩戴时间】具有&c硬性要求"
+			]
+			id: "3C29228CB06E0B0A"
+			optional: true
+			rewards: [{
+				id: "139CFE1C22407D07"
+				item: "enigmaticlegacy:cursed_ring"
+				type: "item"
+			}]
+			subtitle: "多人模式下，若开局未获得七咒之戒，可在此处补领"
+			tasks: [{
+				id: "134E389A81F4F550"
+				title: "多人模式下，无七咒之戒和灾厄之册"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>七咒之戒修复"
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			description: [
+				"    你可以将食物放入次元之胃，会根据食物的饱食度进行对应的属性加成，次元之胃内食物的&d饱食度越高，加成的属性就越多。"
+				"    每种食物的饱食度仅可被计算一次，将同一个食物摆满次元之胃只能计算一次属性加成！"
+				"    使用&6末影箱果/恶魔辣椒/天体洋葱&r来升级次元之胃！"
+				"    默认&c按G打开&r次元之胃(按ESC关闭)，可以切换三种不同的胃，它们互相独立，加成的属性各不相同。"
+				"    &l&a更多信息请查看下一页"
+				"{@pagebreak}"
+				"    中间一排高亮格子为&6共鸣中枢&r，在此槽位的食物加成的属性更多，放入Boss料理，并装备对应饰品可以触发&6【共鸣】&r效果！"
+				"{image:ftb:textures/ftb9.png width:200 height:120 align:center}"
+				"{ \"text\": \"点击跳转-【永恒的回忆-次元之胃】\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"523094283D269673\" } }"
+			]
+			icon: "starcatcher:missingno"
+			id: "5765E1A05F4F0AE5"
+			rewards: [{
+				id: "482EEF70B6844DBF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			size: 5.0d
+			subtitle: "<wave a=0.3 f=2>自制模组-次元之胃"
+			tasks: [{
+				id: "1AE7D9450C708B8E"
+				type: "checkmark"
+			}]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>次元之胃"
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			id: "09F70DE76E7E7AAB"
+			optional: true
+			rewards: [{
+				command: "/carryon clear @s"
+				elevate_perms: true
+				id: "7F8FBBEACB620C17"
+				type: "command"
+			}]
+			subtitle: "空手时使用X+右键抱起东西后若卡住放不下，可在此处解决"
+			tasks: [{
+				id: "1D9D7F732B00965E"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>抱起物品卡住修复"
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			description: [
+				"    默认采用Simple backups模组（译名简单备份）进行自动备份，是&c全量备份&r"
+				"    默认备份位置："
+				"  &l.minecraft\\\\versions\\\\你的版本名\\\\simplebackups"
+				"    默认备份规律："
+				"1.进入游戏备份一次"
+				"2.从进入游戏开始计时，现实时间每120分钟备份一次"
+				"如有需要可使用此指令进行即刻备份"
+				"（任务奖励就是执行此备份指令）"
+				"/simplebackups backup start"
+			]
+			icon: "terra_curio:paladins_shield"
+			id: "77C21C479F75F9D9"
+			optional: true
+			rewards: [{
+				command: "/simplebackups backup start"
+				id: "280C2E10EC6AD555"
+				type: "command"
+			}]
+			shape: "irontier"
+			size: 2.0d
+			tasks: [{
+				id: "1367574EA00A79E2"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>关于备份"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Minecraft 版本： 1.20.1"
+				"&c&l本整合包正式版完全免费，未授权任何商家或账户代卖&r&c&r"
+			]
+			id: "6421B1AF095472C7"
+			rewards: [{
+				count: 8
+				id: "6365373FEC4B3313"
+				item: "culturaldelights:elote"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "游玩版本：香草纪元：食旅纪行 2.8.0"
+			tasks: [{
+				id: "2B098BBF52A7A072"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>查看整合包版本号"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			can_repeat: true
+			description: [
+				"    开启GGTU超分+帧生成后（ESC-选项-GGTU设置），你将获得更加流畅的高帧率游玩体验。    "
+				""
+				"    本整合包默认关闭GGTU超分与帧生成 。可随时在GGTU设置中开启（快去试试！），但请先确认硬件兼容性。"
+				""
+				"    光影包仅推荐使用： Complementary、BSL、Photon（包内自带的Photon-GAMS经过调优，推荐使用）、Bliss ；其他光影包开启时域超分可能出现动态物体拖影。"
+				""
+				"    AMD显卡建议保持GGTU关闭 。请将GGTU超分与帧生成同开同关。"
+			]
+			icon: "cyberspace:terminal"
+			id: "2AAB89E7BA2AB618"
+			optional: true
+			rewards: [{
+				command: "/simplebackups backup start"
+				id: "2459E0987A8D754B"
+				type: "command"
+			}]
+			shape: "irontier"
+			size: 2.0d
+			tasks: [{
+				id: "4EA281547BB6EA6D"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>关于优化"
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	title: "&c新手礼包and游玩须知"
+}

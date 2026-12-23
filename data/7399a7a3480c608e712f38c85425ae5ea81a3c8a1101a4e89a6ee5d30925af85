@@ -1,0 +1,234 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "toward_deeper_abyss:block/dragon_heart_pot",
+    "pot": "toward_deeper_abyss:block/dragon_heart_pot"
+  },
+  "elements": [
+    {
+      "name": "wall_north",
+      "from": [2, 0.1, 2],
+      "to": [14, 10, 4],
+      "faces": {
+        "north": { "uv": [1.5, 6.25, 3, 7.5], "texture": "#pot" },
+        "east": { "uv": [0, 6.25, 1.5, 7.5], "texture": "#pot" },
+        "south": { "uv": [1.5, 3.5, 3, 4.75], "texture": "#pot" },
+        "west": { "uv": [3, 6.25, 4.5, 7.5], "texture": "#pot" },
+        "up": { "uv": [3, 6.25, 1.5, 6.0], "texture": "#pot" },
+        "down": { "uv": [4.5, 4.75, 3, 6.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "wall_south",
+      "from": [2, 0.1, 12],
+      "to": [14, 10, 14],
+      "faces": {
+        "north": { "uv": [4.5, 3.5, 6, 4.75], "texture": "#pot" },
+        "east": { "uv": [0, 6.25, 1.5, 7.5], "texture": "#pot" },
+        "south": { "uv": [4.5, 6.25, 6, 7.5], "texture": "#pot" },
+        "west": { "uv": [3, 6.25, 4.5, 7.5], "texture": "#pot" },
+        "up": { "uv": [3, 4.75, 1.5, 5.0], "texture": "#pot" },
+        "down": { "uv": [4.5, 4.75, 3, 6.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "wall_west",
+      "from": [2, 0.1, 4],
+      "to": [4, 10, 12],
+      "faces": {
+        "east": { "uv": [3, 3.5, 4.5, 4.75], "texture": "#pot" },
+        "west": { "uv": [3, 6.25, 4.5, 7.5], "texture": "#pot" },
+        "up": { "uv": [1.75, 6.25, 1.5, 4.75], "texture": "#pot" },
+        "down": { "uv": [4.5, 4.75, 3, 6.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "wall_east",
+      "from": [12, 0.1, 4],
+      "to": [14, 10, 12],
+      "faces": {
+        "east": { "uv": [0, 6.25, 1.5, 7.5], "texture": "#pot" },
+        "west": { "uv": [0, 3.5, 1.5, 4.75], "texture": "#pot" },
+        "up": { "uv": [3, 6.25, 2.75, 4.75], "texture": "#pot" },
+        "down": { "uv": [4.5, 4.75, 3, 6.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "floor",
+      "from": [4, 0.1, 4],
+      "to": [12, 2.1, 12],
+      "faces": {
+        "up": { "uv": [3, 2, 1.5, 3.5], "texture": "#pot" },
+        "down": { "uv": [4.5, 2, 3, 3.5], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [14, 7.1, 7],
+      "to": [18, 9.1, 9],
+      "rotation": { "angle": 0, "axis": "x", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.25, 3.625, 7.75, 3.875], "texture": "#pot" },
+        "east": { "uv": [7, 3.625, 7.25, 3.875], "texture": "#pot" },
+        "south": { "uv": [8, 3.625, 8.5, 3.875], "texture": "#pot" },
+        "west": { "uv": [7.75, 3.625, 8, 3.875], "texture": "#pot" },
+        "up": { "uv": [7.75, 3.625, 7.25, 3.375], "texture": "#pot" },
+        "down": { "uv": [8.25, 3.375, 7.75, 3.625], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [17.5, 8.1, 7.5],
+      "to": [18.5, 10.1, 8.5],
+      "rotation": { "angle": 0, "axis": "x", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.125, 4.125, 8.25, 4.375], "texture": "#pot" },
+        "east": { "uv": [8, 4.125, 8.125, 4.375], "texture": "#pot" },
+        "south": { "uv": [8.375, 4.125, 8.5, 4.375], "texture": "#pot" },
+        "west": { "uv": [8.25, 4.125, 8.375, 4.375], "texture": "#pot" },
+        "up": { "uv": [8.25, 4.125, 8.125, 4], "texture": "#pot" },
+        "down": { "uv": [8.375, 4, 8.25, 4.125], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [14.15571, 5.79202, 6.999],
+      "to": [18.15771, 6.79402, 9.001],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.25, 3.25, 7.75, 3.375], "texture": "#pot" },
+        "east": { "uv": [7, 3.25, 7.25, 3.375], "texture": "#pot" },
+        "south": { "uv": [8, 3.25, 8.5, 3.375], "texture": "#pot" },
+        "west": { "uv": [7.75, 3.25, 8, 3.375], "texture": "#pot" },
+        "up": { "uv": [7.75, 3.25, 7.25, 3], "texture": "#pot" },
+        "down": { "uv": [8.25, 3, 7.75, 3.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [14, 7.1, 6],
+      "to": [16, 10.1, 10],
+      "rotation": { "angle": 0, "axis": "x", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.5, 4.375, 7.75, 4.75], "texture": "#pot" },
+        "east": { "uv": [7, 4.375, 7.5, 4.75], "texture": "#pot" },
+        "south": { "uv": [8.25, 4.375, 8.5, 4.75], "texture": "#pot" },
+        "west": { "uv": [7.75, 4.375, 8.25, 4.75], "texture": "#pot" },
+        "up": { "uv": [7.75, 4.375, 7.5, 3.875], "texture": "#pot" },
+        "down": { "uv": [8, 3.875, 7.75, 4.375], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [13.54016, 10.1, 6.68821],
+      "to": [15.54016, 11.1, 7.68821],
+      "rotation": { "angle": -22.5, "axis": "y", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.375, 3.5, 8.625, 3.625], "texture": "#pot" },
+        "east": { "uv": [8.25, 3.5, 8.375, 3.625], "texture": "#pot" },
+        "south": { "uv": [8.75, 3.5, 9, 3.625], "texture": "#pot" },
+        "west": { "uv": [8.625, 3.5, 8.75, 3.625], "texture": "#pot" },
+        "up": { "uv": [8.625, 3.5, 8.375, 3.375], "texture": "#pot" },
+        "down": { "uv": [8.875, 3.375, 8.625, 3.5], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "east_handle",
+      "from": [13.54016, 10.1, 8.31179],
+      "to": [15.54016, 11.1, 9.31179],
+      "rotation": { "angle": 22.5, "axis": "y", "origin": [16.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.375, 3.125, 8.625, 3.25], "texture": "#pot" },
+        "east": { "uv": [8.25, 3.125, 8.375, 3.25], "texture": "#pot" },
+        "south": { "uv": [8.75, 3.125, 9, 3.25], "texture": "#pot" },
+        "west": { "uv": [8.625, 3.125, 8.75, 3.25], "texture": "#pot" },
+        "up": { "uv": [8.625, 3.125, 8.375, 3], "texture": "#pot" },
+        "down": { "uv": [8.875, 3, 8.625, 3.125], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [-2, 7.1, 7],
+      "to": [2, 9.1, 9],
+      "rotation": { "angle": 0, "axis": "y", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.25, 3.625, 7.75, 3.875], "texture": "#pot" },
+        "east": { "uv": [7, 3.625, 7.25, 3.875], "texture": "#pot" },
+        "south": { "uv": [8, 3.625, 8.5, 3.875], "texture": "#pot" },
+        "west": { "uv": [7.75, 3.625, 8, 3.875], "texture": "#pot" },
+        "up": { "uv": [7.75, 3.625, 7.25, 3.375], "texture": "#pot" },
+        "down": { "uv": [8.25, 3.375, 7.75, 3.625], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [-2.5, 8.1, 7.5],
+      "to": [-1.5, 10.1, 8.5],
+      "rotation": { "angle": 0, "axis": "y", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.125, 4.125, 8.25, 4.375], "texture": "#pot" },
+        "east": { "uv": [8, 4.125, 8.125, 4.375], "texture": "#pot" },
+        "south": { "uv": [8.375, 4.125, 8.5, 4.375], "texture": "#pot" },
+        "west": { "uv": [8.25, 4.125, 8.375, 4.375], "texture": "#pot" },
+        "up": { "uv": [8.25, 4.125, 8.125, 4], "texture": "#pot" },
+        "down": { "uv": [8.375, 4, 8.25, 4.125], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [-2.15771, 5.79202, 6.999],
+      "to": [1.84429, 6.79402, 9.001],
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.25, 3.25, 7.75, 3.375], "texture": "#pot" },
+        "east": { "uv": [7, 3.25, 7.25, 3.375], "texture": "#pot" },
+        "south": { "uv": [8, 3.25, 8.5, 3.375], "texture": "#pot" },
+        "west": { "uv": [7.75, 3.25, 8, 3.375], "texture": "#pot" },
+        "up": { "uv": [7.75, 3.25, 7.25, 3], "texture": "#pot" },
+        "down": { "uv": [8.25, 3, 7.75, 3.25], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [0, 7.1, 6],
+      "to": [2, 10.1, 10],
+      "rotation": { "angle": 0, "axis": "y", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [7.5, 4.375, 7.75, 4.75], "texture": "#pot" },
+        "east": { "uv": [7, 4.375, 7.5, 4.75], "texture": "#pot" },
+        "south": { "uv": [8.25, 4.375, 8.5, 4.75], "texture": "#pot" },
+        "west": { "uv": [7.75, 4.375, 8.25, 4.75], "texture": "#pot" },
+        "up": { "uv": [7.75, 4.375, 7.5, 3.875], "texture": "#pot" },
+        "down": { "uv": [8, 3.875, 7.75, 4.375], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [0.45984, 10.1, 8.31179],
+      "to": [2.45984, 11.1, 9.31179],
+      "rotation": { "angle": -22.5, "axis": "y", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.375, 3.5, 8.625, 3.625], "texture": "#pot" },
+        "east": { "uv": [8.25, 3.5, 8.375, 3.625], "texture": "#pot" },
+        "south": { "uv": [8.75, 3.5, 9, 3.625], "texture": "#pot" },
+        "west": { "uv": [8.625, 3.5, 8.75, 3.625], "texture": "#pot" },
+        "up": { "uv": [8.625, 3.5, 8.375, 3.375], "texture": "#pot" },
+        "down": { "uv": [8.875, 3.375, 8.625, 3.5], "texture": "#pot" }
+      }
+    },
+    {
+      "name": "west_handle",
+      "from": [0.45984, 10.1, 6.68821],
+      "to": [2.45984, 11.1, 7.68821],
+      "rotation": { "angle": 22.5, "axis": "y", "origin": [-0.5, 8.6, 8] },
+      "faces": {
+        "north": { "uv": [8.375, 3.125, 8.625, 3.25], "texture": "#pot" },
+        "east": { "uv": [8.25, 3.125, 8.375, 3.25], "texture": "#pot" },
+        "south": { "uv": [8.75, 3.125, 9, 3.25], "texture": "#pot" },
+        "west": { "uv": [8.625, 3.125, 8.75, 3.25], "texture": "#pot" },
+        "up": { "uv": [8.625, 3.125, 8.375, 3], "texture": "#pot" },
+        "down": { "uv": [8.875, 3, 8.625, 3.125], "texture": "#pot" }
+      }
+    }
+  ]
+}

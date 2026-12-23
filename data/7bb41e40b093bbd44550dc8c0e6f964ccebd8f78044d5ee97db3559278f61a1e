@@ -1,0 +1,15 @@
+{
+  "type": "ltc2:damageable_tool_shapeless",
+  "tool": {
+    "item": "ltc2:mortar"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "result": {
+    "item": "farm_and_charm:flour",
+    "count": 1
+  }
+}

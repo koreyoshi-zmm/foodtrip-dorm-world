@@ -1,0 +1,113 @@
+{
+	"content": {
+
+		"all_obj_miscfood": {
+			"type": "item_tag",
+			"rarity": "UNCOMMON",
+			"content": "create:upright_on_belt",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000,
+			"weightMult": 0.1
+		},
+
+		"all_obj_primary_currency": {
+			"type": "item_tag",
+			"rarity": "UNCOMMON",
+			"content": "vefc:ancient_crops",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 4000,
+			"weightMult": 0.01
+		},
+
+		"all_obj_iron_block": {
+			"type": "item_tag",
+			"rarity": "RARE",
+			"content": "kaleidoscope_cookery:meals",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 4000,
+			"weightMult": 0.1
+		},
+
+
+		"all_obj_zombie": {
+			"type": "entity",
+			"timeMult": 6.0,
+			"content": "minecraft:zombie",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 250,
+			"weightMult": 0.2
+		},
+
+		"all_obj_spider": {
+			"type": "entity",
+			"timeMult": 6.0,
+			"content": "minecraft:spider",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 275,
+			"weightMult": 0.2
+		},
+
+		"all_obj_creeper": {
+			"type": "entity",
+			"timeMult": 7.0,
+			"content": "minecraft:creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 550,
+			"weightMult": 0.2
+		},
+
+		"all_obj_dough": {
+			"type": "item_tag",
+			"content": "c:dough",
+			"amount": {
+				"min": 4,
+				"max": 64
+			},
+			"unitWorth": 50,
+			"weightMult": 0.1
+		},
+
+		"all_obj_pasta": {
+			"type": "item_tag",
+			"content": "c:pasta",
+			"amount": {
+				"min": 4,
+				"max": 64
+			},
+			"unitWorth": 65,
+			"weightMult": 0.1
+		},
+
+		"all_obj_logs": {
+			"type": "item_tag",
+			"content": "minecraft:logs",
+			"amount": {
+				"min": 24,
+				"max": 64
+			},
+			"unitWorth": 25,
+			"weightMult": 0.1
+		}
+
+	}
+
+
+}

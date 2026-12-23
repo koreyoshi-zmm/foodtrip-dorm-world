@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "#structure_layout:plains",
+    "#structure_layout:extra_plains",
+    "#forge:is_coniferous",
+    "#structure_layout:extra_taiga",
+    "#structure_layout:forest",
+    "#structure_layout:extra_forest",
+    "#forge:is_mountain",
+    "#structure_layout:extra_mountain"
+  ]
+}

@@ -1,0 +1,1249 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "undergarden"
+	group: "5D0E5C1B9C47EF62"
+	icon: "undergarden:gloomgourd"
+	id: "0682F14288D8D43F"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f深暗之园食材树·黯瓜"
+				"&7获取：前往维度采集&f黯瓜&r作物。"
+			]
+			id: "5F11000000000001"
+			rewards: [{
+				id: "25F6A9A3D3AA5F37"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·黯瓜"
+			tasks: [{
+				id: "5F41000000000001"
+				item: "undergarden:gloomgourd"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F11000000000001"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f黯瓜&r获得。"]
+			id: "5F11000000000002"
+			rewards: [{
+				id: "61D77A3293E612E0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5F41000000000002"
+				item: "undergardendelight:gloomgourd_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F11000000000001"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "5F11000000000004"
+			rewards: [
+				{
+					id: "13678FE4EEAC661F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "72C105D27EF72CBB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "填塞·炖煮"
+			tasks: [{
+				id: "5F41000000000004"
+				item: "undergardendelight:stuffed_gloomgourd_bowl"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "15926AE7ED3DC5C9"
+			rewards: [
+				{
+					id: "3B822A04E58B705E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2E51CC31ED8D75D4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "5186BAAA80CCDCA4"
+				item: "undergarden:gloomgourd_pie"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000001"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "75DF020EF08A71B0"
+			rewards: [
+				{
+					id: "6E5FE408EA168ED1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3B19D740D2983A05"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "13365EB05A7B142A"
+				item: "undergardendelight:gloomgourd_juice"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·深鱼"
+				"&7获取：在&b深暗之园&r水域钓/击杀&f微深鱼&r掉落生深鱼。"
+			]
+			id: "5F11000000000005"
+			rewards: [{
+				id: "56A076905B3C1700"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·深鱼"
+			tasks: [{
+				id: "5F41000000000005"
+				item: "undergarden:raw_gwibling"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F11000000000005"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f深鱼&r获得。"]
+			id: "5F11000000000006"
+			rewards: [{
+				id: "0876B5926EB06351"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5F41000000000006"
+				item: "undergardendelight:raw_gwibfillet"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5F11000000000005"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f深鱼&r获得。"]
+			id: "7582128E7450C507"
+			rewards: [{
+				id: "5DCA308141FF069D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "64389EFA2FFBAE18"
+				item: "undergardendelight:raw_gwibsteak"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5F11000000000005"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5F11000000000008"
+			rewards: [
+				{
+					id: "6DBE5F5CB3CF2A4E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "30B8A742E4986F54"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "5F41000000000008"
+				item: "undergardendelight:baked_gwibling_and_vegetables"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000005"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5F11000000000007"
+			rewards: [
+				{
+					id: "4927711574037735"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4567019DD6B7A17F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "刺身"
+			tasks: [{
+				id: "5F41000000000007"
+				item: "undergardendelight:gwibfillet_sashimi"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000005"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "455FA079E52A57BA"
+			rewards: [
+				{
+					id: "444E73A26D6BD4B5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3427318D525F3B9B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "鱼卷"
+			tasks: [{
+				id: "19B127F7F4C41A32"
+				item: "undergardendelight:gwibfillet_roll"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·深暗豆"
+				"&7获取：在&b深暗之园&r采集&f深暗豆&r作物。"
+			]
+			id: "5F11000000000009"
+			rewards: [{
+				id: "3D1F0B0B45BF9950"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·深暗豆"
+			tasks: [{
+				id: "5F41000000000009"
+				item: "undergarden:underbeans"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F11000000000009"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "5F1100000000000B"
+			rewards: [
+				{
+					id: "524253E07A0F7810"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5043D6E81BCE6113"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·火锅"
+			tasks: [{
+				id: "5F4100000000000B"
+				item: "undergardendelight:underbean_hotpot"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000009"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5F1100000000000A"
+			rewards: [
+				{
+					id: "013380EA013EB772"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1F0679B009CD65CA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌"
+			tasks: [{
+				id: "5F4100000000000A"
+				item: "undergardendelight:underbean_salad"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F11000000000009"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "02A528ADC9B23FC6"
+			rewards: [
+				{
+					id: "0CE2DCDC966D6240"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "78715A9074DA6058"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "03219BA38978FC37"
+				item: "undergardendelight:underdumplings"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·疱莓"
+				"&7获取：在&b深暗之园&r采集&f疱莓&r浆果。"
+			]
+			id: "5F1100000000000C"
+			rewards: [{
+				id: "74C69DC7F2FE7890"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·疱莓"
+			tasks: [{
+				id: "5F4100000000000C"
+				item: "undergarden:blisterberry"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F1100000000000C"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f疱莓&r获得。"]
+			id: "06C0A5D00D6D8105"
+			rewards: [{
+				id: "7CD6D1022CAB3F25"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "35670456F40CADD5"
+				item: "cosmopolitan:blisterberry_pips"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F1100000000000C"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "5F1100000000000E"
+			rewards: [
+				{
+					id: "170BCB20A3F7853B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "778D2C21389FE4D3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "5F4100000000000E"
+				item: "undergardendelight:blisterberry_juice"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F1100000000000C"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5F1100000000000D"
+			rewards: [
+				{
+					id: "77AC1BD05436E83A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "58446666F63F838A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·甜点"
+			tasks: [{
+				id: "5F4100000000000D"
+				item: "undergardendelight:blisterberry_pie"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F1100000000000C"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "07DD939B467B5B81"
+			rewards: [
+				{
+					id: "2492E56B2F8C1F8E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0481C4BC0AE838D0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烤·肉排"
+			tasks: [{
+				id: "7243A3946D534BCC"
+				item: "undergardendelight:mogsteak"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·深居者"
+				"&7获取：击杀&f深暗之园&r的&f深居者&r掉落生肉。"
+			]
+			id: "00F00000000000BF"
+			rewards: [{
+				id: "7EAFAE6591ADB1E1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·深居者"
+			tasks: [{
+				id: "00F30000000000C1"
+				item: "undergarden:raw_dweller_meat"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00F00000000000BF"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f深居者&r获得。"]
+			id: "00F00000000000C2"
+			rewards: [{
+				id: "5E7A61B01B6B2204"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "00F30000000000C4"
+				item: "undergardendelight:dweller_meat_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["00F00000000000BF"]
+			description: ["&f烹饪方式：&b熔炉/营火/烟熏炉&r烤制。"]
+			id: "00F00000000000C8"
+			rewards: [
+				{
+					id: "75A057B2CF1F948E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D6F06198826B941"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "熏制·大餐"
+			tasks: [{
+				id: "00F30000000000CB"
+				item: "undergardendelight:smoked_greater_dweller_hamleg"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·血蘑菇"
+				"&7获取：在&b深暗之园&r采集&f血蘑菇&r。"
+			]
+			id: "00F00000000000D0"
+			rewards: [{
+				id: "3AC1D28557E6C293"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·血蘑菇"
+			tasks: [{
+				id: "00F30000000000D2"
+				item: "undergarden:blood_mushroom"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00F00000000000D0"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f血蘑菇&r获得。"]
+			id: "54E5FF4E40940274"
+			rewards: [{
+				id: "69C563D25C8806D0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "4E0A742DF8BD4BE5"
+				item: "undergarden:blood_globule"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["00F00000000000D0"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F00000000000D3"
+			rewards: [
+				{
+					id: "5F6D0719B659FF9C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "731F81CB89E74B6E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "00F30000000000D6"
+				item: "undergarden:bloody_stew"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00F00000000000D0"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F00000000000D7"
+			rewards: [
+				{
+					id: "35C896AF01B7ED8A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "48C511E60B86EE1F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿造·饮品"
+			tasks: [{
+				id: "00F30000000000DA"
+				item: "undergardendelight:blood_brew"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00F00000000000D0"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "38F59A8A27A0045C"
+			rewards: [
+				{
+					id: "4F60406164544A42"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "552E3509D0348065"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "54904FF7270CCBEF"
+				item: "undergardendelight:blood_tomato_soup"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·泪滴果"
+				"&7获取：在&b深暗之园&r采集&f泪滴果&r(垂藤果)。"
+			]
+			id: "00F00000000000DB"
+			rewards: [{
+				id: "1214F16576640FF5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·泪滴果"
+			tasks: [{
+				id: "00F30000000000DD"
+				item: "undergarden:droopvine_item"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00F00000000000DB"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F00000000000DE"
+			rewards: [
+				{
+					id: "3DB8BBAEAE9BB95F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1B2C011DAFCA1B60"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "00F30000000000E1"
+				item: "undergardendelight:droopfruit_juice"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00F00000000000DB"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F00000000000E2"
+			rewards: [
+				{
+					id: "392839022F39A73B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "680922E23AFAF149"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "00F30000000000E5"
+				item: "undergardendelight:droopfruit_salad"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·沟鳞茎"
+				"&7获取：在&b深暗之园&r水边采集&f沟鳞茎&r。"
+			]
+			id: "00F00000000000EA"
+			rewards: [{
+				id: "6DDC52791145D09D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·沟鳞茎"
+			tasks: [{
+				id: "00F30000000000EC"
+				item: "undergarden:ditchbulb"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00F00000000000EA"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f沟鳞茎&r获得。"]
+			id: "07E606512D30C7D2"
+			rewards: [{
+				id: "41F6C5A2F8690ACC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "3D6C07A0A9119074"
+				item: "undergarden:ditchbulb_paste"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["00F00000000000EA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F00000000000F1"
+			rewards: [
+				{
+					id: "14A63FB7D2A6C7AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7CA37C55B4054634"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面"
+			tasks: [{
+				id: "00F30000000000F4"
+				item: "undergardendelight:ditchbulb_pasta"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F00000000000EA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F00000000000ED"
+			rewards: [
+				{
+					id: "72C1DC8BFB676A52"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "063F888C18737029"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "调味酱"
+			tasks: [{
+				id: "00F30000000000F0"
+				item: "undergardendelight:ditchbulb_sauce"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F00000000000EA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "777C6986C1005652"
+			rewards: [
+				{
+					id: "4D7F1EE094DBCB5D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "356481CF50F8585A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "20971379FFF7FCC3"
+				item: "undergardendelight:glitterdish"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·荧光海带"
+				"&7获取：在&b深暗之园&r水域采集&f荧光海带&r。"
+			]
+			id: "00F00000000000F5"
+			rewards: [{
+				id: "2BEBC956C9372D32"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·荧光海带"
+			tasks: [{
+				id: "00F30000000000F7"
+				item: "undergarden:glitterkelp"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00F00000000000F5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F00000000000F8"
+			rewards: [
+				{
+					id: "2C6B87914FEBD401"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "380462081CCD4A10"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷制·寿司"
+			tasks: [{
+				id: "00F30000000000FB"
+				item: "undergardendelight:glitterkelp_roll"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F00000000000F5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F00000000000FC"
+			rewards: [
+				{
+					id: "5BB3CD84082FFDA5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5312B0A48A4622DF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "切块"
+			tasks: [{
+				id: "00F30000000000FF"
+				item: "undergardendelight:glitterkelp_roll_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F00000000000F5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F0000000000100"
+			rewards: [
+				{
+					id: "6C5729155B361F73"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34745DF8B0208B9D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷制·包裹"
+			tasks: [{
+				id: "00F3000000000103"
+				item: "undergardendelight:glitterwrap"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·古伦格泥"
+				"&7获取：在&b深暗之园&r采集&f古伦格泥&r(软体泥怪)。"
+			]
+			id: "00F0000000000104"
+			rewards: [{
+				id: "7E02EEB7611E18B0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·古伦格泥"
+			tasks: [{
+				id: "00F3000000000106"
+				item: "undergarden:gronglet"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00F0000000000104"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F0000000000107"
+			rewards: [
+				{
+					id: "7C31D0D9B88B4C9F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "06DD6F4F3B325541"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷制"
+			tasks: [{
+				id: "00F300000000010A"
+				item: "undergardendelight:gronglet_roll"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F0000000000104"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F000000000010B"
+			rewards: [
+				{
+					id: "1A127515EF9B05BD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "668567D3BA132373"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·配菜"
+			tasks: [{
+				id: "00F300000000010E"
+				item: "undergardendelight:gronglet_with_roasted_veggies"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00F0000000000104"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "00F000000000010F"
+			rewards: [
+				{
+					id: "0BE68F2396F1B29C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5CD2081EEAEEF4CC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·午餐"
+			tasks: [{
+				id: "00F3000000000112"
+				item: "undergardendelight:gronglunch"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·煜光珍珠"
+				"&7获取：&f砧板&7+&f小刀&7切&f煜光草&r获得。"
+			]
+			id: "566E4CDC02F8BE07"
+			rewards: [{
+				id: "6D7C9304B71ACA7E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·煜光珍珠"
+			tasks: [{
+				id: "2F4C7FA4CE051FD8"
+				item: "undergardendelight:shimmerpearl"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["566E4CDC02F8BE07"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7AE8891194C1B99C"
+			rewards: [
+				{
+					id: "2B7EC94CF7B86029"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "548A31597AC9C16D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "7A4311BF48854016"
+				item: "undergardendelight:droopfruit_pie"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["566E4CDC02F8BE07"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "1E5EFC688777B6C5"
+			rewards: [
+				{
+					id: "4E37747545638565"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3BD05C5672805A0C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "07FAEC7F0BB33E13"
+				item: "undergardendelight:droopstew"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f深暗之园食材树·困跳者大腿"
+				"&7获取：在&b深暗之园&r击杀&f困跳者&r掉落大腿。"
+			]
+			id: "691590886CE418FA"
+			rewards: [{
+				id: "52B4CB1ABDF3C171"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·困跳者大腿"
+			tasks: [{
+				id: "04BD204EA20A3A20"
+				item: "undergarden:raw_gloomper_leg"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["691590886CE418FA"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f困跳者大腿&r获得。"]
+			id: "6172D2259A353C8F"
+			rewards: [{
+				id: "7A41259D9D4E10FB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "1CD30DC27BEF4332"
+				item: "undergardendelight:raw_gloomper_cuts"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["691590886CE418FA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "1F33958C9F7E2B34"
+			rewards: [
+				{
+					id: "063BAC25EFA98F08"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "68616616F1FA92A8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "768FE6457D849731"
+				item: "undergardendelight:gloomper_and_gloomgourd_stew"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["691590886CE418FA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "798EAAF2CFD95667"
+			rewards: [
+				{
+					id: "0DCB29490F3F9EEA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5D5CA5E3B94CF124"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "322E1D52BFAEFC42"
+				item: "undergardendelight:mushroom_ink_pasta"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["691590886CE418FA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "1DFFFC2A0A6656DB"
+			rewards: [
+				{
+					id: "3346BAEC1A550F08"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4E45871958531DF1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿制"
+			tasks: [{
+				id: "08C41C24977DAE80"
+				item: "undergardendelight:stuffed_gloomgourd"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 16.0d
+		}
+	]
+	title: "深园珍味"
+}

@@ -1,0 +1,20 @@
+StartupEvents.registry('mob_effect', e => {
+    /**@type {Special.MobEffect[]} */
+    let ids = [
+       'farm_and_charm:farmers_blessing',
+       'farm_and_charm:grandmas_blessing',
+       'dungeonsdelight:tenacity',
+       'dungeonsdelight:voracity',
+       'dungeonsdelight:exudation',
+       'dungeonsdelight:decisive',
+       'dungeonsdelight:pouncing',
+       'dungeonsdelight:burrow_gut',
+       'terramity:divergency',
+       'terramity:phasing',
+       'immortalers_delight:smoke_abstinence',
+       'vinery:experience_effect'
+    ];
+    ids.forEach(id => {
+       e.create(id).effectTick((ett, lv) => ett.removeEffect(id))
+    })
+ })

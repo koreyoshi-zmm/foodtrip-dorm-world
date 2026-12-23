@@ -1,0 +1,7 @@
+[Unit]
+Description=FoodTrip pregen
+After=mc-foodtrip.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/foodtrip/maintain.py pregen
+TimeoutStartSec=45min

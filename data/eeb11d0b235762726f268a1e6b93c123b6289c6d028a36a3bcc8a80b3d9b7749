@@ -1,0 +1,37 @@
+{
+  "type": "kaleidoscope_cavescookery:sushi_platter_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cavescookery:mussel_oshi_sushi"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:lanternfish_sashimi_gunkan"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:fluorescent_roe_gunkan"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:immortal_roe_inari_sushi"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:cheese_sea_pig_nigiri"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:tripodfish_nigiri"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:meat_floss_bonito_sushi_platter"
+    },
+    {
+      "item": "kaleidoscope_cavescookery:deep_sea_cod_sushi_platter"
+    },
+    {
+      "item": "alexscaves:abyssmarine_bricks"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "kaleidoscope_cavescookery:deluxe_deep_sea_sushi_platter"
+  }
+}

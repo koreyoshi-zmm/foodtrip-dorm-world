@@ -1,0 +1,71 @@
+ServerEvents.blockLootTables(event => {
+    event.addBlock('braziliandelight:yerba_mate_bush', table => {
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('herbalbrews:yerba_mate_leaf');
+        });
+    });
+    event.addBlock('braziliandelight:yerba_mate_bush', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('herbalbrews:yerba_mate_leaf');
+        });
+    });
+    event.addBlock('braziliandelight:wild_coffee_bush', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('herbalbrews:coffee_beans');
+        });
+    });
+    event.addBlock('rusticdelight:wild_coffee', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('herbalbrews:coffee_beans');
+        });
+    });
+    event.addBlock('ecologics:coconut', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('beachparty:coconut');
+        });
+    });
+    event.addBlock('natures_spirit:coconut', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('beachparty:coconut');
+        });
+    });
+    event.addBlock('braziliandelight:coconut', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('beachparty:coconut');
+        });
+    });
+    event.addBlock('ecologics:hanging_coconut', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('beachparty:coconut');
+        });
+    });
+    event.addBlock('youkaisfeasts:wild_redbean', table => {
+        table.clearPools();
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('neapolitan:adzuki_beans');
+        });
+    });
+    event.addBlock('enlightened_end:frostburnt_void_shale', table => {
+        table.clearPools(); 
+        table.addPool(pool => {
+            pool.rolls = 1;
+            pool.addItem('enlightened_end:frost_fruit');
+        });
+    });
+})

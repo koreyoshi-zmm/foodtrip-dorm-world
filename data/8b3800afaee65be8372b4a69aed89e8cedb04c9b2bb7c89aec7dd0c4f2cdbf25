@@ -1,0 +1,11 @@
+//禁用死亡时使用物品
+ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingEntityUseItemEvent$Tick', event => {
+        let entity = event.getEntity()
+
+        if (entity.isDeadOrDying() ||entity.getHealth() <= 0) {
+            entity.stopUsingItem()
+            event.setDuration(0)
+            event.setCanceled(true)
+        }
+    }
+)

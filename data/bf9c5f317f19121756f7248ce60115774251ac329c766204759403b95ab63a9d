@@ -1,0 +1,166 @@
+{
+	"content": {
+  "metal_obj_neptunium_ingot": {
+    "type": "item",
+    "content": "aquaculture:neptunium_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_diamond": {
+    "type": "item",
+    "content": "minecraft:diamond",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_sugar_steel_ingot": {
+    "type": "item",
+    "content": "makit_better:sugar_steel_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_titanium_alloy_ingot": {
+    "type": "item",
+    "content": "makit_better:titanium_alloy_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_coral_gold_ingot": {
+    "type": "item",
+    "content": "makit_better:coral_gold_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_auriferometeorite_ingot": {
+    "type": "item",
+    "content": "makit_better:auriferometeorite_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_rose_gold_ingot": {
+    "type": "item",
+    "content": "makit_better:rose_gold_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_blood_gold_ingot": {
+    "type": "item",
+    "content": "makit_better:blood_gold_ingot",
+    "amount": {
+      "min": 3,
+      "max": 16
+    },
+    "unitWorth": 600
+  },
+  "metal_obj_reinforced_echo_shard": {
+    "type": "item",
+    "content": "deeperdarker:reinforced_echo_shard",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_dragon_scale": {
+    "type": "item",
+    "content": "dragonloot:dragon_scale",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_dimlite_ingot": {
+    "type": "item",
+    "content": "terramity:dimlite_ingot",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_virentium_alloy_ingot": {
+    "type": "item",
+    "content": "terramity:virentium_alloy_ingot",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_cosmilite_ingot": {
+    "type": "item",
+    "content": "terramity:cosmilite_ingot",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_netherite_ingot": {
+    "type": "item",
+    "content": "minecraft:netherite_ingot",
+    
+    "amount": {
+      "min": 4,
+      "max": 8
+    },
+    "unitWorth": 1000
+  },
+  "metal_obj_void_alloy": {
+    "type": "item",
+    "content": "terramity:void_alloy",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 2,
+      "max": 4
+    },
+    "unitWorth": 2000
+  },
+  "metal_obj_conductite": {
+    "type": "item",
+    "content": "terramity:conductite",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 2,
+      "max": 4
+    },
+    "unitWorth": 2000
+  },
+  "metal_obj_hellspec_alloy": {
+    "type": "item",
+    "content": "terramity:hellspec_alloy",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 2,
+      "max": 4
+    },
+    "unitWorth": 2000
+  }
+}
+}

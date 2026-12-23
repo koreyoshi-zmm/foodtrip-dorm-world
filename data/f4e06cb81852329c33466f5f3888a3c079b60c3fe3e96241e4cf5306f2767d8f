@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "terramity:hellspec_pickaxe",
+    "terramity:void_pickaxe",
+    "terramity:conductite_pickaxe",
+    "terramity:nyxium_pickaxe",
+    "terramity:reverium_pickaxe",
+    "terramity:exodium_pickaxe",
+    "terramity:devastation",
+    "enigmaticlegacy:etherium_pickaxe",
+    "enigmaticlegacy:astral_breaker",
+    "composite_material:echoium_pickaxe",
+    "composite_material:primitive_pickaxe",
+    "composite_material:etherite_pickaxe",
+    "composite_material:vanitatium_pickaxe"
+  ]
+}

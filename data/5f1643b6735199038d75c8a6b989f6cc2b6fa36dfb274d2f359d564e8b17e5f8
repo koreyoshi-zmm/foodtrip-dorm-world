@@ -1,0 +1,23 @@
+
+[wraithlight_lantern]
+	#Maximum number of souls a Wraithlight Lantern can store.
+	#Changing this value requires restarting the world.
+	#
+	#Default: 5
+	#Maximum supported value: 64
+	#Range: 1 ~ 64
+	maxSouls = 5
+
+[excavator]
+	#Allows Excavators to break blocks when they cannot
+	#successfully pathfind toward a combat target.
+	#
+	#The Excavator will only break blocks directly obstructing
+	#its path and will never break blocks as hard as or harder
+	#than obsidian.
+	#
+	#This behavior also respects Minecraft/Forge mob griefing.
+	#
+	#Default: true
+	blockMining = true
+

@@ -1,0 +1,240 @@
+{
+	"content": {
+		"inventor_rews_sticky_piston": {
+			"type": "item",
+			"content": "minecraft:piston",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 300
+		},
+		"inventor_objs_redstone": {
+			"type": "item",
+			"content": "minecraft:redstone",
+			"amount": {
+				"min": 2,
+				"max": 48
+			},
+			"unitWorth": 50
+		},
+		"inventor_objs_lever": {
+			"type": "item",
+			"content": "minecraft:lever",
+			"amount": {
+				"min": 2,
+				"max": 24
+			},
+			"unitWorth": 150,
+			"weightMult": 0.5
+		},
+		"inventor_objs_redstone_torch": {
+			"type": "item",
+			"content": "minecraft:redstone_torch",
+			"amount": {
+				"min": 2,
+				"max": 48
+			},
+			"unitWorth": 80
+		},
+		"inventor_objs_redstone_block": {
+			"type": "item",
+			"content": "minecraft:redstone_block",
+			"amount": {
+				"min": 2,
+				"max": 6
+			},
+			"unitWorth": 500
+		},
+		"inventor_objs_hopper": {
+			"type": "item",
+			"content": "minecraft:hopper",
+			"amount": {
+				"min": 1,
+				"max": 6
+			},
+			"unitWorth": 200
+		},
+		"inventor_objs_jukebox": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "minecraft:jukebox",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 400
+		},
+		"metal_obj_dice": {
+  "type": "item",
+  "content": "etcetera:dice",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_spring_launcher": {
+  "type": "item",
+  "content": "supplementaries:spring_launcher",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_turn_table": {
+  "type": "item",
+  "content": "supplementaries:turn_table",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_wind_vane": {
+  "type": "item",
+  "content": "supplementaries:wind_vane",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_redstone_randomizer": {
+  "type": "item",
+  "content": "quark:redstone_randomizer",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_ender_watcher": {
+  "type": "item",
+  "content": "quark:ender_watcher",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_drum": {
+  "type": "item",
+  "content": "etcetera:drum",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_ceramic_lever": {
+  "type": "item",
+  "content": "bountifulfares:ceramic_lever",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_crystal_display": {
+  "type": "item",
+  "content": "supplementaries:crystal_display",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_bellows": {
+  "type": "item",
+  "content": "supplementaries:bellows",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_speaker_block": {
+  "type": "item",
+  "content": "supplementaries:speaker_block",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_deflector_dummy": {
+  "type": "item",
+  "content": "species:deflector_dummy",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_crafter": {
+  "type": "item",
+  "content": "quark:crafter",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_prickly_can": {
+  "type": "item",
+  "content": "etcetera:prickly_can",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_lock_block": {
+  "type": "item",
+  "content": "supplementaries:lock_block",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_faucet": {
+  "type": "item",
+  "content": "supplementaries:faucet",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_cannon": {
+  "type": "item",
+  "content": "supplementaries:cannon",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_relayer": {
+  "type": "item",
+  "content": "supplementaries:relayer",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+},
+"metal_obj_gravisand": {
+  "type": "item",
+  "content": "quark:gravisand",
+  "amount": {
+    "min": 1,
+    "max": 4
+  },
+  "unitWorth": 800
+}
+	}
+}

@@ -1,0 +1,39 @@
+{
+  "spell.refined_mod.frost_strike": "冰霜打击",
+  "spell.refined_mod.frost_strike.guide": "在一记横扫中为你的武器注入冰霜。该法术无法被打断。伤害随你所持武器的近战伤害而提升，被冷冻的生物在完全冻结时会封入寒冰之中。",
+  "spell.refined_mod.thunder_strike": "雷霆打击",
+  "spell.refined_mod.thunder_strike.guide": "用你的武器召来一道闪电。该法术无法被打断。伤害随你所持武器的近战伤害与附魔而提升。",
+  "spell.refined_mod.moon_slash": "月光斩",
+  "spell.refined_mod.moon_slash.guide": "从你的武器中迸出一道月光横扫波。伤害随你所持武器的近战伤害而提升。",
+  "spell.refined_mod.tidal_wave": "潮汐波",
+  "spell.refined_mod.tidal_wave.guide": "召唤一道潮汐波砸向一片区域，击退并伤害途经的一切。",
+  "spell.refined_mod.summon_wolves": "召唤狼群",
+  "spell.refined_mod.summon_wolves.guide": "施放后召唤一群会跟随并保护你的忠诚狼群。",
+  "spell.refined_mod.hunters_mark": "猎人标记",
+  "spell.refined_mod.hunters_mark.guide": "施放后为你自身附加猎人标记增益。造成非魔法伤害可将该效果施加到目标身上，标记目标并造成额外伤害。",
+  "spell.refined_mod.create_bonfire": "点燃篝火",
+  "spell.refined_mod.create_bonfire.guide": "召唤一个魔法篝火，在篝火持续期间提供生命恢复与伤害吸收效果。",
+  "spell.refined_mod.storm_blade": "风暴之刃",
+  "spell.refined_mod.storm_blade.guide": "从你的利刃中释放一场雷霆风暴。伤害随你所持武器的近战伤害而提升。",
+  "spell.refined_mod.glintstar_pebble": "辉石砾",
+  "spell.refined_mod.glintstar_pebble.guide": "引导星辰之力，发射一枚可以追踪目标的抛射物。",
+
+  "effect.refined_mod.hunters_mark_buff": "猎人之专注",
+  "effect.refined_mod.hunters_mark_debuff": "猎人标记",
+
+  "death.attack.refined_mod.summon_wolves": "%1$s 被 %2$s 的狼群撕碎了",
+  "effect.refined_mod.wolf_timer": "召唤的狼群",
+  "effect.refined_mod.wolf_timer.description": "显示召唤物的剩余持续时间及其数量",
+  "entity.refined_mod.summoned_wolf": "召唤的狼",
+
+  "item.refined_mod.summer_rain_sword": "夏雨",
+  "item.refined_mod.flame_tongue_sword": "烈焰之舌",
+  "item.refined_mod.hunters_bow": "猎人长弓",
+
+  "item.refined_mod.jades_jewel_music_disc": "音乐唱片",
+  "item.refined_mod.jades_jewel_music_disc.desc": "Zero - Jade's Jewel",
+
+  "ui.irons_spellbooks.damage": "%d 伤害",
+  "ui.irons_spellbooks.recast_count": "%d 次施法",
+  "ui.irons_spellbooks.percent_bonus": "%d%% 额外伤害"
+}

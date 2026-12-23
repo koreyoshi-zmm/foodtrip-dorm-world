@@ -1,0 +1,5 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+slots = ["id=rings;size=0;add_cosmetic=true", "id=waist;size=0;add_cosmetic=true", "id=soul_adapter;size=0;add_cosmetic=true"]
+

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "composite_material:etherite_nugget"
+    },
+    "A": {
+      "item": "creaturefeature:dream_silk"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "A##"
+  ],
+  "result": {
+    "item": "creaturefeature:dream_catcher"
+  }
+}

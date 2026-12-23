@@ -1,0 +1,237 @@
+// ============================================================
+// cf_stage_gate.js —— Creature Feature 龙前沉睡阶段
+// ------------------------------------------------------------
+// 规则：玩家没有 killed_ender_dragon 阶段时持有 cf_dormant。
+// InControl 的 spawn.json 里，带 cf_dormant 的玩家附近会拒绝
+// 本模组生物自然生成（含核原体的实体加入事件），龙后自动解除。
+// 阶段读取沿用 dragon_iridium_gate.js 的做法：直接读玩家阶段数据，
+// 不用 GameStageHelper.hasStage（会被其它监听者改写）。
+// ============================================================
+
+var GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+var LOCK_STAGE = 'cf_dormant'
+var UNLOCK_STAGE = 'killed_ender_dragon'
+var CFastLog = false
+
+function stageData(player) {
+    try {
+        return GameStageHelper.getPlayerData(player)
+    } catch (e) {
+        return null
+    }
+}
+
+function cfHasStage(data, stage) {
+    if (!data) return false
+    try {
+        return data.hasStage(stage)
+    } catch (e) {
+        return false
+    }
+}
+
+function syncLock(player) {
+    if (!player) return
+    var data = stageData(player)
+    if (!data) {
+        // 登录瞬间阶段数据可能还没挂载，先直接尝试授予一次（addStage 会创建数据）
+        try {
+            GameStageHelper.addStage(player, LOCK_STAGE)
+        } catch (e) {}
+        return
+    }
+    var unlocked = cfHasStage(data, UNLOCK_STAGE)
+    var locked = cfHasStage(data, LOCK_STAGE)
+    if (unlocked && locked) {
+        try {
+            GameStageHelper.removeStage(player, LOCK_STAGE)
+            console.info('[cf-gate] 已移除 ' + LOCK_STAGE + ' → ' + player.getGameProfile().getName())
+        } catch (e) {
+            console.error('[cf-gate] 移除阶段失败: ' + e)
+        }
+    } else if (!unlocked && !locked) {
+        try {
+            GameStageHelper.addStage(player, LOCK_STAGE)
+            if (!CFastLog) {
+                CFastLog = true
+                console.info('[cf-gate] 已授予 ' + LOCK_STAGE + ' → ' + player.getGameProfile().getName())
+            }
+        } catch (e) {
+            console.error('[cf-gate] 授予阶段失败: ' + e)
+        }
+    }
+}
+
+PlayerEvents.loggedIn(event => {
+    syncLock(event.player)
+})
+
+// 兜底自愈：龙后阶段由 dragon_iridium_gate.js 授予，这里每 5 秒对齐一次
+ServerEvents.tick(event => {
+    var server = event.server
+    if (!server) return
+    if (server.getTickCount() % 100 !== 0) return
+    var players = server.getPlayerList().getPlayers()
+    for (var i = 0; i < players.size(); i++) {
+        syncLock(players.get(i))
+    }
+})
+
+// ============================================================
+// 自然刷怪门控已迁移
+// ------------------------------------------------------------
+// EntityEvents.checkSpawn 在 Forge 47.3.33 里只有刷怪笼生成时会触发
+// （Architectury 的 LIVING_CHECK_SPAWN 接的是 MobSpawnEvent.FinalizeSpawn，
+// 而自然刷怪不 post 这个事件），所以自然刷怪的龙前封锁与「极稀有」
+// 概率/数量限制已改到 MobSpawnEvent.PositionCheck：
+//   kubejs/startup_scripts/src/creaturefeature/cf_spawn_gate.js
+// 本文件只保留阶段同步与「直接 addFreshEntity」类生成的拦截。
+// ============================================================
+
+// ============================================================
+// 末地四只（花力怕 eeper / 织梦蛛 dreamweaver / 剥离怪 minedflayer / 鱼眼怪 fisheye）
+// 严格龙后 + 禁止末地主岛 + 限定外岛环带
+// ------------------------------------------------------------
+// startup 的 PositionCheck 已做概率/数量/范围/阶段拦截，这里是
+// EntityJoinLevelEvent 侧的二重兜底（防止某些路径绕过 PositionCheck）。
+// 只处理自然/区块生成，刷怪蛋与 /summon 不受影响。
+// ============================================================
+var CF_END_STRICT_IDS = {
+    'creaturefeature:eeper': true,
+    'creaturefeature:dreamweaver': true,
+    'creaturefeature:minedflayer': true,
+    'creaturefeature:fisheye': true
+}
+var cfStrictLogged = {}
+var cfStrictTypeBroken = false
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+    var id = String(entity.type)
+    if (CF_END_STRICT_IDS[id] !== true) return
+
+    var spawnType
+    try {
+        spawnType = String(entity.getSpawnType())
+    } catch (e) {
+        if (!cfStrictTypeBroken) {
+            cfStrictTypeBroken = true
+            console.error('[cf-gate] 末地严格拦截无法读取生成类型，已停用: ' + e)
+        }
+        return
+    }
+    if (spawnType !== 'NATURAL' && spawnType !== 'CHUNK_GENERATION') return
+
+    try {
+        if (!cfStrictLogged[id]) {
+            cfStrictLogged[id] = true
+            console.info('[cf-gate] 末地严格拦截已生效（龙后 + 非主岛）: ' + id)
+        }
+
+        // 刷新范围：末地主岛（0,0 半径 512 格）与 4096 格外一律取消
+        var dim = String(event.level.dimension)
+        if (dim.indexOf('the_end') >= 0) {
+            var d2 = entity.x * entity.x + entity.z * entity.z
+            if (d2 < 512 * 512 || d2 > 4096 * 4096) {
+                event.cancel()
+                return
+            }
+        }
+
+        // 严格龙后：取不到玩家 / 阶段数据 / 未解锁都取消
+        var player = event.level.getNearestPlayer(entity, 160.0)
+        if (player == null) {
+            event.cancel()
+            return
+        }
+        var data = stageData(player)
+        if (data == null || !cfHasStage(data, UNLOCK_STAGE)) {
+            event.cancel()
+        }
+    } catch (e) {
+        console.error('[cf-gate] 末地严格拦截异常: ' + e)
+    }
+})
+
+// ============================================================
+// 火药头骨（powder_skull）数量与维度限制
+// 它由 Creature Feature 的 PowderSkullSpawning（重写版类名）在刷怪笼生成生物时
+// 以 3% 概率直接 EntityType.create + addFreshEntity，不经过
+// NaturalSpawner 的自然生成流程（PositionCheck / FinalizeSpawn），
+// 所以只能在 EntityJoinLevelEvent（EntityEvents.spawned）拦截。
+//
+// 规则：
+//   · 只允许出现在下界（刷怪笼路径）
+//   · 概率再压到 30%（原 3% → 约 0.9%）
+//   · 与其它 CF 生物一致：附近玩家未击败末影龙则取消
+//   · 刷怪蛋 / /summon 不受影响（getSpawnType 过滤）
+// ============================================================
+var POWDER_SKULL_ID = 'creaturefeature:powder_skull'
+var POWDER_SKULL_KEEP = 0.3
+var powderSkullTypeBroken = false
+var powderSkullLogged = false
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+    if (String(entity.type) !== POWDER_SKULL_ID) return
+
+    var joinType
+    try {
+        joinType = String(entity.getSpawnType())
+    } catch (e) {
+        if (!powderSkullTypeBroken) {
+            powderSkullTypeBroken = true
+            console.error('[cf-gate] powder_skull 无法读取生成类型，限制停用: ' + e)
+        }
+        return
+    }
+    if (joinType === 'SPAWN_EGG' || joinType === 'COMMAND') return
+
+    try {
+        if (!powderSkullLogged) {
+            powderSkullLogged = true
+            console.info('[cf-gate] powder_skull 已限制为下界 + 30%')
+        }
+
+        // 只保留下界（ResourceLocation 或 ResourceKey 的字符串都包含 the_nether）
+        var dim = String(event.level.dimension)
+        if (dim.indexOf('the_nether') < 0) {
+            event.cancel()
+            return
+        }
+
+        // 概率削减：只保留 30%
+        if (Math.random() >= POWDER_SKULL_KEEP) {
+            event.cancel()
+            return
+        }
+
+        // 龙前封锁
+        var player = event.level.getNearestPlayer(entity, 160.0)
+        if (player == null) return
+        var data = stageData(player)
+        if (data == null) return
+        if (!cfHasStage(data, UNLOCK_STAGE)) {
+            event.cancel()
+        }
+    } catch (e) {
+        console.error('[cf-gate] powder_skull 拦截异常: ' + e)
+    }
+})
+
+// ============================================================
+// 科鲁姆（collumn）禁用
+// 末地方尖碑方块（MonolithBlock.tick）在柱底按 40% 概率直接
+// addFreshEntity 生成，同样不经过 NaturalSpawner，只能在
+// EntityJoinLevelEvent（EntityEvents.spawned）里取消。
+// 方尖碑方块本身保留为装饰，不再产生会伤人的科鲁姆。
+// ============================================================
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+    if (String(entity.type) === 'creaturefeature:collumn') {
+        event.cancel()
+    }
+})

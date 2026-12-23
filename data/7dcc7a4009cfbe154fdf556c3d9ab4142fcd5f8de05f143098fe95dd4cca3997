@@ -1,0 +1,75 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "vefc:coin_fish",
+    "count": {
+      "type": "constant",
+      "count": 20
+    }
+  },
+  "output": [
+    {
+      "item": "smc:frost_berries",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:slimed_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:frog_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:clear_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:colorful_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:bamboo_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:pearl_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:humble_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:lush_glowberry_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:kimbe_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "starcatcher:naturalist_skin_smithing_template",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "unusualend:ender_firefly_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

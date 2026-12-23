@@ -1,0 +1,24 @@
+set -eu
+S=$PWD
+cd ../staging/dorm
+cat > Maps.java <<'EOF'
+import net.minecraftforge.srgutils.IMappingFile;
+import java.io.*;
+public class Maps {public static void main(String[] a)throws Exception {
+var s=IMappingFile.load(new File(a[0]));
+var o=IMappingFile.load(new File(a[1]));
+o.chain(s).write(new File("maps.tsrg").toPath().toAbsolutePath(),IMappingFile.Format.TSRG2,false);
+}}
+EOF
+java -cp "$(find $S/libraries/net/minecraftforge/srgutils -name '*.jar'|head -1)" Maps.java $(find $S/libraries -name '*merged.txt'|head -1) $S/libraries/net/minecraft/server/1.20.1/*mappings.txt
+python3 - "$S" <<'PY'
+import sys,zipfile,glob
+z=zipfile.ZipFile('full.jar','w')
+for pat in ['net/minecraftforge/forge/*/*-server.jar','net/minecraftforge/forge/*/*-universal.jar','net/minecraft/server/*/*-srg.jar']:
+ for f in glob.glob(sys.argv[1]+'/libraries/'+pat):
+  i=zipfile.ZipFile(f)
+  for n in i.namelist():
+   if n.endswith('.class') and n not in z.NameToInfo:z.writestr(n,i.read(n))
+z.close()
+PY
+java -Xmx1G -jar $S/libraries/net/minecraftforge/ForgeAuto*/*/*.jar --threads 3 --input full.jar --output mapped.jar --map maps.tsrg --reverse > remap.log

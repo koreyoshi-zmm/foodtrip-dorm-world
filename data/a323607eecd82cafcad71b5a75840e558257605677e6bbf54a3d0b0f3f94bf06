@@ -1,0 +1,42 @@
+{
+  // Extra items consumed when upgrading the order machine.
+  upgradeRequirements: {
+    "1": [
+      {item: "minecraft:cooked_beef",count: 4 }
+    ],
+    "2": [
+      {item: "farmersdelight:steak_and_potatoes",count: 4 }
+    ],
+    "3": [
+      { item: "minecraft:golden_carrot" ,count: 8}
+    ],
+    "4": [
+      { item: "dream_relics:flawless_gem" ,count: 4}
+    ],
+    "5": [
+      { item: "sniffer:s_4" ,count: 1}
+    ],
+    "6": [
+      { item: "crabbers_delight_expand:netherite_ingot_canned_seafood" ,count: 1}
+    ],
+    "7": [
+      { item: "arsdelight:mendosteen_chicken" ,count: 1},{ item: "arsdelight:bastion_pork" ,count: 1},{ item: "arsdelight:bombegrante_steak" ,count: 1},{ item: "arsdelight:frostaya_mutton" ,count: 1}
+    ],
+    "8": [
+       { item: "enigmaticdelicacy:etherium_steak" ,count: 1}
+    ]
+  },
+
+  // Extra reward multiplier by order machine level. Final reward is rounded up.
+  rewardMultipliers: {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.2,
+    "3": 1.5,
+    "4": 2.0,
+    "5": 2.5,
+    "6": 3.0,
+    "7": 3.5,
+    "8": 5.0
+  }
+}

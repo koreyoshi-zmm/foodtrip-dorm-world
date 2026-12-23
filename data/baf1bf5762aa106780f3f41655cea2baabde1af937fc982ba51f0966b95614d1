@@ -1,0 +1,206 @@
+
+{
+	"content": {
+
+        "fisherman_rew_cod_bucket": {
+            "type": "item",
+            "content": "minecraft:cod_bucket",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 300
+        },
+
+        "fisherman_rew_cooked_cod": {
+            "type": "item",
+            "content": "minecraft:cooked_cod",
+            "amount": {
+                "min": 3,
+                "max": 15
+            },
+            "unitWorth": 165
+        },
+
+        "fisherman_rew_campfire": {
+            "type": "item",
+            
+            "content": "alexsmobsdelight:mantis_shrimp_shovel",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000,
+            "nbt": "{Damage:0}"
+        },
+
+        "fisherman_rew_cooked_salmon": {
+            "type": "item",
+            
+            "content": "alexsmobsdelight:mantis_shrimp_scythe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000,
+            "nbt": "{Damage:0}"
+        },
+
+
+        "fisherman_rew_saddle": {
+            "type": "item",
+            
+            "content": "alexsmobsdelight:mantis_shrimp_axe",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000,
+            "nbt": "{Damage:0}"
+        },
+
+        "fisherman_rew_bamboo": {
+            "type": "item",
+            
+            "content": "alexsmobsdelight:mantis_shrimp_hammer",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2000,
+            "nbt": "{Damage:0}"
+        },
+
+        "fisherman_rew_naut_shell": {
+            "type": "item",
+            "content": "minecraft:nautilus_shell",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 200.0
+        },
+
+        "fisherman_rew_name_tag": {
+            "type": "item",
+            "content": "minecraft:name_tag",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500
+        },
+        "fisherman_rew_wisteria_niveis": {
+            "type": "item",
+            "content": "aquamirae:wisteria_niveis",
+            "amount": {
+                "min": 1,
+                "max": 16
+            },
+            "unitWorth": 500
+        },
+        "fisherman_rew_oxyhelium": {
+            "type": "item",
+            "content": "aquamirae:oxyhelium",
+            "amount": {
+                "min": 1,
+                "max": 16
+            },
+            "unitWorth": 500
+        },
+        "fisherman_rew_esca": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "aquamirae:esca",
+            "amount": {
+                "min": 1,
+                "max": 16
+            },
+            "unitWorth": 2500
+        },
+        "fisherman_rew_dead_sea_scroll": {
+            "type": "item",
+            
+            "content": "aquamirae:dead_sea_scroll",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500
+        },
+        "fisherman_rew_golden_moth_jar": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "aquamirae:golden_moth_jar",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 4000
+        },
+        "fisherman_rew_angler_fang": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "aquamirae:angler_fang",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2500
+        },
+        "fisherman_rew_ocean_current_blessing": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "dream_relics:ocean_current_blessing",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000
+        },
+        "fisherman_rew_rune_of_the_storm": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "aquamirae:rune_of_the_storm",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000
+        },
+
+        "fisherman_rew_sponge": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "minecraft:sponge",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 2500
+        },
+        "fisherman_rew_hullbreaker_spawn_egg": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "alexscaves:spawn_egg_hullbreaker",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7500
+        },
+
+        "fisherman_rew_heart_sea": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "minecraft:heart_of_the_sea",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 5000.0
+        }
+
+	}
+
+}

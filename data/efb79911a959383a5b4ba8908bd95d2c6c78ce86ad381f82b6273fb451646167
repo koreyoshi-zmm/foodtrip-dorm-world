@@ -1,0 +1,1889 @@
+{
+	autofocus_id: "74A75E06C22A8B18"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3CF75D57E0BDE11E"
+	group: "33D52DAD71DC7B1D"
+	icon: {
+		Count: 1
+		id: "dungeonsdelight:golden_cleaver"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "3CF75D57E0BDE11E"
+	images: [{
+		height: 20.0d
+		image: "citadel:textures/gui/book/book_pages.png"
+		rotation: 0.0d
+		width: 24.0d
+		x: -3.0d
+		y: -5.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    大部分结构类Boss可通过眼球定位/探险者指南针定位两种方法找到。"
+				"    &a注意！在本包中推进Boss任务线的方式，由传统的“击杀Boss”改为制作出Boss专属菜肴。&r"
+				"    因此推进Boss任务线的基本方式为：&6击败Boss——制作料理——领取任务——解锁商店——再次购买Boss掉落物——制作其他物品"
+			]
+			id: "7A375C5102A22A3D"
+			rewards: [
+				{
+					id: "62FD4FAC3829C62A"
+					item: "enigmaticlegacy:earth_heart"
+					type: "item"
+				}
+				{
+					id: "6FC47E131C126980"
+					item: "terra_curio:tally_counter"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "<bounce a=0.25 f=1>它能指引你前往任何你想去的地方。"
+			tasks: [{
+				id: "0348E412DE495309"
+				item: "explorerscompass:explorerscompass"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9迎战（Meet Your Fight）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"玩家自行合成&a缠魂铃铛&r，手持并长按右键即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a幽魂质&r：击杀&l&e敲钟人&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+			]
+			icon: "meetyourfight:haunted_bell"
+			id: "2655B2DEDD0AA7FA"
+			rewards: [
+				{
+					count: 5
+					id: "73688C66436564A6"
+					item: "meetyourfight:phantoplasm"
+					type: "item"
+				}
+				{
+					id: "2592C5236CD44F21"
+					item: "terramity:opaline_moonstone"
+					type: "item"
+				}
+				{
+					id: "0C43BD092AE53F36"
+					item: "terra_curio:brick_layer"
+					type: "item"
+				}
+				{
+					id: "5142B515031C9594"
+					item: "terra_curio:toolbox"
+					type: "item"
+				}
+				{
+					id: "32488ED610C27726"
+					item: "terra_curio:toolbelt"
+					type: "item"
+				}
+				{
+					id: "227FF52B143D6560"
+					item: "terra_curio:portable_cement_mixer"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "<grad from=2E3192 to=1BFFFF><shake a=0.3 f=1.5>“彷徨灵魂的引路人”"
+			tasks: [
+				{
+					id: "2CBA76D556E28A19"
+					item: "meetyourfight:haunted_bell"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7EB31099E09B35C5"
+					item: "meetyourfight:aether_glazed_cupcake"
+					type: "item"
+				}
+			]
+			title: "<grad from=B060E0 to=7A2FA0>敲钟人"
+			x: -8.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9迎战（Meet Your Fight）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"玩家自行合成&a化石之饵&r，手持并长按右键即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a藓牙&r：击杀&l&e沼泽巨颌怪&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+			]
+			icon: "meetyourfight:fossil_bait"
+			id: "31AB52575C1E671F"
+			rewards: [
+				{
+					count: 5
+					id: "6280FDB422583E24"
+					item: "meetyourfight:mossy_tooth"
+					type: "item"
+				}
+				{
+					id: "08562F5F1E5E7041"
+					item: "terramity:iridescent_shard"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4533FD6B6FC801B9"
+					item: {
+						Count: 1
+						id: "terramity:red_gnome_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2977749723223030"
+					item: {
+						Count: 1
+						id: "terramity:blue_gnome_hat_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63B72BECFCCA1D15"
+					item: "terra_curio:putrid_scent"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "<grad from=6BFF6B to=2FCB2F>“枯朽贪食者”"
+			tasks: [
+				{
+					id: "51156417086970B9"
+					item: "meetyourfight:fossil_bait"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7564ED1050971F6C"
+					item: "meetyourfight:marshy_delight"
+					type: "item"
+				}
+			]
+			title: "<grad from=3FD93F to=1F7F1F>沼泽巨颌怪"
+			x: -7.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9迎战（Meet Your Fight）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"玩家自行合成&a黄昏之钥&r，手持并长按右键即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a暮光紫罗兰&r：击杀&l&e薄暮之锋，罗莎琳&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.需要击败身边的&e&l蔷薇冤灵&r&r来打破它的防御。"
+				"2.&l完成后可使用暮光紫罗兰大量合成&6史诗墨水"
+			]
+			icon: "meetyourfight:dusk_key"
+			id: "74A75E06C22A8B18"
+			rewards: [
+				{
+					count: 5
+					id: "7A107508E885378A"
+					item: "meetyourfight:violet_bloom"
+					type: "item"
+				}
+				{
+					id: "06D5E754A2AAADFB"
+					item: "enigmaticlegacy:earth_heart"
+					type: "item"
+				}
+				{
+					id: "37EB96AFE68105BB"
+					item: "terra_curio:magiluminescence"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [
+				{
+					id: "72F268470CF55BD1"
+					item: "meetyourfight:dusk_key"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6465DDD2ED8DB5CB"
+					item: "meetyourfight:petal_cream"
+					type: "item"
+				}
+			]
+			title: "<grad from=F0A0FF to=C060FF>薄暮之锋，罗莎琳"
+			x: -4.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9迎战（Meet Your Fight）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"玩家自行合成&a恶魔赌注&r，手持并长按右键即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a命运之眷&r：击杀&l&e福尔图娜女爵&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.存在3个锁血阶段（如你有可以秒杀的伤害，可忽略本条备注），需要考查玩家眼力，盯紧女爵选择的牌，在牌停止运动后选择正确的牌即可进入下一阶段，否则女爵会回血。"
+			]
+			icon: "meetyourfight:devils_ante"
+			id: "16F89DDCA232AD66"
+			rewards: [
+				{
+					count: 5
+					id: "6E6DB8379DC12562"
+					item: "meetyourfight:fortunes_favor"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5D09B0A930930AAA"
+					item: "enigmaticlegacy:astral_dust"
+					type: "item"
+				}
+				{
+					id: "4398578A0D576D8C"
+					item: "terra_curio:blindfold"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "击杀可掉落<rainb f=0.5>绝酿四海一家鸡尾酒"
+			tasks: [
+				{
+					id: "5DE41E276206F4DF"
+					item: "meetyourfight:devils_ante"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "126A28B8DFA2E5E7"
+					item: "meetyourfight:velvet_fortune"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50>福尔图娜女爵"
+			x: -5.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9我的世界原版（Minecraft）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"&c先&r把4块&a灵魂沙&r摆成T字状，&c再&r在上方横向排列放置3个&a凋灵骷髅头颅&r即可"
+				"&b【菜品部分材料获取指引】&r"
+				"&a下界之星&r：击杀&l&e凋灵&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&a下界之星&r、&a邪恶精髓&r&e（注意：下界之星请优先用于制作对应料理！）&r"
+				"2.召唤不出来请检查游戏是不是开了和平、两侧&a灵魂沙&r下是不是被阻挡、是不是先放&a灵魂沙&r再放&a凋灵骷髅头颅&r"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "41946B906E2A69FE"
+			rewards: [
+				{
+					count: 5
+					id: "2CA32DBBCAB824C9"
+					item: "terramity:cosmilite_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6A516B34DD9FFD2B"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "42E98E9140B11A91"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+				{
+					id: "78B0F8C3D514C02E"
+					item: "terra_curio:demon_heart"
+					type: "item"
+				}
+				{
+					id: "3084A86E39A83C74"
+					item: "terra_curio:sorcerer_emblem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "489C14545AAECE10"
+					item: "ltc2:pepper_wither"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "&l完成后可在商店解锁&d<rainb f=0.5>下界之星、邪恶精髓"
+			tasks: [{
+				id: "5840E915ED9618CA"
+				item: "kitchenkarrot:ultra_super_delicious_cereal_porridge"
+				type: "item"
+			}]
+			title: "<grad from=6B6BFF to=3F3FD0>凋灵"
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9我的世界原版（Minecraft）&r"
+				"&b【性质】&r自然生成"
+				"&b【维度】&r&4末地&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a龙腿&r：击杀&l&e末影龙&r&r掉落"
+				"&b【复活方式】&r"
+				"在&4末地&r龙岛中央找到由&a玄秘黑曜石&r构成的祭坛，四边可分别找到1个&a玄秘符文黑曜石枢纽&r上，在上各放置一个&a末地水晶&r，等待动画播放结束即可复活。动画播放期间不要破坏&a末地水晶&r，否则会导致复活失败"
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&d龙蛋、龙鳞、龙首&r等大部分高阶材料"
+				"2.&b击败后解锁采集使用铱和以太的能力"
+				"3.&b可以使用折跃珍珠直接前往要塞"
+				"4.&b击败后必定掉落一棵&d星辰树树苗"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2DCA82DCD6BC6CE3\" } }"
+			]
+			hide_dependent_lines: true
+			icon: "minecraft:dragon_head"
+			id: "288E205F1BE38E55"
+			rewards: [
+				{
+					id: "257C7D09F01D69E5"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "615E53892D308589"
+					item: "terramity:iridium"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C6D4D41EDC3415C"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+				{
+					id: "78F55DF83DCBE100"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "195B396723504F62"
+					item: "ends_delight:dragon_tooth"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "762B0536A881B3A6"
+					item: "ends_delight:dragon_leg"
+					type: "item"
+				}
+				{
+					id: "661746BFED9F4521"
+					item: "terra_curio:cobalt_shield"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 2.0d
+			subtitle: "<shake a=0.3 f=1.5><grad from=5FF0FF to=2FA8FF f=0.3>“始源之龙，终焉之龙”"
+			tasks: [{
+				id: "1609519ED0390597"
+				item: "ends_delight:dragon_leg_with_sauce_block"
+				type: "item"
+			}]
+			title: "<grad from=E100FF to=7F00FF f=0.3>末影龙"
+			x: 5.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&6任务奖励的创造套索可用于右键抓捕绝大多数生物&r"
+				"&b【BOSS隶属模组】&r&9我的世界原版（Minecraft）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d远古城市"
+				"&b【召唤步骤】&r"
+				"1.在&d远古城市&r地上内寻找名为&a幽匿尖啸体&r的方块，其形态类似于四角长尖牙的半砖"
+				"2.在其附近通过放置/挖掘方块、踩踏&a幽匿尖啸体&r等行为产生噪音，使得&a幽匿尖啸体&r被噪音激活以发出声响"
+				"3.&a幽匿尖啸体&r发出若干次声响后，&e&l监守者&r&r会在玩家附近地面钻出"
+				"&b【菜品部分材料获取指引】&r"
+				"&a监守者心脏&r：击杀&l&e监守者&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤"
+				""
+				"&b【备注】&r"
+				"1.如果发现打不过请回家沉淀沉淀再回来"
+				"2.当一个&d远古城市&r已经召唤出了&e&l监守者&r&r，其一定距离外的&a幽匿尖啸体&r只需要被激活1次，另一只&e&l监守者&r&r会立刻钻出，故一个&d远古城市&r可能同时出现若干个&e&l监守者&r&r"
+				"3.被提取了&a坚韧的意志&r的&a幽匿尖啸体&r无法召唤&e&l监守者&r&r"
+				"&b可以使用折跃珍珠直接前往远古城市"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0E8F0F0593967278\" } }"
+			]
+			icon: {
+				Count: 1
+				id: "deeperdarker:warden_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "700AF62403BA9758"
+			rewards: [
+				{
+					count: 5
+					id: "2F9B827E3E035B08"
+					item: "terramity:dimlite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "30D6790560F0694F"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+				{
+					id: "00A4229254C7DD9F"
+					item: "moblassos:creative_lasso"
+					type: "item"
+				}
+				{
+					id: "25AABE32E8125DE5"
+					item: "terra_curio:moon_stone"
+					type: "item"
+				}
+				{
+					id: "180C39A6689EA90D"
+					item: "terra_curio:metal_detector"
+					type: "item"
+				}
+				{
+					id: "6510C467ACC7892E"
+					item: {
+						Count: 1
+						id: "darkermagic:volume_of_the_deep"
+						tag: {
+							"irons_spellbooks:affinity_data": {
+								bonuses: {
+									"irons_spellbooks:sculk_tentacles": 1
+									"irons_spellbooks:sonic_boom": 1
+								}
+							}
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "&l完成后可在商店解锁&d<rainb f=0.5>监守者甲壳"
+			tasks: [{
+				id: "3661CC6CB4B38F85"
+				item: "silentsdelight:heartburger"
+				type: "item"
+			}]
+			title: "<grad from=00F2FE to=4FACFE>监守者"
+			x: 4.5d
+			y: -11.25d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9Makit Better&r"
+				"&b【性质】&r结构召唤/自行召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d海晶祭坛（Prismarine Altar）&r"
+				"&b【召唤方式】&r"
+				"1.玩家自行合成&a生物钛粗制样本&r"
+				"2.前往&d海晶祭坛&r寻找&a海晶祭坛&r，或者自行合成&a海晶祭坛&r后放置在地面上"
+				"3.手持&a生物钛粗制样本&r右键&a海晶祭坛&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a活化生物钛&r：击杀&l&e钛之心&r&r掉落"
+				"&a桶装熔融钛&r：依据工作台配方合成"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式 "
+				"&b【备注】&r"
+				"1.完成后可在种子商店解锁&a海绵瓜种子&r、&a海葡萄&r和&a海花生&r。"
+				"2.&e旧版本桶装熔融钛的转化方式已失效，本版本请使用工作台直接合成&r"
+				"3.&c请不要佩戴失落引擎挑战本BOSS&r"
+			]
+			icon: "makit_better:activated_bio_titanium"
+			id: "2790EA8271328206"
+			rewards: [
+				{
+					count: 3
+					id: "3D995129F864B3D4"
+					item: "makit_better:activated_bio_titanium"
+					type: "item"
+				}
+				{
+					id: "6E19271B95156050"
+					item: "makit_better:coral_star"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "14A468BD74A6B556"
+					item: "terramity:iridescent_shard"
+					type: "item"
+				}
+				{
+					id: "366036DB91C27FA8"
+					item: "makit_better:coral_mush_block"
+					type: "item"
+				}
+				{
+					id: "435B1408CC51F2E4"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_bardiche"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "709986B9FE35F5D1"
+					item: "terra_curio:shark_tooth_necklace"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "<grad from=2E3192 to=1BFFFF><turb a=0.5>“钛能量喷涌的聚合体”"
+			tasks: [
+				{
+					id: "14B73A895201C23C"
+					item: "makit_better:prismarine_altar"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5873A44A30F14F1D"
+					item: "makit_better:titanium_biomaterials"
+					type: "item"
+				}
+				{
+					id: "7129C25B9CE32B79"
+					item: "vefc:coral_titaniumed_stew"
+					type: "item"
+				}
+			]
+			title: "<grad from=5FF0FF to=2FA8FF>钛之心"
+			x: -8.5d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9我的世界原版（Minecraft）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d海底遗迹"
+				"&b【菜品部分材料获取指引】&r"
+				"&a远古守卫者之眼&r：用刀击杀&l&e远古守卫者&r&r掉落"
+				"&b【复活方式】&r"
+				"手持&a远古守卫者尖刺&r右键&e&l守卫者&r&r可达成某种意义上的复活"
+				""
+				"&b【备注】&r"
+				"1.&b可以使用折跃珍珠直接前往海底遗迹"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4E373D1E22697CD9\" } }"
+			]
+			icon: "makit_better:elder_prismarine_keratin"
+			id: "7BFEF913D2C202CE"
+			rewards: [
+				{
+					count: 5
+					id: "01DD10174BE164D0"
+					item: "terramity:virentium_alloy_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "00D4A05890CEDC4A"
+					item: "makit_better:elder_prismarine_keratin"
+					type: "item"
+				}
+				{
+					id: "088582747158C120"
+					item: "mermod:sea_crystal"
+					type: "item"
+				}
+				{
+					id: "22EFC7E95063C2AB"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+				{
+					id: "38A8202425AFC5F6"
+					item: "oceanic_delight:elder_guardian_eye"
+					type: "item"
+				}
+				{
+					id: "27431C26298E7910"
+					item: "terra_curio:hand_drill"
+					type: "item"
+				}
+				{
+					id: "73D911D30D61EE08"
+					item: "terra_curio:tsunami_in_a_bottle"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "&l完成后可在商店解锁&d<rainb f=0.5>干枯之心"
+			tasks: [{
+				id: "3C84A1E5CD067918"
+				item: "oceanic_delight:pasta_with_eyeball"
+				type: "item"
+			}]
+			title: "<grad from=2E3192 to=1BFFFF>远古守卫者"
+			x: 3.0d
+			y: -9.75d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9Terramity"
+				"&r&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d地精王宫（Court Of Gnomes）"
+				"&b【召唤方式】&r"
+				"在&d地精王宫&r找到&a金色地精雕像&r，手持&a红色地精帽子&r右键即可召唤"
+				"&b【菜品部分材料获取指引】&r"
+				"&a红色地精帽子&r："
+				"{ \"text\": \"点我查看红色地精帽子获取任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"31AB52575C1E671F\" } }"
+				"&a戈布阔剑、戈布的镀金帽子&r：击杀&e&l地精之王·戈布&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d地精王宫&r内手持&a地精之王的恸哭&r右键空气或地面可再次召唤"
+				"&b【备注】"
+				"1.&r&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5E4FD1F71B158C7C\" } }"
+			]
+			icon: {
+				Count: 1
+				id: "terramity:red_gnome_hat_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "51E6DEA10556B28E"
+			rewards: [
+				{
+					count: 64
+					id: "74A56C36B8905899"
+					item: "terramity:fairy_dust"
+					type: "item"
+				}
+				{
+					id: "585E060611CDDFDD"
+					item: "quark:diamond_heart"
+					type: "item"
+				}
+				{
+					id: "4DC5697F9676728E"
+					item: "terramity:stygian_blood_bucket"
+					type: "item"
+				}
+				{
+					id: "67DDB3C0EB9FB739"
+					item: "terramity:gnome_ring"
+					type: "item"
+				}
+				{
+					id: "4ECE2F92EC45C345"
+					item: "minecraft:sniffer_egg"
+					type: "item"
+				}
+				{
+					id: "4E27C08A7F61C0BC"
+					item: "terra_curio:fart_in_a_jar"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "<grad from=E100FF to=7F00FF><pulse base=1 a=0.5 f=1.5>“奸诈的家伙”"
+			tasks: [
+				{
+					id: "43059460389897E9"
+					optional_task: true
+					structure: "terramity:court_of_gnomes"
+					title: "发现结构：地精王宫"
+					type: "structure"
+				}
+				{
+					id: "66F0FFD3B8C27F3C"
+					item: "vefc:gob_king_vanilla_ice_cream"
+					type: "item"
+				}
+			]
+			title: "<grad from=11998E to=38EF7D>地精之王·戈布"
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d浮云神殿（Cloudy Temple）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a浮云棒&r：击杀&d浮云神殿&r内的&l&e飓旋&r&r掉落"
+				"&a气符文&r：击杀&l&e云傀&r&r掉落"
+				"&a酵母&r：用&a宴会锅&r制作，&a宴会锅&r需要把盛放食物的容器也放进去才会开始工作"
+				"&a云块&r：前往&4主世界&r的&d云栖岛（Cloud Island）&r挖掘获取"
+				"&b【复活方式】&r"
+				"在&d浮云神殿&r内手持&a天空之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"1.&c请不要佩戴失落引擎挑战此BOSS&r"
+				"2.完成此任务后，可在商店解锁&a灰烬源质"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"12D3C6DE0F08E5B9\" } }"
+			]
+			icon: "legendary_monsters:eye_of_air"
+			id: "21ED25C48D5681CE"
+			rewards: [
+				{
+					count: 2
+					id: "47B462305A356178"
+					item: "legendary_monsters:air_rune"
+					type: "item"
+				}
+				{
+					id: "59FBB570B11DFBF7"
+					item: "terra_curio:cloud_in_a_bottle"
+					type: "item"
+				}
+				{
+					id: "45804DD01068B5CD"
+					item: "terra_curio:ranger_emblem"
+					type: "item"
+				}
+				{
+					id: "61C91AA754D25C26"
+					item: {
+						Count: 1
+						id: "lethality:skysplitter_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C1669ED3C9CE27B"
+					item: {
+						Count: 1
+						id: "legendary_spellbooks:stormbound_grimoire"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "&l完成此任务后，可在商店解锁&6灰烬源质"
+			tasks: [
+				{
+					id: "7B0E62FFF838B7F4"
+					item: "legendary_monsters:eye_of_air"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5DC92BD81DA0C4D2"
+					item: "vefc:cloud_bread"
+					type: "item"
+				}
+			]
+			title: "<grad from=5FF0FF to=2FA8FF>云傀"
+			x: 1.0d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d荒古要塞（Ancient Stronghold）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a锚把手&r：击杀&l&e古老守护者&r&r掉落"
+				"&a酋长蟹钳/肉/腿&r：前往&6沙滩&r寻找&e&l酋长蟹&r&r并用&a水桶&r右键抓捕，随后依据配方处理&a酋长蟹桶&r即可。（&e&l酋长蟹&r&r没有掉落物，请不要试图通过击杀来获取&a酋长蟹钳/肉/腿&r）"
+				"&a雕纹古老滴水石碎片&r：击杀&d荒古要塞&r内的&l&e伏击者&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d荒古要塞&r内手持&a骨隙之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7367F44709198829\" } }"
+			]
+			icon: "legendary_monsters:eye_of_many_ribs"
+			id: "3D998581500A7DE3"
+			rewards: [
+				{
+					count: 8
+					id: "03B8C8CB64D74754"
+					item: "minecraft:pointed_dripstone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "684CBD5501B83FC5"
+					item: "legendary_monsters:ancient_spike"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "316F50485A775725"
+					item: "legendary_monsters:chiseled_ancient_dripstone_shard"
+					type: "item"
+				}
+				{
+					id: "257EB3662B2832B7"
+					item: "terra_curio:shackle"
+					type: "item"
+				}
+				{
+					id: "5AC281C2C1CEA49F"
+					item: {
+						Count: 1
+						id: "legendary_monsters:anchor_handle"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "078A87A1EBB33BC4"
+					item: "legendary_monsters:molten_metal_ingot"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "击杀可掉落<rainb f=0.5>绝酿四海一家鸡尾酒"
+			tasks: [
+				{
+					id: "49FF84A707AF6876"
+					item: "legendary_monsters:eye_of_many_ribs"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "575C93972E0BA842"
+					item: "vefc:dropfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFFF6B to=FFC02F>古老守护者"
+			x: -2.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d霜冻神殿（Frostbitten Temple)"
+				"&b【菜品部分材料获取指引】&r"
+				"&a霜冰碎片&r：&l&e冰冻魔像&r&r血量降至50%和25%时各掉落一个"
+				"&a冰冻符文&r：击杀&l&e冰冻魔像&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d霜冻神殿&r内手持&a冰冻之眼&r右键空气或地面可再次召唤"
+				""
+				"&b【备注】&r"
+				"1.&a霜冰碎片&r存在NBT标签，所以有的时候RS系统无法自动取出此物品用于合成，需要手动搜索取出"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"38C250783097D3F8\" } }"
+			]
+			icon: "legendary_monsters:eye_of_frost"
+			id: "4B97003F8CED2315"
+			rewards: [
+				{
+					count: 2
+					id: "1407E4FF146FD9DC"
+					item: "legendary_monsters:primal_ice_shard"
+					type: "item"
+				}
+				{
+					id: "7F88C0696902067E"
+					item: "terra_curio:frozen_turtle_shell"
+					type: "item"
+				}
+				{
+					id: "04B5A01919A17DA1"
+					item: "terra_curio:flurry_boots"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "169F9BD3DDFEE6FC"
+					item: "legendary_monsters:frozen_rune"
+					type: "item"
+				}
+				{
+					id: "46059C4BFB8624E7"
+					item: "irons_spellbooks:permafrost_shard"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4CE27313E4903FED"
+					item: "smc:perfrostite_upgrade_scroll"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "击杀可掉落<rainb f=0.5>绝酿四海一家鸡尾酒"
+			tasks: [
+				{
+					id: "7A7E3DEA29ECA111"
+					item: "legendary_monsters:eye_of_frost"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B9BB5B4D125484E"
+					item: "vefc:icefood"
+					type: "item"
+				}
+			]
+			title: "<grad from=00F2FE to=4FACFE>冰冻魔像"
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d覆苔神殿（Mossy Temple)"
+				"&b【菜品部分材料获取指引】&r"
+				"&a生命果、自然水晶&r：击杀&l&e狂生魔像&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d覆苔神殿&r内手持&a苔藓之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2E8EB1E22EF74939\" } }"
+			]
+			icon: "legendary_monsters:eye_of_moss"
+			id: "6E864284976E567E"
+			rewards: [
+				{
+					count: 2
+					id: "35900CD066671EA2"
+					item: "legendary_monsters:nature_crystal"
+					type: "item"
+				}
+				{
+					id: "6534B7B31F604EAF"
+					item: "terra_curio:bezoar"
+					type: "item"
+				}
+				{
+					id: "419454E8BF7D53B3"
+					item: "terra_curio:flower_boots"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "&l完成此任务后，可在商店-虹彩密域解锁&6生命果"
+			tasks: [
+				{
+					id: "7EAAE0FCB65629E4"
+					item: "legendary_monsters:eye_of_moss"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "706505B36A8EA8E9"
+					item: "legendary_delicacies:herb_soup_pot"
+					type: "item"
+				}
+			]
+			title: "<grad from=6BFF6B to=2FCB2F>狂生巨像"
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d灵魂要塞遗迹（Soul Fortress Remains）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a金甜菜&r：商店购买&a金甜菜种子&r后种植产出。JEI搜索&a金甜菜种子&r，左键，点击上方的&a纸&r，可看到购买界面及其前置任务"
+				"&a恐龙骨头&r：击杀&l&e骷髅巨龙&r&r掉落"
+				"{ \"text\": \"点击查看-骷髅巨龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"530A85F56B2727AF\" } }"
+				"&a凋零之骨&r：击杀&l&e憎恶凋灵&r&r掉落"
+				"&a熔岩食者皮肤&r：击杀&l&e熔岩食者&r&r掉落"
+				"{ \"text\": \"点击查看-熔岩食者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"799EB1B0B85C14C8\" } }"
+				"&b【复活方式】&r"
+				"在&d灵魂要塞遗迹&r内手持&a灵魂之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"48BF9E1F5DCB14E1\" } }"
+			]
+			icon: "legendary_monsters:eye_of_soul"
+			id: "5E66F4B819852001"
+			rewards: [
+				{
+					count: 10
+					id: "213F6E05605E243C"
+					item: "legendary_monsters:withered_bone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "600CF81DAD264CC0"
+					item: "legendary_monsters:withered_horn"
+					type: "item"
+				}
+				{
+					id: "318C3CFD44593E26"
+					item: "terra_curio:shot_put"
+					type: "item"
+				}
+				{
+					id: "67C5CD2033301AEF"
+					item: {
+						Count: 1
+						id: "lethality:sword_of_majesty"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DC7632A998638ED"
+					item: "terra_curio:obsidian_skull"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "42149425E4754576"
+					item: "legendary_monsters:eye_of_soul"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B9EF58AEDF4CA6A"
+					item: "vefc:dragonsfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FF6B6B to=E03030>憎恶凋灵"
+			x: -0.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d骷髅蜥龙巢穴（Skeletosaurus Nest）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a金甜菜&r：商店购买&a金甜菜种子&r后种植产出。JEI搜索&a金甜菜种子&r，左键，点击上方的&a纸&r，可看到购买界面及其前置任务"
+				"&a恐龙骨头&r：击杀&l&e骷髅巨龙&r&r掉落"
+				"&a凋零之骨&r：击杀&l&e憎恶凋灵&r&r掉落"
+				"{ \"text\": \"点击查看-憎恶凋灵\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5E66F4B819852001\" } }"
+				"&a熔岩食者皮肤&r：击杀&l&e熔岩食者&r&r掉落"
+				"{ \"text\": \"点击查看-熔岩食者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"799EB1B0B85C14C8\" } }"
+				"&b【复活方式】&r"
+				"在&d骷髅蜥龙巢穴&r内手持&a尸骨之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A1A4D5092AEC878\" } }"
+			]
+			icon: "legendary_monsters:eye_of_bones"
+			id: "530A85F56B2727AF"
+			rewards: [
+				{
+					count: 2
+					id: "7D26BF1492892D6D"
+					item: "legendary_monsters:dinosaur_bone"
+					type: "item"
+				}
+				{
+					id: "10D0D938BB99372E"
+					item: "more_critters:critter_fossil_3"
+					type: "item"
+				}
+				{
+					id: "14FFAA730CD6527D"
+					item: "terra_curio:obsidian_rose"
+					type: "item"
+				}
+				{
+					id: "04C97E9FDF2CD6A6"
+					item: {
+						Count: 1
+						id: "lethality:sword_of_splendor"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "5CBAF8D3E7E628DF"
+					item: "legendary_monsters:eye_of_bones"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "28CAD16B3C82914C"
+					item: "vefc:dragonsfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FF512F to=DD2476>骷髅巨龙"
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d荒废金字塔（Ruined Pyramid）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a沙暴晶尘&r：击杀&l&e沙丘哨兵&r&r掉落沙暴水晶，在砧板上碾碎即可制得"
+				"&a古代砂岩碎片&r：在夜晚击杀&a崩魔苦力怕&r获得，&a崩魔苦力怕&r在沙漠群系中y轴高于100的位置自然生成"
+				"&b【复活方式】&r"
+				"在&d荒废金字塔&r内手持&a沙暴之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2FB8968972F26F1C\" } }"
+			]
+			icon: "legendary_monsters:eye_of_sandstorm"
+			id: "5B7285086889B403"
+			rewards: [
+				{
+					id: "577B4F54C08D6FCB"
+					item: "cataclysm:necklace_of_the_desert"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0392BCD4B5AA5553"
+					item: "legendary_monsters:crystal_of_sandstorm"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "565CD3A87F7FDD29"
+					item: "legendary_monsters:ancient_sandstone_shard"
+					type: "item"
+				}
+				{
+					id: "5EFB418EDFAC3A1B"
+					item: "terra_curio:sun_stone"
+					type: "item"
+				}
+				{
+					id: "6A65DCED7D67A800"
+					item: "terra_curio:sandstorm_in_a_bottle"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "击杀可掉落<rainb f=0.5>绝酿四海一家鸡尾酒"
+			tasks: [
+				{
+					id: "03719F823E54C693"
+					item: "legendary_monsters:eye_of_sandstorm"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "26F39400D96AF56F"
+					item: "legendary_delicacies:oasis_in_the_dust"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFFF6B to=FFC02F>沙丘哨兵"
+			x: -4.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d熔岩食者巢穴（Lava Eater Spawn）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a金甜菜&r：商店购买&a金甜菜种子&r后种植产出。JEI搜索&a金甜菜种子&r，左键，点击上方的&a纸&r，可看到购买界面及其前置任务"
+				"&a恐龙骨头&r：击杀&l&e骷髅巨龙&r&r掉落"
+				"{ \"text\": \"点击查看-骷髅巨龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"530A85F56B2727AF\" } }"
+				"&a凋零之骨&r：击杀&l&e憎恶凋灵&r&r掉落"
+				"{ \"text\": \"点击查看-憎恶凋灵\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5E66F4B819852001\" } }"
+				"&a熔岩食者皮肤&r：击杀&l&e熔岩食者&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d熔岩食者巢穴&r内手持&a熔岩之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往，击败后使用对应的眼睛右击地面可再次召唤"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"37B83AE834346315\" } }"
+			]
+			icon: "legendary_monsters:eye_of_magma"
+			id: "799EB1B0B85C14C8"
+			rewards: [
+				{
+					id: "3FC0F8EB1E897D40"
+					item: "terramity:lava_locket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "529964C00FEF5D0D"
+					item: "legendary_monsters:lava_eaters_skin"
+					type: "item"
+				}
+				{
+					id: "195F2A0501712F82"
+					item: "more_critters:critter_fossil_6"
+					type: "item"
+				}
+				{
+					id: "655BBFDA52B9C170"
+					item: "terra_curio:magma_stone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "17C660CB2E2423BA"
+					item: "irons_spellbooks:cinder_essence"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "383A53BA904829CA"
+					item: "legendary_monsters:eye_of_magma"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "62FA22C73C139871"
+					item: "vefc:dragonsfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FF512F to=DD2476>熔岩食者"
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex的生物（Alex's Mobs）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4主世界+下界&r"
+				"&b【召唤方式】&r"
+				"&b方法一&r："
+				"1.玩家自行合成&a诡异混合物"
+				"&r2.手持&a诡异混合物&r右键&e&l绯红蚊子&r&r"
+				"&b方法二&r："
+				"1.前往&6蘑菇岛&r找到&e&l蘑菇君&r&r，用&a剪刀&r右键使得其身上没有蘑菇"
+				"2.用&a诡异菌&r插满它的身体（5个即为满）"
+				"3.带上此&e&l蘑菇君&r&r前往&4下界&r&6绯红森林&r群系，使得此&e&l蘑菇君&r&r被&e&l绯红蚊子&r&r吸血，吸完即可召唤&l&e诡异蚊鬼&r&r"
+				"（捕捉生物需使用&b套索&r）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a诡异肌&r：击杀&l&e诡异蚊鬼&r&r掉落"
+				"&a蘑菇孢子&r：野猎商店购买。&e&l蘑菇君&r&r闲置状态有时也会产出&a蘑菇孢子&r&c（不是击杀掉落物！！）&r"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+			]
+			icon: "alexsmobs:warped_mixture"
+			id: "5B1BD0B757A06661"
+			rewards: [
+				{
+					id: "34AC31C7C51AC67A"
+					item: {
+						Count: 1
+						id: "unusualend:warped_anchor"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "64DB9D77F316BD61"
+					item: "unusualend:warped_spores"
+					type: "item"
+				}
+				{
+					id: "0BC089308AD68386"
+					item: "terra_curio:panic_necklace"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "<grad from=6BFF6B to=2FCB2F><wave a=0.3 f=2>“诡异的寄生体”"
+			tasks: [
+				{
+					id: "75208D6D4AA1F21F"
+					item: "alexsmobs:warped_mixture"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "731514E04A66A133"
+					item: "vefc:mosqfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=B060E0 to=7A2FA0>诡异蚊鬼"
+			x: -5.5d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9祸乱鬼魅（Bosses of Mass Destruction）"
+				"&r&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d巫妖塔（Lich Tower）"
+				"&b【召唤方式】&r"
+				"在&d巫妖塔&r二层（&a骷髅刷怪笼&r所在的那层）的四边分别寻找&a錾制石头祭坛&r（共4个），手持&a灵魂之星&r各右键一次，即可召唤&l&e暗夜巫妖&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a古代灵魂&r：击杀&l&e暗夜巫妖&r&r掉落"
+				"&a灵魂之星&r：商店购买"
+				"&b【复活方式】&r"
+				"在&d巫妖塔&r内手持&a硫磺花蜜&r对空气长按右键，可产生新的&a錾制石头祭坛&r，后续操作见召唤方式"
+				"&b【备注】&r"
+				"1.&l&e暗夜巫妖&r&r会本能地与玩家保持距离"
+				"2.&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1DA4DF365F74EC5E\" } }"
+			]
+			icon: "bosses_of_mass_destruction:soul_star"
+			id: "2A0E98EDE54892E9"
+			rewards: [
+				{
+					count: 16
+					id: "7F62841E8AC70573"
+					item: "composite_material:purifichanted_book"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "499889DCDFB81C27"
+					item: "bosses_of_mass_destruction:ancient_anima"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "09D93511DBCF0E0E"
+					item: "bosses_of_mass_destruction:brimstone_nectar"
+					type: "item"
+				}
+				{
+					id: "659ECA98E49A5E10"
+					item: "terra_curio:flashlight"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "2D1F97D2A56A8103"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					id: "27FFC70365877562"
+					item: "bosses_delight:bowl_of_lich_smoothies"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "&l完成此任务后，可在商店解锁&6奥术源质"
+			tasks: [
+				{
+					id: "0560DFCDEACADFAC"
+					item: "bosses_of_mass_destruction:soul_star"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7FD19F7DFBE3AAEC"
+					item: "bosses_delight:soul_cooking_pot"
+					type: "item"
+				}
+				{
+					id: "73E4C8F0E7B03046"
+					item: "bosses_delight:lich_smoothies_block"
+					type: "item"
+				}
+			]
+			title: "<grad from=2E3192 to=1BFFFF>暗夜巫妖"
+			x: -7.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9Legionary&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d堡垒竞技场（Bastion Arena）"
+				"&b【召唤方式】&r"
+				"在&d堡垒竞技场&r内找到&e&l石化不败黑盾&r&r，用&a下界合金镐&r左键即可"
+				"&b【菜品部分材料获取指引】&r"
+				"&a温石&r：击杀&l&e不败黑盾&r&r掉落"
+				"&b【复活方式】&r"
+				"在&l&e不败黑盾&r&r已被击杀的情况下，前往&d堡垒遗迹&r，手持&a下界之星&r右键空气或地面即可再次挑战"
+				""
+				"&b【备注】&r"
+				"1.&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"160954D2010D4539\" } }"
+				"2.对于&e&l石化不败黑盾&r&r，&c只能使用&r&a下界合金镐&r左键召唤&l&e不败黑盾&r&r，其它所有镐均不可以（镶金的下界合金镐也不行）"
+				"3.&d堡垒竞技场&r只用于首次挑战&e&l不败黑盾&r&r，请不要尝试在此重新召唤，有需要请前往&d堡垒遗迹&r"
+				"&c&l堡垒竞技场≠堡垒遗迹！！！！！&r&r"
+			]
+			icon: {
+				Count: 1
+				id: "legionary:thermal_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "49A1AA476C6B8918"
+			rewards: [
+				{
+					count: 8
+					id: "43DEB23B61866D82"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6FA088D29CF938CE"
+					item: {
+						Count: 1
+						id: "legionary:thermal_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FBC6CBEF3C0ED05"
+					item: {
+						Count: 1
+						id: "lethality:netherite_bafs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "310C29ED77AA6C63"
+					item: "terra_curio:warrior_emblem"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7CE5862A007668A3"
+					item: "vanillacookbook:netherite_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "727DE19587B8BCB2"
+					item: "kaleidoscope_nether:lava_roasted_chicken"
+					type: "item"
+				}
+				{
+					id: "3D9B4CAC84F50101"
+					item: "farmers_spell:affinity_ring_glutton"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "&l完成后可解锁&d<rainb f=0.5>辣条礼包商店"
+			tasks: [{
+				id: "770E5A7FA6E53B74"
+				item: "kaleidoscope_nether:nether_reed_stew"
+				type: "item"
+			}]
+			title: "<grad from=6B6BFF to=3F3FD0>不败黑盾"
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9祸乱鬼魅（Bosses of Mass Destruction）"
+				"&r&b【性质】&r结构召唤"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d下界铁掌竞技场（Gauntlet Arena）"
+				"&b【召唤方式】&r"
+				"在&d下界铁掌竞技场&r内找到&a远古雕纹黑石&r，挖掘破坏即可召唤"
+				"&b【菜品部分材料获取指引】&r"
+				"&a烈焰之眼&r：击杀&l&e下界铁掌&r&r后，打开出现的&a战利品箱子&r获取"
+				"&b【复活方式】&r"
+				"在&d下界铁掌竞技场&r内手持&a硫磺花蜜&r对空气长按右键，可产生新的&a远古雕纹黑石&r，后续操作见召唤方式"
+				"&b【备注】&r"
+				"1.此BOSS的战利品将在BOSS死亡后出现在死亡位置，存放在一个&a战利品箱子&r中，请注意查收"
+				"2.连锁采集会同时召唤2个&e&l下界铁掌&r&r"
+				"3. 完成后可在商店解锁&6粗炽炎"
+				"4.&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"77B4977D21BACDB8\" } }"
+			]
+			icon: "bosses_of_mass_destruction:blazing_eye"
+			id: "119F1F6FE361E8B8"
+			rewards: [
+				{
+					count: 8
+					id: "6916E291FA92BC01"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					type: "item"
+				}
+				{
+					id: "6864A803970CD938"
+					item: "terra_curio:flesh_knuckles"
+					type: "item"
+				}
+				{
+					id: "6DFB84C845ABA053"
+					item: "terra_curio:eye_of_the_golem"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3F24024D4B89A119"
+					item: "irons_spellbooks:cinder_essence"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "&l完成后可在商店解锁&6粗炽炎"
+			tasks: [{
+				id: "25BBB06D657FED50"
+				item: "bosses_delight:ham_above_palm_block"
+				type: "item"
+			}]
+			title: "<grad from=FF6B6B to=E03030>下界铁掌"
+			x: 1.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9祸乱鬼魅（Bosses of Mass Destruction）"
+				"&r&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d虚空之花洞穴（Void Blossom）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a水晶果实&r：击杀&l&e虚空之花&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d虚空之花洞穴&r内手持&a硫磺花蜜&r对空气长按右键，可召唤新的&l&e虚空之花&r&r"
+				"&b【备注】&r"
+				"1. 完成此任务后，可在商店解锁&a水晶果实种子"
+				"2.&b可以使用折跃珍珠直接前往 "
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6E8B0D80388E93AD\" } }"
+			]
+			icon: "bosses_of_mass_destruction:void_thorn"
+			id: "33DE928EE6EDE339"
+			rewards: [
+				{
+					count: 8
+					id: "143DCF480498B902"
+					item: "bosses_of_mass_destruction:void_thorn"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2E4BDEE38CCB9FBB"
+					item: "bosses_of_mass_destruction:crystal_fruit"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "78C5E422BF5E4BA5"
+					item: "bosses_of_mass_destruction:brimstone_nectar"
+					type: "item"
+				}
+				{
+					id: "28A83E2524096CBB"
+					item: "terra_curio:feral_claws"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "&l完成此任务后，可在商店解锁&6水晶果实种子"
+			tasks: [
+				{
+					id: "30AF707F94883573"
+					item: "bosses_of_mass_destruction:void_lily"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3670E7C845CC31DB"
+					item: "bosses_delight:crystal_fruit_cube_block"
+					type: "item"
+				}
+			]
+			title: "<grad from=E100FF to=7F00FF>虚空之花"
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9Galosphere"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d粉盐圣殿（Pink Salt Shrine）"
+				"&b【召唤方式】&r"
+				"生成在走廊尽头，房间中心固定生成一只未苏醒的狂暴盐尸，玩家接近时会将其唤醒"
+				"&b【菜品部分材料获取指引】&r"
+				"&a腌腐肉&r：击杀&l&e该Boss&r直接掉落"
+				"&b【复活方式】&r"
+				"在&d粉盐圣殿&r内手持&a粉红岩盐碎片&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"40425A50B66D2E1E\" } }"
+			]
+			icon: "galosphere:pink_salt_shard"
+			id: "7596A0885055460B"
+			rewards: [
+				{
+					id: "159F8E77A2272196"
+					item: {
+						Count: 1
+						id: "galosphere:preserved_flesh"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2AB972D6A88179B9"
+					item: "galosphere:preserved_template"
+					type: "item"
+				}
+				{
+					id: "0DA0F42ED2FA9B8E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "woodtier"
+			subtitle: "<grad>“地下遗迹的腐朽遗骸”"
+			tasks: [
+				{
+					id: "635E83FFCC28731A"
+					optional_task: true
+					structure: "galosphere:pink_salt_shrine"
+					title: "抵达粉盐圣殿"
+					type: "structure"
+				}
+				{
+					id: "5FE925E06993195C"
+					item: {
+						Count: 1
+						id: "galosphere:preserved_flesh"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "<grad >狂暴盐尸"
+			x: -8.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r自行召唤/结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d紫水晶巢穴（Amethyst Nest）"
+				"&r&b【召唤方式】&r"
+				"手持&a可疑的螃蟹&r，对着空气长按右键，即可召唤&e&l紫水晶巨蟹&r&r"
+				"&e&l紫水晶巨蟹&r&r本身也会生成在&d紫水晶巢穴&r中"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a紫水晶蟹肉&r：击杀&e&l紫水晶巨蟹&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式&r "
+				""
+				"&b【备注】&r"
+				"1.&a紫水晶蟹肉&r可以在&d[灾变]沉没之城（Sunken City)&r中的&a紫水晶祭坛&r接受祝福，吃下即可免疫&e&l利维坦&r&r的debuff。"
+				"{ \"text\": \"沉没之城和利维坦是什么？点我了解！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4273EBBB0B3A5BCA\" } }"
+			]
+			icon: "cataclysm:amethyst_crab_meat"
+			id: "3144D4C9B50AC6A3"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "6CC3EC0AE29E9EB5"
+					item: "terramity:fairy_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7EFEBFE2194937A4"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+			]
+			shape: "irontier"
+			subtitle: "“紫水晶感染的寄生兽”"
+			tasks: [
+				{
+					id: "7F0464D1780D417C"
+					item: "cataclysmic_crab_spawn:suspicious_looking_crab"
+					type: "item"
+				}
+				{
+					id: "70583584FD8F57FE"
+					item: "lendersdelight:amethyst_crab_meat_stick"
+					type: "item"
+				}
+			]
+			title: "&d<neon>紫水晶巨蟹"
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9铁魔法（Iron's Spells 'n Spellbooks）"
+				"&r&b【性质】&r结构生成"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d冰霜蜘蛛巢穴（Ice Spider Den）"
+				"&b【召唤方式】&r"
+				"抵达&d冰霜蜘蛛巢穴&r，挖掘&a冰霜蜘蛛卵&r，即可遭遇&l&b冰霜蜘蛛&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a冰霜蜘蛛卵&r：自然生成于&b冰霜蜘蛛巢穴&r中，被一层坚硬的冰霜包裹，此时尝试挖掘只能破坏其外层的冰霜，同时在附近生成一只冰霜蜘蛛。外层的冰霜被破坏掉后，再次尝试挖掘冰霜蜘蛛卵才能破坏它，&d必须使用精准采集挖掘才可掉落&r。"
+				"&b【复活方式】&r"
+				"在&d冰霜蜘蛛巢穴&r内手持&a冰霜尖牙&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1B91BEBFB4771721\" } }"
+			]
+			icon: "irons_spellbooks:icy_fang"
+			id: "09D2606A0FE325A5"
+			rewards: [
+				{
+					count: 64
+					id: "69B8F8FD354FF16B"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7C93E8060772B3DA"
+					item: "irons_spellbooks:icy_fang"
+					type: "item"
+				}
+				{
+					id: "57B0B9BC29E872BD"
+					item: "irons_spellbooks:permafrost_shard"
+					type: "item"
+				}
+				{
+					id: "7277597016BFD8BD"
+					item: "irons_spellbooks:ice_spider_egg"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [
+				{
+					id: "4F9CD6A9E0B06697"
+					optional_task: true
+					structure: "irons_spellbooks:ice_spider_den"
+					title: "抵达冰霜蜘蛛巢穴"
+					type: "structure"
+				}
+				{
+					id: "2EC77221AE1F147E"
+					item: "irons_spellbooks:cooked_ice_spider_egg"
+					type: "item"
+				}
+			]
+			title: "<grad from=2E3192 to=1BFFFF>冰霜蜘蛛"
+			x: -7.0d
+			y: -10.0d
+		}
+	]
+	subtitle: [
+		"击败Boss，把它们制作成专属的特殊菜肴！"
+		"注意：击败Boss后的战利品请优先用于制作对应料理！"
+		"制作Boss料理完成任务后，方可在商店&d虹彩密域&r无限购买Boss战利品"
+		"因此推进Boss任务线的基本方式为：&6击败Boss——制作料理——领取任务——解锁商店——再次购买Boss掉落物——制作其他物品"
+	]
+	title: "逐级击破-末影龙前"
+}

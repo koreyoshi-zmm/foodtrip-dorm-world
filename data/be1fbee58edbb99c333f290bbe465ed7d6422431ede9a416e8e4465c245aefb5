@@ -1,0 +1,625 @@
+{
+	autofocus_id: "61556225A4878C29"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3D80A42CE14E985F"
+	group: "130A53A3296FF5C0"
+	icon: "undergarden:catalyst"
+	id: "3D80A42CE14E985F"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    这是一个隐藏在主世界深处的地下世界，仿佛是被遗忘的古老王国，被黑暗与寂静所笼罩。"
+				"    闪烁草在微弱的光芒中摇曳，毒液混合物在深暗之园的沟壑中流淌，巨大的生物在黑暗中徘徊，它们的身影在幽暗的光线中若隐若现，仿佛是这片土地的守护者，对入侵者毫不留情。深暗之园，一个美丽而危险的世界，等待着那些勇敢的探险者来揭开它的神秘面纱。"
+			]
+			id: "359CE1F6C266BD0A"
+			rewards: [
+				{
+					count: 16
+					id: "13B7D2BEAC1E5E0B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "339706DB026EC874"
+					item: "terra_curio:depth_meter"
+					type: "item"
+				}
+				{
+					id: "1BB1CA7F673571BB"
+					item: "terra_curio:radar"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "使用石砖摆放成地狱门样式，使用深园催化石激活。"
+			tasks: [{
+				dimension: "undergarden:undergarden"
+				icon: "undergarden:catalyst"
+				id: "0059D6263E09D831"
+				title: "抵达深暗之园"
+				type: "dimension"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "51873E2F8F9CAC11"
+			rewards: [{
+				count: 16
+				id: "7D0D268581007314"
+				item: "undergarden:gronglet"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "298E1C6105413BA8"
+				item: {
+					Count: 1
+					id: "undergarden:slingshot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["    仅在寒霜之地群系生成的深园矿石，挖掘掉落1块霜钢矿石。"]
+			id: "32ACFCFE6C3034A7"
+			rewards: [{
+				count: 8
+				id: "0E9378B436127775"
+				item: "undergarden:raw_froststeel"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "6127BF8B4206F7FF"
+				item: "undergarden:raw_froststeel"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "61556225A4878C29"
+			rewards: [{
+				count: 16
+				id: "1A18B29E653148EB"
+				item: "undergarden:raw_cloggrum"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "地下挖掘"
+			tasks: [{
+				id: "527471EDFEB35578"
+				item: "undergarden:raw_cloggrum"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "22BF665976E09F62"
+			rewards: [{
+				id: "10E660020C953AB5"
+				item: "undergarden:utherium_block"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "击杀三种腐衰生物（微体、行者、凶兽）掉落"
+			tasks: [{
+				count: 9L
+				id: "110CC304B3CA7C09"
+				item: "undergarden:utheric_shard"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			dependency_requirement: "one_completed"
+			id: "64014C2DEB8CD0B1"
+			rewards: [{
+				count: 8
+				id: "685839C41378F091"
+				item: "undergarden:regalium_crystal"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "可以去深处挖，也可以找石生体买"
+			tasks: [{
+				id: "38114D958DF2B3A9"
+				item: "undergarden:regalium_crystal"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["在下僻巢穴的走廊走时，留意身边的拐角，遗忆守卫会在一个小空间中站着"]
+			id: "1E6C95668F00F1EC"
+			rewards: [
+				{
+					id: "2A00AC8D135B7996"
+					item: "undergarden:forgotten_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39B026BC1A1335C2"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+			]
+			shape: "irontier"
+			subtitle: "下僻巢穴的遗忆守卫是这种强大金属的唯一来源"
+			tasks: [{
+				id: "6C3F5A84C85255A4"
+				item: "undergarden:forgotten_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "5A691848C185404C"
+			rewards: [
+				{
+					id: "130F0CC247FF3708"
+					item: "undergarden:forgotten_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4143EDC8CB472F94"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "两把扼塞斧合成，记得切换产物"
+			tasks: [{
+				id: "48BF7BFA0B4DB942"
+				item: {
+					Count: 1
+					id: "undergarden:cloggrum_battleaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "398F94FC7CEBAC60"
+			rewards: [
+				{
+					id: "394D67B786892728"
+					item: "undergarden:forgotten_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3B1FAAD4BB7CB872"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "1AB8B96A6D10B8E3"
+				item: {
+					Count: 1
+					id: "undergarden:forgotten_battleaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "22D9A01886AB0C17"
+			rewards: [{
+				count: 8
+				id: "150D223F1F9DD41B"
+				item: "undergarden:underbeans"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "可以对装上鞍的居存者使用，类似胡萝卜钓竿对猪"
+			tasks: [{
+				id: "4916B79C5D7E73ED"
+				item: {
+					Count: 1
+					id: "undergarden:underbean_on_a_stick"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "6B22E384A174499C"
+			rewards: [{
+				count: 10
+				id: "7220034A353BB33C"
+				item: "undergarden:blisterbomb"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "1E75113B1B5445A3"
+				item: "undergarden:blisterbomb"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "00947E5F9569D1FA"
+			rewards: [{
+				count: 10
+				id: "7175799833738F33"
+				item: "undergarden:gronglet"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "油绿森林树干上可见"
+			tasks: [{
+				id: "7450A794BEE57E6C"
+				item: "undergarden:gronglet"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["击杀微光蚙蜒或破坏蚙蜒黏浆掉落"]
+			id: "4D0125355AAF36BD"
+			rewards: [{
+				count: 10
+				id: "0C8A32F247640662"
+				item: "undergarden:goo_ball"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "可投出去，不造成伤害但会给目标施加5秒的黏糊效果"
+			tasks: [{
+				id: "05829FA6DC74F131"
+				item: "undergarden:goo_ball"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["粗野兽会在茂密森林、油绿森林、烟梗森林和遗忆之地中生成"]
+			id: "072B77D8133C64F9"
+			rewards: [{
+				count: 10
+				id: "7E23DF6D8FF7CB75"
+				item: "undergarden:brute_tusk"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "击杀粗野兽掉落"
+			tasks: [{
+				id: "23BAC03AD51A6110"
+				item: "undergarden:brute_tusk"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["前往浆血蘑菇塘沼"]
+			id: "260B1E16BCCDAE8B"
+			rewards: [{
+				count: 15
+				id: "3B51FC834578DB58"
+				item: "undergarden:blood_globule"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "破坏有血珠的浆血蘑菇方块有概率获得"
+			tasks: [{
+				id: "3AEA71AEE6CFA21D"
+				item: "undergarden:blood_globule"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: [""]
+			id: "2C995EFE9EC5E857"
+			rewards: [{
+				count: 10
+				id: "4798AFC4B83FB875"
+				item: "undergarden:blisterbomb"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "在下界和末地会..."
+			tasks: [{
+				id: "15C1023AFCD9487C"
+				item: "undergarden:depthrock_bed"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "4D116C212CE6AC46"
+			rewards: [{
+				count: 128
+				id: "72E32B3271A66CAE"
+				item: "undergarden:depthrock_pebble"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "深暗之园地面可见"
+			tasks: [{
+				id: "1F3397576C0D5EDD"
+				item: "undergarden:depthrock_pebble"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["深鱼会追击微深鱼，其攻击距离比玩家默认距离要长"]
+			id: "338A12426BB483E2"
+			rewards: [{
+				count: 10
+				id: "249D8621FB51D679"
+				item: "undergarden:raw_gwibling"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "深暗之园的海里可见"
+			tasks: [
+				{
+					id: "17F0F3FD40690004"
+					item: "undergarden:gwibling_bucket"
+					type: "item"
+				}
+				{
+					icon: "undergarden:gwib_spawn_egg"
+					id: "1084DD1BF23215EC"
+					observe_type: 5
+					timer: 1L
+					title: "观察深鱼"
+					to_observe: "undergarden:gwib"
+					type: "observation"
+				}
+				{
+					id: "1FF476181B7230E4"
+					item: "undergarden:raw_gwibling"
+					type: "item"
+				}
+			]
+			title: "深鱼与微深鱼"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: [
+				"石生体会在烟梗森林、摇蜿森林、遗忆之地和茂密森林中生成"
+				"如石生体出现在深暗之园之外的维度，会爆炸"
+			]
+			id: "472720FC8514B7A0"
+			rewards: [{
+				count: 20
+				id: "3C256B32A7F81AD0"
+				item: "undergarden:regalium_crystal"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "收一些矿物，卖贵豪水晶等物品"
+			tasks: [{
+				icon: "undergarden:stoneborn_spawn_egg"
+				id: "2CC17B15A10FB99E"
+				observe_type: 5
+				timer: 20L
+				title: "观察石生体"
+				to_observe: "undergarden:stoneborn"
+				type: "observation"
+			}]
+			title: "石生体"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			id: "042AC537532EAC22"
+			rewards: [
+				{
+					ftb_money: 100L
+					id: "3C58DEDEB8F4EC31"
+					type: "sdmshop:money"
+				}
+				{
+					id: "056A3C549C4F8FC5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "5F26E821753A055D"
+				item: "undergarden:cooked_gwibling"
+				type: "item"
+			}]
+			title: "熟深鱼"
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["困跳者会在茂密森林、摇蜿森林、烟梗森林、油绿森林、蘑菇塘沼和遗忆之地中生成。"]
+			id: "5B6E7E71C8E51975"
+			rewards: [
+				{
+					ftb_money: 200L
+					id: "257FFB45174460AE"
+					type: "sdmshop:money"
+				}
+				{
+					id: "5B0F4D21940801F0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "古怪的青蛙"
+			tasks: [
+				{
+					id: "4ED73E2786599E64"
+					item: "undergarden:raw_gloomper_leg"
+					type: "item"
+				}
+				{
+					id: "428937B93E7DA9BA"
+					item: "undergarden:gloomper_leg"
+					type: "item"
+				}
+			]
+			title: "困跳者大腿"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: [
+				"居存者会在茂密森林、遗忆之地、油绿森林、烟雾尖顶、烟梗森林和摇蜿森林中生成。"
+				"居存者会跟随手持深暗豆的玩家，它们可以通过喂食深暗豆来繁殖。"
+			]
+			id: "370A48D6487F01E1"
+			rewards: [
+				{
+					ftb_money: 200L
+					id: "5B70B7E50D30D29C"
+					type: "sdmshop:money"
+				}
+				{
+					id: "0117148F5F400664"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [
+				{
+					id: "47CE40809395210F"
+					item: "undergarden:raw_dweller_meat"
+					type: "item"
+				}
+				{
+					id: "660A850FD87A9092"
+					item: "undergarden:dweller_steak"
+					type: "item"
+				}
+			]
+			title: "居存者肉"
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["长在青豕（位于遗忆之地）身上的苔藓，可用剪刀剪下"]
+			disable_toast: true
+			id: "54C794E6FD0BC1B5"
+			rewards: [
+				{
+					count: 10
+					id: "5EF525C45F12FDD4"
+					item: "undergarden:mogmoss"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "45ED35DF6330F740"
+					item: "miners_delight:moss"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "深风吹又生"
+			tasks: [{
+				id: "013AA8E4B1BE258D"
+				item: "undergarden:mogmoss"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359CE1F6C266BD0A"]
+			description: ["遇水变渊邃石、遇熔岩变黑曜石"]
+			id: "2E0B2E9F4F423AE7"
+			rewards: [
+				{
+					count: 4
+					id: "080FB5995A092D9F"
+					item: "undergarden:virulent_mix_bucket"
+					type: "item"
+				}
+				{
+					id: "1301FD6755CB814F"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "undergarden:long_virulent_resistance"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "深暗之园地下可见"
+			tasks: [{
+				id: "2365061AE00717FE"
+				item: "undergarden:virulent_mix_bucket"
+				type: "item"
+			}]
+			title: "致毒混合物"
+			x: -1.5d
+			y: 0.0d
+		}
+	]
+	title: "深暗之园"
+}

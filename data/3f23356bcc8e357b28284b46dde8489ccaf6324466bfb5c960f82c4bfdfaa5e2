@@ -1,0 +1,105 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "vefc:coin_fish",
+    "count": {
+      "type": "constant",
+      "count": 64
+    }
+  },
+  "output": [
+    {
+      "item": "cornucopia:cornucopia",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.1
+    },
+    {
+      "item": "obscure_api:astral_dust",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.5
+    },
+    {
+      "item": "starcatcher:fish_radar",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:subterranodon_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:vallumraptor_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:grottoceratops_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:tremorsaurus_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:relicheirus_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:atlatitan_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "smc:rainbow_chip",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.4
+    },
+    {
+      "item": "terra_curio:bundle_of_horseshoe_balloons",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.4
+    },
+    {
+      "item": "cyberspace:mobile_terminal",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "smc:fried_easter_bunny_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "smc:fried_chicken_harvester_egg",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "smc:divine_halo",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.1
+    },
+    {
+      "item": "alexscaves:submarine",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:sea_staff",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "alexscaves:spawn_egg_hullbreaker",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

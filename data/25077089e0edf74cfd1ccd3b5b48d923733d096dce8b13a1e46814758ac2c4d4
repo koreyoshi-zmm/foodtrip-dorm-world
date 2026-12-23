@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:greater_dweller_hamleg"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergarden:raw_dweller_meat",
+      "count": 2
+    },
+	{
+      "item": "minecraft:bone",
+      "count": 1
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

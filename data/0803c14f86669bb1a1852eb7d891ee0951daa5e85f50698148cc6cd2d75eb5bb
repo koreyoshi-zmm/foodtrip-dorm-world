@@ -1,0 +1,8 @@
+gamestage remove @a health_1_0
+gamestage remove @a health_2_0
+gamestage remove @a health_2_5
+gamestage remove @a health_3_0
+gamestage remove @a health_5_0
+gamestage remove @a health_30_0
+gamestage add @a health_1_5
+tellraw @a {"text":"§a§l【怪物血量】已更改为1.5倍！"}

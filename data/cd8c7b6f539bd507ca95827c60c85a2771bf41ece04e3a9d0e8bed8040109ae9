@@ -1,0 +1,5 @@
+ServerEvents.recipes(event =>{
+        //event.smelting('pasterdream:fried_egg','pasterdream:pinkegg',100,20*5);
+        event.smelting('crockpot:cooked_eggplant','culturaldelights:cut_eggplant',100,20*5);
+        event.smelting('vefc:steamed_tube_worm','alexscaves:tube_worm',100,20*5)
+})

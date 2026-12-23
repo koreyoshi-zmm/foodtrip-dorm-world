@@ -1,0 +1,58 @@
+// 妖精女仆咖啡厅（Touhou Little Maid: Spell）兼容层
+// 换用 Youkais' Feasts 后需要处理两件事：
+//   1) 结构群系标签原本引用 youkaishomecoming:sakura_forest，该群系现在叫 youkaisfeasts:sakura_forest
+//   2) 三张战利品表整体被 forge:mod_loaded(youkaishomecoming) 挡住，且饮品全是已删除的咖啡类
+// 结构实体与方块模板本身由 config/paxi/datapacks/youkaisfeasts_compat 里的 .nbt 覆盖。
+
+ServerEvents.highPriorityData(event => {
+  // ---- 群系标签：保留原版 5 个群系，并补上 Feasts 的三个樱花群系 ----
+  event.add('touhou_little_maid_spell:tags/worldgen/biome/has_structure/fairy_maid_cafe.json', JSON.stringify({
+    replace: true,
+    values: [
+      'minecraft:cherry_grove',
+      'minecraft:bamboo_jungle',
+      'minecraft:meadow',
+      'minecraft:sparse_jungle',
+      'minecraft:flower_forest',
+      'youkaisfeasts:sakura_forest',
+      'youkaisfeasts:sakura_birch_forest',
+      'youkaisfeasts:sakura_taiga'
+    ]
+  }))
+
+  // ---- 战利品表：去掉 mod_loaded 门槛，替换已消失物品 ----
+  const simpleTable = items => ({
+    pools: items.map(id => ({
+      rolls: 2,
+      entries: [
+        { type: 'minecraft:item', name: id, weight: 60 },
+        { type: 'minecraft:empty', weight: 40 }
+      ]
+    }))
+  })
+
+  // 原表包含 espressso/latte 等 9 种咖啡，已随旧模组删除，这里只保留现存的茶饮
+  event.add('touhou_little_maid_spell:loot_tables/chests/fairy_maid_cafe_drink.json', JSON.stringify(simpleTable([
+    'youkaisfeasts:green_tea',
+    'youkaisfeasts:black_tea',
+    'youkaisfeasts:sakura_honey_tea',
+    'youkaisfeasts:tea_mocha'
+  ])))
+
+  event.add('touhou_little_maid_spell:loot_tables/chests/fairy_maid_cafe_dessert.json', JSON.stringify(simpleTable([
+    'youkaisfeasts:tamagoyaki',
+    'youkaisfeasts:candy_apple',
+    'youkaisfeasts:assorted_dango',
+    'youkaisfeasts:mitarashi_dango',
+    'youkaisfeasts:sakura_mochi',
+    'youkaisfeasts:mochi',
+    'youkaisfeasts:matcha_mochi'
+  ])))
+
+  // redbean 已在 JEI 隐藏清单中禁用，这里不再作为战利品产出
+  event.add('touhou_little_maid_spell:loot_tables/chests/fairy_maid_cafe_ingredient.json', JSON.stringify(simpleTable([
+    'youkaisfeasts:raw_tuna',
+    'youkaisfeasts:raw_lamprey',
+    'youkaisfeasts:imitation_crab'
+  ])))
+})

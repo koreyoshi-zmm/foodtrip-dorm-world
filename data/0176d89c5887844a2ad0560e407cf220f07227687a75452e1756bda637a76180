@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "enigmaticlegacy:angel_blessing" },
+  "base": { "item": "smc:rainbow_bow" },
+  "addition": { "item": "toward_deeper_abyss:starforged_iron" },
+  "result": { "item": "toward_deeper_abyss:zhu_hong_bow" }
+}

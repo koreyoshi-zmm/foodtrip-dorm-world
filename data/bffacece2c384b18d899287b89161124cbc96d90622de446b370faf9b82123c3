@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "cavedelight:pinenut_pie"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "cavedelight:slice_of_pinenut_pie"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

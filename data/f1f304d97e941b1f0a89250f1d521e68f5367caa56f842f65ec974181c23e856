@@ -1,0 +1,860 @@
+{
+	autofocus_id: "2D7C0FA7D352F7AF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2D4CE48D18D7CDDE"
+	group: "35073D240BEA65B2"
+	icon: "minecraft:end_portal_frame"
+	id: "2D4CE48D18D7CDDE"
+	order_index: 2
+	quest_links: [{
+		id: "2F189604748304A1"
+		linked_quest: "78CB32205F586C7C"
+		shape: "netheritetier"
+		x: 0.0d
+		y: -4.0d
+	}]
+	quests: [
+		{
+			description: ["    这里有着高耸入云的末影水晶山峰，其表面闪烁着神秘的光芒，仿佛蕴含着无尽的能量。山峰之间，漂浮着各种形状奇特的岛屿，有的岛屿上生长着奇异的植物，它们散发着柔和的荧光，为这片黑暗的末地增添了一抹生机。在这些岛屿之间，存在着危险的虚空裂缝，但也有着神秘的传送门，通往未知的区域。末影人和末影骑士等生物在其中活动，但它们的行为模式也变得更加复杂多样。整个末地仿佛被重新赋予了生命，充满了未知和探索的可能性，等待着玩家去揭开它的神秘面纱。"]
+			id: "7184371914285EE3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60566B125D2F9714"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: "minecraft:end_portal_frame"
+				id: "7DF38B5715301F30"
+				title: "抵达末地"
+				type: "dimension"
+			}]
+			x: -8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71D1F0817253F8C9"]
+			description: ["     玄秘符文祭坛放上末地水晶后，突然震颤，紫色粒子如风暴般汇聚！破碎的龙骨渐渐重组，流淌着液态般的暗紫光晕火焰在空洞的眼眶中燃起。末影龙仰天发出撕裂维度的咆哮，终界天空裂开无数紫黑粒子，仿佛末日本身降临人间。"]
+			id: "16CA713BEB6DD133"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67AA3783FB684319"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			tasks: [{
+				count: 4L
+				id: "46C9FB8003699879"
+				item: "minecraft:end_crystal"
+				type: "item"
+			}]
+			title: "再来一次"
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["29256FB67EF1A5F3"]
+			description: [
+				"     这艘船已在虚空漂浮了千年般，船内宝箱里静静躺着鞘翅——仿佛它的末影人船长只是暂时离开。当触碰船头的龙首雕像时，紫珀块发出微弱嗡鸣，好似在诉说那场与末影龙的决战。"
+				"&c注意：原版的末地船不是独立结构，而是末地城的概率附属结构，所以原版的末地船不可直接搜索，需要搜索末地城以碰运气看有无末地船&r"
+			]
+			id: "056A29A48A0B57E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B7CF986D3F51AB2"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "10DB628481E992A2"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0A7BD0C3CEE51510"
+					item: "minecraft:dragon_head"
+					type: "item"
+				}
+			]
+			title: "末地船"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71D1F0817253F8C9"]
+			id: "3130A2B0F491A077"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "257CA253B2C3BCC9"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "3D4159AF89D8AE1D"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5D5FB2C9E59D8876"
+				"16CA713BEB6DD133"
+				"3130A2B0F491A077"
+				"38985C4FFF567E17"
+				"28C14B614C847CA5"
+				"25D1F667674D478E"
+				"31AA1B7BF8B22885"
+				"27C892A21FED47E5"
+				"2D7C0FA7D352F7AF"
+			]
+			hide_dependency_lines: true
+			id: "44EA82DC0EA95B41"
+			rewards: [
+				{
+					id: "24E7AB611F68BF4A"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "538D417B7CE55AB0"
+					item: "dragonloot:dragon_horse_armor"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "完成此章节"
+			tasks: [{
+				id: "79AA7144DD0404E4"
+				title: "完成末地基础收集"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7184371914285EE3"]
+			description: [
+				"     纵身跃起，剑锋划破虚空。龙啸震天，黑曜石柱轰然崩塌，紫色粒子消散在永恒的黑暗中。"
+				"     &cPS:末影龙死后会凝聚一种名为深渊之心的东西在祭坛正上方"
+			]
+			id: "71D1F0817253F8C9"
+			shape: "woodtier"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: "minecraft:dragon_head"
+				id: "5479E1F0D295F40E"
+				title: "回见，末影龙"
+				type: "kill"
+				value: 1L
+			}]
+			title: "末地的主宰"
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71D1F0817253F8C9"]
+			description: [
+				"    指尖触到龙蛋的刹那，暗紫色粒子在表面荡漾开来，它便消失在虚空之中，又或许是传送去了别的地方。"
+				"     &cPS：火把放在龙蛋下面隔一方块，让龙蛋自由落体在火把上可获得龙蛋"
+			]
+			id: "2DA7A199F76D1386"
+			shape: "irontier"
+			tasks: [{
+				id: "543A28C6337952C6"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7184371914285EE3"]
+			description: ["     剑上的龙血还未干涸，白光突然吞没视野。睁开眼，熟悉的草原气息扑面而来——晨露在向日葵上闪烁，牛羊声随风飘荡。"]
+			id: "5D5FB2C9E59D8876"
+			rewards: [{
+				id: "431E8AE53007E470"
+				item: "terra_curio:ancient_chisel"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: "minecraft:grass_block"
+				id: "35CD5B7A7DEC7A48"
+				title: "回到主世界"
+				type: "dimension"
+			}]
+			title: "重见天日"
+			x: -11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2DA7A199F76D1386"]
+			description: ["     黑色光幕在玄秘黑曜石框架中流转，星芒粒子不断跃动。踏入的瞬间，身体如被千万末影之手拉扯，转眼已至千里之外的陌生浮岛...."]
+			id: "311592296FC72178"
+			shape: "goldtier"
+			tasks: [{
+				icon: "minecraft:end_stone"
+				id: "2B652FED46FC7A49"
+				observe_type: 0
+				timer: 50L
+				title: "观察折跃门"
+				to_observe: "minecraft:end_gateway"
+				type: "observation"
+			}]
+			title: "千里外是什么"
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["311592296FC72178"]
+			description: [
+				"     末地城高耸的紫珀塔在虚空中静静矗立，仿佛在等待你的到来。潜影贝慵懒地漂浮着，偶尔发出咔嗒声，像是警告又像是问候。走廊尽头的宝箱微微发光，诱惑着你靠近。"
+				" &c注意：原版的末地船不是独立结构，而是末地城的概率附属结构，所以原版的末地船不可直接搜索，需要搜索末地城以碰运气看有无末地船&r"
+			]
+			id: "29256FB67EF1A5F3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B2660BEB7D3A7C9"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				icon: "minecraft:purpur_block"
+				id: "471FF8518EFC7A52"
+				structure: "minecraft:end_city"
+				title: "末地城"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["056A29A48A0B57E5"]
+			hide_until_deps_complete: true
+			id: "31AA1B7BF8B22885"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "200FD51CC8DB8D8E"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "使用龙鳞可复制鞘翅！"
+			tasks: [
+				{
+					consume_items: true
+					id: "0D293A9FA78FF80A"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "44E8ACF5FC05E798"
+					item: "dragonloot:dragon_scale"
+					type: "item"
+				}
+			]
+			title: "循环飞升"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"    这群孤岛悬浮于末地虚空之上，几株紫颂植物顽强生长。稀薄的末影粒子在空气中浮动，远处传来末影人低沉的嗡鸣，为这片荒凉之地增添几分气息。"
+				"{@pagebreak}"
+				"搜索：末地小型岛屿"
+			]
+			id: "2E4AE6E4F6B1CCEF"
+			rewards: [{
+				id: "2C9277B584CECDFF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "minecraft:small_end_islands"
+				icon: "minecraft:end_stone"
+				id: "06E3AEDCADB62366"
+				title: "小型岛屿"
+				type: "biome"
+			}]
+			x: -0.8499999999999996d
+			y: 0.0d
+		}
+		{
+			description: [
+				"     比主岛更广阔，但依然荒芜。末地石与黑曜石构成起伏的地形，偶尔能发现末地城的残影，紫色的虚空雾气在远处弥漫。"
+				"{@pagebreak}"
+				"搜索：末地内陆"
+			]
+			id: "79A1DE86FE647504"
+			rewards: [{
+				id: "26DEF19DF2C1AB30"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "minecraft:end_midlands"
+				icon: "cataclysm:polished_end_stone"
+				id: "48A130D31EEEADA1"
+				title: "中部岛屿"
+				type: "biome"
+			}]
+			title: "内陆"
+			x: -2.3499999999999996d
+			y: 2.5d
+		}
+		{
+			description: [
+				"     浮空岛屿上矗立着神秘的末地城，成为无数冒险者向往的目标，潜影贝的干扰和宝箱的诱惑并存，末地船也有着不同寻常的宝藏。"
+				"{@pagebreak}"
+				"搜索：末地高地"
+			]
+			id: "3696C0F6ACC31F68"
+			rewards: [{
+				id: "2DB3D09B93881A60"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "minecraft:end_highlands"
+				icon: "unusualend:infested_end_stone"
+				id: "2FCBC19778A5B7BE"
+				title: "高地"
+				type: "biome"
+			}]
+			x: -2.3499999999999996d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    贫瘠的岩石悬浮于虚无，几乎没有任何生命迹象。没有末地城，没有紫颂树，只有无尽的寂静与黑暗，仿佛被世界遗忘的角落。"
+				"{@pagebreak}"
+				"搜索：末地荒地"
+			]
+			id: "0028016420FF2CDB"
+			rewards: [{
+				id: "009F8812175EAD25"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "minecraft:end_barrens"
+				icon: "endergetic:cracked_end_stone_bricks"
+				id: "008C528535F9B74C"
+				title: "荒芜岛屿"
+				type: "biome"
+			}]
+			x: -0.8499999999999996d
+			y: 3.5d
+		}
+		{
+			dependencies: ["311592296FC72178"]
+			description: [
+				"    这些废墟来自于末地古老的烹饪文明，它们利用反重力制造了这一奇观，挖掘其中的核心以制造幻想舱囊。"
+				"    幻想舱囊，类似于太空育种，在其中种植甜浆果或发光浆果会产生奇妙的反应，产出两种幻想作物。"
+				""
+				"颠倒废墟位于末地的下侧"
+			]
+			icon: "exquisito:imaginal_capsule"
+			id: "27C892A21FED47E5"
+			rewards: [
+				{
+					count: 4
+					id: "34047676EAA4A907"
+					item: "enlightened_end:adamantite_smithing_template"
+					type: "item"
+				}
+				{
+					id: "742EFF2339B21032"
+					item: "enlightened_end:sprog_music_disc"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "探险者指南针搜索颠倒废墟"
+			tasks: [
+				{
+					id: "293549E8305420FC"
+					structure: "exquisito:inverted_ruins"
+					title: "前往结构：颠倒废墟"
+					type: "structure"
+				}
+				{
+					id: "40B490F39F23A0C5"
+					item: "exquisito:abandoned_core"
+					type: "item"
+				}
+				{
+					id: "0FCAC6C91F727EC4"
+					item: "exquisito:imaginal_capsule"
+					type: "item"
+				}
+			]
+			title: "幻想舱囊"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2E4AE6E4F6B1CCEF"
+				"50985615DA0FD417"
+				"5D0230DCA7FD5E86"
+				"79A1DE86FE647504"
+				"0028016420FF2CDB"
+				"3696C0F6ACC31F68"
+				"58429359E5CCE8F7"
+			]
+			id: "38985C4FFF567E17"
+			rewards: [{
+				id: "480B3BA131AE1787"
+				item: "enigmaticlegacy:void_pearl"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "46156EBD8139F6B5"
+				title: "末地群系全探索"
+				type: "checkmark"
+			}]
+			x: -0.8499999999999996d
+			y: 1.75d
+		}
+		{
+			description: [
+				"     崎岖的灰紫色高地，地表覆盖着黏稠的颂黏石，巨型粉色蘑菇树有着史莱姆般的弹性菌块。触碰发光的结晶花会莫名反胃，空气中飘荡着荧光孢子，整片高地弥漫着诡异的活性与排斥感。"
+				"{@pagebreak}"
+				"指令：/locate biome unusualend:gloopstone_lands"
+			]
+			id: "50985615DA0FD417"
+			rewards: [{
+				id: "3ED462B958D5FEE1"
+				item: "unusualend:gloopilon_seeds"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "unusualend:gloopstone_lands"
+				icon: "unusualend:gloopstone"
+				id: "035B5A8AB5E2689E"
+				title: "颂黏石高地"
+				type: "biome"
+			}]
+			x: 0.6500000000000004d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    悬浮的凝胶状气泡充斥空间，岛屿群由类似海藻与末地石的混合体，裂缝中渗出幽蓝色气泡，就好像进入了某个神秘的海洋一般。"
+				"{@pagebreak}"
+				"指令：/locate biome unusualend:warped_reef"
+			]
+			id: "5D0230DCA7FD5E86"
+			rewards: [{
+				id: "512F2ABB518AA60E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "unusualend:warped_reef"
+				icon: "unusualend:warped_end_stone"
+				id: "598A007582DAFFAF"
+				title: "诡异焦脉"
+				type: "biome"
+			}]
+			title: "诡异礁脉"
+			x: 0.6500000000000004d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D0230DCA7FD5E86"]
+			id: "7E5EB51812F4242E"
+			rewards: [{
+				id: "689E78C6B2ED5B99"
+				item: "unusualend:citrine_candle"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "6FC535DE74DB7C2E"
+				item: "unusualend:bolok_scale"
+				type: "item"
+			}]
+			x: 2.6500000000000004d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D0230DCA7FD5E86"]
+			description: [
+				"     在诡异“海洋”的末地雾霭中，一艘末影船正缓慢腐化。原本光滑的紫珀船底逐渐渗出绿色黏液。船身不时鼓起半透明的气泡，每当泡泡破裂，就有沙哑的呻吟从船体深处传来，仿佛这艘船正在活过来，成为某种不该存在的生命体随着船体一同呼吸，船内遗留的宝藏也被时间的所感染，等待着冒险者去触碰。"
+				"{@pagebreak}"
+				"搜索：warped flying end ship"
+			]
+			icon: "unusualend:warped_chest"
+			id: "70F65E16F3C0DD38"
+			rewards: [{
+				id: "0EE96F33E05184EB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				icon: "unusualend:warped_chest"
+				id: "49E3371F1DDD20EE"
+				structure: "unusualend:warped_flying_end_ship"
+				title: "诡异船"
+				type: "structure"
+			}]
+			title: "诡异船"
+			x: 1.6500000000000004d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"70F65E16F3C0DD38"
+				"7E5EB51812F4242E"
+			]
+			hide_until_deps_complete: true
+			id: "25D1F667674D478E"
+			rewards: [
+				{
+					id: "0157238C2C65C85E"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CB0CDEB5029A7BC"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "237F24DC45AD3C7E"
+					item: {
+						Count: 1
+						id: "unusualend:warped_anchor"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: "unusualend:warped_chest"
+					id: "00321C7E4153DED8"
+					observe_type: 0
+					timer: 30L
+					title: "诡异箱"
+					to_observe: "unusualend:warped_chest"
+					type: "observation"
+				}
+			]
+			title: "诡异锚"
+			x: 3.6500000000000004d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50985615DA0FD417"]
+			id: "2C79B4DD11FFBD98"
+			rewards: [{
+				id: "584746B39A1B89C9"
+				item: "unusualend:pearlescent_upgrade_smithing_template"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "584AFB17C57BE0F7"
+				item: "unusualend:pearlescent_ingot"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50985615DA0FD417"]
+			description: ["     灰紫色岩丘地表黏附颂黏石之下，不是是谁留下的遗迹，里面是否有宝藏还是未知，里面生长着让人恶心的结晶花，还是让人有些忌惮。"]
+			icon: "unusualend:chiseled_polished_gloopslate"
+			id: "1AB1FE198CB9A5EC"
+			rewards: [{
+				id: "67AB7C9A5E91B0C4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				icon: "unusualend:chiseled_polished_gloopslate"
+				id: "59BC29056AAF22D3"
+				structure: "unusualend:gloopy_nest"
+				title: "地牢"
+				type: "structure"
+			}]
+			title: "末影螨巢穴"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2C79B4DD11FFBD98"
+				"1AB1FE198CB9A5EC"
+			]
+			hide_until_deps_complete: true
+			id: "28C14B614C847CA5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D60A484B5294E3B"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "485AE3EEB8B0EF56"
+					item: "unusualend:golem_orb"
+					type: "item"
+				}
+				{
+					id: "01D1F722C8623D18"
+					item: {
+						Count: 1
+						id: "unusualend:prismatic_mirror"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "打破颂黏翁以获取战利品"
+			tasks: [
+				{
+					icon: "unusualend:gloopy_urn"
+					id: "44B4240504AE41FA"
+					observe_type: 0
+					timer: 20L
+					title: "颂黏翁"
+					to_observe: "unusualend:gloopy_urn"
+					type: "observation"
+				}
+				{
+					id: "2481FDBAE6D5D58C"
+					item: {
+						Count: 1
+						id: "unusualend:bouncy_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "弹性匕首"
+			x: 3.6500000000000004d
+			y: -0.5d
+		}
+		{
+			description: ["     幽仪森林由深紫色浮球菌构成奇异生态。巨型伞状菌株布满浅紫纹路，中空菌页层叠成半透明穹顶，地面幽浮菌毯随末地尘埃粒子泛出氤氲光晕。"]
+			id: "58429359E5CCE8F7"
+			rewards: [{
+				id: "28CDEFA59CDDBCD5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			tasks: [{
+				biome: "endergetic:poise_forest"
+				icon: "endergetic:poismoss_path"
+				id: "5E36059038BDBD13"
+				title: "幽仪森林"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["311592296FC72178"]
+			id: "2D7C0FA7D352F7AF"
+			rewards: [
+				{
+					id: "69E8E812C502C3AF"
+					item: "terramity:cosmilite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "2C3B70BA044DEBA0"
+					item: "unusualend:music_disc_queen"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "在末地外岛下侧可见"
+			tasks: [{
+				id: "225D140A0D4C5506"
+				item: "terramity:stellar_remnant"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2DA7A199F76D1386"]
+			description: ["在&d钛合金砧&r中与有耐久值的工具合成可以将其变为无法破坏。"]
+			id: "1744FFB1FB3FE9EA"
+			rewards: [{
+				id: "4F11AA1A92C71103"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "149031096D886F55"
+				item: "makit_better:immortal_stone"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["71D1F0817253F8C9"]
+			id: "6CD20525A4EABA75"
+			shape: "irontier"
+			subtitle: "用小刀击杀末影龙来获取独有食材！"
+			tasks: [{
+				id: "10F471830EB5B100"
+				item: "ends_delight:roasted_dragon_steak"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["29256FB67EF1A5F3"]
+			description: [
+				"【复刻凝胶的获取】"
+				"末地城中可以罕见地见到复刻怪，外形为表情极其抽象的紫色史莱姆"
+				"当未能直接秒杀复刻怪时，复刻怪会复制并穿戴上你攻击它时所穿的装备，并手持你攻击它的武器，与你决斗"
+				"击杀复刻怪低概率掉落复刻凝胶"
+				""
+				"【复刻凝胶的使用】"
+				"使用 8 个复刻凝胶，与任何一个会损耗的物品在合成表上无序合成（即用8个复刻凝胶占满3✖3合成表的剩余8个位置），被复制物品不会丢失或变动，玩家获得一个&d&l耐久为0的复制品&r&r，且丢失经验修补附魔，除此之外其它全部属性的会被复制。如果被复制物品无法消耗耐久，或者拥有无法破坏标签，则该物品无法复制"
+			]
+			id: "61E55FA9B378AC81"
+			rewards: [{
+				ftb_money: 7777L
+				id: "4FD85F9F317D41C4"
+				type: "sdmshop:money"
+			}]
+			shape: "irontier"
+			tasks: [{
+				count: 8L
+				id: "5B0FE6E466C77256"
+				item: "alexsmobs:mimicream"
+				type: "item"
+			}]
+			title: "复刻凝胶"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			description: ["具备飞行能力。按住空格键上升，按住潜行键下降，并能在空中悬停"]
+			id: "24DF3B05ECEFA082"
+			shape: "gear"
+			tasks: [{
+				id: "14687C3CB5EA4E6D"
+				item: "smc:end_boat"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"末地空中遨游的远古生物，使用紫颂果驯服，装上鞍后即可骑乘"
+				""
+				"建议搭配长笛使用"
+			]
+			icon: "cnb:end_whale_spawn_egg"
+			id: "4BFCE1D6084077F5"
+			shape: "gear"
+			tasks: [{
+				id: "2890E0751918F356"
+				title: "末地鲸"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
+			description: [
+				"末地可见终末金属矿石，击杀湮灭空间站的怪也会掉落终末金属宝石"
+				"循迹兽肉用于制作裂隙炙烤肉排（湮灭构造体）"
+				"{ \"text\": \"点击跳转-湮灭构造体\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"325654482F48024F\" } }"
+			]
+			icon: "enlightened_end:stalker_spawn_egg"
+			id: "76F862657BD12E9F"
+			optional: true
+			rewards: [{
+				id: "63482FF8E7F3A59D"
+				item: "enlightened_end:stalker_spawn_egg"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "32FB5CDF1E9AE313"
+				item: { Count: 2, id: "legendary_monsters:enderitium_gem" }
+				type: "item"
+			}]
+			title: "神秘的循迹兽"
+			x: 4.0d
+			y: -2.5d
+		}
+	]
+	title: "末地涉险"
+}

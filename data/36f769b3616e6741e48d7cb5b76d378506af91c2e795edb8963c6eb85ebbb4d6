@@ -1,0 +1,147 @@
+ServerEvents.recipes(event =>{
+        event.shaped('2x vefc:immortal_badge', [
+            ['','composite_material:vanitatium_crystal',''],
+            ['composite_material:vanitatium_crystal','vefc:immortal_badge','composite_material:vanitatium_crystal'],
+            ['','composite_material:vanitatium_crystal','']
+        ]);
+        event.shaped('enigmaticaddons:hell_blade_charm', [
+            ['terramity:hellspec_alloy','cataclysm:ignitium_ingot','terramity:hellspec_alloy'],
+            ['cataclysm:ignitium_ingot','terramity:hellspec_alloy','cataclysm:ignitium_ingot'],
+            ['terramity:hellspec_alloy','cataclysm:ignitium_ingot','terramity:hellspec_alloy']
+        ]);
+        event.shaped('makit_better:immortal_stone', [
+            ['ends_delight:dried_chorus_flower','minecraft:amethyst_shard','unusualend:chorus_fungus'],
+            ['minecraft:amethyst_shard','enigmaticlegacy:etherium_ore','minecraft:amethyst_shard'],
+            ['ends_delight:chorus_succulent','minecraft:amethyst_shard','enlightened_end:elevibloom']
+        ]);
+        event.shaped('makit_better:immortal_stone', [
+            ['dragonloot:dragon_scale','minecraft:amethyst_shard','dragonloot:dragon_scale'],
+            ['minecraft:amethyst_shard','enigmaticlegacy:etherium_ore','minecraft:amethyst_shard'],
+            ['dragonloot:dragon_scale','minecraft:amethyst_shard','dragonloot:dragon_scale']
+        ]);
+        event.shaped('terramity:hellrok_gigaton_hammer', [
+            ['terramity:hellspec_alloy','minecraft:gold_ingot','terramity:hellspec_alloy'],
+            ['','terramity:chthonic_crystal',''],
+            ['','minecraft:blaze_rod','']
+        ]);
+        event.shaped('vefc:8_burger', [
+            ['','moredelight:bread_slice',''],
+            ['','alexscaves:guano',''],
+            ['','','']
+        ]);
+        event.shaped('vefc:sweet_darkness_apple', [
+            ['','alexscaves:pure_darkness',''],
+            ['alexscaves:pure_darkness','braziliandelight:sweet_love_apple','alexscaves:pure_darkness'],
+            ['','alexscaves:pure_darkness','']
+        ]);
+        event.shaped('vefc:dark_drink', [
+            ['','alexscaves:pure_darkness',''],
+            ['','beachparty:honey_cocktail',''],
+            ['','','']
+        ]);
+        event.shaped('vefc:secret_burger', [
+            ['moredelight:bread_slice','moredelight:bread_slice','#forge:salad_ingredients'],
+            ['collectorsreap:lime_slice','minecraft:rotten_flesh',''],
+            ['','','']
+        ]);
+        event.shaped('vefc:magnet_candy', [
+            ['','',''],
+            ['minecraft:sugar','alexscaves:ferrouslime_ball','vefc:magnet_powder'],
+            ['','','']
+        ]);
+        event.shaped('vefc:tesla_burger', [
+            ['','alexscaves:ferrouslime_ball',''],
+            ['','alexscaves:tesla_bulb',''],
+            ['','alexscaves:ferrouslime_ball','']
+        ]);
+        event.shaped('vefc:tesla_popsicle', [
+            ['','kitchenkarrot:ice_cubes',''],
+            ['','alexscaves:tesla_bulb',''],
+            ['','alexscaves:galena_spire','']
+        ]);
+        event.shaped('vefc:ferrouslime_ball_popsicle', [
+            ['','kitchenkarrot:ice_cubes',''],
+            ['','alexscaves:ferrouslime_ball',''],
+            ['','alexscaves:galena_spire','']
+        ]);
+        event.shaped('vefc:magnet_popsicle', [
+            ['','vefc:magnet_powder','vefc:magnet_powder'],
+            ['kitchenkarrot:ice_cubes','alexscaves:ferrouslime_ball','vefc:magnet_powder'],
+            ['alexscaves:galena_spire','kitchenkarrot:ice_cubes','']
+        ]);
+        event.shaped('refinedcooking:kitchen_station', [
+            ['','refinedstorage:quartz_enriched_iron',''],
+            ['','minecraft:redstone_block', ''],
+            ['','refinedstorage:quartz_enriched_iron','']
+        ]);
+        event.shaped('refinedcooking:kitchen_access_point', [
+            ['','',''],
+            ['refinedstorage:quartz_enriched_iron','minecraft:redstone_block', 'refinedstorage:quartz_enriched_iron'],
+            ['','','']
+        ]);
+        event.shaped('enigmaticlegacy:the_cube', [
+            ['enigmaticlegacy:golem_heart','vefc:immortal_crystal','enigmaticlegacy:blazing_core'],
+            ['enigmaticlegacy:angel_blessing','vefc:the_ash', 'enigmaticlegacy:eye_of_nebula'],
+            ['enigmaticlegacy:ocean_stone','dungeonsdelight:guardian_angel_block','enigmaticlegacy:void_pearl']
+        ]);
+        event.shaped('makit_better:prismarine_altar', [
+            ['','',''],
+            ['minecraft:prismarine_shard', 'collectorsreap:fish_mix', 'minecraft:prismarine_shard'],
+            ['minecraft:prismarine','composite_material:prismarine_alloy_ingot','minecraft:prismarine']
+        ]);
+        event.shaped('artifacts:night_vision_goggles', [
+            ['minecraft:string','minecraft:string','minecraft:string'],
+            ['composite_material:warden_hand','terramity:eyeglasses','composite_material:warden_hand'],
+            ['composite_material:allay_steel_ingot','','composite_material:allay_steel_ingot']
+        ]);
+        event.shaped('artifacts:chorus_totem', [
+            ['','composite_material:allay_steel_ingot',''],
+            ['exquisito:chorus_gummy','minecraft:totem_of_undying','exquisito:chorus_gummy'],
+            ['','composite_material:warden_hand','']
+        ]);
+        event.shaped('minecraft:totem_of_undying', [
+            ['minecraft:emerald','smc:perkin_ingot','minecraft:emerald'],
+            ['smc:perkin_ingot','composite_material:perkin','smc:perkin_ingot'],
+            ['','smc:perkin_ingot','']
+        ]);
+        event.shaped('eeeabsmobs:netherworld_katana', [
+            ['','composite_material:allay_steel_ingot',''],
+            ['','composite_material:allay_steel_ingot', ''],
+            ['composite_material:dungeon_steel_ingot','eeeabsmobs:ghost_steel_ingot','composite_material:echoium_ingot']
+        ]);
+        // event.shaped('pasterdream:legend_dragon_horn_ice_cream', [
+        //     ['','twilightdelight:twilight_ice_cream',''],
+        //     ['', 'ends_delight:liquid_dragon_egg', ''],
+        //     ['twilightdelight:rainbow_ice_cream', '','twilightdelight:refreshing_ice_cream']
+        // ]);
+        event.shaped('simplyswords:tainted_relic', [
+            ['', 'terramity:nyxium',''],
+            ['sunflowerdelight:lilac_flower', 'simplyswords:dormant_relic', 'sunflowerdelight:lilac_flower'],
+            ['', 'composite_material:guardian_elder_spike','']
+        ]);
+        event.shaped('simplyswords:righteous_relic', [
+            ['', 'terramity:reverium',''],
+            ['terramity:angel_feather', 'simplyswords:dormant_relic', 'terramity:angel_feather'],
+            ['', 'terramity:magma_stone','']
+        ]);
+        event.shaped('delightful:baklava', [
+            ['natures_spirit:olives','#forge:dough','natures_spirit:olives'],
+            ['vanillacookbook:trail_mix','vanillacookbook:trail_mix','vanillacookbook:trail_mix'],
+            ['crockpot:syrup','#forge:dough','crockpot:syrup']
+        ]);
+        event.shaped('enigmaticdelicacy:infinisoil', [
+            ['immortalers_delight:enchanted_golden_himekaido','royalvariations:royal_bone_meal','immortalers_delight:enchanted_golden_himekaido'],
+            ['farmersdelight:rich_soil','enigmaticlegacy:infinimeal','farmersdelight:rich_soil'],
+            ['immortalers_delight:sextlotus_root','enigmaticlegacy:etherium_nugget','bountifulfares:hoary_apple']
+        ]);
+        event.shaped('touhou_little_maid:substitute_jizo', [
+            ['youkaisfeasts:mapo_tofu','immortalers_delight:sutffed_kwat_wheat_doufu','youkaisfeasts:cold_tofu'],
+            ['stalwart_dungeons:void_crystal','immortalers_delight:enchanted_golden_himekaido','stalwart_dungeons:awful_crystal'],
+            ['minecraft:mossy_stone_bricks','minecraft:mossy_stone_bricks','minecraft:mossy_stone_bricks']
+        ]);
+        event.shaped('immortalers_delight:enchanted_golden_himekaido', [
+            ['undergarden:regalium_crystal','terramity:angel_feather','undergarden:regalium_crystal'],
+            ['deeperdarker:soul_crystal','immortalers_delight:golden_himekaido','deeperdarker:soul_crystal'],
+            ['the_bumblezone:honey_crystal_shards','terramity:prism_solution_bucket','the_bumblezone:honey_crystal_shards']
+        ])
+})

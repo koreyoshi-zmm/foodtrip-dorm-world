@@ -1,0 +1,58 @@
+{
+	icon: "touhou_little_maid:favorability_tool_add"
+	id: "645AD29EB22FF701"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			command: "/function minecraft:health_1_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X1.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_1_5"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X1.5"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_2_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X2.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_2_5"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X2.5"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_3_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X3.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_5_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X5.0"
+			type: "command"
+		}
+		{
+			command: "/function minecraft:health_30_0"
+			elevate_perms: true
+			icon: "touhou_little_maid:favorability_tool_add"
+			title: "血量X30.0"
+			type: "command"
+		}
+	]
+	title: "血量倍率"
+}

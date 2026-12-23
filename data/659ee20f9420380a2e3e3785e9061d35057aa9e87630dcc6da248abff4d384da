@@ -1,0 +1,9 @@
+// Alex's Caves 的反“指南针作弊”机制：玩家主/副手拿着 alexscaves:restricted_biome_locators
+// 标签里的定位物品，且物品 NBT 里带着 AC 的结构键（StructureKey / Structure 等）时，
+// CommonEvents#playerTick -> checkAndDestroyExploitItem 会直接 shrink(1) 销毁物品，
+// 并弹出“你应该使用洞穴生物群系地图……”提示。
+// 本包已通过 ac_underground_cabin_tags.js 让 underground_cabin 在 AC 洞穴维度生成，
+// 探险者指南针定位后被误杀，这里把它移出受限标签；自然指南针/结构指南针保持原样。
+ServerEvents.tags("item", event => {
+    event.remove("alexscaves:restricted_biome_locators", "explorerscompass:explorerscompass");
+});

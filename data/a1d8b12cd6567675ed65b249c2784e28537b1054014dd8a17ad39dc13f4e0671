@@ -1,0 +1,54 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:desert",
+    "minecraft:warm_ocean",
+    "#minecraft:is_jungle",
+    "#minecraft:is_savanna",
+    "#minecraft:is_nether",
+    "#minecraft:is_badlands",
+    "minecraft:mangrove_swamp",
+    {
+      "id": "regions_unexplored:joshua_desert",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:saguaro_desert",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:outback",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tropics",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:bamboo_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:old_growth_bayou",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:marsh",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:fungal_fen",
+      "required": false
+    },
+    "#atmospheric:is_rainforest",
+    "#atmospheric:is_dunes",
+    "atmospheric:scrubland",
+    "atmospheric:spiny_thicket",
+    "#natures_spirit:is_desert",
+    "#natures_spirit:is_scorched",
+    "#natures_spirit:is_tropical_woods",
+    "#natures_spirit:is_warm_lush_field",
+    "twilightforest:oak_savannah",
+    "twilightforest:fire_swamp"
+  ]
+}

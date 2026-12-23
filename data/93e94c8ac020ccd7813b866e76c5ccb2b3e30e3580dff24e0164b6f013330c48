@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "endergetic:poise_forest",
+    "unusualend:gloopstone_lands",
+    "unusualend:warped_reef"
+  ]
+}

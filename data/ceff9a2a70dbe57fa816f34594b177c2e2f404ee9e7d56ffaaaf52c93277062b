@@ -1,0 +1,65 @@
+// ============================================================
+// iridium_jade.js —— 门控方块 Jade 悬停提示（阶段门控）
+// ------------------------------------------------------------
+// 未击杀末影龙时，光标指向门控方块会显示「击败末影龙才能采集」；
+// 击杀后授予 killed_ender_dragon 阶段，提示自动消失。
+// 依赖：KubeJS Additions（Jade 集成）+ GameStages + Jade
+// ============================================================
+
+var STAGE = 'killed_ender_dragon'
+
+// 方块 ID -> 悬停提示文案
+var GATED_BLOCKS = {
+    'terramity:deepslate_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'terramity:end_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'terramity:nether_iridium_ore': '击败末影龙以获得采集铱矿的能力',
+    'enigmaticdelicacy:etherium_ore': '击败末影龙以获得采集以太的能力'
+}
+
+var GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+var BuiltInRegistriesClass = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+var BlockClass = Java.loadClass('net.minecraft.world.level.block.Block')
+
+function hasStage(player) {
+    try {
+        return GameStageHelper.hasStage(player, STAGE)
+    } catch (e) {
+        return false
+    }
+}
+
+function isCreative(player) {
+    if (!player) return false
+    try {
+        return player.isCreative()
+    } catch (e) {
+        return false
+    }
+}
+
+function getBlockId(block) {
+    try {
+        var key = BuiltInRegistriesClass.BLOCK.getKey(block)
+        return key ? String(key) : ''
+    } catch (e) {
+        return ''
+    }
+}
+
+JadeEvents.onClientRegistration(event => {
+    event.block(new ResourceLocation('kubejs', 'iridium_gate'), BlockClass)
+        .tooltip((tooltip, accessor, config) => {
+            var player = null
+            try {
+                player = accessor.getPlayer()
+            } catch (e) {}
+
+            if (player && !hasStage(player) && !isCreative(player)) {
+                var id = getBlockId(accessor.getBlock())
+                var msg = GATED_BLOCKS[id]
+                if (msg) {
+                    tooltip.add(Text.red(msg))
+                }
+            }
+        })
+})

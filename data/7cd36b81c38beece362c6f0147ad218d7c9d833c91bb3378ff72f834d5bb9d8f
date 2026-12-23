@@ -1,0 +1,102 @@
+{
+	autofocus_id: "6E9257F972A3321D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "441DF40FC2BF0993"
+	group: "054631A7BED36AC6"
+	icon: "starcatcher:settings"
+	id: "441DF40FC2BF0993"
+	images: [
+		{
+			height: 4.0d
+			image: "alexscaves:textures/mob_effect/rage.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			height: 4.0d
+			image: "quark:textures/attribute/armor_toughness.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			height: 4.0d
+			image: "quark:textures/attribute/attack_damage.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 2.0d
+			y: -1.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "6E9257F972A3321D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C06CA7F21FD1EA8"
+				table_id: 8715181397713106846L
+				type: "choice"
+			}]
+			shape: "gear"
+			size: 4.0d
+			tasks: [{
+				id: "4535C613F528F46A"
+				type: "checkmark"
+			}]
+			title: "怪物伤害自定义"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "6537AEE471A1EAE5"
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: "terramity:crystal_heart"
+				id: "2C5EBC7DDEA9E870"
+				table_id: 7231185976636208897L
+				type: "choice"
+			}]
+			shape: "gear"
+			size: 4.0d
+			tasks: [{
+				id: "326B277A1BA832B4"
+				type: "checkmark"
+			}]
+			title: "Boss血量自定义"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "1B92EB21B8DDBA62"
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: "touhou_little_maid:favorability_tool_add"
+				id: "350798327AA4F659"
+				table_id: 7231323730732906241L
+				type: "choice"
+			}]
+			shape: "gear"
+			size: 4.0d
+			tasks: [{
+				id: "781DEC0CAB0B5952"
+				type: "checkmark"
+			}]
+			title: "怪物血量自定义"
+			x: 2.0d
+			y: 2.0d
+		}
+	]
+	title: "难度调节"
+}

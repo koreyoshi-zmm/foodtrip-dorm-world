@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "undergarden:droopvine_item"
+    },
+    {
+      "item": "undergarden:droopvine_item"
+    },
+    {
+      "item": "undergarden:droopvine_item"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "item": "undergardendelight:droopfruit_juice"
+  },
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "cookingtime": 200
+}

@@ -1,0 +1,35 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "vefc:coin_fish",
+    "count": {
+      "type": "constant",
+      "count": 1
+    }
+  },
+  "output": [
+    {
+      "item": "starcatcher:legendary_bait",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.5
+    },
+    {
+      "item": "obscure_api:astral_dust",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 0.5
+    },
+    {
+      "item": "dimensional_stomach:stomach_upgrade_2_to_3",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "cyberspace:mobile_terminal",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

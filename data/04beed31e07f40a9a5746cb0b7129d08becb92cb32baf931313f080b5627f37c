@@ -1,0 +1,48 @@
+// ============================================================
+// sdmshop_unlock_toast.js —— 商店解锁 FTB 任务书风格提示框（客户端）
+// ------------------------------------------------------------
+// 接收服务端 sdmshop_quest_notify.js 通过玩家网络包发来的「商店
+// 解锁」数据，并用 FTB Library 的 SimpleToast 弹出一个任务书风格的
+// Toast 通知，文案：
+//   「你已在商店解锁<商品名>！前往【商店-<商店标签名>】以购买！」
+//
+// 说明：SimpleToast 是纯客户端 API（直接写入原版 ToastComponent），
+//       因此必须放在 client_scripts 中，通过 NetworkEvents.dataReceived
+//       接收服务端 sendData 的数据后再调用 info()。
+// 依赖：ftb-library（dev.ftb.mods.ftblibrary.ui.misc.SimpleToast）
+// ============================================================
+
+var SimpleToast = Java.loadClass('dev.ftb.mods.ftblibrary.ui.misc.SimpleToast')
+var CHANNEL = 'sdmshop_unlock'
+var SEP = '\u0001'
+
+NetworkEvents.dataReceived(CHANNEL, function (event) {
+    var tab = ''
+    var names = []
+    try {
+        var data = event.getData()
+        tab = String(data.getString('tab'))
+        names = String(data.getString('names')).split(SEP)
+    } catch (e) {
+        console.error('[sdmshop-toast] 解析服务端数据失败: ' + e)
+        return
+    }
+
+    // 构建副标题：超过 4 件商品时用省略号省略部分商品
+    var subtitle = Component.literal('你已在商店解锁')
+    var limit = names.length > 4 ? 3 : names.length
+    for (var k = 0; k < limit; k++) {
+        if (k > 0) subtitle.append('、')
+        subtitle.append(Text.gold(names[k]))
+    }
+    if (names.length > 4) {
+        subtitle.append('……等').append(Text.gold(String(names.length))).append('件商品')
+    }
+    subtitle.append('！前往【商店-').append(Text.aqua(tab)).append('】以购买！')
+
+    try {
+        SimpleToast.info(Component.literal('商店解锁'), subtitle)
+    } catch (e) {
+        console.error('[sdmshop-toast] SimpleToast 弹窗失败: ' + e)
+    }
+})

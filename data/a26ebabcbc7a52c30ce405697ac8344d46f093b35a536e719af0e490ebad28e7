@@ -1,0 +1,131 @@
+// ============================================================
+// starcatcher（星捕者）× 各水产 mod 出售兼容补丁
+// ------------------------------------------------------------
+// 背景：
+//   starcatcher 通过内置数据包 selling_bin_fishes 的 data_map
+//   `selling_bin_value.json` 给鱼定价，其 key 是物品 tag 引用
+//   （#starcatcher:common_fishes / uncommon_fishes / rare_fishes /
+//     epic_fishes / legendary_fishes）。
+//   出售箱（selling_bin）读取该 data_map，鱼只有落在对应 rarity tag
+//   里才能被售卖并计价。
+//
+// 问题：
+//   starcatcher 升级到 3.1.4.6 后，构建/打包丢失了全部兼容模组鱼的
+//   datagen 输出：data/<mod>/starcatcher/fish/*.json 目录缺失，且
+//   5 个 *_fishes tag 里不再包含任何兼容模组（仅剩 minecraft + starcatcher）
+//   的鱼，导致这些模组的鱼无法在出售箱售卖。
+//
+// 修复：
+//   按旧版 starcatcher 2.3.16 的 tag 权威数据，把本整合包已装的 7 个
+//   水产/烹饪模组的鱼补回对应的 5 个 rarity tag。KubeJS 的
+//   ServerEvents.tags 是追加语义（不会覆盖 mod 自带 tag，只把丢失的
+//   鱼重新并入）。
+//
+// 说明：
+//   ① alexscaves 的 trilocaris_tail、collectorsreap 的 chieftain_crab
+//      在旧版中属于「额外掉落/不可售卖」，故只重建钓鱼定义、不加 tag。
+//   ② 钓鱼定义（data/<mod>/starcatcher/fish/*.json）已同步重建，见
+//      kubejs/data/<mod>/starcatcher/fish/ 目录。
+// ============================================================
+
+ServerEvents.tags('item', event => {
+    // ---------- common_fishes（base 25） ----------
+    event.add('starcatcher:common_fishes', [
+        // aquaculture（水产品2）：14 条
+        'aquaculture:arrau_turtle',
+        'aquaculture:atlantic_cod',
+        'aquaculture:atlantic_halibut',
+        'aquaculture:bluegill',
+        'aquaculture:brown_trout',
+        'aquaculture:capitaine',
+        'aquaculture:gar',
+        'aquaculture:goldfish',
+        'aquaculture:minnow',
+        'aquaculture:pacific_halibut',
+        'aquaculture:perch',
+        'aquaculture:pollock',
+        'aquaculture:red_grouper',
+        'aquaculture:tuna',
+        // collectorsreap（农夫暇事）：3 个
+        'collectorsreap:platinum_bass',
+        'collectorsreap:clam',
+        'collectorsreap:urchin',
+        // miners_delight（矿工乐事）：1 个
+        'miners_delight:glow_squid',
+        // upgrade_aquatic（升级水产）：3 个
+        'upgrade_aquatic:pike',
+        'upgrade_aquatic:perch',
+        'upgrade_aquatic:thrasher_tooth'
+    ])
+
+    // ---------- uncommon_fishes（base 50） ----------
+    event.add('starcatcher:uncommon_fishes', [
+        // aquaculture：6 条
+        'aquaculture:bayad',
+        'aquaculture:blackfish',
+        'aquaculture:jellyfish',
+        'aquaculture:rainbow_trout',
+        'aquaculture:smallmouth_bass',
+        'aquaculture:tambaqui',
+        // alexscaves（亚历克斯洞穴）：6 条
+        'alexscaves:radgill',
+        'alexscaves:sweetish_fish_blue',
+        'alexscaves:sweetish_fish_green',
+        'alexscaves:sweetish_fish_pink',
+        'alexscaves:sweetish_fish_red',
+        'alexscaves:sweetish_fish_yellow',
+        // aquamirae：1 个
+        'aquamirae:spinefish',
+        // miners_delight：1 个
+        'miners_delight:squid',
+        // netherdepthsupgrade（下界深度升级）：4 条
+        'netherdepthsupgrade:bonefish',
+        'netherdepthsupgrade:magmacubefish',
+        'netherdepthsupgrade:obsidianfish',
+        'netherdepthsupgrade:searing_cod',
+        // upgrade_aquatic：1 个
+        'upgrade_aquatic:lionfish'
+    ])
+
+    // ---------- rare_fishes（base 100） ----------
+    event.add('starcatcher:rare_fishes', [
+        // aquaculture：6 条
+        'aquaculture:arapaima',
+        'aquaculture:atlantic_herring',
+        'aquaculture:boulti',
+        'aquaculture:carp',
+        'aquaculture:leech',
+        'aquaculture:muskellunge',
+        // alexscaves：2 条
+        'alexscaves:lanternfish',
+        'alexscaves:tripodfish',
+        // collectorsreap：1 个
+        'collectorsreap:tiger_prawn',
+        // netherdepthsupgrade：2 条
+        'netherdepthsupgrade:eyeball_fish',
+        'netherdepthsupgrade:glowdine'
+    ])
+
+    // ---------- epic_fishes（base 150） ----------
+    event.add('starcatcher:epic_fishes', [
+        // aquaculture：6 条
+        'aquaculture:box_turtle',
+        'aquaculture:brown_shrooma',
+        'aquaculture:catfish',
+        'aquaculture:pink_salmon',
+        'aquaculture:red_shrooma',
+        'aquaculture:synodontis',
+        // netherdepthsupgrade：3 条
+        'netherdepthsupgrade:lava_pufferfish',
+        'netherdepthsupgrade:soulsucker',
+        'netherdepthsupgrade:wither_bonefish'
+    ])
+
+    // ---------- legendary_fishes（base 200） ----------
+    event.add('starcatcher:legendary_fishes', [
+        // aquaculture：1 条
+        'aquaculture:piranha',
+        // netherdepthsupgrade：1 条
+        'netherdepthsupgrade:blazefish'
+    ])
+})

@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:dweller_steak"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:cooked_dweller_meat_slice",
+      "count": 2
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

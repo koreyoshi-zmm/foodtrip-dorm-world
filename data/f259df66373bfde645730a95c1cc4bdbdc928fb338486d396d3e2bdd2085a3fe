@@ -1,0 +1,43 @@
+#Dreamweavers only spawn Nothings, Endermen and themselves.
+endreamweaver = false
+#Pathogen only spawns in temperate overworld biomes.
+pathogen = false
+#Weakens the rotation of Saint Solis' Stars
+saint = false
+#Deprecated (1.2.3.3-forge.4 name of "saint"): if true it is moved to "saint" when the config loads.
+saintsolis = false
+#Gives Fiend a gun.
+ff_reloaded = true
+
+#Turn single creatures off. A disabled creature never spawns (naturally, from spawners or
+#from other creatures of the mod) and, if it already exists, vanishes without drops.
+#Spawn eggs and /summon still work for admins (with NBT, add Tags:["creaturefeature_allowed"]).
+[creatures]
+	minds = true
+	machination = true
+	sinister = true
+	detritus = true
+	beauty = true
+	fiend = true
+	fend = true
+	friend = true
+	blitz = true
+	eeper = true
+	nothing = true
+	canary = true
+	vertigo = true
+	coat_of_arms = true
+	minedflayer = true
+	mockingbird = true
+	pathogen = true
+	blossom = true
+	saint_solis = true
+	stained_glass = true
+	dreamweaver = true
+	cannonball_crab = true
+	wraith = true
+	trichael = true
+	hench = true
+	fisheye = true
+	powder_skull = true
+

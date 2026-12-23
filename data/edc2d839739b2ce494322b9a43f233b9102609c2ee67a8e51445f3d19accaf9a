@@ -1,0 +1,9 @@
+{
+  "rarity.irons_spellbooks.mythic": "神话",
+  "rarity.irons_spellbooks.ancient": "远古",
+  "item.forbidden_tiers.mythic_ink": "神话墨水",
+  "item.forbidden_tiers.ancient_ink": "远古墨水",
+  "tooltip.irons_spellbooks.ink_tooltip": "在卷轴撰写台中使用时，为法术赋予 %s 稀有度",
+  "fluid_type.forbidden_tiers.mythic_ink": "神话墨水",
+  "fluid_type.forbidden_tiers.ancient_ink": "远古墨水"
+}

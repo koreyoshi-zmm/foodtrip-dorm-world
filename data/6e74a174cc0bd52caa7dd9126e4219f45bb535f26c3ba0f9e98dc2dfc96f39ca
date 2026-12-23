@@ -1,0 +1,49 @@
+// ============================================================
+// maid_model_guard.js —— 阻止普通女仆随机到「星之魔女」独占外观
+// ------------------------------------------------------------
+// 现象：主世界（含地下结构）偶发出现名为「星之魔女酒狐」的女仆，
+//       容易被误认为星之魔女 BOSS 刷到了错误位置。
+//
+// 成因：
+//   万法皆通把 BOSS 外观作为普通 TLM 模型包安装到 tlm_custom_pack，
+//   TLM 1.5.3 的 EntityMaid.finalizeSpawn 会让所有 STRUCTURE 生成的女仆
+//   （结构 NBT 里的女仆、被替换成女仆的悦灵）从服务端全部模型池
+//   （本包约 634 个）中随机抽一个外观，模型包没有「排除随机」字段。
+//   真正的 stellar_witch BOSS 实体禁止跨维度，只会在末地星途终岸生成，
+//   所以主世界看到的必然是随机到该外观的普通女仆。
+//
+// 处理：
+//   女仆进入世界时，若外观是 stellar_witch 且尚未驯服，替换为
+//   TLM 内置默认外观之一。已驯服女仆（含归星信物生成的星之魔女女仆）
+//   和玩家手动选择的模型不受影响。
+// ============================================================
+
+var WITCH_MODEL = 'touhou_little_maid_spell:stellar_witch'
+var FALLBACK_MODELS = [
+    'touhou_little_maid:hakurei_reimu',
+    'touhou_little_maid:kirisame_marisa',
+    'touhou_little_maid:patchouli_knowledge',
+    'touhou_little_maid:remilia_scarlet',
+    'touhou_little_maid:flandre_scarlet',
+    'touhou_little_maid:izayoi_sakuya',
+    'touhou_little_maid:cirno',
+    'touhou_little_maid:hong_meiling'
+]
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+
+    try {
+        if (String(entity.type) !== 'touhou_little_maid:maid') return
+        if (String(entity.getModelId()) !== WITCH_MODEL) return
+        // 正版星之魔女女仆（归星信物）带主人，保留原外观
+        if (entity.isTamed()) return
+
+        var model = FALLBACK_MODELS[Math.floor(Math.random() * FALLBACK_MODELS.length)]
+        entity.setModelId(model)
+        console.info('[maid-model-guard] 野外女仆随机到星之魔女外观，已替换为 ' + model)
+    } catch (e) {
+        console.error('[maid-model-guard] 处理女仆外观异常: ' + e)
+    }
+})

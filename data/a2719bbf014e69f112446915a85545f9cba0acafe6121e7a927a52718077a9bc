@@ -1,0 +1,9 @@
+
+[ui]
+	#Show the 3D button on Xaero's world map.
+	showButton = true
+
+[sync]
+	#Keep Xaero and Diorama waypoints in sync. Links are kept while off.
+	enabled = true
+

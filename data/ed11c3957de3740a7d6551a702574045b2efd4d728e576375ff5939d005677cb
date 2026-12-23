@@ -1,0 +1,45 @@
+
+[MobEffects]
+	#If it's true, Energy Meltdown effect will have the ability to ignore Damage Cap in Cataclysm.
+	MeltdownIgnoreDamageCap = true
+	#If it's true, Energy Meltdown effect will have the ability to ignore Dps Cap in Cataclysm.
+	MeltdownIgnoreDPSCap = true
+	#Define the base damage percentage based on effect holder's Max HP of Curse effect from Maledictus Avatar.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	CursedPercentageBase = 1.5
+	#Define the extra damage (per effect level) percentage based on effect holder's Max HP of Curse effect from Maledictus Avatar.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	CursedPercentageExtra = 0.5
+	#Define the Duration of Curse effect from Maledictus Avatar (in ticks)
+	#Range: > 0
+	CursedDuration = 200
+	#Define the Cooldown of triggering Curse effect from Maledictus Avatar (in ticks)
+	#Range: > 0
+	CursedCD = 20
+
+[CookingSets]
+	#Define the Cooldown of Mechanical Cutting Board processing (in ticks)
+	#Range: > 1
+	MechanicalCuttingCD = 10
+
+[Knives]
+	#Define the duration of Cursium Knife Power-UP (in ticks, each level)
+	#Range: > 1
+	CursiumKnifePowerDuration = 200
+	#Define the crit-damage add of Cursium Knife Power-UP (each level)
+	#Range: 1.0 ~ 1.7976931348623157E308
+	CursiumKnifePowerAdd = 25.0
+	#Define the HP amount which can be considered as 'High HP'. When the targets' original max HP higher or equal to this value, the Revenant knife will not effective when their HP more than 50%
+	#Range: > 0
+	RevenantKnifeHighHP = 200
+	#Define the chance of get looting when using Revenant knife
+	#Range: 0.0 ~ 1.7976931348623157E308
+	RevenantKnifeChance = 10.0
+
+[BossesWithFoodEffects]
+	#If it's true, Cataclysm Bosses will have corresponding food effects.
+	BossesWithFoodEffects = false
+	#Define the effect level of food effects on Cataclysm Bosses (Actual level should add this value by 1)
+	#Range: 0 ~ 255
+	BossesFoodEffectLevel = 2
+

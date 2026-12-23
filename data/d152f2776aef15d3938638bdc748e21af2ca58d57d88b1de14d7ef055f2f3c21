@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "-P-",
+    "-E-",
+    "-#-"
+  ],
+  "key": {
+    "P": {
+      "item": "terramity:virentium_alloy_ingot"
+    },
+    "E": {
+      "item": "legendary_monsters:nature_crystal"
+    },
+    "-": {
+      "item": "youkaisfeasts:udumbara_flower"
+    },
+    "#": {
+      "item": "lightmanscurrency:coinpile_netherite"
+    }
+
+  },
+  "result": {
+    "item": "legendary_monsters:totem_of_moss",
+    "count": 1
+  }
+}

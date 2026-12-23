@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:droopfruit_pie"
+    }
+  ],
+  "result": [
+    {
+        "count": 4,
+        "item": "undergardendelight:droopfruit_pie_slice"
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

@@ -1,0 +1,10 @@
+{
+  "type": "youkaisfeasts:simple_basin",
+  "input": {
+    "item": "kaleidoscope_tavern:green_grape"
+  },
+  "output": {
+    "amount": 50,
+    "fluid": "youkaisfeasts:white_grape_juice"
+  }
+}

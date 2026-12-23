@@ -1,0 +1,13 @@
+{
+  "type": "ltc2:mill",
+  "millingtime": 150,
+  "experience": 0.1,
+  "category": "other",
+  "ingredient": {
+    "item": "minecraft:wheat"
+  },
+  "result": {
+    "count": 2,
+    "item": "farm_and_charm:flour"
+  }
+}

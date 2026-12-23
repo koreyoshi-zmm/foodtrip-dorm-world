@@ -1,0 +1,277 @@
+{
+	autofocus_id: "22528BC722285218"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "53515B2D3DF53A64"
+	group: "130A53A3296FF5C0"
+	icon: "deeperdarker:heart_of_the_deep"
+	id: "53515B2D3DF53A64"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    恐惧源于未知，岩层深处似乎有什么东西在蠢蠢欲动，祝你好运。"
+				"    &b深渊之心通过击杀监守者掉落"
+			]
+			id: "22528BC722285218"
+			rewards: [
+				{
+					count: 16
+					id: "44272FC25DC6227E"
+					item: "terramity:untapped_dimlite"
+					type: "item"
+				}
+				{
+					id: "3A4F951005E9613F"
+					item: "deeperdarker:warden_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "6579245FFA7F3971"
+					item: "terra_curio:frog_leg"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "前往远古城市中心传送门框架，清理掉幽匿脉络后使用深渊之心。"
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					icon: "deeperdarker:ancient_vase"
+					id: "7CEBF839AFEC18CA"
+					title: "抵达幽邃黑暗"
+					type: "dimension"
+				}
+				{
+					id: "1D0423EAFC0EC170"
+					item: "deeperdarker:heart_of_the_deep"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			description: ["在主世界的远古城市和幽冥维度的远古神庙均可以发现漆黑的远古花瓶，破坏有概率召唤潜行者"]
+			id: "1188002A7884C97A"
+			rewards: [{
+				count: 64
+				id: "065A091427F88294"
+				item: "deeperdarker:soul_crystal"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "击杀潜行者掉落"
+			tasks: [{
+				id: "6F9E33AFDE31CB5B"
+				item: "deeperdarker:soul_crystal"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			id: "73759793716C6789"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02F96F2D33827100"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "长按发射监守者声波"
+			tasks: [{
+				id: "4CEB4F07443411B0"
+				item: {
+					Count: 1
+					id: "deeperdarker:sonorous_staff"
+					tag: {
+						Damage: 0
+						charged: 0b
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			id: "66B75DE1534557AC"
+			rewards: [{
+				id: "2DCF84F545D70C72"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "6B6740741EE53099"
+				item: {
+					Count: 1
+					id: "deeperdarker:soul_elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			description: [
+				"相当于一个无法跨纬度、且只能连接原版容器（箱子，木桶，潜影盒，陷阱箱，漏斗，投掷器，发射器）与功能方块（工作台，熔炉，烟熏炉，高炉，切石机，铁砧，砂轮，锻造台，织布机，制图台，附魔台，酿造台，信标）的无线终端"
+				"手持并Shift右键目标方块即可绑定，正常生效需要强制加载"
+			]
+			id: "212C1F44D9C28874"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34125573C8030A4E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "goldtier"
+			subtitle: "在远古神庙地下室一个被铁栅栏关起来的箱子可开到"
+			tasks: [{
+				id: "7F6F673DF14587BD"
+				item: "deeperdarker:sculk_transmitter"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			description: [
+				"被虫蚀的幽匿块可在远古神庙附近找到，与幽匿块长得完全一致"
+				"可通过连锁挖掘幽匿块，看哪里未被连锁，以找到被虫蚀的幽匿块"
+			]
+			icon: "deeperdarker:sculk_tendrils"
+			id: "261446939C0ACFF5"
+			rewards: [
+				{
+					id: "0448C90BD9F89B3E"
+					item: {
+						Count: 1
+						id: "deeperdarker:resonarium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54307BC00E40109B"
+					item: {
+						Count: 1
+						id: "deeperdarker:resonarium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "758A4D5C1472E2BC"
+					item: "deeperdarker:warden_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "踩踏被虫蚀的幽匿块召唤"
+			tasks: [{
+				entity: "deeperdarker:shriek_worm"
+				id: "31E8125CC3F99721"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			description: ["    共鸣石由刷新在繁花洞穴的污泥怪掉落"]
+			id: "5DEA6F09483CCAD3"
+			rewards: [
+				{
+					id: "07F758461EC320BC"
+					item: {
+						Count: 1
+						id: "deeperdarker:resonarium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C5DDA900904D9DE"
+					item: {
+						Count: 1
+						id: "deeperdarker:resonarium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0742D96C3140711A"
+					item: "deeperdarker:warden_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "3D2A90E30DD75EC8"
+				item: "deeperdarker:resonarium_plate"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["22528BC722285218"]
+			description: [
+				"&b【合成材料获取方式】&r"
+				"&a幽邃碎片&r ：&b【主世界】&rY -64~-44 挖掘&d深层幽邃矿石&r；或在商店&b「材料-高级」&r购买；前置：完成主线任务&e&l远古残骸&r"
+				""
+				"&a幽匿卷须&r ：维度&d【幽邃黑暗】&r的群系&d【深层之地】&r、&d【回声森林】&r中采集，剪刀或精准采集可完整获取"
+				""
+				"&a幽匿骨头&r ：击杀维度&d【幽邃黑暗】&r的群系&d【深层之地】&r、群系&d【回声森林】&r中的&e&l碎裂者&r，或前往结构&d【远古神庙】&r搜刮获取"
+				""
+				"&a灵魂水晶&r ：击杀维度&d【幽邃黑暗】&r的结构&d【远古神庙】&r中的&e&l潜行者&r，或开启神庙的&d宝箱&r"
+				""
+				"&a深渊之心&r ：击杀&e&l监守者&r掉落"
+				""
+				"&a以太锭&r ：熔炼&d以太矿石&r获得，&d以太矿石&r可在&b【末地】&r的结构&d【末地城】&r获取"
+				"{ \"text\": \"点击跳转-主线「以太」\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"78CB32205F586C7C\" } }"
+				""
+				"合成后用于召唤扭曲监守者"
+				"{ \"text\": \"点击跳转-扭曲监守者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2891CD6E6F6B2D82\" } }"
+			]
+			id: "19B40BED7FABE037"
+			rewards: [{
+				id: "37C79AF388404F06"
+				item: "enigmaticlegacy:etherium_ingot"
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			subtitle: "用于召唤扭曲监守者"
+			tasks: [{
+				id: "1D90C7A22C17206F"
+				item: "ydtwo:wraithlight_lantern"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+	]
+	title: "幽邃黑暗"
+}

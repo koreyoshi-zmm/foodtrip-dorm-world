@@ -1,0 +1,31 @@
+
+#| Materials | 材料 |
+[materials]
+
+	#| Ember Fuel | 柴薪 |
+	[materials.ember_fuel]
+		#| Curse progress threshold | 七咒进度阈值 |
+		#Range: 0.0 ~ 1.0
+		curse_threshold = 0.995
+		#| Drop chance on kill | 击杀掉落概率 |
+		#Range: 0.0 ~ 1.0
+		kill_chance = 0.05
+		#| Drop chance on death | 被杀掉落概率 |
+		#Range: 0.0 ~ 1.0
+		death_chance = 0.1
+
+	#| Abyss Fragment | 渊源碎块 |
+	[materials.abyss_fragment]
+		#| Kills required to complete | 补全所需击杀数 |
+		#Range: 1 ~ 100000
+		kills_required = 100
+		#| Dragon bonus multiplier | 龙类提供的倍率 |
+		#Range: 1.0 ~ 100.0
+		dragon_multiplier = 5.0
+
+	#| Starforged Iron | 违星铁 |
+	[materials.starforged_iron]
+		#| Repair bonus | 修补加成 |
+		#Range: 0.0 ~ 100.0
+		repair_bonus = 1.0
+

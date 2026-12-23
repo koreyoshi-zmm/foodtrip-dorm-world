@@ -1,0 +1,55 @@
+{
+	autofocus_id: "32920DFA04F17F0C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "7F08E1A04C71BFAB"
+	group: "7C56FDB4A248D3E3"
+	id: "7F08E1A04C71BFAB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			id: "32920DFA04F17F0C"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68BF98A7BF084F9C"
+				table_id: 2107285713759116670L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "5ED880F9F209BBF8"
+				item: "obscure_api:astral_dust"
+				type: "item"
+			}]
+			title: "星尘占卜"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5D61FBDFBADE3C01"
+			subtitle: "可以将塔罗牌存进牌组中以节省饰品槽位！"
+			tasks: [{
+				id: "60AC65B8FB7D86C0"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 22
+						}
+					}
+					id: "tarotcards:tarot_deck"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+	title: "塔罗秘法"
+}

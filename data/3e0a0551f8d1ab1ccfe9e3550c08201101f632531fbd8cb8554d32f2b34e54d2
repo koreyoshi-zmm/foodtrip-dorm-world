@@ -1,0 +1,387 @@
+ItemEvents.tooltip(event => {
+    event.addAdvanced("twilightforest:fiery_blood", (item, advanced, text) => {
+        text.add(1, "§d• §d前往暮色森林击杀九头蛇掉落");
+        text.add(2, "§d• §d远古墨水的材料之一");
+    });
+    event.addAdvanced("twilightdelight:witchcraft_bone_meal", (item, advanced, text) => {
+        text.add(1, "§d• §d前往暮色森林击杀巫妖掉落巫妖骨");
+        text.add(2, "§d• §d远古墨水的材料之一");
+    });
+    event.addAdvanced("twilightforest:steeleaf_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d搜刮暮色森林的结构：空心矿山、牛头人迷宫、幽冥高塔与黑松骑士要塞中的箱子获得");
+        text.add(2, "§d• §d远古墨水的材料之一");
+    });
+    event.addAdvanced("enigmaticaddons:earth_heart_fragment", (item, advanced, text) => {
+        text.add(1, "§d• §d可在各类地牢或遗迹中找到");
+        text.add(2, "§d• §d获取一个后，即可作为催化剂在星辰发酵罐上合成大地之心");
+    });
+    event.addAdvanced("toward_deeper_abyss:fermentation_tank", (item, advanced, text) => {
+        text.add(1, "§d• §d用于制作至臻酒饮、荒古秘药、高级墨水等");
+        text.add(2, "§d• §d注意：在JEI中，需将鼠标移到制作材料上以查看所需数量");
+    });
+    event.addAdvanced("bountifulfares:feldspar", (item, advanced, text) => {
+        text.add(1, "§d• §d通过使用磨粉机磨碎花岗岩、安山岩、闪长岩或凝灰岩得到");
+        text.add(2, "§d• §d用于制作陶瓷黏土等");
+    });
+    event.addAdvanced("enigmaticaddons:ichor_droplet", (item, advanced, text) => {
+        text.add(1, "§d• §d出现在下界大多的战利品箱中");
+        text.add(2, "§d• §d也可由灵质（龙后击杀御卫获得）分解而来");
+    });
+    event.addAdvanced("irons_spellbooks:lightning_bottle", (item, advanced, text) => {
+        text.add(1, "§d• §d对闪电苦力怕使用玻璃瓶即可获得");
+        text.add(2, "§d• §d持有玻璃瓶受到云筑魔像的魔法攻击时可获得");
+        text.add(3, "§d• §d或在龙后的末地击杀音速人，使用其残片合成");
+    });
+    event.addAdvanced("toward_deeper_abyss:starry_vintage", (item, advanced, text) => {
+        text.add(1, "§d• §d使用星辰发酵罐制作的至臻酒饮");
+        text.add(2, "§d• §d将鼠标移到制作材料上以查看所需数量");
+        text.add(3, "§d• §d用来解锁至臻作物");
+    });
+    event.addAdvanced("toward_deeper_abyss:astral_flower", (item, advanced, text) => {
+        text.add(1, "§d• §d星辰木树叶（使用剪刀采集），丢进下界传送门时有几率转化成星辰花");
+        text.add(2, "§d• §d破坏含苞星辰木树叶有极低概率掉落");
+        text.add(3, "§d• §d用于合成醉星佳酿，来解锁至臻作物");
+        text.add(4, "§d• §d注意：佩戴后，你将无法使用任何传送功能！");
+    });
+    event.addAdvanced("terramity:lost_soul", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d击败地牢石像鬼、地牢哨兵、黄昏洛克、试炼守护者和地精之王·戈布有概率掉落");
+    });
+    event.addAdvanced("terramity:accursed_soul", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d击败大食和超级嗅探兽有概率掉落");
+    });
+    event.addAdvanced("terramity:spiteful_soul", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d击败地狱洛克、试炼守护者和村民有概率掉落");
+    });
+    event.addAdvanced("terramity:warden_soul", (item, advanced, text) => {
+        text.add(1, "§d• §d击败监守者掉落");
+    });
+    event.addAdvanced("terramity:profaned_ore", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【下界铁掌】料理任务后可在商店购买粗炽炎");
+        text.add(2, "§d• §d铸造尊神、冥河、异维锭的必备材料");
+        text.add(3, "§d• §d生成于主世界地下的§b熔火洞窟§d与§b灼热洞穴§d群系");
+        text.add(4, "§d• §d仅可用虚空合金/地狱合金/聚电/以太镐及更高等级挖掘");
+    });
+    event.addAdvanced("enigmaticdelicacy:astral_sapling", (item, advanced, text) => {
+        text.add(1, "§d• §d击败末影龙必定掉落一个");
+        text.add(2, "§d• §d种植在沃土上时，生长极其缓慢，可使用【金坷垃】催熟");
+    });
+    event.addAdvanced("smc:jinkera", (item, advanced, text) => {
+        text.add(1, "§d• §d可用于催熟星辰树");
+    });
+    event.addAdvanced("enigmaticaddons:sacred_crystal", (item, advanced, text) => {
+        text.add(1, "§d• §d按B查看该物品原设定获取方式");
+        text.add(2, "§d• §d也可通过击杀下界【幽冥地牢】结构的【左轮幽魂】和【锵】掉落");
+    });
+    event.addAdvanced("mutated_items:living_totem_spawn_egg", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买，也可由不死图腾扔进下界传送门，10%概率转化而来");
+        text.add(2, "§d• §d跟随并定期给予玩家生命恢复效果");
+    });
+    event.addAdvanced("enigmaticaddons:lost_engine", (item, advanced, text) => {
+        text.add(1, "§d• §d警示：玩家若被雷劈则会被秒杀，且随机破坏一些工具/武器/装备，请尽量不要佩戴");
+        text.add(2, "§d• §d代码优先级高于无法破坏");
+    });
+    event.addAdvanced("bielgg_spells:missing", (item, advanced, text) => {
+        text.add(1, "§d• §d警示：此物品出现在物品栏会立即消失并触发？？崩溃");
+        text.add(2, "§d• §d锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷");
+    });
+    event.addAdvanced("ends_delight:dragon_leg_with_sauce_block", (item, advanced, text) => {
+        text.add(1, "§d• §d战胜末影龙的证明");
+        text.add(2, "§d• §d获得此物品后，任务【末影龙】视作完成");
+    });
+    event.addAdvanced("enigmaticlegacy:etherium_ore", (item, advanced, text) => {
+        text.add(1, "§d• §d击败末影龙后解锁使用以太的能力，在此之前无法被捡起和采集");
+        text.add(2, "§d• §d首次获得并点亮任务后可在商店购买");
+        text.add(3, "§d• §d可熔炼为以太锭");
+    });
+    event.addAdvanced("enigmaticlegacy:etherium_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d击败末影龙后解锁使用以太的能力，在此之前无法被捡起和采集");
+        text.add(2, "§d• §d铸造回响之锭、荒古坚材的基底材料，也可升级为以太合金锭");
+        text.add(3, "§d• §d熔炼以太矿获得");
+    });
+    event.addAdvanced("alexsmobsdelight:alligator_snapping_turtle_shell", (item, advanced, text) => {
+        text.add(1, "§d• §d击杀大鳄龟概率掉落");
+    });
+    // —— 海豹皮 ——
+    [
+        "alexsmobsdelight:seal_leather_gray",
+        "alexsmobsdelight:seal_leather_brown"
+    ].forEach(id => {
+        event.addAdvanced(id, (item, advanced, text) => {
+            text.add(1, "§d• §d击杀海豹有概率掉落两种皮的其中一种");
+        });
+    });
+    event.addAdvanced("terramity:bomb_apple", (item, advanced, text) => {
+        text.add(1, "§d• §d食用后爆炸，请勿在家中食用");
+    });
+    event.addAdvanced("alexsmobs:maggot", (item, advanced, text) => {
+        text.add(1, "§d• §d使用蛆虫农场来量产");
+        text.add(2, "§d• §d使用腐肉右击蛆虫农场可以填充堆肥");
+    });
+    event.addAdvanced("composite_material:enlightened_totem", (item, advanced, text) => {
+        text.add(1, "§d• §d3级以上袭击需要携带3级以上不祥之兆效果进入村庄来触发");
+        text.add(2, "§d• §d提供3级以上不祥之兆效果的食物详见任务书【永恒的回忆-金色盛宴】");
+        text.add(3, "§d• §d注意：不祥之兆效果的持续时间可能因为你的盔甲/饰品的免疫debuff效果而被清除/减少");
+    });
+    event.addAdvanced("royalvariations:royal_bone", (item, advanced, text) => {
+        text.add(1, "§d• §d击杀皇家骷髅获取");
+    });
+    event.addAdvanced("royalvariations:royal_bone_meal", (item, advanced, text) => {
+        text.add(1, "§d• §d击杀皇家骷髅获取皇家骨头，分解即可");
+        text.add(2, "§d• §d也可在悬赏板完成悬赏令获取");
+    });
+    event.addAdvanced("eeeabsmobs:guardian_core", (item, advanced, text) => {
+        text.add(1, "§d• §d击杀隐藏小BOSS无名守卫者获取，");
+        text.add(2, "§d• §d在JEI中右键魂光孢子可查无名守卫者刷怪蛋配方");
+    });
+    event.addAdvanced("vefc:soulspores", (item, advanced, text) => {
+        text.add(1, "§d• §dBOSS界域戍卫的任务目标，由界域戍卫掉落的戍卫核心转化孢子获得（不消耗）");
+        text.add(2, "§d• §d随后可以在【商店-棱彩密域】购买");
+        text.add(3, "§d• §d可合成无名守卫者刷怪蛋");
+    });
+    event.addAdvanced("enlightened_end:raw_stalker", (item, advanced, text) => {
+        text.add(1, "§d• §d击杀循迹兽获得");
+        text.add(2, "§d• §d生成于末地高地/末地内陆的下方，与倒挂的发光葫芦共生");
+    });
+    event.addAdvanced("alexsmobsdelight:banana_bow", (item, advanced, text) => {
+        text.add(1, "§d• §d请附上【无限】后使用");
+    });
+    event.addAdvanced("savageandravage:creeper_spores", (item, advanced, text) => {
+        text.add(1, "§d• §d使用爆炸伤害杀死苦力怕或击杀破坏者后掉落");
+    });
+    event.addAdvanced("alexscaves:spelunkery_table", (item, advanced, text) => {
+        text.add(1, "§d• §dAlex的洞穴已独立为六大维度，");
+        text.add(2, "§d• §d请前往任务书【异界故事】查看详情");
+    });
+    event.addAdvanced("alexscaves:cave_book", (item, advanced, text) => {
+        text.add(1, "§d• §dAlex的洞穴已独立为六大维度，");
+        text.add(2, "§d• §d请前往任务书【异界故事】查看详情");
+    });
+    event.addAdvanced("alexscaves:cave_codex", (item, advanced, text) => {
+        text.add(1, "§d• §dAlex的洞穴已独立为六大维度，");
+        text.add(2, "§d• §d请前往任务书【异界故事】查看详情");
+    });
+    event.addAdvanced("alexscaves:cave_tablet", (item, advanced, text) => {
+        text.add(1, "§d• §dAlex的洞穴已独立为六大维度，");
+        text.add(2, "§d• §d请前往任务书【异界故事】查看详情");
+    });
+    event.addAdvanced("refinedstorage:external_storage", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("refinedstorage:importer", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("refinedstorage:exporter", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("refinedstorage:upgrade", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("refinedstorage:cable", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("refinedstorage:processor_binding", (item, advanced, text) => {
+        text.add(1, "§d• §d可在【商店-精致存储材料】购买");
+    });
+    event.addAdvanced("alexsmobs:cockroach_wing_fragment", (item, advanced, text) => {
+        text.add(1, "§d• §d蟑螂已禁止生成，此物品请打开【野猎商店】购买");
+    });
+    event.addAdvanced("smc:divine_wing", (item, advanced, text) => {
+        text.add(1, "§d• §d完成任务【神兵宝鉴-半步厨神】后即可获取");
+    });
+    event.addAdvanced("aquaculture:goldfish", (item, advanced, text) => {
+        text.add(1, "§d• §d可从每日商店购得");
+    });
+    event.addAdvanced("terramity:opaline_moonstone", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【魄攫圣骑(癫狂圣骑士)】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造冥河夜神锭的必备材料");
+    });
+    event.addAdvanced("terramity:decayed_bedrock_dust", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【德天使】料理任务后可在商店购买");
+        text.add(2, "§d• §d制作狂野生长精华的必备材料");
+    });
+    event.addAdvanced("terramity:angel_feather", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【德天使】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造尊神锭的必备材料");
+    });
+    event.addAdvanced("terramity:cracked_microcosm", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【虚空蠕虫】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造异维锭的必备材料");
+    });
+    event.addAdvanced("lethality:pixie_alloy", (item, advanced, text) => {
+        text.add(1, "§d• §d用于锻造异界神器");
+    });
+    event.addAdvanced("lethality:annihilation_alloy", (item, advanced, text) => {
+        text.add(1, "§d• §d用于锻造异界神器");
+    });
+    event.addAdvanced("smc:perkin_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d为灌注合成神器注入能量");
+        text.add(2, "§d• §d完成任务【指引-钻石】后可在商店购买");
+    });
+    event.addAdvanced("ends_delight:steamed_dragon_egg", (item, advanced, text) => {
+        text.add(1, "§d• §d为灌注合成神器注入能量");
+        text.add(2, "§d• §d使用碗右击龙蛋羹以装出");
+    });
+    event.addAdvanced("enigmaticlegacy:evil_essence", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【凋灵】料理任务后可在商店购买");
+        text.add(2, "§d• §d按B以查阅百科获取更多信息");
+    });
+    event.addAdvanced("terramity:antiprism", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【末影使者/潜影模仿者】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造尊神、冥河、异维锭的必备材料");
+    });
+    event.addAdvanced("terramity:black_matter", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【黑曜巨石柱】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造虚空合金、地狱合金、聚电锭的必备材料");
+    });
+    event.addAdvanced("terramity:raw_profanum", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【下界铁掌】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造尊神、冥河、异维锭的必备材料");
+        text.add(3, "§d• §d其矿石生成于主世界地下的§b熔火洞窟§d与§b灼热洞穴§d群系");
+        text.add(4, "§d• §d仅可用虚空合金/地狱合金/聚电/以太镐及更高等级挖掘");
+    });
+    event.addAdvanced("composite_material:primitive_tenacity", (item, advanced, text) => {
+        text.add(1, "§d• §d完成【远古遗魂】料理任务后可在商店购买");
+        text.add(2, "§d• §d铸造荒古系列物品的必备材料");
+    });
+    event.addAdvanced("composite_material:evolutium", (item, advanced, text) => {
+        text.add(1, "§d• §d合成获取，请在JEI中查看配方");
+        text.add(2, "§d• §d铸造以太合金/幻灭系列的必备材料");
+    });
+    event.addAdvanced("terramity:iridium_chunk", (item, advanced, text) => {
+        text.add(1, "§d• §d击败末影龙后解锁使用铱的能力，在此之前铱无法被捡起和采集");
+        text.add(2, "§d• §d完成任务【指引-铱锭】后可在商店购买");
+        text.add(3, "§d• §d仅可用幽邃/维伦合金/寰宇/龙鳞/监守者镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:iridium", (item, advanced, text) => {
+        text.add(1, "§d• §d击败末影龙后解锁使用铱的能力,在此之前铱无法被捡起和采集");
+        text.add(2, "§d• §d铸造虚空合金、地狱合金、聚电系列的基底材料");
+        text.add(3, "§d• §d仅可用幽邃/维伦合金/寰宇/龙鳞/监守者镐及更高等级挖掘");
+    });
+    event.addAdvanced("lethality:raw_nihilite", (item, advanced, text) => {
+        text.add(1, "§d• §d完成任务【指引-传说中的金属】后可在商店购买");
+        text.add(2, "§d• §d矿物形态为§b虚无矿石§d，生成于主世界任意群系的地下 §bY -64 ~ -10");
+        text.add(3, "§d• §d挖掘虚无矿石掉落，受时运附魔影响");
+    });
+    event.addAdvanced("terramity:daemonium_chunk", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+    });
+    event.addAdvanced("terramity:daemonium", (item, advanced, text) => {
+        text.add(1, "§d• §d由恶魔碎块合成");
+    });
+    event.addAdvanced("terramity:empty_essence", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d铸造虚空合金锭的必备材料");
+    });
+    event.addAdvanced("terramity:circuit_board", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d铸造聚电锭的必备材料");
+    });
+    event.addAdvanced("terramity:chthonic_crystal", (item, advanced, text) => {
+        text.add(1, "§d• §d可在商店购买");
+        text.add(2, "§d• §d铸造地狱合金锭的必备材料");
+    });
+    event.addAdvanced("terramity:raw_cosmilite", (item, advanced, text) => {
+        text.add(1, "§d• §d完成任务【指引-下界合金】后可在商店购买");
+        text.add(2, "§d• §d铸造寰宇锭的必备材料");
+        text.add(3, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:gaianite_cluster", (item, advanced, text) => {
+        text.add(1, "§d• §d完成任务【指引-下界合金】后可在商店购买");
+        text.add(2, "§d• §d铸造维伦合金锭的必备材料");
+        text.add(3, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:untapped_dimlite", (item, advanced, text) => {
+        text.add(1, "§d• §d完成任务【指引-下界合金】后可在商店购买");
+        text.add(2, "§d• §d铸造幽邃锭的必备材料");
+        text.add(3, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:cosmilite_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d挖掘等级：铱");
+        text.add(2, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:dimlite_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d挖掘等级：铱");
+        text.add(2, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("terramity:virentium_alloy_ingot", (item, advanced, text) => {
+        text.add(1, "§d• §d挖掘等级：铱");
+        text.add(2, "§d• §d仅可用下界合金镐及更高等级挖掘");
+    });
+    event.addAdvanced("artifacts:antidote_vessel", (item, advanced, text) => {
+        text.add(1, "§d• §d当前版本存在Bug，请不要装备此物品");
+    });
+    event.addAdvanced("enigmaticlegacy:cursed_ring", (item, advanced, text) => {
+        text.add(1, "§d• §d本整合包对此物品进行了特殊魔改，请查看任务书以了解更多！");
+        text.add(2, "§d• §d后期道具刚需此物品为使用条件，请不要随意卸下或改走救赎之戒路线");
+    });
+    event.addAdvanced("irons_spellbooks:permafrost_shard", (item, advanced, text) => {
+        text.add(1, "§d• §d从穿刺破冰船结构中的战利品箱中获取");
+        text.add(2, "§d• §d击杀Boss冰冻魔像可掉落1个");
+    });
+    // —— 饰品法术加成 tooltip（对应 startup_scripts/src/issattribute.js 的 CURIO_SERIES）——
+    event.addAdvanced("enigmaticaddons:earth_promise", (item, advanced, text) => {
+        text.add(1, "§d自然法术强度 +20%");
+        text.add(2, "§d唤魔法术强度 +20%");
+    });
+    event.addAdvanced("enigmaticlegacy:ocean_stone", (item, advanced, text) => {
+        text.add(1, "§d冰霜法术强度 +15%");
+        text.add(2, "§d冰霜法术抗性 +15%");
+        text.add(3, "§d自然法术强度 +20%");
+        text.add(4, "§d最大法力值 +150");
+        text.add(5, "§d法力恢复 +10%");
+    });
+    event.addAdvanced("enigmaticaddons:etherium_core", (item, advanced, text) => {
+        text.add(1, "§d最大法力值 +600");
+        text.add(2, "§d通用法术抗性 +25%");
+        text.add(3, "§d法力恢复 +20%");
+    });
+    // —— Alex's Caves 六个维度钥匙的用途 ——
+    event.addAdvanced("alex_caves_dimensions:candy_cavity_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6糖果龋洞§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    event.addAdvanced("alex_caves_dimensions:magnetic_caves_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6磁场洞穴§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    event.addAdvanced("alex_caves_dimensions:primordial_caves_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6原始洞穴§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    event.addAdvanced("alex_caves_dimensions:toxic_caves_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6毒化洞穴§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    event.addAdvanced("alex_caves_dimensions:abyssal_chasm_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6渊海陷窟§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    event.addAdvanced("alex_caves_dimensions:forlorn_hollows_key", (item, advanced, text) => {
+        text.add(1, "§d§l• §6手持右击§d即可前往§6异寂空谷§d");
+        text.add(2, "§d§l• §dAlex的洞穴已从§6主世界§d剔除，并统合进§6 6 个维度§d中！");
+    });
+    // —— 四种猪儿虫的掉落来源 ——
+    event.addAdvanced("kaleidoscope_cookery:caterpillar", (item, advanced, text) => {
+        text.add(1, "§d§l• §6猪儿虫§d：收获§6生菜§d时概率掉落");
+    });
+    event.addAdvanced("kaleidoscope_nether:nether_caterpillar", (item, advanced, text) => {
+        text.add(1, "§d§l• §6下界猪儿虫§d：收获§6下界疣§d时概率掉落");
+    });
+    event.addAdvanced("kaleidoscope_end:end_caterpillar", (item, advanced, text) => {
+        text.add(1, "§d§l• §6末地猪儿虫§d：收获§6紫颂果§d时概率掉落");
+    });
+    event.addAdvanced("kaleidoscope_cavescookery:atavism_caterpillar", (item, advanced, text) => {
+        text.add(1, "§d§l• §6返祖猪儿虫§d：佩戴§6草帽§d，在§6原始洞穴§d采集§6卷叶蕨§d或§6蕨菜§d时概率掉落");
+    });
+    // —— 远古 / 神话墨水的转化提示 ——
+    event.addAdvanced("forbidden_tiers:ancient_ink", (item, advanced, text) => {
+        text.add(1, "§d§l• §6远古墨水§d：在§6炼金坩埚§d中用§6神话墨水§d + §6进化源质§d转化");
+        text.add(2, "§d§l• §6也可在§6星辰发酵罐§d中使用§6神话墨水§d + §6暮色森林Boss材料§d制作");
+    });
+    event.addAdvanced("forbidden_tiers:mythic_ink", (item, advanced, text) => {
+        text.add(1, "§d§l• §6神话墨水§d：在§6炼金坩埚§d中用§6传说墨水§d + §6下界合金碎片§d转化");
+    });
+});

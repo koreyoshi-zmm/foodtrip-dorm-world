@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "cook_tick": 200,
+  "ingredient": {
+    "item": "farmersdelight:salmon_slice"
+  },
+  "result": {
+    "item": "farmersdelight:cooked_salmon_slice"
+  }
+}

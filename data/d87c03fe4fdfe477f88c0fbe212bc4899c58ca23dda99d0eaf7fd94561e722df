@@ -1,0 +1,1885 @@
+{
+	autofocus_id: "1EE45AE2D3952B28"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7537071D214609BE"
+	group: "3E080546E785CD75"
+	icon: "ars_nouveau:creative_source_jar"
+	id: "7537071D214609BE"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["    仅包含可用工作台合成的食物。"]
+			id: "60D299B4F4EBECD1"
+			rewards: [{
+				id: "689B1821984FDD57"
+				item: {
+					Count: 1
+					id: "refinedcooking:kitchen_network_card"
+					tag: {
+						Dimension: "minecraft:overworld"
+						ReceiverX: 219
+						ReceiverY: 65
+						ReceiverZ: -68
+					}
+				}
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.0d
+			subtitle: "厨房的核心，可方便地查看当前可合成/未食用过的食物"
+			tasks: [{
+				id: "58CC753E24575C7E"
+				item: "cookingforblockheads:cooking_table"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.5d
+		}
+		{
+			description: ["    使用&a厨房网络卡&r右击此方块进行绑定，再将厨房网络卡放在&b厨房网络接入点&r内即可实现存储终端与厨房存储的互通。"]
+			id: "530A670160DEF721"
+			rewards: [
+				{
+					id: "743A6210686AC6E7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "6996ABBD90044683"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "需要与任意厨房方块相连"
+			tasks: [{
+				id: "266680C87F9F1457"
+				item: "refinedcooking:kitchen_station"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			description: ["    放置在终端/控制器上方，若显示\"已连接至网络\"则说明放置正确。"]
+			id: "6B2413130D08B0F6"
+			rewards: [
+				{
+					id: "27BFE6CD51BFF9D2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "7389AF528D0BD553"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "需要和你的存储网络接触"
+			tasks: [{
+				id: "46A4AD7910AAF11F"
+				item: "refinedcooking:kitchen_access_point"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["548D45A0E4E3CAD3"]
+			description: [
+				"经典的厨具，烹饪绝大多数料理"
+				"&c需要热源方块"
+				"&e空手右键&r进入&b沉浸式动画烹饪&r：不搅动勺子时进度条不会增长；手持勺子&e朝同一方向匀速画大圈&r搅动，进度条与星级条同时上涨，烧满出菜并按星级结算奖励（星级越高出品越多）；来回晃或小圈搅拌不计星"
+				"&e手持物品右键&r进入原版GUI烹饪：进度自动增长，关闭界面后后台继续；再次空手打开动画界面会清零进度重新开始"
+				"手持食材右键可直接放入锅中，与原版一致"
+			]
+			id: "029703D6FCB0A1AF"
+			rewards: [
+				{
+					id: "4011E3169CD192E8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "13CCC79D9ED4D96E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "基础锅具"
+			tasks: [{
+				id: "6652DD5A16105FA7"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"吸收了刷怪笼的力量而制成，因此可以随意支配怪物的邪恶，将其注入到料理中"
+				"&c需要热源方块(必须使用地牢炉灶/生灵营火)"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			icon: "dungeonsdelight:monster_pot"
+			id: "086DEE5890FBDFD9"
+			rewards: [
+				{
+					id: "25CBE5B14114AD56"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "5AC6009DF53E3EEC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于以邪恶怪物为原料的特殊烹饪"
+			tasks: [
+				{
+					id: "4CFE27E98E5837E8"
+					item: "dungeonsdelight:monster_pot"
+					type: "item"
+				}
+				{
+					id: "17BF9D070C83FD74"
+					item: "dungeonsdelight:dungeon_stove"
+					type: "item"
+				}
+				{
+					id: "746B32873E3DFE0F"
+					item: "dungeonsdelight:living_campfire"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"迷你版厨锅，仅可烹饪用料较少的厨锅配方"
+				"&c需要热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "4062965287708865"
+			rewards: [{
+				id: "4BD54FD499E3E993"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "最简单的锅具"
+			tasks: [{
+				id: "1D50128F6C0E5143"
+				item: "miners_delight:copper_pot"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"厨锅的升级版，自我供热，同时可以更快地烹饪暮色菜肴(注意：用牛奶互动此锅会洗去炽铁外衣)"
+				"&b无需热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "3DE70C9380EFA5A6"
+			rewards: [
+				{
+					id: "6611599962F06E11"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "7BB09EAE225F1257"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "炽铁升级"
+			tasks: [{
+				id: "127C60B04DA2B333"
+				item: "twilightdelight:fiery_cooking_pot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将蒸锅摆放在最底部&b（需要加水）&r，上方是蒸笼（容纳食物，可叠加），最上方摆放蒸笼盖。"
+				"&c需要热源方块"
+				"&e支持沉浸式动画界面&r：对着蒸锅进入即可查看蒸制进度"
+			]
+			icon: "youkaisfeasts:steamer_pot"
+			id: "56874E891E44440B"
+			rewards: [
+				{
+					id: "0A6D25C4B26B1132"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "097D6E77A072A6C9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "用于将生的半成品菜肴蒸熟"
+			tasks: [
+				{
+					id: "2ABAE03A983EA6C0"
+					item: "youkaisfeasts:steamer_pot"
+					type: "item"
+				}
+				{
+					id: "7E2D4F0696B0BF3B"
+					item: "youkaisfeasts:steamer_rack"
+					type: "item"
+				}
+				{
+					id: "6AB0C082C2896554"
+					item: "youkaisfeasts:steamer_lid"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"以煤炭为燃料，烹饪时需将四个格子填满"
+				"&b无需热源方块"
+			]
+			id: "1EE45AE2D3952B28"
+			rewards: [
+				{
+					id: "2B4EA2ACCBDCF70E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "4A0191F507DA4206"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于原料配比式烹饪"
+			tasks: [{
+				id: "7B9394261D44DD50"
+				item: "crockpot:crock_pot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			id: "548D45A0E4E3CAD3"
+			shape: "woodtier"
+			tasks: [{
+				id: "6606D44633D7CD4C"
+				title: "基础厨具及其升级"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "635EDB15110F7AE9"
+			shape: "woodtier"
+			tasks: [{
+				id: "2A9B51BF89C17F58"
+				title: "其它厨具"
+				type: "checkmark"
+			}]
+			title: "常见锅具"
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"放置后右键打开可查看专属的配方书"
+				"&c需要热源方块"
+			]
+			id: "475ADA3CEE47E7FD"
+			rewards: [{
+				id: "3B30052A3717F5AA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "用于烹饪Lets Do系列的部分菜品"
+			tasks: [{
+				id: "0D770D0FF362E57E"
+				item: "farm_and_charm:roaster"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"放置后右键打开可查看专属的配方书"
+				"&c需要热源方块"
+			]
+			icon: "farm_and_charm:cooking_pot"
+			id: "6D44D9D59DD912BB"
+			rewards: [{
+				id: "63210A066EE04855"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "用于烹饪Lets Do系列的汤/果酱等"
+			tasks: [
+				{
+					id: "7C928A8336FBE2D4"
+					item: "candlelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "29D38C67676EF471"
+					item: {
+						Count: 1
+						id: "bakery:small_cooking_pot"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4BA548FA6A7CA87C"
+					item: "farm_and_charm:cooking_pot"
+					type: "item"
+				}
+			]
+			title: "宴会锅/铜汤锅/小烹饪锅"
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			id: "2F83FE0A4A46F23D"
+			shape: "woodtier"
+			tasks: [{
+				id: "1FCFCC18C6E7C60F"
+				title: "厨房网络"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"7AB37185EB0DC679"
+				"64073BA4D7DEEA32"
+				"530A670160DEF721"
+			]
+			description: ["完成此任务后，可以在【商店-下一世代】直接购买创造魔源罐"]
+			hide_dependency_lines: true
+			icon: "ars_nouveau:creative_source_jar"
+			id: "113415DC4E18F540"
+			rewards: [{
+				id: "773CD31C55262B67"
+				item: "ars_nouveau:creative_source_jar"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "创造魔源罐"
+			tasks: [{
+				consume_items: true
+				id: "4AE5088451689012"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			title: "收集奥术厨锅+炽魂炉灶以及厨房终端后可解锁兑换"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"注视锅具会显示随后可加入的食材&b（需要先加水）&r，根据食谱加入食材后即可烹饪！成品可直接右键食用或用碗食用。"
+				"&c需要热源方块"
+				"&c大汤锅制作出的菜品需要使用小铁锅盛出！"
+				"&e支持沉浸式动画烹饪&r：对着锅进入沉浸界面，可投入食材、从配方书一键补料、搅拌勺子并查看烹饪进度"
+			]
+			icon: "youkaisfeasts:short_iron_pot"
+			id: "27B8417AAD5DB71C"
+			rewards: [{
+				id: "7A5DA129ED26BCB2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "用于炖/煲汤"
+			tasks: [
+				{
+					id: "155AE1B5B6872FE6"
+					item: "youkaisfeasts:small_iron_pot"
+					type: "item"
+				}
+				{
+					id: "352BF1F7BC5FD165"
+					item: "youkaisfeasts:short_iron_pot"
+					type: "item"
+				}
+				{
+					id: "7B10160A63E8BCDB"
+					item: "youkaisfeasts:stockpot"
+					type: "item"
+				}
+			]
+			title: "小铁锅/矮锅/大汤锅"
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"根据食谱加入对应的水/桶装鱼/熔岩桶后，再加入对应食材，最后扣上锅盖等候，最后用碗盛装。"
+				"&c需要热源方块"
+			]
+			icon: "kaleidoscope_cookery:stockpot"
+			id: "52C34A70ACA4B8C8"
+			rewards: [
+				{
+					id: "77DDDAF324EE623C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "22FDD5EDD9F64660"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "用于炖汤/蒸米饭"
+			tasks: [
+				{
+					id: "25193D83E5210B8F"
+					item: "kaleidoscope_cookery:stockpot"
+					type: "item"
+				}
+				{
+					id: "65A6AB71A271CBB8"
+					item: {
+						Count: 1
+						id: "kaleidoscope_cookery:stockpot_lid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"比普通砧板更厚，更结实，因此&a用于切制刺身、五花肉、羊排和牛杂&r，必须使用&c菜刀&r而非小刀"
+				"&b无需热源方块"
+			]
+			id: "102D1D67EF41947D"
+			rewards: [
+				{
+					id: "463AA6D40C2E8ECC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "6E5FC1248BBCA1D6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "升级版砧板"
+			tasks: [{
+				id: "26AB5FCB938A71CE"
+				item: "kaleidoscope_cookery:chopping_board"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"使用前先加入&a油脂&r（通过小刀击杀猪类生物获得），然后放入食材，使用锅铲&c&e（不要拿错锅铲，只能拿此任务要求的这一把）&r&r进行翻炒后即可出锅。出锅时用碗盛装可获得菜肴，用米饭盛装可获得对应的盖饭。"
+				"&c需要热源方块"
+			]
+			icon: "kaleidoscope_cookery:pot"
+			id: "6ECFF2FD99BC5B3F"
+			rewards: [
+				{
+					id: "3A44226EBDB098D1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "6290E6218EE760A1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "制作炒菜和盖饭"
+			tasks: [
+				{
+					id: "4ABA853C03FA43C6"
+					item: "kaleidoscope_cookery:pot"
+					type: "item"
+				}
+				{
+					id: "4C0DC4D1B1DB9005"
+					item: {
+						Count: 1
+						id: "kaleidoscope_cookery:kitchen_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["548D45A0E4E3CAD3"]
+			description: [
+				"右键将要处理的食材放入，使用&b刀&r可将一些基础食材处理为进阶食材，潜行右键可将刀插在砧板上；也可使用斧、镐、剪刀等工具进行一些特殊制作"
+				"&b无需热源方块"
+				"&e空手右键空砧板&r会进入沉浸式切割；砧板上已有物品时，空手右键会将其取回"
+			]
+			id: "6E19A4759B14FF16"
+			rewards: [{
+				id: "4B789BF40BCA1406"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "用于一些食材的处理"
+			tasks: [{
+				id: "5B23E3331940F057"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"注视厨具会显示随后可加入的食材，根据食谱加入食材后即可烹饪！其中包含用手揉捏的步骤"
+				"&b无需热源方块"
+				"&e支持沉浸式动画界面&r：对着砧板进入即可查看制作进度"
+			]
+			id: "0FDABA6BE9FF382C"
+			rewards: [
+				{
+					id: "3A8DC8037C1EEB28"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "6841816CEADEF7A0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于制作寿司、手握、加州卷等"
+			tasks: [{
+				id: "53C64C04C6B40DAB"
+				item: "youkaisfeasts:cuisine_board"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			description: ["将食材放入，悦灵即可帮你完成烹饪！"]
+			id: "570CFE853972803C"
+			rewards: [{
+				id: "54F2491F5413E465"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "悦灵会从中拿取食材！"
+			tasks: [{
+				id: "221803E3070ADC9E"
+				item: "farmersdelight:bamboo_basket"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"捕捉悦灵：使用&6套索&r即可将悦灵带回家！"
+				"{image:ftb:textures/ftb5.png width:100 height:80 align:center fit:true}"
+				"使用魔法厨师帽&a潜行右击悦灵&r即可让其戴上，配合&b菜品配方书&r即可让悦灵摇身一变成为你的烹饪小助手！"
+				"悦灵会自己寻找&b厨锅&r方块和&a篮子"
+			]
+			id: "44D45057D89FB969"
+			rewards: [{
+				id: "01746B3E339EE7FA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "把悦灵变成厨师！"
+			tasks: [{
+				id: "4B23286B73C96F16"
+				item: "delighto_flight:magic_chef_hat"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -6.0d
+		}
+		{
+			description: ["右键打开，记录配方后潜行右键&b戴着魔法厨师帽的悦灵&r即可让悦灵把配方书携带在腰间"]
+			id: "5BB9BDF078F54CBE"
+			rewards: [{
+				id: "42F11E4832E1E255"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "记录你想让悦灵制作的菜品"
+			tasks: [{
+				id: "190D3BB2F3812D7B"
+				item: {
+					Count: 1
+					id: "delighto_flight:cook_book"
+					tag: {
+						Items: {
+							Items: [
+								{
+									Count: 1b
+									Slot: 0
+									id: "lendersdelight:cooked_crab_legs"
+								}
+								{
+									Count: 1b
+									Slot: 1
+									id: "lendersdelight:hippocamtus"
+								}
+								{
+									Count: 1b
+									Slot: 2
+									id: "lendersdelight:symbiocto_tentacle"
+								}
+							]
+							Size: 6
+						}
+						Slot: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"与煎锅使用方法类似，将食物右击放置在炸锅中即可油炸，最多可放置一组食材。"
+				"&c需要热源方块"
+			]
+			id: "1E998CD32B142009"
+			rewards: [
+				{
+					id: "7914C81C45D64E73"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "2910F0CDF5E65C79"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于油炸"
+			tasks: [{
+				id: "6BA67D1733B30786"
+				item: "casualness_delight:deep_frying_pan"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"一种仅可被冰、浮冰、蓝冰驱动、专做冷餐的厨锅"
+				"&b需要冷源方块（即上一行提到的三种冰）"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "3161A46BD92AAF2C"
+			rewards: [
+				{
+					id: "0CB7D5011E001D8A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "114C6A183D28D734"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "灵魂烹饪"
+			tasks: [{
+				id: "4210AEFC9261FF64"
+				item: "bosses_delight:soul_cooking_pot"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"    拥有独占的合成配方——奥术烹饪，同时继承原版厨锅配方； 使用奥术厨锅烹饪会提供更高的经验值。"
+				"    除了原版厨锅的所有栏位，在原料栏右方还存在一个&b卷轴栏&r，可放置法术卷轴；部分配方会需要栏位中有特定流派的法术卷轴 ，但烹饪不会消耗卷轴。"
+				"    特别地，若卷轴为&6炽焰流派，为锅增加无热源烹饪能力&r；若卷轴为&6饕魔流派，为锅增加1.5倍烹饪的速度，提升三倍获取的经验。"
+				"&c需要热源方块，特定情况下无需热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "7AB37185EB0DC679"
+			rewards: [
+				{
+					id: "4F8544EC9866BCC0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "78E8A2C493E6F5F2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "使用法术进行烹饪"
+			tasks: [{
+				id: "6ABCBD064966539E"
+				item: "farmers_spell:alchemist_pot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"使用&a湮灭构造体&r的部件和&d终末金属&r锻造而成。"
+				"&6烹饪时有45%概率不消耗原料"
+				"&c需要热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "3F162265C4FC4251"
+			rewards: [
+				{
+					id: "08754B0491238448"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "1A7F3230FEED0960"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "利用湮灭能量进行烹饪"
+			tasks: [{
+				id: "37B4909AA44AA3F3"
+				item: "legendary_delicacies:synthesising_pot"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"使用&a荒古守卫者&r的部件和&d铁链&r锻造而成。"
+				"&6使用岩浆块、营火等原版热源加热时，烹饪时间延长5倍，但产出数量翻倍；非原版热源加热时，为食物提供浓醇效果"
+				"&c需要热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "5385B276D3684E13"
+			rewards: [
+				{
+					id: "5FC6691700D3A6D5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "17F9F4AAA0A174DC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "远古厨具"
+			tasks: [{
+				id: "146B334BA15EC052"
+				item: "legendary_delicacies:ancient_cauldron"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["30994808C7A1FB9D"]
+			description: [
+				"使用&a魄攫圣骑&r的武器残骸（缠魂合金碎片）锻造而成。本身具有较高的属性，右击可触发格挡。"
+				"&6经此煎锅手持烹饪的食物，不会因受到指定Boss技能攻击而中断进食"
+				"&c需要热源方块"
+			]
+			id: "0C9904E85A514639"
+			rewards: [
+				{
+					id: "7E8B2A55C260CE21"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "3FB1D98A5724B2B0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "已吸收灵魂能量"
+			tasks: [{
+				id: "6C7488FF22004DDD"
+				item: {
+					Count: 1
+					id: "legendary_delicacies:soul_skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6E19A4759B14FF16"]
+			description: [
+				"使用&a湮灭构造体&r的部件和&d终末金属&r锻造而成。"
+				"&6提升全部产物产出概率"
+			]
+			id: "42B9FC7412BEC12E"
+			rewards: [
+				{
+					id: "40FE54370A759FAD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "065E5EE7B6B16B98"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "利用湮灭能量提升产量"
+			tasks: [{
+				id: "0796068DBC5AD183"
+				item: "legendary_delicacies:reconstructing_board"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"使用&a湮灭构造体&r的部件和&d终末金属&r锻造而成。无法熄灭，无法直接在上方像营火一样烹饪食物，灼烧伤害大幅并提高附带强击退。"
+				"&6烹饪时有四分之一概率使上方厨具产出翻倍"
+			]
+			id: "26A808FC64BB2956"
+			rewards: [
+				{
+					id: "1879716EFFEFF66E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "79948E9E2786D288"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "利用湮灭能量提升产量"
+			tasks: [{
+				id: "5C60F61A4E279AC5"
+				item: "legendary_delicacies:nucleon_stove"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"击杀复生骑士和无头骑士掉落的阴沉钥匙部件可分解为阴沉金属碎块，用于合成此炉灶"
+				"&6可令上方厨具烹饪时间减半"
+			]
+			id: "7C2BAEF52C657A63"
+			rewards: [
+				{
+					id: "64DFCDE732B3AE3D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "2A172CD4479C3F88"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "简单地提升效率"
+			tasks: [{
+				id: "3DC728C1875EF718"
+				item: "legendary_delicacies:royal_stove"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: ["效率与普通炉灶相同；当玩家为中心半径10格内存在炽魂炉灶，会开始尝试生成食灵。"]
+			id: "64073BA4D7DEEA32"
+			rewards: [
+				{
+					id: "666CD5F833312B40"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "2EACA16788891396"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "吸引食灵"
+			tasks: [{
+				id: "4002D923C42D65D5"
+				item: "farmers_spell:cinderous_stove"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"使用以太合金铸就，人为熄灭后，需要星尘来点燃。"
+				"&6可令上方厨具烹饪时间减半，还可以当作无限燃料的熔炉，烧制速度是烟熏炉的两倍。"
+			]
+			id: "037B9462BC0C6C03"
+			rewards: [
+				{
+					id: "6659BE67747CC009"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "1D733F05BECCF3C7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "利用以太能量提升效率"
+			tasks: [{
+				id: "43E04D2E7E76DF51"
+				item: "enigmaticdelicacy:etherium_stove"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"自然生成于覆灭王朝地下密室；无法破坏和收集，需用堕落灵魂引燃。"
+				"&6可令上方炊具的烹饪时间固定为 1 秒。"
+			]
+			icon: "legendary_delicacies:indestructible_stove"
+			id: "19D508FEDC3E637A"
+			rewards: [
+				{
+					id: "798518E8E1468208"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "4B25AC16AAEACD41"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "03F82555826E905C"
+					item: "legendary_delicacies:indestructible_stove"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "无法破坏"
+			tasks: [{
+				id: "39D0490A2AB4D543"
+				observe_type: 0
+				timer: 0L
+				title: "观察不破炉灶"
+				to_observe: "legendary_delicacies:indestructible_stove"
+				type: "observation"
+			}]
+			title: "不破炉灶"
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["548D45A0E4E3CAD3"]
+			description: [
+				"手持煎锅左键可以进行攻击，潜行时右键可放置煎锅。"
+				"当副手同时持有可在熔炉中被烧炼的食物时，主手持煎锅长按右键并用准心瞄准热源，可以直接烧炼副手持有的食物。"
+				"当煎锅被放置在可用的热源上时，可以向煎锅中放置最多一组（64 个）的可被烧炼的食物。"
+				"&c需要热源方块"
+				"&e空手右键煎锅&r会进入沉浸式操作，可直接在锅面上翻面"
+			]
+			icon: {
+				Count: 1
+				id: "farmersdelight:skillet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "30994808C7A1FB9D"
+			rewards: [{
+				id: "34BF4D4809A7608A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "irontier"
+			subtitle: "便携加热食物"
+			tasks: [{
+				id: "3AA5FA6E90CB9219"
+				item: {
+					Count: 1
+					id: "farmersdelight:skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["238D3794065663BC"]
+			description: [
+				"将生的食物放置后，经过30秒可变熟并以掉落物形式弹出，最多可以放置4个物品。类似于熔炉。"
+				"营火会产生烟雾，如果下方放置了干草捆，则烟雾更高。营火的烟雾可以穿透2个固体方块。"
+				"挖掘营火除非使用精准采集附魔的工具，否则掉落2个木炭。"
+			]
+			id: "2D7AC5ECCF8EB673"
+			shape: "irontier"
+			subtitle: "简易热源"
+			tasks: [
+				{
+					disable_toast: true
+					id: "0215EE3D2C2E5EE6"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01DBD72CF79CBE16"
+					item: "minecraft:soul_campfire"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "34C078265C6B4D78"
+					item: "endergetic:ender_campfire"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "238D3794065663BC"
+			shape: "woodtier"
+			tasks: [{
+				id: "32BA6ED2A31A272C"
+				title: "热源方块"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["238D3794065663BC"]
+			id: "57A0FA92AB26FA16"
+			shape: "irontier"
+			subtitle: "自然热源"
+			tasks: [
+				{
+					disable_toast: true
+					id: "687D4CF53737DEC4"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5F82739A048FB0CC"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "10070C04ABDDAB09"
+					item: "minecraft:magma_block"
+					type: "item"
+				}
+			]
+			title: "熔岩/火/岩浆块"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["238D3794065663BC"]
+			description: [
+				"放置后的炉灶默认处于&c点燃&r状态，此时可以作为大部分锅具的可用&c热源&r。点燃状态下的炉灶&a会伤害接触其顶部的生物&r（注意让女仆远离）；炉灶不会因下雨或接触到水而熄灭，但是玩家&a可以使用水桶或锹主动将其熄灭&r，熄灭状态的炉灶可以用打火石或火焰弹重新点燃；顶部未放置其它方块时，炉灶可以&a像营火一样烧炼食物&r，并且可以放入最多6个物品。"
+				"&e空手右键炉灶&r会进入沉浸式烤制，最多可同时处理 6 份食材"
+			]
+			id: "1A1B0CCEBF39344F"
+			rewards: [{
+				count: 2
+				id: "427BD82418B760DA"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "基础的热源方块"
+			tasks: [{
+				id: "5C59D61FFC9CB067"
+				item: "farmersdelight:stove"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"使用煤作为燃料，用于制作Lets Do系列的食物"
+				"获得&a火炉&r即可完成本任务，其余变种均为&a可选任务"
+			]
+			id: "57690B7F1979DD33"
+			rewards: [
+				{
+					id: "734875CAFB2CBD54"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "67630BC93FFEF383"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于烹饪Lets Do系列的部分菜品"
+			tasks: [
+				{
+					id: "702562776EDBEAA2"
+					item: "farm_and_charm:stove"
+					type: "item"
+				}
+				{
+					id: "15A349B637AD4F97"
+					item: "candlelight:cobblestone_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1626EAD93B254854"
+					item: "candlelight:sandstone_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "62988873E9055582"
+					item: "candlelight:stone_bricks_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3CB26EAD3F2B9BAD"
+					item: "candlelight:deepslate_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4EF7DB42125C209D"
+					item: "candlelight:granite_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "182937094BD2C796"
+					item: "candlelight:end_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "730A927AF0933E18"
+					item: "candlelight:mud_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "034C3E82795D332F"
+					item: "candlelight:quartz_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "30D5DD6165E32319"
+					item: "candlelight:red_nether_bricks_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "599FBCD27250A81A"
+					item: "candlelight:basalt_stove"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1BAE9A50FFA7F39C"
+					item: "candlelight:bamboo_stove"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "火炉"
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"    左侧为&e能量槽&r，放入&9青金石&r后会对上方能量条进行充能，充满需消耗三颗青金石，制作食物时会消耗能量；"
+				"    右下角为容器槽，放置盛装食物的容器。    "
+				"    魔凝机的配方是无序的。"
+				"&b无需热源方块"
+			]
+			id: "718DF81433FC9E6B"
+			rewards: [
+				{
+					id: "2B26F0EBB2F471F9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "582F31D66AFC2D38"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于制作千古乐事特定食物"
+			tasks: [{
+				id: "4C5013EC5579F672"
+				item: "immortalers_delight:enchantal_cooler"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    发酵物品前需&a手持水瓶右击发酵罐&r为其注水，然后再手持你想要发酵的物品右击发酵罐。"
+				"    若发酵罐变为盖上盖子的状态，那么这代表其正在发酵——这一过程大约持续&b5分钟&r，发酵完成后其会发出声音进行提示，瓶身也会出现一些轻微的污渍。"
+				"    有些配方需要容器（玻璃瓶、碗或罐子）来盛装，若所使用的容器不正确则会有文本提示。"
+				"&b无需热源方块"
+			]
+			id: "52845BEC1A8F5831"
+			rewards: [
+				{
+					id: "05E4DE4CEE62B858"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "44BBE02755109BF6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "用于发酵"
+			tasks: [{
+				id: "3819CACF76446471"
+				item: "bountifulfares:fermentation_vessel"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"    将茶壶放在&b热源&r上，装入茶叶并注水后即可煮茶。"
+				"&e支持沉浸式动画界面&r：对着水壶进入即可查看煮茶进度"
+			]
+			id: "392B651F42EA3AA2"
+			rewards: [
+				{
+					id: "5C338E5FD21125B5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "5D45FC9B0A2D012E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "放在热源方块上煮茶"
+			tasks: [
+				{
+					id: "4FA4A4289CFA6C08"
+					item: "herbalbrews:copper_tea_kettle"
+					type: "item"
+				}
+				{
+					id: "2B7C4C891F71E61A"
+					item: "herbalbrews:tea_kettle"
+					type: "item"
+				}
+				{
+					id: "7E70A466C3CB8108"
+					item: "youkaisfeasts:kettle"
+					type: "item"
+				}
+				{
+					id: "029CA906B98B4FBF"
+					item: "farmersrespite:kettle"
+					type: "item"
+				}
+				{
+					id: "072FF3CD495CBBB1"
+					item: "kaleidoscope_cookery:teapot"
+					type: "item"
+				}
+			]
+			title: "茶壶"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			id: "1DFDCC2E0318AE79"
+			rewards: [
+				{
+					id: "4800BCBDC77B13C9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "57C0484EA765D091"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "酿造"
+			tasks: [
+				{
+					id: "2225C65834439505"
+					item: "kitchenkarrot:brewing_barrel"
+					type: "item"
+				}
+				{
+					id: "251CFE02359CC3F1"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+				{
+					id: "1EDFB86EC1847A5C"
+					item: "drinkbeer:beer_barrel"
+					type: "item"
+				}
+				{
+					id: "402CDD8FF30C4AD9"
+					item: "drinkbeer:bartending_table_normal"
+					type: "item"
+				}
+			]
+			title: "酿造桶"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"    先倒入所需液体，再按配方放入配料（配方错误会酿出醋），盖上桶盖后右键桶身开始酿造，时间越长品质越高。"
+				"    在桶正面小孔放上龙头，下方放空瓶即可接酒。"
+			]
+			id: "2F5ED64A77A77F5A"
+			rewards: [
+				{
+					id: "6DD6DCA030CD899A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "5259771FDBD112DE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "酒馆酿造"
+			tasks: [
+				{
+					id: "2C9983D82937C90C"
+					item: "kaleidoscope_tavern:barrel"
+					type: "item"
+				}
+				{
+					id: "067C2315EFC91B61"
+					item: "kaleidoscope_tavern:tap"
+					type: "item"
+				}
+				{
+					id: "0FABD09E2CC32DEE"
+					item: "kaleidoscope_tavern:empty_bottle"
+					type: "item"
+				}
+			]
+			title: "酒馆酿造桶"
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			id: "4FEDE54D7FE68D64"
+			shape: "woodtier"
+			tasks: [{
+				id: "196C1AE59C4D2CA1"
+				title: "厨房网络"
+				type: "checkmark"
+			}]
+			title: "其它厨具"
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"手持原材料放入碗中后，空手对其长按鼠标右键即可搅拌混合，期间碗中的搅棒会不断旋转。"
+				"&b无需热源方块"
+			]
+			id: "135998EAB59FEE19"
+			shape: "irontier"
+			size: 1.0d
+			subtitle: "用于搅拌混合"
+			tasks: [{
+				id: "6DB70A8E0C07D3A8"
+				item: "farm_and_charm:crafting_bowl"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"空手对其长按右键可使其工作，期间曲柄会不断旋转并从出口弹出成品。潜行右击收回原料。"
+				"&b无需热源方块"
+			]
+			id: "51C4385A758ECE5F"
+			rewards: [{
+				count: 2
+				id: "2DD72F27CB12F7B1"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.0d
+			subtitle: "用于绞碎肉馅，或其他东西……"
+			tasks: [{
+				id: "14012C8756FECAC1"
+				item: "farm_and_charm:mincer"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"根据JEI合成表准备原料；接着手持原料摆放，无需在意顺序和位置，只要原料正确即可；最后利用&d擀面杖&r右击弹出成品。"
+				"&b无需热源方块"
+			]
+			id: "747E76418CC4B943"
+			rewards: [{
+				count: 2
+				id: "186CAE5FDF04FC41"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.0d
+			subtitle: "用于组合食物"
+			tasks: [{
+				id: "458226C033906ED8"
+				item: "ubesdelight:baking_mat_bamboo"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"比普通砧板更厚，更结实，因此&a用于切制刺身、五花肉、羊排和牛杂&r，必须使用&c菜刀&r而非小刀；同时，可以配合&b苏铁肉锤&r捶打肉丸"
+				"&b无需热源方块"
+			]
+			id: "26841A5D1B777525"
+			rewards: [
+				{
+					id: "0243616C8CFF2F7B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "01D41213D2F929B4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "升级加固版砧板"
+			tasks: [{
+				id: "4A93417EF39F79D9"
+				item: "kaleidoscope_cavescookery:pewen_chopping_board"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A1B0CCEBF39344F"]
+			description: [
+				"由击杀暝煌龙掉落的板块碎片和组成火山的溢流玄武岩铸就，均来自原始洞穴，具体请查看Alex的洞穴维度化相关内容"
+				"&6可同时烤制四份食物，另外也是制作【厨神之证】菜品【火山石烤全龙】的唯一厨具"
+			]
+			id: "398E679AF941BF1D"
+			rewards: [
+				{
+					id: "5E56D7573D995B0F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "52B7B01CF6494946"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "257324C203D4FC0E"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "利用板块能量提升效率"
+			tasks: [{
+				id: "7DC5E2514C2BD6B9"
+				item: "kaleidoscope_cavescookery:volcanic_stove"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30994808C7A1FB9D"]
+			description: [
+				"由击杀暝煌龙掉落的板块碎片和组成火山的溢流玄武岩铸就，均来自原始洞穴，具体请查看Alex的洞穴维度化相关内容"
+				"&6右键蓄力可释放技能"
+				"&b无需热源方块"
+			]
+			id: "217B11360C78E780"
+			rewards: [
+				{
+					id: "63B6BD75FA3A8E7A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "5C1EDF7A6A3FE0BA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "已吸收板块能量"
+			tasks: [{
+				id: "225FEEE99B7B8AB0"
+				item: "kaleidoscope_cavescookery:tectonic_frying_pan"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D7AC5ECCF8EB673"]
+			description: ["适用高炉配方，用法同普通营火，但最多可以放置2个物品。"]
+			id: "510632E9A7C7A57A"
+			shape: "diamondtier"
+			subtitle: "下界热源"
+			tasks: [{
+				id: "6A56C03464102A2E"
+				item: "mynethersdelight:blazier"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57A0FA92AB26FA16"]
+			description: [
+				"烟雾孔：来自于深暗之园维度。自然生成于烟雾尖顶群系和下僻巢穴结构中，会持续喷出烟雾，可以使上方的生物燃烧。"
+				"幽暗涌泉：来自于幽邃深暗维度。自然生成于阴云柱林群系，会弹飞站在上方的生物。"
+			]
+			id: "2B228C5C6231D2A8"
+			optional: true
+			shape: "diamondtier"
+			subtitle: "异界自然热源"
+			tasks: [
+				{
+					id: "58C660A259D5F789"
+					item: "undergarden:smog_vent"
+					type: "item"
+				}
+				{
+					id: "7F71F0C3F7E4A535"
+					item: "deeperdarker:gloomy_geyser"
+					type: "item"
+				}
+			]
+			title: "烟雾孔/幽暗涌泉"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["57A0FA92AB26FA16"]
+			id: "3D1C646039BC50E0"
+			optional: true
+			shape: "diamondtier"
+			subtitle: "其他热源"
+			tasks: [
+				{
+					id: "1CF37CD23F81D8A8"
+					item: "cataclysm:ignitium_block"
+					type: "item"
+				}
+				{
+					id: "3D936DDFD3EC1A21"
+					item: "twilightforest:fiery_block"
+					type: "item"
+				}
+				{
+					id: "3CC6F79508EF4CE3"
+					item: "mynethersdelight:magma_cake_block"
+					type: "item"
+				}
+				{
+					id: "29F983FE24F6D4DF"
+					item: "mynethersdelight:bullet_pepper_crate"
+					type: "item"
+				}
+				{
+					id: "206D2F4849BE735C"
+					item: "brewinandchewin:heating_cask"
+					type: "item"
+				}
+			]
+			title: "其他热源"
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			description: [
+				"山地版厨锅，用于烹饪特殊配方"
+				"&c需要热源方块"
+			]
+			id: "0598B460823C1546"
+			rewards: [{
+				id: "61A49634EB17D881"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "用于高山料理"
+			tasks: [{
+				id: "6D260DD376BA8066"
+				item: "meadow:cooking_cauldron"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["029703D6FCB0A1AF"]
+			description: [
+				"使用&a烈焰之核、深渊之心&r和&d极恶锭&r锻造而成。"
+				"&6自供热，烹饪所需时间缩短90%，同时大部分食物25%概率额外产出一份"
+				"&b无需热源方块"
+				"&e支持沉浸式动画烹饪与双模式（同原版厨锅）"
+			]
+			id: "6C2C386E131A2E65"
+			rewards: [
+				{
+					id: "2AE5F8F65127C56B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 64
+					id: "06EF703C727A06BC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "利用深渊能量进行烹饪"
+			tasks: [{
+				id: "0404E43809FAD316"
+				item: "toward_deeper_abyss:dragon_heart_pot"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"    右键打开GUI，左下角为催化剂（不消耗），右下角为产物，上方8格为材料，需要注意材料消耗量。"
+				"    需要精准采集挖取。"
+				"&b无需热源方块"
+			]
+			id: "5D099AFCFEB2F032"
+			rewards: [{
+				count: 32
+				id: "4E82F2684DB3540C"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "用于星辰发酵"
+			tasks: [{
+				id: "4EB1F2DF03A7D865"
+				item: "toward_deeper_abyss:fermentation_tank"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E19A4759B14FF16"]
+			description: [
+				"使用&d凋零合金锭&r锻造凋灵锯刃，在机械融合砧上组装而成。"
+				"&6自动处理食材"
+			]
+			id: "7C0A59B1060D65AD"
+			rewards: [
+				{
+					id: "153C5F8AABE965FD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "385BDB640942CB85"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "利用先驱者能量实现自动化"
+			tasks: [{
+				id: "31C0329971391E36"
+				item: "cataclysm_delicacies:mechanical_cutting_board"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+	title: "沉浸厨艺"
+}

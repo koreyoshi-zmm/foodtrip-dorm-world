@@ -1,0 +1,173 @@
+
+{
+	"content": {
+        "inventor_rews_sticky_piston": {
+            "type": "item",
+            "content": "minecraft:sticky_piston",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1300
+        },
+        "inventor_rews_repeater": {
+            "type": "item",
+            "content": "minecraft:repeater",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 750
+        },
+        "inventor_rews_comparator": {
+            "type": "item",
+            
+            "content": "endergetic:boof_block",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 1000
+        },
+        "inventor_rews_redstone_lamp": {
+            "type": "item",
+            
+            "content": "trotting_wagons:conestoga_wagon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "inventor_rews_note_block": {
+            "type": "item",
+            
+            "content": "trotting_wagons:armored_wagon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "inventor_rews_dispenser": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "additionaladditions:pocket_jukebox",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 5000
+        },
+        "inventor_rews_observer": {
+            "type": "item",
+            
+            "content": "trotting_wagons:royal_wagon",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "inventor_rews_void_necklace": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "dream_relics:void_necklace",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 16000
+        },
+        "inventor_objs_shinobis_substitute": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "terramity:shinobis_substitute",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3250
+        },
+        "inventor_objs_builder_mitts": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "terramity:builder_mitts",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3250
+        },
+        "inventor_objs_piston_cuffs": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "terramity:piston_cuffs",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3250
+        },
+        "inventor_objs_amp_shield": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "terramity:amp_shield",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "inventor_objs_fish_finder": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "terra_curio:fish_finder",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7000
+        },
+        "inventor_objs_goblin_tech": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "terra_curio:goblin_tech",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7000
+        },
+        "inventor_objs_rek_3000": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "terra_curio:rek_3000",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7000
+        },
+        "inventor_objs_gps": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "terra_curio:gps",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 7000
+        },
+        "inventor_objs_jukebox": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "netmusic:music_player",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3250
+        }
+	}
+}

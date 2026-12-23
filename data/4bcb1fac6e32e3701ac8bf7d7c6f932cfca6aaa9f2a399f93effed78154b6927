@@ -1,0 +1,276 @@
+{
+	icon: {
+		Count: 1
+		id: "nsprefab:structure_spawner"
+		tag: {
+			RepairCost: 0
+			Size: [
+				17
+				17
+				17
+			]
+			StructureName: "starterhouse01"
+			display: {
+				Name: "{\"text\":\"森林小屋\"}"
+			}
+		}
+	}
+	id: "6A04377C8F79E939"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						17
+						17
+						17
+					]
+					StructureName: "starterhouse01"
+					display: {
+						Name: "{\"text\":\"森林小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						18
+						13
+						14
+					]
+					StructureName: "starterhouse02V2"
+					display: {
+						Name: "{\"text\":\"渔夫小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						20
+						21
+						16
+					]
+					StructureName: "starterhouse03v4"
+					display: {
+						Name: "{\"text\":\"魔法小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						15
+						15
+						15
+					]
+					StructureName: "starterhouse04"
+					display: {
+						Name: "{\"text\":\"徽派小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						19
+						19
+						19
+					]
+					StructureName: "starterhouse_05v2"
+					display: {
+						Name: "{\"text\":\"蘑菇小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						13
+						13
+						14
+					]
+					StructureName: "starterhouse06V2"
+					display: {
+						Name: "{\"text\":\"森川集Mori的新手小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						25
+						25
+						25
+					]
+					StructureName: "starterhouse07"
+					display: {
+						Name: "{\"text\":\"橘子小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						17
+						17
+						17
+					]
+					StructureName: "starterhouse_08v2"
+					display: {
+						Name: "{\"text\":\"瑞士卷小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						24
+						10
+						25
+					]
+					StructureName: "starterhouse09-v2.7"
+					display: {
+						Name: "{\"text\":\"俄罗斯方块小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						17
+						17
+						17
+					]
+					StructureName: "starterhouse10"
+					display: {
+						Name: "{\"text\":\"笼屉小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						41
+						41
+						41
+					]
+					StructureName: "whitefishinghud"
+					display: {
+						Name: "{\"text\":\"洁白渔屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						21
+						23
+						23
+					]
+					StructureName: "muiktearoom"
+					display: {
+						Name: "{\"text\":\"奶茶小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						17
+						21
+						19
+					]
+					StructureName: "germanstyleroomV2"
+					display: {
+						Name: "{\"text\":\"德式小屋\"}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "nsprefab:structure_spawner"
+				tag: {
+					RepairCost: 0
+					Size: [
+						18
+						30
+						22
+					]
+					StructureName: "小蘑菇屋-fix"
+					display: {
+						Name: "{\"text\":\"尖顶蘑菇小屋\"}"
+					}
+				}
+			}
+		}
+	]
+	title: "Starterhouse"
+}

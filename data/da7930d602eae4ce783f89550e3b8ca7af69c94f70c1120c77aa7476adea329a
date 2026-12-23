@@ -1,0 +1,161 @@
+#!/usr/bin/python3
+import os,sys,datetime,hashlib,shutil,subprocess,time,re,zipfile,json,fcntl,tempfile
+from pathlib import Path as P
+from subprocess import run
+os.umask(0o077)
+B=P('/var/lib/mc-foodtrip-backup')
+S=P('/srv/mc-foodtrip/server')
+A=P('/var/backups/foodtrip');A.mkdir(exist_ok=True,mode=0o700)
+if sys.argv[1]=='resume':
+ if (A/'paused').exists():
+  fd=os.open('/run/mc-foodtrip/console',os.O_WRONLY|os.O_NONBLOCK|os.O_NOFOLLOW)
+  try:os.write(fd,b'save-on\n')
+  finally:os.close(fd)
+  (A/'paused').unlink(missing_ok=True)
+ sys.exit(0)
+lock=open(A/'lock','w');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+dt=datetime.datetime.now(); stamp=dt.strftime('%Y%m%d-%H%M%S')
+def cmd(*a):return run(a,check=True)
+def git(*a):
+ return run(['runuser','-u','mcarchive','--','env','GIT_SSH_COMMAND=ssh -o BatchMode=yes -o ConnectTimeout=20 -o UserKnownHostsFile='+str(B/'host')+' -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -i '+str(B/'deploy')+' -p 443','git','-C',str(B/'repo'),*a],check=True,stdout=subprocess.PIPE,text=True).stdout.strip()
+def console(t):
+ fd=os.open('/run/mc-foodtrip/console',os.O_WRONLY|os.O_NONBLOCK|os.O_NOFOLLOW)
+ try:os.write(fd,(t+'\n').encode())
+ finally:os.close(fd)
+def waitlog(f,match,secs):
+ # log4j rolls latest.log on the first message after midnight.
+ until=time.monotonic()+secs
+ path=S/'logs/latest.log'
+ buf=''
+ while time.monotonic()<until:
+  buf=(buf+f.read())
+  if match in buf:return
+  buf=buf[-max(1,len(match)):]
+  try:
+   if not os.path.samestat(os.fstat(f.fileno()),path.stat()):
+    with path.open(errors='replace') as fresh:
+     return waitlog(fresh,match,until-time.monotonic())
+  except FileNotFoundError:pass
+  time.sleep(.25)
+ raise RuntimeError('console timeout '+match)
+def check_world(root):
+ if (root/'xaeromap.txt').read_text().strip()!='id:1364437010':
+  raise RuntimeError('unexpected world ID; refusing to replace the Sakura snapshot')
+ if not (root/'level.dat').stat().st_size or not any((root/'region').glob('*.mca')):
+  raise RuntimeError('missing terrain')
+ if not any((root/'playerdata').glob('*.dat')):raise RuntimeError('missing player data')
+def check():
+ if shutil.disk_usage(A).free<8*1024**3:raise RuntimeError('low disk')
+ if not (S/'world/level.dat').is_file():raise RuntimeError('missing world')
+def rotate(prefix,count):
+ for f in sorted(A.glob(prefix+'*.zip'),reverse=True)[count:]:f.unlink()
+def local(players=False):
+ p='players-' if players else 'daily-'
+ path=A/(p+stamp+'.zip')
+ with zipfile.ZipFile(path.with_suffix('.tmp'),'w',zipfile.ZIP_DEFLATED,compresslevel=2) as z:
+  for f in (A/'image/world').rglob('*'):
+   if not f.is_file() or f.is_symlink():continue
+   if players and f.relative_to(A/'image/world').parts[0] not in ['playerdata','advancements','stats','dorm','ftbteams','ftbquests']:continue
+   z.write(f,f.relative_to(A/'image'))
+ with zipfile.ZipFile(path.with_suffix('.tmp')) as z:
+  if z.testzip()!=None or not players and 'world/level.dat' not in z.namelist():raise ValueError('backup integrity')
+ os.rename(path.with_suffix('.tmp'),path)
+ if not players and not list(A.glob('week-'+dt.strftime('%G-%V')+'*.zip')):os.link(path,A/('week-'+dt.strftime('%G-%V')+'.zip'))
+ rotate('players-',24);rotate('daily-',7);rotate('week-',4)
+ budget=16*1024**3
+ def total():return sum({p.stat().st_ino:p.stat().st_size for p in A.glob('*.zip')}.values())
+ for f in sorted(A.glob('*.zip'),key=lambda p:p.stat().st_mtime):
+  if total()<=budget:break
+  if f!=path and len(list(A.glob(f.name.split('-')[0]+'-*.zip')))>1:f.unlink()
+def copy(players):
+ check_world(S/'world')
+ dest=A/'image';dest.mkdir(exist_ok=True);(dest/'world').mkdir(exist_ok=True)
+ args=['rsync','-rt','--delete','--exclude=session.lock','--exclude=*.tmp','--exclude=*.lock','--exclude=.git','--exclude=.git*','--exclude=*.pem','--exclude=*.key']
+ if players:args+=['--include=/playerdata/***','--include=/stats/***','--include=/advancements/***','--include=/dorm/***','--include=/ftbteams/***','--include=/ftbquests/***','--exclude=/*']
+ args+=[str(S/'world')+'/',str(dest/'world')+'/']
+ if not players:cmd(*args)
+ if run(['systemctl','is-active','--quiet','mc-foodtrip']).returncode==0:
+  with open(S/'logs/latest.log',errors='replace') as f:
+   f.seek(0,2)
+   if not players:
+    console('list');waitlog(f,' of a max of ',30)
+   if not players:
+    (A/'paused').touch();console('save-off')
+   try:
+    console('save-all' if players else 'save-all flush'); waitlog(f,'Saved the game',130)
+    run(args,check=True,timeout=75)
+   finally:
+    if not players:
+     console('save-on');waitlog(f,'Automatic saving is now enabled',30);(A/'paused').unlink(missing_ok=True)
+ elif run(['systemctl','is-active','mc-foodtrip'],capture_output=True,text=True).stdout.strip()=='inactive':cmd(*args)
+ else:raise RuntimeError('server changing state')
+ if players:return
+ check_world(dest/'world')
+ if any(not (dest/'world/playerdata'/f.name).is_file() for f in (S/'world/playerdata').glob('*.dat')):
+  raise RuntimeError('player file missing from snapshot')
+ for folder in ['config','defaultconfigs','kubejs','schematics','tlm_custom_pack']:
+  if (S/folder).is_dir():cmd(*args[:args.index(str(S/'world')+'/')],str(S/folder)+'/',str(dest/folder)+'/')
+ for fn in ['server-icon.png','user_jvm_args.txt','whitelist.json','ops.json','banned-players.json','mods/DormFood.jar']:
+  if (S/fn).is_file() and not (S/fn).is_symlink():
+   (dest/fn).parent.mkdir(exist_ok=True);shutil.copyfile(S/fn,dest/fn)
+ (dest/'server.properties').write_text(''.join(l for l in (S/'server.properties').read_text().splitlines(True) if not l.startswith(('rcon.password','text-filtering-config','resource-pack='))))
+ indexfile=S.parent/'staging/index.json'
+ if indexfile.exists():index={j['path']:j['downloads'] for j in json.load(open(indexfile))['files']}
+ else:index={k:v[1] for k,v in json.load((S/'mods.json').open()).items()}
+ index.update({'mods/spark-1.10.53-forge.jar':['https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar'],'mods/Chunky-1.3.146.jar':['https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar']})
+ mods={}
+ for f in sorted((S/'mods').glob('*.jar')):
+  k='mods/'+f.name; urls=[u for u in index.get(k,[]) if u.startswith('https://') and '?' not in u and '@' not in u]
+  if not urls and not f.is_symlink():
+   (dest/'mods').mkdir(exist_ok=True);shutil.copyfile(f,dest/k)
+  with f.open('rb') as r:mods[k]=[hashlib.file_digest(r,'sha256').hexdigest(),urls]
+ for f in (dest/'mods').glob('*.jar'):
+  if str(f.relative_to(dest)) not in mods:f.unlink()
+ adm=dest/'foodtrip-admin'
+ adm.mkdir(exist_ok=True)
+ for f in ['maintain.py','archive.py','README.md','restore.py']:shutil.copyfile('/usr/local/lib/foodtrip/'+f,adm/f)
+ for f in ['Dorm.java','build.sh','dormsweep.js','prep.sh']:shutil.copyfile('/usr/local/lib/foodtrip/'+f,adm/f)
+ campus=P('/etc/foodtrip-campus.nft')
+ if campus.is_file():shutil.copyfile(campus,adm/campus.name)
+ for f in P('/etc/systemd/system').glob('foodtrip-*.*'):
+  if f.suffix in ('.timer','.service') and f.is_file():shutil.copyfile(f,adm/f.name)
+ for f in [S.parent/'start.sh',P('/etc/systemd/system/mc-foodtrip.service')]:shutil.copyfile(f,adm/f.name)
+ (dest/'mods.json').write_text(json.dumps(mods,ensure_ascii=False,indent=1))
+def upload():
+ check_world(A/'image/world')
+ repo=B/'repo'
+ if not repo.exists():cmd('install','-d','-m','700','-o','mcarchive','-g','mcarchive',str(repo))
+ if not (repo/'.git').exists():
+  git('init','-b','main');git('config','user.name','FoodTrip Backup');git('config','user.email','foodtrip@localhost');git('config','core.autocrlf','false')
+  git('remote','add','origin','git@ssh.github.com:koreyoshi-zmm/foodtrip-dorm-world.git')
+ with tempfile.TemporaryDirectory(dir=A) as tmp:
+  t=P(tmp);data=t/'data';data.mkdir();manifest={}
+  for f in sorted((A/'image').rglob('*')):
+   if f.is_symlink():continue
+   path=str(f.relative_to(A/'image'))
+   if f.is_dir():manifest[path+'/']=None;continue
+   if not f.is_file():continue
+   if re.search(r'(^|/)(\.git|\.ssh|\.env|id_rsa|id_ed25519|.*\.(pem|key)$)',path,re.I):raise ValueError(path)
+   parts=[]
+   with f.open('rb') as r:
+    while b:=r.read(16*1024**2):
+     if re.search(rb'-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----',b) or re.search(rb'(gh[pousr]_[a-zA-Z0-9]{32}|discord(?:app)?\.com/api/webhooks/\d+)',b):raise ValueError(path)
+     h=hashlib.sha256(b).hexdigest();parts.append(h)
+     if not (data/h).exists():(data/h).write_bytes(b)
+   manifest[path]=parts
+  (t/'snapshot.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=1))
+  for name in ['README.md','restore.py']:shutil.copy('/usr/local/lib/foodtrip/'+name,t/name)
+  (t/'.gitattributes').write_text('data/* -text -diff\n')
+  cmd('rsync','-rtc','--delete','--exclude=/.git/','--chown=mcarchive:mcarchive','--chmod=D700,F600',tmp+'/',str(repo)+'/')
+ git('add','-A','-f','--','data','snapshot.json','restore.py','README.md','.gitattributes')
+ git('commit','--allow-empty','-m','FoodTrip '+stamp+' Asia/Shanghai')
+ git('push','origin','main')
+ head=git('rev-parse','HEAD')
+ if git('ls-remote','origin','refs/heads/main').split()[0]!=head:raise RuntimeError('remote mismatch')
+ (A/'uploaded').write_text(stamp+' '+head+'\n');print('verified GitHub',head,len(manifest),'files',flush=True)
+check()
+if sys.argv[1]=='push':upload()
+elif sys.argv[1]=='players':
+ if list((S/'world/playerdata').glob('*.dat')):copy(True);local(True)
+else:
+ copy(False);local();upload()

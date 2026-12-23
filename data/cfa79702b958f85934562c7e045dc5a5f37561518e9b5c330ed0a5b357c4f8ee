@@ -1,0 +1,68 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 17
+  },
+  "pool": [
+    {
+      "value": "50_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "100_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "200_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "300_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "400_cf",
+      "weight": 0.55
+    },
+    {
+      "value": "500_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "800_cf",
+      "weight": 1.0
+    },
+    {
+      "value": "1000_cf",
+      "weight": 0.9
+    },
+    {
+      "value": "1200_cf",
+      "weight": 0.8
+    },
+    {
+      "value": "1500_cf",
+      "weight": 0.7
+    },
+    {
+      "value": "2000_cf",
+      "weight": 0.6
+    },
+    {
+      "value": "3200_cf",
+      "weight": 0.5
+    },
+    {
+      "value": "1_cf",
+      "weight": 0.05
+    },
+    {
+      "value": "coin_classic",
+      "weight": 0.4
+    },
+    {
+      "value": "coin_rainbow",
+      "weight": 0.4
+    }
+  ]
+}

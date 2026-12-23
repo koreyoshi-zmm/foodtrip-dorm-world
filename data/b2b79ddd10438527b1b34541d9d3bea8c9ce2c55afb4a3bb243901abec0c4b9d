@@ -1,0 +1,55 @@
+Grilling.modifyFixedSkewer(
+  'kaleidoscope_grilling:raw_beef_skewer',          // 必须：烟火现有的“生牛肉串”ID；若填熟串或不存在的 ID，会拒绝加载
+  {                                                 // 必须：覆写对象；对象内未填写字段全部继承原设置
+    ingredients: [                                  // 可选：替换穿串配方；若不填写，保留原配方
+      'kaleidoscope_grilling:beef_chunks', // 必须：第一格允许使用牛肉粒或原版生牛肉
+      'ltc2:pepper_red', // 必须：第二格允许使用红辣椒或青辣椒
+      'kaleidoscope_grilling:beef_chunks'  // 必须：第三格允许使用牛肉粒或原版生牛肉
+    ],
+    //effect: 'minecraft:strength',                   // 可选：把熟牛肉串的额外 Buff 改为 I 级力量；若不填写，继承原 Buff
+    //effectSeconds: 60,                              // 可选：持续 60 秒；若不填写，继承原时长
+    //eating: 'THREE',                                // 可选：三段动画；若不填写，继承原动画
+    //rawModel: 'provided',                           // 可选：继续使用烟火自带的生牛肉串模型；若不填写，继承原设置
+    //cookedModel: 'provided'                         // 可选：继续使用烟火自带的熟牛肉串模型；若不填写，继承原设置
+  }
+)
+Grilling.modifyFixedSkewer(
+  'kaleidoscope_grilling:raw_potato_slice_skewer',          
+  {                                                 
+    ingredients: [                                  
+      'casualness_delight:potato_slice', 
+      'casualness_delight:potato_slice', 
+      'casualness_delight:potato_slice' 
+    ],
+  }
+)
+Grilling.modifyFixedSkewer(
+  'kaleidoscope_grilling:raw_squid_tentacle_skewer',          
+  {                                                 
+    ingredients: [                                  
+      '#oceanic_delight:squid_tentacles', 
+      '#oceanic_delight:squid_tentacles', 
+      '#oceanic_delight:squid_tentacles'  
+    ],
+  }
+)
+Grilling.modifyFixedSkewer(
+'kaleidoscope_grilling:raw_mid_wing_skewer',          
+  {                                                 
+    ingredients: [                                  
+      'kaleidoscope_grilling:chicken_wing', 
+      'ltc2:pepper_red', 
+      'kaleidoscope_grilling:chicken_wing'
+    ],
+  }
+)
+Grilling.modifyFixedSkewer(
+'kaleidoscope_grilling:raw_pork_belly_skewer',          
+  {                                                 
+    ingredients: [                                  
+      'kaleidoscope_cookery:raw_pork_belly', 
+      'ltc2:pepper_green', 
+      'kaleidoscope_cookery:raw_pork_belly'  
+    ],
+  }
+)

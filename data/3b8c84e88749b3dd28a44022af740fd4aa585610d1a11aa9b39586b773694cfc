@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAI",
+    "ILI",
+    "ISI"
+  ],
+  "key": {
+    "I": {
+      "item": "terramity:untapped_dimlite"
+    },
+    "S": {
+      "item": "deeperdarker:sonorous_staff"
+    },
+    "L": {
+      "item": "enigmaticlegacy:etherium_ingot"
+    },
+    "A": {
+      "item": "deeperdarker:sculk_tendrils"
+    }
+  },
+  "result": {
+    "item": "ydtwo:wraithlight_lantern",
+    "count": 1
+  }
+}

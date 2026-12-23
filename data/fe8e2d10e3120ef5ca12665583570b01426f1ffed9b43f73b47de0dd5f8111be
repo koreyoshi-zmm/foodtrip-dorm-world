@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "terramity:nyxium_pickaxe",
+    "terramity:exodium_pickaxe",
+    "terramity:reverium_pickaxe",
+    "terramity:devastation",
+    "composite_material:etherite_pickaxe",
+    "composite_material:vanitatium_pickaxe"
+  ]
+}

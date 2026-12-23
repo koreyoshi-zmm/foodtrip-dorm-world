@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:windswept_hills",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "regions_unexplored:towering_cliffs",
+    "#structure_layout:forest",
+    "#structure_layout:extra_forest",
+    "#structure_layout:plains",
+    "#structure_layout:extra_plains",
+    "#forge:is_swamp",
+    "#structure_layout:extra_swamp"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:engorged_blood_mushroom_cap"
+    }
+  ],
+  "result": [
+    {
+        "item": "undergarden:blood_mushroom_cap"
+    },
+    {
+        "count": 6,
+        "item": "undergarden:blood_globule"
+    }
+  ],
+  "sound": "minecraft:block.honey_block.break",
+  "tool": 
+    {
+      "tag": "minecraft:axes"
+    }
+}

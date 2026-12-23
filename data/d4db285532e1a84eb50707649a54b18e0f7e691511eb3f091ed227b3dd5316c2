@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:raw_gwibling"
+    }
+  ],
+  "result": [
+    {
+      "item": "undergardendelight:raw_gwibfillet",
+      "count": 2
+    },
+	{
+      "item": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "biomeswevegone:rainbow_beach",
+    "minecraft:mangrove_swamp"
+  ]
+}

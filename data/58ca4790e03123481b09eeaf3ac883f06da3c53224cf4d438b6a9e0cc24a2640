@@ -1,0 +1,570 @@
+// InControl spawn.json 生成限制对应的刷怪蛋提示
+// 群系译名以 VEFC 汉化包为准；原版群系用官方译名
+// Creature Feature 部分直接写死群系，改生成时需手动同步这里的文案
+ItemEvents.tooltip(event => {
+
+    var EGG_TIPS = [
+        // ===== 海洋类 =====
+        ["collectorsreap:clam_spawn_egg", "§d§l• §6海潮蛤§d：生成于§6海洋、深海、暖水海洋、温水海洋、冷水海洋、温水深海、冷水深海、冻洋、封冻深海、海草床、暖水深海、水母田、岩底、死海、繁茂石拱林、裸岩岸礁、锆蓝深海、渊海陷窟§d群系"],
+        ["collectorsreap:urchin_spawn_egg", "§d§l• §6海胆§d：生成于§6海洋、深海、暖水海洋、温水海洋、冷水海洋、温水深海、冷水深海、冻洋、封冻深海、海草床、暖水深海、水母田、岩底、死海、繁茂石拱林、裸岩岸礁、锆蓝深海、渊海陷窟§d群系"],
+        ["youkaisfeasts:tuna_spawn_egg", "§d§l• §6金枪鱼§d：生成于§6深海类、锆蓝深海§d群系"],
+        ["friendsandfoes:barnacle_spawn_egg", "§d§l• §6藤壶怪§d：仅生成于§6海洋类§d群系"],
+
+        // ===== 原野类（风转草/星宝石兽/德格米 + 弹簧灵/鼾涕兽）=====
+        ["ars_nouveau:whirlisprig_se", "§d§l• §6风转草§d：仅生成于§6平原、康乃馨原野、高原灌木林、繁花灌木林、金色荒野、万寿菊草甸、繁花山丘、三叶草平原、繁花原野、苋菜花原野、可可尼诺草甸、鸟尾花常绿灌丛地§d群系"],
+        ["ars_nouveau:starbuncle_se", "§d§l• §6星宝石兽§d：仅生成于§6平原、康乃馨原野、高原灌木林、繁花灌木林、金色荒野、万寿菊草甸、繁花山丘、三叶草平原、繁花原野、苋菜花原野、可可尼诺草甸、鸟尾花常绿灌丛地§d群系"],
+        ["ars_nouveau:drygmy_se", "§d§l• §6德格米§d：仅生成于§6平原、康乃馨原野、高原灌木林、繁花灌木林、金色荒野、万寿菊草甸、繁花山丘、三叶草平原、繁花原野、苋菜花原野、可可尼诺草甸、鸟尾花常绿灌丛地§d群系"],
+        ["species:springling_spawn_egg", "§d§l• §6弹簧灵§d：仅生成于§6峭壁花园、康乃馨原野、高原灌木林、繁花灌木林、金色荒野、万寿菊草甸、繁花山丘、三叶草平原、繁花原野、苋菜花原野、可可尼诺草甸、鸟尾花常绿灌丛地§d群系"],
+        ["species:goober_spawn_egg", "§d§l• §6鼾涕兽§d：仅生成于§6峭壁花园、康乃馨原野、高原灌木林、繁花灌木林、金色荒野、万寿菊草甸、繁花山丘、三叶草平原、繁花原野、苋菜花原野、可可尼诺草甸、鸟尾花常绿灌丛地§d群系"],
+        ["friendsandfoes:moobloom_spawn_egg", "§d§l• §6哞花§d：仅生成于§6繁花森林、樱花树林、草甸、向日葵平原§d群系"],
+
+        // ===== 沙漠/恶地类 =====
+        ["crockpot:volt_goat_spawn_egg", "§d§l• §6伏特羊§d：仅生成于§6沙漠、恶地、干燥疏灌丛平原、繁花沙丘、生机沙丘、层蚀沙漠、灌木地、旱地、疏林旱地、焦草丘陵、橡木热带草原、高原森林、繁花山丘、干旱山地、短叶丝兰沙漠、巨人柱沙漠、铁色木旱林、风袭沙漠、红岩山谷、崎岖恶地、锯齿恶地、阿塔卡玛旱地、猴面包热带草原§d群系"],
+        ["more_critters:bunbug_spawn_egg", "§d§l• §6圆面包虫§d：仅生成于§6沙漠、繁花沙丘、生机沙丘、层蚀沙漠、焦草丘陵、短叶丝兰沙漠、巨人柱沙漠、风袭沙漠§d群系"],
+        ["species:quake_spawn_egg", "§d§l• §6颤栗兽§d：仅生成于§6恶地、风蚀恶地、疏林旱地、崎岖恶地、锯齿恶地§d群系"],
+        ["species:ghoul_spawn_egg", "§d§l• §6食尸鬼§d：仅生成于§6恶地、风蚀恶地、疏林旱地、崎岖恶地、锯齿恶地§d群系"],
+        ["species:droul_spawn_egg", "§d§l• §6食尸鬼崽§d：仅生成于§6恶地、风蚀恶地、疏林旱地、崎岖恶地、锯齿恶地§d群系"],
+        ["more_critters:balloon_rat_spawn_egg", "§d§l• §6气球鼠§d：仅生成于§6恶地、风蚀恶地、疏林旱地、崎岖恶地、锯齿恶地§d群系"],
+        ["more_critters:creeblossom_spawn_egg", "§d§l• §6绽花怕§d：仅生成于§6恶地、风蚀恶地、疏林旱地、崎岖恶地、锯齿恶地§d群系"],
+        ["friendsandfoes:mauler_spawn_egg", "§d§l• §6劫掠兽§d：仅生成于§6沙漠、恶地类、热带草原类§d群系"],
+
+        // ===== 丛林类 =====
+        ["more_critters:bouncelizard_spawn_egg", "§d§l• §6弹弹蜥蜴§d：仅生成于§6丛林、稀疏丛林、热带森林、竹树林、桉树林、雨林、蓝花楹丛林、柱峦丛林、热带雨林§d群系"],
+        ["cnb:lizard_spawn_egg", "§d§l• §6蜥蜴§d：少量生成于§6沙漠类、恶地类、丛林类、蘑菇岛§d群系"],
+
+        // ===== 森林类（烛芯魔/乌鸦/冠蓝鸦）=====
+        ["species:wicked_spawn_egg", "§d§l• §6烛芯魔§d：仅生成于§6至高木森林、哭泣女巫之森、黑森林§d群系"],
+        ["friendsandfoes:illusioner_spawn_egg", "§d§l• §6幻术师§d：仅生成于§6针叶林类§d群系"],
+
+        // ===== 樱花群系（鹿/野猪）=====
+        ["youkaisfeasts:deer_spawn_egg", "§d§l• §6鹿§d：仅生成于§6樱花森林、樱花针叶林、樱花白桦林、兽道§d群系"],
+        ["youkaisfeasts:boar_spawn_egg", "§d§l• §6野猪§d：仅生成于§6樱花森林、樱花针叶林、樱花白桦林、兽道§d群系"],
+
+        // ===== 河流/沼泽类 =====
+        ["more_critters:stincarp_spawn_egg", "§d§l• §6雷刺鱼§d：仅生成于§6河流、沼泽、红树林沼泽、泥泞河流、真菌洼沼、柏木沼泽§d群系"],
+        ["collectorsreap:tiger_prawn_spawn_egg", "§d§l• §6黑虎虾§d：仅生成于§6泥泞河流、柏木沼泽、河流§d群系"],
+        ["youkaisfeasts:lamprey_spawn_egg", "§d§l• §6八目鳗§d：极少量生成于§6泥泞河流§d群系"],
+        ["minecraft:squid_spawn_egg", "§d§l• §6鱿鱼§d：生成于§6海洋类、深海类、河流、沼泽类§d群系"],
+        ["species:flaminco_spawn_egg", "§d§l• §6焰舞鸟§d：仅生成于§6彩虹沙滩、红树林沼泽§d群系"],
+
+        // ===== 洞穴类 =====
+        ["friendsandfoes:glare_spawn_egg", "§d§l• §6怒目怪§d：仅生成于§6繁茂洞穴§d群系"],
+        ["friendsandfoes:rascal_spawn_egg", "§d§l• §6淘气鬼§d：仅生成于§6有废弃矿井的群系§d的地下"],
+
+        // ===== 湿地类（迷你莲/走路莲/花蟹）=====
+        ["cnb:minipad_spawn_egg", "§d§l• §6迷你莲§d：仅生成于§6竹林湿地、紫藤树林、热带盆地、河沼、草本沼泽、湖沼、真菌洼沼、白色红树林草沼§d群系"],
+        ["cnb:lilytad_spawn_egg", "§d§l• §6走路莲§d：仅生成于§6竹林湿地、紫藤树林、热带盆地、河沼、草本沼泽、湖沼、真菌洼沼、白色红树林草沼§d群系"],
+        ["muffins_thaidelight:flower_crab_spawn_egg", "§d§l• §6花蟹§d：仅生成于§6竹林湿地、紫藤树林、热带盆地、河沼、草本沼泽、湖沼、真菌洼沼、白色红树林草沼§d群系"],
+
+        // ===== 蘑菇岛 =====
+
+        // ===== 雪原类 =====
+        ["more_critters:snowflake_spider_spawn_egg", "§d§l• §6雪花蜘蛛§d：仅生成于§6积雪的平原、积雪的针叶林、积雪山坡、冰刺之地、雪林、绯红苔原、覆雪针叶林、破碎冰川、苔原、雪顶红岩山峰、积雪雪坡§d群系"],
+        ["friendsandfoes:penguin_spawn_egg", "§d§l• §6企鹅§d：仅生成于§6石岸、积雪的沙滩§d群系"],
+        ["friendsandfoes:iceologer_spawn_egg", "§d§l• §6冰术师§d：仅生成于§6积雪的针叶林、雪林、积雪的平原、积雪山坡§d群系"],
+
+        // ===== 丛林（袋獾）=====
+
+        // ===== 末地类 =====
+        ["cnb:end_whale_spawn_egg", "§d§l• §6末地鲸§d：仅生成于§6末地§d维度"],
+        ["enlightened_end:stalker_spawn_egg", "§d§l• §6循迹兽§d：仅生成于§6末地高地、末地内陆§d群系"],
+
+        // ===== 深暗之域（Otherside）类 =====
+        ["more_critters:iropod_spawn_egg", "§d§l• §6铁足虫§d：仅生成于§6繁花洞穴、深层之地§d群系"],
+        ["more_critters:shriekbat_spawn_egg", "§d§l• §6尖啸蝙蝠§d：仅生成于§6回声森林§d群系"],
+
+        // ===== 深园（Undergarden）类 =====
+        ["more_critters:bomb_jelly_spawn_egg", "§d§l• §6炸弹水母§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+        ["more_critters:ramchu_spawn_egg", "§d§l• §6撞金鱼§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+        ["more_critters:avoider_spawn_egg", "§d§l• §6避鱼§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+        ["more_critters:blubberfish_spawn_egg", "§d§l• §6饱脂鱼§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+        ["more_critters:kelpire_spawn_egg", "§d§l• §6害带§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+        ["more_critters:nauticrawl_spawn_egg", "§d§l• §6航蠕螺§d：仅生成于§6深园§d维度的§6远古之海、衰亡之海、霜冻之海§d群系"],
+
+        // ===== 完全禁止生成 =====
+        ["atmospheric:tetra_spawn_egg", "§d§l• §6Tetra§d：已禁止自然生成"],
+        ["youkaisfeasts:crab_spawn_egg", "§d§l• §6螃蟹§d：已禁止自然生成"]
+    ];
+
+    EGG_TIPS.forEach(function (tip) {
+        var id = tip[0];
+        var line = tip[1];
+        event.addAdvanced(id, function (item, advanced, text) {
+            text.add(1, line);
+        });
+    });
+
+    // ===== Creature Feature：直接写死群系，不依赖 global.CF_SPAWN =====
+    var CF_LOCK_LINE = "§8§o需击败末影龙后解锁自然生成";
+    // 每个条目第二项是行数组，群系过多时拆成多行
+    var CF_EGG_TIPS = [
+        ["creaturefeature:minds_spawn_egg", [
+            "§d§l• §6心智僵尸§d：仅生成于§6猴面包热带草原、橡木热带草原、大草原、三叶草平原§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:machination_spawn_egg", [
+            "§d§l• §6诡异机械§d：仅生成于§6诡异森林§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:sinister_spawn_egg", [
+            "§d§l• §6阴险之镜§d：仅生成于§6哭泣女巫之森、遗忘之森、魔法蔓林、黑树针叶林、静谧针叶林§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:detritus_spawn_egg", [
+            "§d§l• §6残屑僵尸§d：仅生成于§6莫哈韦沙漠、风袭沙漠、崎岖恶地、锯齿恶地、阿塔卡玛旱地§d群系",
+            "§6短叶丝兰沙漠、巨人柱沙漠、层蚀沙漠、焦草丘陵、旱地§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:trichael_spawn_egg", [
+            "§d§l• §6颤栗舞王§d：仅生成于§6沙漠、恶地、风蚀恶地、繁茂的恶地、莫哈韦沙漠、风袭沙漠、崎岖恶地§d群系",
+            "§6锯齿恶地、阿塔卡玛旱地、红岩山谷、短叶丝兰沙漠、巨人柱沙漠、层蚀沙漠、焦草丘陵、干燥疏灌丛平原§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:wraith_spawn_egg", [
+            "§d§l• §6幽魂§d：仅生成于§6沙滩、积雪的沙滩、石岸、平原、向日葵平原、草甸、苋菜花原野§d群系",
+            "§6草原、大草原、灌木林、繁花灌木林、三叶草平原、花草地、热带海岸、白垩山崖§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:beauty_spawn_egg", [
+            "§d§l• §6绮丽之灵§d：仅生成于§6繁茂洞穴、繁茂林地、温带树林、樱花柳杉林、紫藤树林§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:fiend_spawn_egg", [
+            "§d§l• §6恶魔§d：仅生成于§6下界荒地§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:fend_spawn_egg", [
+            "§d§l• §6御卫§d：仅生成于§6玫瑰原野、绒球葱灌丛地、可可尼诺草甸、繁花原野、虞美人原野§d群系",
+            "§6康乃馨原野、薰衣草原野、万寿菊草甸、繁花山脊、繁花山丘§d群系 §7· 仅白天"
+        ]],
+        ["creaturefeature:friend_spawn_egg", [
+            "§d§l• §6Friend§d：击败末影龙后极稀有地刷新在§6下界基岩上层§d §7· 全天"
+        ]],
+        ["creaturefeature:blitz_spawn_egg", [
+            "§d§l• §6音速人§d：仅生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:eeper_spawn_egg", [
+            "§d§l• §6花力怕§d：少量生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系",
+            "§7· 全天 §8§o末地主岛不生成 · 仅外岛环带（距中心 512–4096 格）"
+        ]],
+        ["creaturefeature:nothing_spawn_egg", [
+            "§d§l• §6虚无灵§d：仅生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:canary_spawn_egg", [
+            "§d§l• §6金丝雀§d：仅生成于§6溶洞、远古三角洲、红石洞穴、地衣洞穴§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:vertigo_spawn_egg", [
+            "§d§l• §6眩晕兽§d：仅生成于§6锡卡树林、覆雪针叶林、红杉密林、加拿大地盾、黑树针叶林、垂枝桦林§d群系",
+            "§6冷杉树林、红杉林、柳杉树林、雪松灌木林、静谧针叶林、风蚀柳杉林§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:coat_of_arms_spawn_egg", [
+            "§d§l• §6致命外衣§d：仅生成于§6河沼、柏木沼泽、柏木湿地、白色红树林草沼§d群系",
+            "§6湖沼、真菌洼沼、草本沼泽、竹林湿地§d群系 §7· 仅夜晚"
+        ]],
+        ["creaturefeature:minedflayer_spawn_egg", [
+            "§d§l• §6剥离怪§d：极度稀有地生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系",
+            "§7· 全天 §8§o末地主岛不生成 · 仅外岛环带（距中心 512–4096 格）"
+        ]],
+        ["creaturefeature:mockingbird_spawn_egg", [
+            "§d§l• §6嘲鸫§d：仅生成于§6覆雪针叶林、破碎冰川、绯红苔原、苔原、积雪雪坡、雪顶红岩山峰§d群系 §7· 仅白天"
+        ]],
+        ["creaturefeature:pathogen_spawn_egg", [
+            "§d§l• §6核原体§d：§f由被感染的亡灵死亡后转化（仅温带主世界）"
+        ]],
+        ["creaturefeature:blossom_spawn_egg", [
+            "§d§l• §6花灵§d：仅生成于§6蓝花楹丛林、柱峦丛林、热带雨林、桉树林§d群系",
+            "§6雨林、稀疏雨林、热带森林、稀疏桃花心森林、热带盆地§d群系 §7· 仅白天"
+        ]],
+        ["creaturefeature:saint_solis_spawn_egg", [
+            "§d§l• §6灼星兽§d：仅生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系 §7· 全天"
+        ]],
+        ["creaturefeature:stained_glass_spawn_egg", [
+            "§d§l• §6彩璃魔§d：地表§6莫哈韦沙漠、风袭沙漠、红岩山谷、短叶丝兰沙漠、巨人柱沙漠§d·仅白天",
+            "§6层蚀沙漠、繁花沙丘、生机沙丘、焦草丘陵§d·仅白天",
+            "§6虹晶洞穴、水晶峡谷、粉红盐洞§d·全天"
+        ]],
+        ["creaturefeature:dreamweaver_spawn_egg", [
+            "§d§l• §6织梦蛛§d：少量生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系",
+            "§7· 全天 §8§o末地主岛不生成 · 仅外岛环带（距中心 512–4096 格）"
+        ]],
+        ["creaturefeature:fisheye_spawn_egg", [
+            "§d§l• §6鱼眼怪§d：少量生成于§6末地高地、末地内陆、末地小岛、末地荒岛、幽仪森林、颂黏石高地、诡异礁脉§d群系",
+            "§7· 全天 §8§o末地主岛不生成 · 仅外岛环带（距中心 512–4096 格）"
+        ]],
+        ["creaturefeature:runaway_spawn_egg", [
+            "§d§l• §6奔逃蟹§d：仅生成于§6热带海岸、繁茂石拱林、裸岩岸礁、白垩山崖§d群系 §7· 仅白天"
+        ]]
+    ];
+
+    CF_EGG_TIPS.forEach(function (tip) {
+        var lines = tip[1];
+        event.addAdvanced(tip[0], function (item, advanced, text) {
+            for (var i = 0; i < lines.length; i++) text.add(1 + i, lines[i]);
+            text.add(1 + lines.length, CF_LOCK_LINE);
+        });
+    });
+
+    // 火药头骨：刷怪笼触发，非自然生成，单独说明（不追加龙前锁提示）
+    event.addAdvanced("creaturefeature:powder_skull_spawn_egg", function (item, advanced, text) {
+        text.add(1, "§d§l• §6火药头骨§d：击败末影龙后，仅当§6下界§d的刷怪笼生成生物时极小概率出现")
+    });
+});
+
+// ===== Rotten Creatures：自然生成群系（群系名以 VEFC 汉化包为准）=====
+ItemEvents.tooltip(event => {
+    var RC_EGG_TIPS = [
+        ["rottencreatures:burned_spawn_egg", [
+            "§d§l• §6馀烬僵尸§d：仅生成于§6下界荒地§d群系 §7· 全天"
+        ]],
+        ["rottencreatures:frostbitten_spawn_egg", [
+            "§d§l• §6霜咬僵尸§d：仅生成于§6积雪的针叶林、积雪的平原、积雪山坡、冰蚀北境、覆雪针叶林§d群系",
+            "§6寒冷北方针叶林、冰封苔原、尖冰之地、冰刺之地§d群系 §7· 仅夜晚"
+        ]],
+        ["rottencreatures:glacial_hunter_spawn_egg", [
+            "§d§l• §6冰川猎手§d：仅生成于§6积雪的针叶林、积雪的平原、积雪山坡、冰蚀北境、覆雪针叶林§d群系",
+            "§6寒冷北方针叶林、冰封苔原、尖冰之地、冰刺之地§d群系 §7· 仅夜晚"
+        ]],
+        ["rottencreatures:swampy_spawn_egg", [
+            "§d§l• §6沼泽僵尸§d：仅生成于§6沼泽、红树林沼泽、草本沼泽、紫藤树林、竹林湿地、热带盆地§d群系",
+            "§6湖沼、原始湖沼、洼沼、草沼§d群系 §7· 仅夜晚",
+            "§d§l• §c会携带苍蝇：打开物品栏后逐只左键点掉（每只 3 下）"
+        ]],
+        ["rottencreatures:undead_miner_spawn_egg", [
+            "§d§l• §6不死矿工§d：仅生成于§6主世界地下（Y≤63）§d，需黑暗且上方无天空直射 §7· 全天",
+            "§d§l• §c会携带苍蝇：打开物品栏后逐只左键点掉（每只 3 下）"
+        ]],
+        ["rottencreatures:mummy_spawn_egg", [
+            "§d§l• §6木乃伊僵尸§d：仅生成于§6沙漠、莫哈韦沙漠、崎岖恶地、短叶丝兰沙漠、巨人柱沙漠、内陆沙漠§d群系 §7· 仅夜晚",
+            "§d§l• §c会携带苍蝇：打开物品栏后逐只左键点掉（每只 3 下）"
+        ]],
+        ["rottencreatures:dead_beard_spawn_egg", [
+            "§d§l• §6死胡子船长§d：仅生成于§6沙滩、积雪的沙滩、热带海岸、玄武岩岩障、英安岩海岸、彩虹沙滩§d群系",
+            "§6沙砾滩、沙草滩、岩石海岸§d群系 §7· 仅夜晚"
+        ]],
+        ["rottencreatures:immortal_spawn_egg", [
+            "§d§l• §6不朽者§d：仅在§6主世界雷雨时§d以极低概率自然生成"
+        ]],
+        ["rottencreatures:hunter_wolf_spawn_egg", [
+            "§d§l• §6冰川猎手的驯狼§d：随§6冰川猎手§d一同生成（30% 概率）"
+        ]],
+        ["rottencreatures:scarab_spawn_egg", [
+            "§d§l• §6圣甲虫§d：由§6木乃伊僵尸§d召唤"
+        ]],
+        ["rottencreatures:zombie_lackey_spawn_egg", [
+            "§d§l• §6僵尸仆从§d：由§6死胡子船长§d召唤"
+        ]],
+        ["rottencreatures:skeleton_lackey_spawn_egg", [
+            "§d§l• §6骷髅仆从§d：由§6死胡子船长§d召唤"
+        ]],
+        ["rottencreatures:zap_spawn_egg", [
+            "§d§l• §6震颤者§d：由§6不朽者§d转化僵尸生成"
+        ]]
+    ];
+
+    RC_EGG_TIPS.forEach(function (tip) {
+        var lines = tip[1];
+        event.addAdvanced(tip[0], function (item, advanced, text) {
+            for (var i = 0; i < lines.length; i++) text.add(1 + i, lines[i]);
+        });
+    });
+});
+
+// ============================================================
+// Alex's Mobs 刷怪蛋 tooltip
+// 数据来自 config/alexsmobs/*.json，修改生成配置后需同步本段
+// ============================================================
+var AM_EGG_TIPS = [
+    ["alexsmobs:spawn_egg_alligator_snapping_turtle", [
+        "§d§l• §6大鳄龟§d：生成于§6沼泽类、真菌洼沼、柏木沼泽§d",
+    ]],
+    ["alexsmobs:spawn_egg_anaconda", [
+        "§d§l• §6森蚺§d：生成于§6沼泽类、红树林沼泽、真菌洼沼、柏木沼泽、热带森林、雨林§d",
+    ]],
+    ["alexsmobs:spawn_egg_anteater", [
+        "§d§l• §6食蚁兽§d：生成于§6丛林类、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_bald_eagle", [
+        "§d§l• §6白头海雕§d：生成于§6丘陵类+针叶类、雪林、风袭森林、繁花山丘、繁花山脊、繁花原野、绒球葱灌丛地§d",
+        "§6红岩山谷、红岩山峰、柳杉树林、天际山谷、樱花柳杉林、积雪雪坡、薰衣草原野等§d",
+    ]],
+    ["alexsmobs:spawn_egg_banana_slug", [
+        "§d§l• §6香蕉蛞蝓§d：生成于§6原始松木针叶林、原始云杉针叶林、针叶林类+茂密类+稀有群系、高原森林、温带树林、静谧针叶林、柳杉树林§d",
+        "§6天际山谷、花草地、红杉林、冷杉树林、雪松灌木林、枫木森林§d",
+    ]],
+    ["alexsmobs:spawn_egg_bison", [
+        "§d§l• §6野牛§d：生成于§6平原类、草甸、三叶草平原、草原、温带树林、花草地、大草原§d",
+        "§6苔原、绯红苔原、灌木林、高原森林、旱地、繁花原野§d",
+    ]],
+    ["alexsmobs:spawn_egg_blobfish", [
+        "§d§l• §6水滴鱼§d：生成于§6深海类、锆蓝深海§d",
+    ]],
+    ["alexsmobs:spawn_egg_blue_jay", [
+        "§d§l• §6冠蓝鸦§d：生成于§6至高木森林、哭泣女巫之森、黑森林§d",
+    ]],
+    ["alexsmobs:spawn_egg_bone_serpent", [
+        "§d§l• §6骨蟒§d：生成于§6下界类、南瓜牧场§d",
+    ]],
+    ["alexsmobs:spawn_egg_bunfungus", [
+        "§d§l• §6蘑菇兔§d：生成于§6蘑菇岛§d",
+    ]],
+    ["alexsmobs:spawn_egg_cachalot_whale", [
+        "§d§l• §6抹香鲸§d：生成于§6海洋类+寒冷类、温水海洋、深海、温水深海、渊海陷窟、锆蓝深海§d",
+    ]],
+    ["alexsmobs:spawn_egg_caiman", [
+        "§d§l• §6凯门鳄§d：生成于§6红树林沼泽、热带盆地、雨林§d",
+    ]],
+    ["alexsmobs:spawn_egg_capuchin_monkey", [
+        "§d§l• §6卷尾猴§d：生成于§6丛林类、红树林沼泽、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_catfish", [
+        "§d§l• §6鲶鱼§d：生成于§6沼泽类、河流类、真菌洼沼、柏木沼泽、泥泞河流、热带盆地§d",
+    ]],
+    ["alexsmobs:spawn_egg_centipede", [
+        "§d§l• §6洞穴蜈蚣§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_cockroach", [
+        "§d§l• §6蟑螂§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_comb_jelly", [
+        "§d§l• §6栉水母§d：生成于§6冻洋、封冻深海、渊海陷窟、裸岩岸礁§d",
+    ]],
+    ["alexsmobs:spawn_egg_cosmaw", [
+        "§d§l• §6宙游鲟§d：生成于§6末地类§d",
+    ]],
+    ["alexsmobs:spawn_egg_cosmic_cod", [
+        "§d§l• §6宇宙鳕鱼§d：生成于§6末地类、幽仪森林§d",
+    ]],
+    ["alexsmobs:spawn_egg_crimson_mosquito", [
+        "§d§l• §6绯红蚊子§d：生成于§6绯红森林、炼狱之地、南瓜牧场、蕈毒灌丛带、红石深渊§d",
+    ]],
+    ["alexsmobs:spawn_egg_crocodile", [
+        "§d§l• §6鳄鱼§d：生成于§6沼泽类、红树林沼泽、河流类、热带海岸、真菌洼沼、柏木沼泽、泥泞河流§d",
+        "§6热带盆地§d",
+    ]],
+    ["alexsmobs:spawn_egg_crow", [
+        "§d§l• §6乌鸦§d：生成于§6至高木森林、哭泣女巫之森、黑森林§d",
+    ]],
+    ["alexsmobs:spawn_egg_devils_hole_pupfish", [
+        "§d§l• §6魔鳉§d：生成于§6莫哈韦沙漠§d",
+    ]],
+    ["alexsmobs:spawn_egg_dropbear", [
+        "§d§l• §6悬熊§d：生成于§6下界荒地、黑树针叶林§d",
+    ]],
+    ["alexsmobs:spawn_egg_elephant", [
+        "§d§l• §6大象§d：生成于§6热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原、猴面包热带草原§d",
+        "§6短叶丝兰沙漠、灌木地、繁花沙丘§d",
+    ]],
+    ["alexsmobs:spawn_egg_emu", [
+        "§d§l• §6鸸鹋§d：生成于§6恶地类、热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原§d",
+        "§6猴面包热带草原、短叶丝兰沙漠、红岩山峰、红岩山谷、白崖、白垩山崖、繁花沙丘§d",
+    ]],
+    ["alexsmobs:spawn_egg_endergrade", [
+        "§d§l• §6末影缓步兽§d：生成于§6末地类、幽仪森林、诡异礁脉§d",
+    ]],
+    ["alexsmobs:spawn_egg_enderiophage", [
+        "§d§l• §6末影噬菌体§d：生成于§6末地类、幽仪森林、诡异礁脉§d",
+    ]],
+    ["alexsmobs:spawn_egg_farseer", [
+        "§d§l• §6瞻远者§d：生成于§6远古三角洲、具生荧菇洞穴、红石洞穴、焦热洞穴、地衣洞穴、水晶峡谷、粉红盐洞§d",
+    ]],
+    ["alexsmobs:spawn_egg_flutter", [
+        "§d§l• §6花飘飘§d：生成于§6繁茂洞穴、繁花原野、绒球葱灌丛地§d",
+    ]],
+    ["alexsmobs:spawn_egg_fly", [
+        "§d§l• §6苍蝇§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_flying_fish", [
+        "§d§l• §6飞鱼§d：生成于§6暖水海洋、温水海洋§d",
+    ]],
+    ["alexsmobs:spawn_egg_frilled_shark", [
+        "§d§l• §6皱鳃鲨§d：生成于§6深海类、锆蓝深海§d",
+    ]],
+    ["alexsmobs:spawn_egg_froststalker", [
+        "§d§l• §6寒霜潜伏者§d：生成于§6冰刺之地、冰封山峰、雪顶红岩山峰、积雪雪坡、绯红苔原§d",
+    ]],
+    ["alexsmobs:spawn_egg_gazelle", [
+        "§d§l• §6瞪羚§d：生成于§6热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原、猴面包热带草原§d",
+        "§6短叶丝兰沙漠、灌木地、繁花沙丘§d",
+    ]],
+    ["alexsmobs:spawn_egg_gelada_monkey", [
+        "§d§l• §6狮尾狒狒§d：生成于§6平原类+高原类、高地原野、繁花山丘、灌木林、干燥疏灌丛平原、高原森林、旱地§d",
+        "§6三叶草平原、繁花原野§d",
+    ]],
+    ["alexsmobs:spawn_egg_giant_squid", [
+        "§d§l• §6大王乌贼§d：生成于§6深海类、锆蓝深海§d",
+    ]],
+    ["alexsmobs:spawn_egg_gorilla", [
+        "§d§l• §6大猩猩§d：生成于§6丛林类、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_grizzly_bear", [
+        "§d§l• §6灰熊§d：生成于§6森林类、针叶林类、静谧针叶林、温带树林、繁花原野、绒球葱灌丛地、薰衣草原野§d",
+        "§6槿紫丘陵、哭泣女巫之森、遗忘之森、樱花柳杉林、樱花森林、樱花白桦林、樱木树林等§d",
+    ]],
+    ["alexsmobs:spawn_egg_guster", [
+        "§d§l• §6沙风怪§d：生成于§6炎热类+干旱类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、巨人柱沙漠、莫哈韦沙漠§d",
+        "§6橡木热带草原、猴面包热带草原、红石洞穴、粉红盐洞§d",
+    ]],
+    ["alexsmobs:spawn_egg_hammerhead_shark", [
+        "§d§l• §6锤头鲨§d：生成于§6海洋类+炎热类、裸岩岸礁§d",
+    ]],
+    ["alexsmobs:spawn_egg_hummingbird", [
+        "§d§l• §6蜂鸟§d：生成于§6繁花森林、向日葵平原、丛林类、草甸、繁花原野、绒球葱灌丛地、薰衣草原野§d",
+        "§6槿紫丘陵、樱花柳杉林、樱花森林、樱花白桦林、樱木树林、热带森林、雨林等§d",
+    ]],
+    ["alexsmobs:spawn_egg_jerboa", [
+        "§d§l• §6跳鼠§d：生成于§6干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘、巨人柱沙漠§d",
+        "§6莫哈韦沙漠、层蚀沙漠§d",
+    ]],
+    ["alexsmobs:spawn_egg_kangaroo", [
+        "§d§l• §6袋鼠§d：生成于§6恶地类、热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原§d",
+        "§6猴面包热带草原、短叶丝兰沙漠、红岩山峰、红岩山谷、白崖、白垩山崖、繁花沙丘§d",
+    ]],
+    ["alexsmobs:spawn_egg_komodo_dragon", [
+        "§d§l• §6科莫多巨蜥§d：生成于§6丛林类、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_laviathan", [
+        "§d§l• §6炽岩§d：生成于§6下界类§d",
+    ]],
+    ["alexsmobs:spawn_egg_leafcutter_ant", [
+        "§d§l• §6切叶蚁§d：生成于§6丛林类、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_lobster", [
+        "§d§l• §6龙虾§d：生成于§6暖水海洋§d",
+    ]],
+    ["alexsmobs:spawn_egg_maned_wolf", [
+        "§d§l• §6鬃狼§d：生成于§6热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原、猴面包热带草原§d",
+        "§6短叶丝兰沙漠、灌木地§d",
+    ]],
+    ["alexsmobs:spawn_egg_mantis_shrimp", [
+        "§d§l• §6螳螂虾§d：生成于§6红树林沼泽、白崖、热带海岸、彩虹沙滩、暖水海洋、温水海洋§d",
+    ]],
+    ["alexsmobs:spawn_egg_mimic_octopus", [
+        "§d§l• §6拟态章鱼§d：生成于§6炎热类+海洋类、裸岩岸礁§d",
+    ]],
+    ["alexsmobs:spawn_egg_mimicube", [
+        "§d§l• §6复刻怪§d：生成于§6末地类、幽仪森林§d",
+    ]],
+    ["alexsmobs:spawn_egg_moose", [
+        "§d§l• §6驼鹿§d：生成于§6积雪类+荒地类、积雪类+针叶林类、冷杉树林、积雪雪坡、苔原、静谧针叶林、温带树林§d",
+        "§6绯红苔原、雪顶红岩山峰、覆雪针叶林§d",
+    ]],
+    ["alexsmobs:spawn_egg_mudskipper", [
+        "§d§l• §6弹涂鱼§d：生成于§6红树林沼泽、热带海岸§d",
+    ]],
+    ["alexsmobs:spawn_egg_mungus", [
+        "§d§l• §6蘑菇君§d：生成于§6蘑菇岛§d",
+    ]],
+    ["alexsmobs:spawn_egg_murmur", [
+        "§d§l• §6轻语灵§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_orca", [
+        "§d§l• §6虎鲸§d：生成于§6海洋类+寒冷类、锆蓝深海§d",
+    ]],
+    ["alexsmobs:spawn_egg_platypus", [
+        "§d§l• §6鸭嘴兽§d：生成于§6河流类、泥泞河流§d",
+    ]],
+    ["alexsmobs:spawn_egg_potoo", [
+        "§d§l• §6林鸱§d：生成于§6黑森林、遗忘之森§d",
+    ]],
+    ["alexsmobs:spawn_egg_raccoon", [
+        "§d§l• §6浣熊§d：生成于§6森林类、平原类、针叶林类、静谧针叶林、温带树林、冷杉树林、垂枝桦林§d",
+        "§6繁花原野、绒球葱灌丛地、薰衣草原野、槿紫丘陵、哭泣女巫之森、遗忘之森、樱花柳杉林等§d",
+    ]],
+    ["alexsmobs:spawn_egg_rain_frog", [
+        "§d§l• §6雨蛙§d：生成于§6干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘、巨人柱沙漠§d",
+        "§6莫哈韦沙漠、层蚀沙漠§d",
+    ]],
+    ["alexsmobs:spawn_egg_rattlesnake", [
+        "§d§l• §6响尾蛇§d：生成于§6恶地类、干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘§d",
+        "§6巨人柱沙漠、莫哈韦沙漠、层蚀沙漠、红岩山峰、白崖、白垩山崖§d",
+    ]],
+    ["alexsmobs:spawn_egg_rhinoceros", [
+        "§d§l• §6犀牛§d：生成于§6热带草原类、干旱山地、高原森林、灌木林、三叶草平原、橡木热带草原、猴面包热带草原§d",
+        "§6短叶丝兰沙漠、灌木地、繁花沙丘§d",
+    ]],
+    ["alexsmobs:spawn_egg_roadrunner", [
+        "§d§l• §6走鹃§d：生成于§6恶地类、干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘§d",
+        "§6巨人柱沙漠、莫哈韦沙漠、层蚀沙漠、红岩山峰、白崖、白垩山崖§d",
+    ]],
+    ["alexsmobs:spawn_egg_rocky_roller", [
+        "§d§l• §6岩磙兽§d：生成于§6溶洞、远古三角洲、地衣洞穴§d",
+    ]],
+    ["alexsmobs:spawn_egg_seagull", [
+        "§d§l• §6海鸥§d：生成于§6沙滩类、峭壁花园、裸岩岸礁、繁茂石拱林、白垩山崖、白崖、热带海岸§d",
+        "§6石岸§d",
+    ]],
+    ["alexsmobs:spawn_egg_seal", [
+        "§d§l• §6海豹§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_shoebill", [
+        "§d§l• §6鲸头鹳§d：生成于§6沼泽类、真菌洼沼、柏木沼泽§d",
+    ]],
+    ["alexsmobs:spawn_egg_skelewag", [
+        "§d§l• §6骷髅剑鱼§d：生成于§6深海类、裸岩岸礁§d",
+    ]],
+    ["alexsmobs:spawn_egg_skreecher", [
+        "§d§l• §6贱叫怪§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_skunk", [
+        "§d§l• §6臭鼬§d：生成于§6森林类、冷杉树林、垂枝桦林、繁花原野、绒球葱灌丛地、薰衣草原野、槿紫丘陵§d",
+        "§6哭泣女巫之森、遗忘之森、樱花柳杉林、樱花森林、樱花白桦林、樱木树林、高地原野等§d",
+    ]],
+    ["alexsmobs:spawn_egg_snow_leopard", [
+        "§d§l• §6雪豹§d：生成于§6积雪类、积雪山坡、冰封山峰、尖峭山峰、雪顶红岩山峰、积雪雪坡、绯红苔原§d",
+        "§6冷杉树林§d",
+    ]],
+    ["alexsmobs:spawn_egg_soul_vulture", [
+        "§d§l• §6灵魂鹫§d：生成于§6灵魂沙峡谷、蕈毒灌丛带、枯竭泥沼、南瓜牧场§d",
+    ]],
+    ["alexsmobs:spawn_egg_spectre", [
+        "§d§l• §6灵翼§d：生成于§6末地类、诡异礁脉§d",
+    ]],
+    ["alexsmobs:spawn_egg_straddler", [
+        "§d§l• §6跨座兽§d：生成于§6玄武岩三角洲、红石深渊、黑冰冰川、炼狱之地、蕈毒灌丛带、南瓜牧场§d",
+    ]],
+    ["alexsmobs:spawn_egg_stradpole", [
+        "§d§l• §6跨座蝌蚪§d：生成于§6玄武岩三角洲、红石深渊、黑冰冰川、炼狱之地、蕈毒灌丛带、南瓜牧场§d",
+    ]],
+    ["alexsmobs:spawn_egg_sugar_glider", [
+        "§d§l• §6蜜袋鼯§d：生成于§6桦木森林、原始桦木森林、白垩山崖、白崖§d",
+    ]],
+    ["alexsmobs:spawn_egg_sunbird", [
+        "§d§l• §6曦鹤§d：生成于§6山地类、积雪山坡、冰封山峰、尖峭山峰、繁花原野、绒球葱灌丛地、峭壁花园§d",
+        "§6高地原野、红岩山峰、干旱山地、余烬树林、柳杉树林、天际山谷、樱花柳杉林等§d",
+    ]],
+    ["alexsmobs:spawn_egg_tarantula_hawk", [
+        "§d§l• §6沙漠蛛蜂§d：生成于§6干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘、巨人柱沙漠§d",
+        "§6莫哈韦沙漠、层蚀沙漠§d",
+    ]],
+    ["alexsmobs:spawn_egg_tasmanian_devil", [
+        "§d§l• §6袋獾§d：生成于§6稀疏丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_terrapin", [
+        "§d§l• §6水龟§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_tiger", [
+        "§d§l• §6老虎§d：生成于§6竹林、竹树林、竹林湿地、樱花树林、樱花森林、樱花柳杉林、樱花白桦林§d",
+        "§6樱木树林、热带森林、雨林、冷杉树林、绯红苔原§d",
+    ]],
+    ["alexsmobs:spawn_egg_toucan", [
+        "§d§l• §6巨嘴鸟§d：生成于§6丛林类、热带森林、雨林、蓝花楹丛林§d",
+    ]],
+    ["alexsmobs:spawn_egg_triops", [
+        "§d§l• §6鲎虫§d：生成于§6干旱类+炎热类+沙地类、阿塔卡玛旱地、焦草丘陵、红岩山谷、短叶丝兰沙漠、繁花沙丘、巨人柱沙漠§d",
+        "§6莫哈韦沙漠、层蚀沙漠§d",
+    ]],
+    ["alexsmobs:spawn_egg_tusklin", [
+        "§d§l• §6獠牙兽§d：生成于§6积雪类、冰刺之地、苔原、雪顶红岩山峰、积雪雪坡、绯红苔原§d",
+    ]],
+    ["alexsmobs:spawn_egg_underminer", [
+        "§d§l• §6地底矿工§d：生成于§6远古三角洲、地衣洞穴、红石洞穴、粉红盐洞、具生荧菇洞穴、焦热洞穴、虹晶洞穴§d",
+        "§6水晶峡谷§d",
+    ]],
+    ["alexsmobs:spawn_egg_void_worm", [
+        "§d§l• §6虚空蠕虫§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_warped_mosco", [
+        "§d§l• §6诡异蚊鬼§d：§7无自然生成§d",
+    ]],
+    ["alexsmobs:spawn_egg_warped_toad", [
+        "§d§l• §6诡异蟾蜍§d：生成于§6诡异森林、炼狱之地、蕈毒灌丛带、闪熠草甸§d",
+    ]],
+]
+
+ItemEvents.tooltip(event => {
+    AM_EGG_TIPS.forEach(function (tip) {
+        event.add(tip[0], tip[1])
+    })
+})

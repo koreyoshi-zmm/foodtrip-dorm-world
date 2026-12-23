@@ -1,0 +1,600 @@
+
+{
+	"content": {
+
+		  "metal_obj_spongekin_slice": {
+    "type": "item",
+    "content": "bountifulfares:spongekin_slice",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_seanut": {
+    "type": "item",
+    "content": "jellyfishing:seanut",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_sea_grape": {
+    "type": "item",
+    "content": "oceanic_delight:sea_grape",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_ice_lily": {
+    "type": "item",
+    "content": "deeperdarker:ice_lily",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_sculk_sensor_tendril": {
+    "type": "item",
+    "content": "silentsdelight:sculk_sensor_tendril",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_sculk_mint": {
+    "type": "item",
+    "content": "ltc2:sculk_mint",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_bloom_berries": {
+    "type": "item",
+    "content": "deeperdarker:bloom_berries",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_gloomy_cactus": {
+    "type": "item",
+    "content": "deeperdarker:gloomy_cactus",
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 100
+  },
+  "metal_obj_mendosteen_pod": {
+    "type": "item",
+    "content": "ars_nouveau:mendosteen_pod",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_bastion_pod": {
+    "type": "item",
+    "content": "ars_nouveau:bastion_pod",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_frostaya_pod": {
+    "type": "item",
+    "content": "ars_nouveau:frostaya_pod",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_bombegranate_pod": {
+    "type": "item",
+    "content": "ars_nouveau:bombegranate_pod",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_udumbara_flower": {
+    "type": "item",
+    "content": "youkaisfeasts:udumbara_flower",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_bomb_flower_item": {
+    "type": "item",
+    "content": "terramity:bomb_flower_item",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_thunder_fruit": {
+    "type": "item",
+    "content": "delighto_flight:thunder_fruit",
+    
+    "amount": {
+      "min": 4,
+      "max": 64
+    },
+    "unitWorth": 200
+  },
+  "metal_obj_blue_scale_fungus": {
+  "type": "item",
+  "content": "netherexp:blue_scale_fungus",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_red_scale_fungus": {
+  "type": "item",
+  "content": "netherexp:red_scale_fungus",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_warped_grape": {
+  "type": "item",
+  "content": "nethervinery:warped_grape",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_crimson_grape": {
+  "type": "item",
+  "content": "nethervinery:crimson_grape",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_poisonous_fruit": {
+  "type": "item",
+  "content": "kaleidoscope_nether:poisonous_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_crimson_fruit": {
+  "type": "item",
+  "content": "kaleidoscope_nether:crimson_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_pomegranate": {
+  "type": "item",
+  "content": "collectorsreap:pomegranate",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_soul_pepper": {
+  "type": "item",
+  "content": "kaleidoscope_nether:soul_pepper",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_mushgloom": {
+  "type": "item",
+  "content": "twilightforest:mushgloom",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_illage_lime": {
+  "type": "item",
+  "content": "ltc2:illage_lime",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_torchberries": {
+  "type": "item",
+  "content": "twilightforest:torchberries",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_underbeans": {
+  "type": "item",
+  "content": "undergarden:underbeans",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_gloomgourd_slice": {
+  "type": "item",
+  "content": "undergardendelight:gloomgourd_slice",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_droopvine_item": {
+  "type": "item",
+  "content": "undergarden:droopvine_item",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_shimmerpearl": {
+  "type": "item",
+  "content": "undergardendelight:shimmerpearl",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_blisterberry": {
+  "type": "item",
+  "content": "undergarden:blisterberry",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_mogmoss": {
+  "type": "item",
+  "content": "undergarden:mogmoss",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_pitaya": {
+  "type": "item",
+  "content": "nethers_exoticism:pitaya",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_bullet_pepper": {
+  "type": "item",
+  "content": "mynethersdelight:bullet_pepper",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_hanging_earlight_fruit": {
+  "type": "item",
+  "content": "regions_unexplored:hanging_earlight_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_sorrowsquash": {
+  "type": "item",
+  "content": "netherexp:sorrowsquash",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_soul_berries": {
+  "type": "item",
+  "content": "makit_better:soul_berries",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_glitterkelp": {
+  "type": "item",
+  "content": "undergarden:glitterkelp",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_ditchbulb": {
+  "type": "item",
+  "content": "undergarden:ditchbulb",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_cerebrage": {
+  "type": "item",
+  "content": "netherexp:cerebrage",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_volcanic_mustard": {
+  "type": "item",
+  "content": "ltc2:volcanic_mustard",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_ramboutan": {
+  "type": "item",
+  "content": "nethers_exoticism:ramboutan",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_bouddha_s_hand": {
+  "type": "item",
+  "content": "nethers_exoticism:bouddha_s_hand",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_kiwano": {
+  "type": "item",
+  "content": "nethers_exoticism:kiwano",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_warped_fruit": {
+  "type": "item",
+  "content": "kaleidoscope_nether:warped_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_stygian_pomegranate": {
+  "type": "item",
+  "content": "collectorsreap:stygian_pomegranate",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 400
+},
+"metal_obj_jaboticaba": {
+  "type": "item",
+  "content": "nethers_exoticism:jaboticaba",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 100
+},
+"metal_obj_coffee_beans": {
+  "type": "item",
+  "content": "farmersrespite:coffee_beans",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 200
+},
+"metal_obj_chorus_fruit": {
+  "type": "item",
+  "content": "minecraft:chorus_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_warped_moss": {
+  "type": "item",
+  "content": "unusualend:warped_moss",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_small_warped_squash": {
+  "type": "item",
+  "content": "unusualend:small_warped_squash",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_chorus_cane_flower": {
+  "type": "item",
+  "content": "unusualend:chorus_cane_flower",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_warped_berries": {
+  "type": "item",
+  "content": "unusualend:warped_berries",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_bolloom_fruit": {
+  "type": "item",
+  "content": "endergetic:bolloom_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_starcloud_bulbs": {
+  "type": "item",
+  "content": "exquisito:starcloud_bulbs",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_midnight_berries": {
+  "type": "item",
+  "content": "exquisito:midnight_berries",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_infected_chorus_fruit": {
+  "type": "item",
+  "content": "legendary_monsters:infected_chorus_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_elmond": {
+  "type": "item",
+  "content": "exquisito:elmond",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_ethereal_saffron": {
+  "type": "item",
+  "content": "endersdelight:ethereal_saffron",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_voidpepper": {
+  "type": "item",
+  "content": "endersdelight:voidpepper",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_amberveil": {
+  "type": "item",
+  "content": "endersdelight:amberveil",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_azure_berries": {
+  "type": "item",
+  "content": "enlightened_end:azure_berries",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_elevibloom": {
+  "type": "item",
+  "content": "enlightened_end:elevibloom",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_frost_fruit": {
+  "type": "item",
+  "content": "enlightened_end:frost_fruit",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+},
+"metal_obj_glow_gourd_slice": {
+  "type": "item",
+  "content": "enlightened_end:glow_gourd_slice",
+  "amount": {
+    "min": 4,
+    "max": 64
+  },
+  "unitWorth": 150
+}
+
+	}
+
+}

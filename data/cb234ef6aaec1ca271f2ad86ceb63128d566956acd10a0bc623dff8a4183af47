@@ -1,0 +1,15 @@
+[Unit]
+Description=Food Trip campus Minecraft ingress
+After=network-online.target nftables.service
+Wants=network-online.target
+ConditionPathExists=/etc/foodtrip-campus.nft
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/nft -f /etc/foodtrip-campus.nft
+ExecReload=/usr/sbin/nft -f /etc/foodtrip-campus.nft
+ExecStop=-/usr/sbin/nft delete table ip foodtrip_campus
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

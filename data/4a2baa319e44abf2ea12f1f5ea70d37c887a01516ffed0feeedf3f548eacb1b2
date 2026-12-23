@@ -1,0 +1,12 @@
+{
+  "type": "mutated_items:item_mutation",
+  "ingredients": [
+    {
+      "item": "enigmaticdelicacy:astral_leaves"
+    }
+  ],
+  "output": {
+    "item": "toward_deeper_abyss:astral_flower",
+    "count": 1
+  }
+}

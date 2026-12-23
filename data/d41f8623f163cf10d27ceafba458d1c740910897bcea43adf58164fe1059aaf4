@@ -1,0 +1,2683 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight"
+	group: "5D0E5C1B9C47EF62"
+	icon: "twilightforest:raw_venison"
+	id: "542B38D86C8137E0"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f暮色森林食材树·昆虫"
+				"&7获取：&f砧板&7+&f小刀&7切割昆虫(萤火虫/蝉/月光蠕虫)，得2个。"
+			]
+			id: "098041E4BD38ABE5"
+			rewards: [{
+				id: "27B3C524F5685120"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·昆虫"
+			tasks: [{
+				id: "6919C5AE95454690"
+				item: "twilightdelight:raw_insect"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["098041E4BD38ABE5"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "785EDA736362ADE2"
+			rewards: [
+				{
+					id: "259F6249FB54E74C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "37331DEC0F1FB01C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炒制"
+			tasks: [{
+				id: "6086AEEBA7B68E13"
+				item: "twilightdelight:fried_insect"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["098041E4BD38ABE5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "69004FF8376114C3"
+			rewards: [
+				{
+					id: "32C1B4994C5EB936"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A81B2DD3D11EFB2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷制·寿司"
+			tasks: [{
+				id: "31B755C955C6D315"
+				item: "twilightdelight:insect_roll"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["098041E4BD38ABE5"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "635B391AE4008707"
+			rewards: [
+				{
+					id: "2B4F2146F2019741"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "19D0C66F339FA4B9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "4B89322AB9CB9D30"
+				item: "twilightdelight:twilight_salad"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["098041E4BD38ABE5"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "6066E44D49B31180"
+			rewards: [{
+				id: "31C75880ACDF13A3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "炒饭"
+			tasks: [{
+				id: "38A508078EEB9E14"
+				item: "twilightdelight:glowing_curry_rice"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["098041E4BD38ABE5"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "0F9CE500BE36BCFE"
+			rewards: [{
+				id: "7529FF65873897C7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "小吃"
+			tasks: [{
+				id: "15B7197B9B60CEBD"
+				item: "twilightdelight:deadbug_stick"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·火炬浆果"
+				"&7获取：采集&f火炬浆果&7植物掉落。"
+			]
+			id: "6693A1672D40DD65"
+			rewards: [{
+				id: "09CF1465D53E5F48"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·火炬浆果"
+			tasks: [{
+				id: "0B192AAAEA03DC34"
+				item: "twilightforest:torchberries"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5EAF7ADA8457CC77"
+			rewards: [
+				{
+					id: "704C717B87ED733F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6754589C0390AAE0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤串"
+			tasks: [{
+				id: "108E5208BB1768CE"
+				item: "twilightdelight:berry_stick"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "61D0109DD3398642"
+			rewards: [
+				{
+					id: "59FCE44255A01F65"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7C46AD901DBB9DAF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·蛋糕"
+			tasks: [{
+				id: "18639A66740B2281"
+				item: "twilightdelight:torchberry_cake"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "064D6198B208A3A3"
+			rewards: [
+				{
+					id: "35B5A2D15ABC97DE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "101DC8EB3C5FD8F7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品·果汁"
+			tasks: [{
+				id: "58ACE44A5243CC7C"
+				item: "twilightdelight:torchberry_juice"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "25DD70E7A24EBCB6"
+			rewards: [
+				{
+					id: "4FDC1E3FE79A07BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "66843094E929ADB3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "6361A8F14B88F3CD"
+				item: "twilightdelight:torchberry_pie"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F3366356B281541"
+			rewards: [
+				{
+					id: "57363106FE9122AE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D7611349418BCEC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰淇淋·混合"
+			tasks: [{
+				id: "29280385E6C48C03"
+				item: "twilightdelight:twilight_ice_cream"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "1807C878DBE1DB9D"
+			rewards: [{
+				id: "3A63943D362D9607"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "2AC5EB0917D904C8"
+				item: "twilightdelight:torchberry_cookie"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "3AC243D6A85F26C1"
+			rewards: [{
+				id: "7F6A24C7734A04CD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "5037605F9EA14E69"
+				item: "twilightdelight:torchberry_ice_cream"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6693A1672D40DD65"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "2B2AE0568827E2BC"
+			rewards: [{
+				id: "6CE0A5243BBD8A09"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "6FC98BB362B9A711"
+				item: "twilightdelight:torchberry_milkshake"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·活根"
+				"&7获取：在&f暮色森林&7采集活根。"
+			]
+			id: "3CC7541F0A9ACBF7"
+			rewards: [{
+				id: "02012CBA6DD75F08"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·活根"
+			tasks: [{
+				id: "7863E79719AA6313"
+				item: "twilightforest:liveroot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "1D980E5110A7E83E"
+			rewards: [
+				{
+					id: "5FABD94569BC38D9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "74658516A870D16B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炒饭"
+			tasks: [{
+				id: "2F39FACA862ED66F"
+				item: "twilightdelight:liveroot_pork_fried_rice"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "50658029657AAB9D"
+			rewards: [
+				{
+					id: "64E5A69A933C9AE3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2AECD7FDAA416C6D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "7D0B8F68C81201BF"
+				item: "twilightdelight:phytochemical_juice"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "3599913DB7D40A04"
+			rewards: [
+				{
+					id: "17FA8A1D21F505F8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "24A90C762358D696"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "05B31FD572CE1182"
+				item: "twilightdelight:thousand_plant_stew"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "0A04E6A25287BEA5"
+			rewards: [{
+				id: "11998574C8713C08"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "烘焙·蛋糕"
+			tasks: [{
+				id: "6DFDE1766E99EBFC"
+				item: "twilightdelight:phytochemical_cake"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5FAFE20062F63F5A"
+			rewards: [{
+				id: "3203E3F579C515C5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "冰淇淋"
+			tasks: [{
+				id: "63E4CCD27E15669F"
+				item: "twilightdelight:phytochemical_ice_cream"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3CC7541F0A9ACBF7"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "596E7F4DB2304015"
+			rewards: [{
+				id: "547D7A52E606C3CE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "4D9133F503BAF9FB"
+				item: "twilightdelight:phytochemical_milkshake"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·荧光蘑菇"
+				"&7获取：在&f暮色森林&7采集荧光蘑菇。"
+			]
+			id: "5521956849D411BA"
+			rewards: [{
+				id: "71BDAC9ED3FEBE27"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·荧光蘑菇"
+			tasks: [{
+				id: "3C6E7D88AF1BF70E"
+				item: "twilightforest:mushgloom"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5521956849D411BA"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "557EC7260E4B1F43"
+			rewards: [
+				{
+					id: "72A8E9364DB25E8B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1350460F474841B8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·荧光"
+			tasks: [{
+				id: "590E0B3FBCC6EDDB"
+				item: "twilightdelight:glowstew"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5521956849D411BA"]
+			description: ["&7获取：&f厨锅&r熬制&f棕色蘑菇&7+&f荧光蘑菇&7+&f洋葱&r获得。"]
+			id: "1DAA72DA2AFEA0D9"
+			rewards: [{
+				id: "5838FDA37E4A6437"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "4AA68CFA197396E3"
+				item: "twilightdelight:mushgloom_sauce"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·战斧牛头人"
+				"&7获取：手持&f钻石米诺陶战斧&7击杀牛头人/米诺菇(不灼烧)掉落。"
+			]
+			id: "7D5CBCE2B12A8120"
+			rewards: [{
+				id: "3805DF5BF4BB4200"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·战斧牛头人"
+			tasks: [{
+				id: "12E26FA6AF4A5FDB"
+				item: "twilightdelight:raw_tomahawk_smeak"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7D5CBCE2B12A8120"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "72FCFF6FA2A329ED"
+			rewards: [
+				{
+					id: "766419933F0B6D71"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "02DC085A46067ACE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烩肉"
+			tasks: [{
+				id: "1BE44246D6D99D75"
+				item: "twilightforest:meef_stroganoff"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7D5CBCE2B12A8120"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "4FBDB45A7152E988"
+			rewards: [{
+				id: "0DAE9352EC551785"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "战斧牛排"
+			tasks: [{
+				id: "64A97009546C3308"
+				item: "twilightdelight:grilled_tomahawk_smeak"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7D5CBCE2B12A8120"]
+			description: ["&f烹饪方式：&b熔炉/营火/烟熏炉&r烤制&r。"]
+			id: "6F72DA2EC90CC302"
+			rewards: [{
+				id: "6D13E56A0E286BFD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "料理"
+			tasks: [{
+				id: "35B08D432C7DFF33"
+				item: "twilightdelight:cooked_tomahawk_smeak"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·骑居蟹"
+				"&7获取：击杀&f骑居蟹&7掉落。"
+			]
+			id: "605ED4E7B57FB177"
+			rewards: [{
+				id: "0D489864832F8382"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·骑居蟹"
+			tasks: [{
+				id: "71FD87CC2DD87EE9"
+				item: {
+					Count: 1
+					id: "twilightdelight:helmet_crab_claw"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["605ED4E7B57FB177"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "677BFC5D6D6BB6F1"
+			rewards: [{
+				id: "4BD6C68796756941"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "蟹钳意面"
+			tasks: [{
+				id: "6D5C30A37DC63E69"
+				item: "twilightdelight:crab_claw_pasta"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["605ED4E7B57FB177"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "58CC9078046BE34A"
+			rewards: [{
+				id: "0912F474977D7359"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "填馅蟹钳"
+			tasks: [{
+				id: "36DD343E88BD3D5F"
+				item: "twilightdelight:stuffed_crab_claw"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["605ED4E7B57FB177"]
+			description: ["&f烹饪方式：&b熔炉/营火/烟熏炉&r烤制&r。"]
+			id: "5B1834902F3D588A"
+			rewards: [{
+				id: "71D219326925EF13"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "料理"
+			tasks: [{
+				id: "2ED8B739831BE584"
+				item: "twilightdelight:cooked_helmet_crab_claw"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·迷宫薄饼"
+				"&7获取：&f工作台&r合成&f小麦&7+&f牛奶&7+&f活根&r获得。"
+			]
+			id: "485DF845A2B73D53"
+			rewards: [{
+				id: "11EF32E7581685C0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·迷宫薄饼"
+			tasks: [{
+				id: "130A063BD7CD83E1"
+				item: "twilightforest:maze_wafer"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["485DF845A2B73D53"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "14208C1E1D51F07D"
+			rewards: [{
+				id: "0425ACF69EF8A799"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "巧克力薄饼"
+			tasks: [{
+				id: "24FBFF2B29C01720"
+				item: "twilightdelight:chocolate_wafer"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["485DF845A2B73D53"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "427DDE1F4368CC9B"
+			rewards: [{
+				id: "4255C6A47554C0B6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "史莱姆薄饼"
+			tasks: [{
+				id: "3EC2035ED57A2099"
+				item: "twilightdelight:slime_wafer"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·巨型睡莲"
+				"&7获取：&f在暮色森林的池塘中采集巨型睡莲&r获得。"
+			]
+			id: "6D4D5E7F2F864D19"
+			rewards: [{
+				id: "031B78621F3083E3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·巨型睡莲"
+			tasks: [{
+				id: "5AEA6CFE91CE8AD1"
+				item: "twilightforest:huge_lily_pad"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6D4D5E7F2F864D19"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "1A168CC1498B03C5"
+			rewards: [{
+				id: "4D6BD12335ACE3E9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "料理"
+			tasks: [{
+				id: "3507B98D9BEE23ED"
+				item: "twilightdelight:lily_chicken_block"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·荆棘玫瑰"
+				"&7获取：&f在暮色森林中采集荆棘玫瑰&r获得。"
+			]
+			id: "66B155680698A499"
+			rewards: [{
+				id: "7A9F626AEFFECA1E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·荆棘玫瑰"
+			tasks: [{
+				id: "6424B36235205F5C"
+				item: "twilightforest:thorn_rose"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["66B155680698A499"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "36E416119B3F242A"
+			rewards: [{
+				id: "4C4E826ED6152AED"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "08710946E920BD4D"
+				item: "twilightdelight:thorn_rose_tea"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·粗铁木"
+				"&7获取：&f砍伐暮色森林铁木树&r获得。"
+			]
+			id: "3586BC83A030FF98"
+			rewards: [{
+				id: "32AF6D1E3C3F4063"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·粗铁木"
+			tasks: [{
+				id: "4FDAB3B8936AD27E"
+				item: "twilightforest:raw_ironwood"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3586BC83A030FF98"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "1A9E79B56A0CE493"
+			rewards: [{
+				id: "7D49DF1A10B6A7F2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "377A787AE54D4C1D"
+				item: "twilightdelight:twilight_spring"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·牛头人"
+				"&7获取：击杀&f牛头人&7掉落，或切割米诺菇奖杯获得。"
+			]
+			id: "6CDFF2D72A0DA96F"
+			rewards: [{
+				id: "13408569C554BE91"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·牛头人"
+			tasks: [{
+				id: "533E2041EAD4B98D"
+				item: "twilightforest:raw_meef"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6CDFF2D72A0DA96F"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f牛头人&r获得。"]
+			id: "1B6FEAEC7921D1AC"
+			rewards: [{
+				id: "66E54B1D65284491"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "20685225C7AD0580"
+				item: "twilightdelight:raw_meef_slice"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1B6FEAEC7921D1AC"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "4158FBA633D72570"
+			rewards: [
+				{
+					id: "7FC26EEC4B815226"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "36692E18B491F7BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "惠灵顿"
+			tasks: [{
+				id: "05184A58284F88F7"
+				item: "twilightdelight:meef_wellington_block"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1B6FEAEC7921D1AC"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "516E1829B53B660C"
+			rewards: [
+				{
+					id: "58653102995AEE80"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "620F24077DA2688D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "卷制·卷饼"
+			tasks: [{
+				id: "6FADB0FFF96BBDF4"
+				item: "twilightdelight:meef_wrap"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1B6FEAEC7921D1AC"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "0EB8E5E49EF35167"
+			rewards: [
+				{
+					id: "7B0C42AFDCA05C37"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "44FCDE5D5A781618"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面"
+			tasks: [{
+				id: "129F70832464F615"
+				item: "twilightdelight:mushgloom_meef_pasta"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·娜迦"
+				"&7获取：击杀&f娜迦&7掉落(5~10个)，或切割娜迦奖杯获得。"
+			]
+			id: "54446C1FE0B50D1B"
+			rewards: [{
+				id: "215E81205FE2B5B4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·娜迦"
+			tasks: [{
+				id: "769AE10D5999815D"
+				item: "twilightdelight:raw_naga_meat"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["54446C1FE0B50D1B"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f娜迦&r获得。"]
+			id: "6C01B2898946D294"
+			rewards: [{
+				id: "7D40C7DA36B1ABDC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6C6EC85E90A9FE95"
+				item: "twilightforest:naga_scale"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["6C01B2898946D294"]
+			description: ["&f烹饪方式：&b怪物锅&r烹制。"]
+			id: "7D808DCCA750CDEF"
+			rewards: [
+				{
+					id: "7ABC4EC00F99C48D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "01BA27386C87BF0C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮"
+			tasks: [{
+				id: "424E26C1685A076D"
+				item: "dungeonsdelight:scaly_fiddlehead_risotto"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6C01B2898946D294"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切割&f娜迦鳞片&r获得。"]
+			id: "1AD9AF968FD62A7E"
+			rewards: [{
+				id: "73C8DF3BC96917F8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "小吃"
+			tasks: [{
+				id: "518B2A47D65AF59B"
+				item: "twilightdelight:naga_chip"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["54446C1FE0B50D1B"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f娜迦&r获得。"]
+			id: "0C5F215EFD8AB783"
+			rewards: [{
+				id: "7DB7C6235F00EC06"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5FA7745CA34B69FC"
+				item: "twilightdelight:raw_naga_piece"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0C5F215EFD8AB783"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "08973850E79B80D0"
+			rewards: [
+				{
+					id: "514F7F0005F911AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6FFE66531E0EC22E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖汤"
+			tasks: [{
+				id: "22EC28D400FEB64D"
+				item: "twilightdelight:naga_meatball_congee"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0C5F215EFD8AB783"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "03C75471673AD14B"
+			rewards: [
+				{
+					id: "6A08AD1668FD2BAB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4D60E5FC13A0097F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖菜"
+			tasks: [{
+				id: "080815AC30E75617"
+				item: "twilightdelight:naga_stew"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["54446C1FE0B50D1B"]
+			description: ["&7获取：将&f生娜迦肉&r烤制后切块。"]
+			id: "7B8301F6F04AF7BC"
+			rewards: [{
+				id: "1E091B4E4259355F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7A716CA7959EC9EB"
+				item: "twilightdelight:cooked_naga_piece"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7B8301F6F04AF7BC"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "21CD3F0A414117DA"
+			rewards: [
+				{
+					id: "70BBC28440990EC7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "76D252834EE61BE0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤串"
+			tasks: [{
+				id: "337D4677B3CD5725"
+				item: "twilightdelight:naga_skewers"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7B8301F6F04AF7BC"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "7F9A93B1A4F715F0"
+			rewards: [
+				{
+					id: "0FC26F4F9A7DB64C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "73718EDF3B0398A7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "盛宴"
+			tasks: [{
+				id: "0BB0D2304CB1C6B1"
+				item: "twilightdelight:saucy_grilled_naga_block"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·鹿"
+				"&7获取：击杀&f鹿&7掉落。"
+			]
+			id: "74A72CEBE9BBEC39"
+			rewards: [{
+				id: "45FFEB5D8836CA40"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鹿"
+			tasks: [{
+				id: "4C9EF70412AE7B8F"
+				item: "twilightforest:raw_venison"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["74A72CEBE9BBEC39"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f鹿&r获得。"]
+			id: "280D3F3EC6675C6B"
+			rewards: [{
+				id: "25C9A46872189A3E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5BB07A593B24F72F"
+				item: "twilightdelight:raw_venison_rib"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["280D3F3EC6675C6B"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "0A6638C3D7735CA0"
+			rewards: [
+				{
+					id: "3DD12DF83F4DBC93"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "39A60986C6E12FE2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "意面"
+			tasks: [{
+				id: "47B2652C24B2B987"
+				item: "twilightdelight:glow_venison_rib_with_pasta"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["280D3F3EC6675C6B"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "6A181F7484551B0F"
+			rewards: [
+				{
+					id: "5F160BEEA031A802"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "18EA261DDEC5AA30"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "汤面"
+			tasks: [{
+				id: "2B05676286DFC73B"
+				item: "twilightdelight:liveroot_venison_noodle_soup"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["280D3F3EC6675C6B"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "68C996CE63C216C4"
+			rewards: [
+				{
+					id: "49BEF31677583DAB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "415EAF27A2F96F9B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "三明治"
+			tasks: [{
+				id: "0E1912750CF8F262"
+				item: "twilightdelight:torchberry_venison_sandwich"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·鹿角"
+				"&7获取：击杀&f鹿&7概率掉落。"
+			]
+			id: "04637A92BF96BAC2"
+			rewards: [{
+				id: "0BB11673E78558B9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鹿角"
+			tasks: [{
+				id: "06BB16242DE9F1B9"
+				item: "twilightdelight:antler"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["04637A92BF96BAC2"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f鹿角&r获得。"]
+			id: "2AA650650B8509FE"
+			rewards: [{
+				id: "78EE50007A7054EC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "1CFF48785289253B"
+				item: "twilightdelight:velvet_antler_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["04637A92BF96BAC2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "50AAED7B435601B6"
+			rewards: [{
+				id: "654F8EF5A7BBF4CD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "鹿角酒"
+			tasks: [{
+				id: "4786EC7D61D98D7A"
+				item: "twilightdelight:antler_wine"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["04637A92BF96BAC2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "153538294040EA6B"
+			rewards: [{
+				id: "51D2B2DB9275F77A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "鹿茸炖鸡汤"
+			tasks: [{
+				id: "2C751DF5E1DA10DE"
+				item: "twilightdelight:velvet_antler_stewed_chicken_soup"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 13.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·巫妖"
+				"&7获取：击杀&f巫妖&7掉落(2~6个)，或切割巫妖奖杯获得。"
+			]
+			id: "1D2ECA2566955935"
+			rewards: [{
+				id: "75485A3EF74D3432"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·巫妖"
+			tasks: [{
+				id: "588F70254C444B0F"
+				item: "twilightdelight:witchcraft_bone"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1D2ECA2566955935"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "71A32EACEE92B763"
+			rewards: [
+				{
+					id: "7569BB30E4976EE4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "13AC4EA0BC308EA6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "盛宴"
+			tasks: [{
+				id: "407C6F75C0F55069"
+				item: "twilightdelight:chaos_stew_block"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1D2ECA2566955935"]
+			description: ["&7获取：&f工作台&r合成&f巫妖骨&r获得。"]
+			id: "3187AF5DD27E6727"
+			rewards: [{
+				id: "5697F9639F3686BD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "7C310534616E300D"
+				item: "twilightdelight:witchcraft_bone_meal"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3187AF5DD27E6727"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "1DD0E1D656395A54"
+			rewards: [
+				{
+					id: "6923BFC3A9E57C64"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1981C8F699D96870"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品·墨饮"
+			tasks: [{
+				id: "487372D72D9D998D"
+				item: "twilightdelight:chaos_ink_drink"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3187AF5DD27E6727"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "4D084DCCF55655A6"
+			rewards: [
+				{
+					id: "13BE5B8ED24AA3C6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "39598BE8AB3E5184"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "43FF9F95D8A75567"
+				item: "twilightdelight:magic_cake_scroll"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1D2ECA2566955935"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "3F5174F2024EE8FF"
+			rewards: [{
+				id: "4A04A993A278EA94"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "汤羹"
+			tasks: [{
+				id: "1586F00179D063AA"
+				item: "twilightdelight:witchcraft_bone_broth"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 11.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·九头蛇"
+				"&7获取：击杀&f九头蛇&7掉落，或切割九头蛇奖杯获得。"
+			]
+			id: "3AEEAE1E5079C45B"
+			rewards: [{
+				id: "566CA6FF465D640E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·九头蛇"
+			tasks: [{
+				id: "46D46245A4BFB093"
+				item: "twilightforest:hydra_chop"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3AEEAE1E5079C45B"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f九头蛇&r获得。"]
+			id: "7D0A0B467EC5AC56"
+			rewards: [{
+				id: "6CDE43C485BF336B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "547C4A7FBD22557A"
+				item: "twilightdelight:hydra_piece"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "45CD2A8F5F7EA176"
+			rewards: [
+				{
+					id: "5BCC04B813C5293A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "09017059E1B1A8E0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "盛宴"
+			tasks: [{
+				id: "4BCE847FB9933260"
+				item: "twilightdelight:fiery_snakes_block"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "4E1D64EAAC9CF105"
+			rewards: [
+				{
+					id: "485ED4131C953D1E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4AA62F338C9F249D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "汉堡"
+			tasks: [{
+				id: "521BB3DAFEAF3BB4"
+				item: "twilightdelight:hydra_burger"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "65965AC889A2F09C"
+			rewards: [
+				{
+					id: "2BD86C305A425A02"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1B5FD8B8BF835194"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烤串"
+			tasks: [{
+				id: "1679F50C639EE20A"
+				item: "twilightdelight:hydra_skewer"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "2BEF7857C3AB4DD6"
+			rewards: [{
+				id: "24EC13EFC477A7B4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "酿馅土豆"
+			tasks: [{
+				id: "3C76D6E0CBD054C8"
+				item: "twilightdelight:hydra_stuffed_potato"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "513EC6B374381F03"
+			rewards: [{
+				id: "011CBC14736B016A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "goldtier"
+			subtitle: "盛宴"
+			tasks: [{
+				id: "642C812CFE4AA651"
+				item: "twilightdelight:fiery_blood_curd"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "3B13A0320A131E04"
+			rewards: [{
+				id: "12C454595DA8697E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "料理"
+			tasks: [{
+				id: "6FB811BFAB126690"
+				item: "twilightdelight:fried_hydra_chop"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7D0A0B467EC5AC56"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "08D040CAA1E7D80A"
+			rewards: [{
+				id: "4333DCBD87891751"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "炖菜"
+			tasks: [{
+				id: "2219040D6194EB8D"
+				item: "twilightdelight:hydra_stew"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 19.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·暮初恶魂"
+				"&7获取：击杀&f暮初恶魂&7掉落奖杯。"
+			]
+			id: "1EAD8F9A25FCCCCB"
+			rewards: [{
+				id: "6C160D469CDCB78D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·暮初恶魂"
+			tasks: [{
+				id: "651913833F0C8113"
+				item: "twilightforest:ur_ghast_trophy"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["1EAD8F9A25FCCCCB"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f暮初恶魂&r获得。"]
+			id: "7F19569D68DAA666"
+			rewards: [{
+				id: "786F792E6FA9264C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "68E861622DF11385"
+				item: "twilightforest:experiment_115"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7F19569D68DAA666"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "35E2893BC34805E6"
+			rewards: [
+				{
+					id: "06C3092BD2F95C9C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4C55EEEECB5859BC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "汉堡"
+			tasks: [{
+				id: "3C538DE9FDBCB99B"
+				item: "twilightdelight:ghast_burger"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7F19569D68DAA666"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "0F92048B016828B8"
+			rewards: [{
+				id: "6971366660AB1383"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "料理"
+			tasks: [{
+				id: "13EAFAFBD29657AB"
+				item: "twilightdelight:grilled_ghast"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1EAD8F9A25FCCCCB"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f暮初恶魂&r获得。"]
+			id: "1420010B22B8B9AD"
+			rewards: [{
+				id: "4BB4A759D2AB70DA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "0245E0C66EB2ED6F"
+				item: "twilightdelight:experiment_113"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "34EDF079F029C0ED"
+			rewards: [
+				{
+					id: "482B4A6F67DB1937"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "24BD676253214A20"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "0E3FD4B934223138"
+				item: "twilightdelight:glow_113"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "151228DCE43F43D6"
+			rewards: [
+				{
+					id: "51276F373042EB0F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4EA0D8455FEC51DD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "3EB5BBDF27F29E47"
+				item: "twilightdelight:honey_113"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "77ED2F10FAA5143D"
+			rewards: [
+				{
+					id: "42AA98E1960894B4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "566640A2114E1935"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "5E79EA7F04936B42"
+				item: "twilightdelight:milky_113"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "49BB9923441DCF88"
+			rewards: [{
+				id: "340C93080403D6ED"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "5C6F081978627D44"
+				item: "twilightdelight:chocolate_113"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "362B5DC6548C0B22"
+			rewards: [{
+				id: "5A14A46EAD266A4D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "沙拉"
+			tasks: [{
+				id: "73225543AFBA1D7B"
+				item: "twilightdelight:ghast_tentacle_salad"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "0F619E898D5AB0A8"
+			rewards: [{
+				id: "3ED5D775F9878098"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "04C21DDDCA5C3C8A"
+				item: "twilightdelight:ghastling_mousse_cake"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "5F3BCA333B9322D1"
+			rewards: [{
+				id: "214C3B38B9F98A7E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "小吃"
+			tasks: [{
+				id: "5BA0BFDFA0EAA1E2"
+				item: "twilightdelight:thickcut_ghast_fries"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1420010B22B8B9AD"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "36AA4240862A3797"
+			rewards: [{
+				id: "6FB1984941BD440E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "小吃"
+			tasks: [{
+				id: "5803C23D7BE94BC4"
+				item: "twilightdelight:tomato_sauce_113"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1EAD8F9A25FCCCCB"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f暮初恶魂&r获得。"]
+			id: "4E3DF9E877E75226"
+			rewards: [{
+				id: "0928BCF499C998E5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5DE14F050FC7C39F"
+				item: "twilightdelight:experiment_110"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["4E3DF9E877E75226"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "62E271736F5C672A"
+			rewards: [
+				{
+					id: "751C2C093391E2B2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "027CEAD4C6142FB9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "22AD7F2B4B4C4B65"
+				item: "twilightdelight:ghast_brain_salad"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["4E3DF9E877E75226"]
+			description: ["&f烹饪方式：&b农夫乐事的农夫锅&r烹制&r。"]
+			id: "37CE3E900FFA8992"
+			rewards: [{
+				id: "4BEB1C22541A1F95"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "汤羹"
+			tasks: [{
+				id: "7F63D9ACE2527B28"
+				item: "twilightdelight:regret_soup"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1EAD8F9A25FCCCCB"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "511A94862052BBAE"
+			rewards: [{
+				id: "3BD9F63003D2A7D6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "5F9529EED8D55614"
+				item: "twilightdelight:tear_drink"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 17.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·雪怪"
+				"&7获取：击杀&f雪怪首领&7掉落。"
+			]
+			id: "3819AEA97EA346B2"
+			rewards: [{
+				id: "589363E42F5A7F60"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·雪怪"
+			tasks: [{
+				id: "30DF0F7A3E2A0141"
+				item: "twilightdelight:raw_yeti_meat"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切&f雪怪&r获得。"]
+			id: "7312F1BFB85BCDF1"
+			rewards: [{
+				id: "621EC2DBC7103743"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "03EF5BA0536A0EF2"
+				item: "twilightdelight:raw_yeti_meat_slice"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "080432BE3DC56685"
+			rewards: [{
+				id: "759077280C70B218"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "罗宋汤"
+			tasks: [{
+				id: "730FA32C1B73299B"
+				item: "twilightdelight:yeti_borscht"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "21497C897FAC90F7"
+			rewards: [{
+				id: "150DE2BB8A4CA593"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "雪怪肉炖"
+			tasks: [{
+				id: "772046E0D8427E3E"
+				item: "twilightdelight:yeti_meat_stew"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "4C9EA07EAD4D93F8"
+			rewards: [{
+				id: "0316AEA566F0BB07"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "肉糕"
+			tasks: [{
+				id: "11A43FFC7B6BD434"
+				item: "twilightdelight:yeti_pemmican"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "14BC59FA7ED0F016"
+			rewards: [{
+				id: "3CF748AD06FF9B0F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "手抓饭"
+			tasks: [{
+				id: "2B406D5300F4280A"
+				item: "twilightdelight:yeti_shredded_meat_hand_pulled_rice"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["3819AEA97EA346B2"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "21498CF2CDFB9336"
+			rewards: [{
+				id: "6E36C50C31FC47F1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "雪怪卷饼"
+			tasks: [{
+				id: "1FABBFB183ADE818"
+				item: "twilightdelight:yeti_wrap"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 25.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·幻影骑士"
+				"&7获取：击杀&f幻影骑士&7等要塞首领掉落。"
+			]
+			id: "33B47C84782AD944"
+			rewards: [{
+				id: "24F5AC10C464D374"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·幻影骑士"
+			tasks: [{
+				id: "1565CD07E7365D5B"
+				item: "twilightdelight:phantom_bone"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["33B47C84782AD944"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "36666FAD1A7CB0A9"
+			rewards: [{
+				id: "4F8C7732F9D899EB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "大骨汤"
+			tasks: [{
+				id: "25820D5C261DE5A2"
+				item: "twilightdelight:phantom_bone_broth"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["33B47C84782AD944"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5D2CEE187B3BA755"
+			rewards: [{
+				id: "0D2509218D677DAE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "能量棒"
+			tasks: [{
+				id: "37A12FD27F777D25"
+				item: "twilightdelight:phantom_energy_bar"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["33B47C84782AD944"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "79E6CD772F35AB32"
+			rewards: [{
+				id: "11DE20DFA144F48E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "杰克幻影"
+			tasks: [{
+				id: "636C6991F789F645"
+				item: "twilightdelight:jack_phantom"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["33B47C84782AD944"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "097F83698F3E0A56"
+			rewards: [{
+				id: "686284DAD88C1FCE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "幻影之墓"
+			tasks: [{
+				id: "7E544A77BA93F316"
+				item: "twilightdelight:tomb_of_the_phantom"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["33B47C84782AD944"]
+			description: ["&f烹饪方式：&b厨锅&r(需热源)。"]
+			id: "7191CF4EC1067DB7"
+			rewards: [{
+				id: "07C4B6379FBA81BB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "迷宫饭"
+			tasks: [{
+				id: "1088AF0B3262DE59"
+				item: "twilightdelight:delicious_in_maze"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 25.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·雪花"
+				"&7获取：击杀&f冰雪女王&7掉落，或切割冰雪女王奖杯获得。"
+			]
+			id: "433848FECAD96771"
+			rewards: [{
+				id: "6E67F46A7D4D7274"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·雪花"
+			tasks: [{
+				id: "1FCBDFB54D61CDB3"
+				item: "twilightdelight:fragile_snowflake"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["433848FECAD96771"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "1742116A91229C74"
+			rewards: [{
+				id: "4F4898694AE6D977"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "极光三明治"
+			tasks: [{
+				id: "66489063E2F3113C"
+				item: "twilightdelight:aurora_snowflake_cheese_sandwich"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["433848FECAD96771"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "49F033D991AFEED6"
+			rewards: [{
+				id: "37B4522EE4441105"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "水晶饺"
+			tasks: [{
+				id: "264E108003DD14B4"
+				item: "twilightdelight:aurora_snowflake_crystal_dumplings"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["433848FECAD96771"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "75825C882D0208B5"
+			rewards: [{
+				id: "19FFFFCD4D5FB5C5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "极光年糕"
+			tasks: [{
+				id: "7D96FC474F800D65"
+				item: "twilightdelight:aurora_snowflake_ricecake"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 25.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·极光方块"
+				"&7获取：&f在冰雪女王宫殿中采集极光方块&r获得。"
+			]
+			id: "0F8238F9B14806F5"
+			rewards: [{
+				id: "73CDC8AD0146016D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·极光方块"
+			tasks: [{
+				id: "750DC854C2FB2CBA"
+				item: "twilightforest:aurora_block"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["0F8238F9B14806F5"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "495DF1FCA110D8F6"
+			rewards: [{
+				id: "4045299ED9D30AC2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "46B071612D8BEDA3"
+				item: "twilightdelight:aurora_cake"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["0F8238F9B14806F5"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "0EDECA414CAFF610"
+			rewards: [{
+				id: "004C492A084C3341"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "0231F4351435DAAC"
+				item: "twilightdelight:aurora_pie"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["0F8238F9B14806F5"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "1AE4A9C1CA77396C"
+			rewards: [{
+				id: "1B9E4B2C7CE06013"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "721DD2C6A60554DE"
+				item: "twilightdelight:rainbow_ice_cream"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 25.5d
+		}
+		{
+			description: [
+				"&f暮色森林食材树·冰霜炸弹"
+				"&7获取：&f击败冰雪女王&r掉落&f冰霜炸弹&r获得。"
+			]
+			id: "79E2B0D93433A4B4"
+			rewards: [{
+				id: "5AE9FA615CB7CD62"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·冰霜炸弹"
+			tasks: [{
+				id: "0F3CD50E4E6DE061"
+				item: "twilightforest:ice_bomb"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["79E2B0D93433A4B4"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "0DF62A95156BD048"
+			rewards: [{
+				id: "1CEA78480CE09815"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "592792864210692D"
+				item: "twilightdelight:glacier_apple"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["79E2B0D93433A4B4"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "04CD5B1A6A327FFB"
+			rewards: [{
+				id: "47C7EA87F3A48CC4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "1560BF1A64B1FB98"
+				item: "twilightdelight:glacier_cake"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["79E2B0D93433A4B4"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "71D552FD0E236A41"
+			rewards: [{
+				id: "61FBD556474D410C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "2D2CF1537BA6BC7F"
+				item: "twilightdelight:glacier_ice_tea"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["79E2B0D93433A4B4"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "31E50284715E0C1A"
+			rewards: [{
+				id: "0A71C256E4923B66"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "692E9BA47C7438A7"
+				item: "twilightdelight:glacier_milkshake"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["79E2B0D93433A4B4"]
+			description: ["&f烹饪方式：&b工作台&r合成&r。"]
+			id: "2446EF9703BB5BAB"
+			rewards: [{
+				id: "7EF53C44A51BF698"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "6AF5F5C4E9749B31"
+				item: "twilightdelight:glacier_popsicle"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 25.5d
+		}
+	]
+	title: "暮色野味"
+}

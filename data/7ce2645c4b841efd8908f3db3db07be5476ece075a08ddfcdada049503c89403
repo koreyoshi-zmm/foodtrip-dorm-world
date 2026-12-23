@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "conditions": [
+    {
+      "type": "enigmaticaddons:is_enabled",
+      "item": "enigmaticdelicacy:gluttony_charm"
+    }
+  ],
+  "pattern": [
+    "INI",
+    "DXD",
+    "ZTZ"
+  ],
+  "key": {
+    "N": {
+      "item": "terramity:hellspec_alloy"
+    },
+    "X": {
+      "item": "enigmaticdelicacy:hungry_charm"
+    },
+    "D": {
+      "item": "minecraft:magma_cream"
+    },
+    "Z": {
+      "item": "terramity:hellspec_alloy"
+    },
+    "I": {
+      "item": "kaleidoscope_nether:crimson_fruit"
+    },
+    "T": {
+      "item": "enigmaticlegacy:twisted_heart"
+    }
+  },
+  "result": {
+    "item": "enigmaticdelicacy:gluttony_charm"
+  }
+}

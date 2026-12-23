@@ -1,0 +1,39 @@
+# Configuration File
+
+@CONFIG_VERSION: 1.0.0
+
+##########################################################################################################
+# CursedXPScroll
+#--------------------------------------------------------------------------------------------------------#
+# 无知诅咒卷轴设置
+##########################################################################################################
+
+CursedXPScroll {
+    # 禁止死亡时清空无知诅咒卷轴内的经验 [default: false, synchronized: no]
+    B:DisableCursedScrollLossXPOnDeath=false
+
+    # 禁止携带无知诅咒卷轴时减少经验的获取量 [default: false, synchronized: no]
+    B:DisableCursedScrollReduceOrbXP=false
+}
+
+
+##########################################################################################################
+# MiningRestrictions
+#--------------------------------------------------------------------------------------------------------#
+# 配置项说明:
+# ALWAYS_ALLOW: 始终允许挖掘
+# CROUCH_ALLOW: 下蹲时允许挖掘
+# NEVER_ALLOW: 完全不允许挖掘
+##########################################################################################################
+
+MiningRestrictions {
+    # 冒险家之证的挖掘限制 [default: CROUCH_ALLOW, synchronized: no]
+    # Valid values: ALWAYS_ALLOW, CROUCH_ALLOW, NEVER_ALLOW
+    S:AdventureCharmMiningMode=CROUCH_ALLOW
+
+    # 绝望者证章的挖掘限制 [default: NEVER_ALLOW, synchronized: no]
+    # Valid values: ALWAYS_ALLOW, CROUCH_ALLOW, NEVER_ALLOW
+    S:DespairInsigniaMiningMode=NEVER_ALLOW
+}
+
+

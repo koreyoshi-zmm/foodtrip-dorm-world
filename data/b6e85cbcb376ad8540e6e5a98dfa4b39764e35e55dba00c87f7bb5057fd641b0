@@ -1,0 +1,379 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "08EAC68293B6149A"
+	group: "3E080546E785CD75"
+	id: "08EAC68293B6149A"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    在主世界的岩浆中会钓上熟鱼、矿石、黑曜石等物品，在下界则可以在岩浆中钓出下界鱼类，钓出的下界鱼类种类与所在的下界群系有关"
+				"&c注意，下界鱼类钓起来是活体生物，需要现钓现杀&r"
+			]
+			id: "5F150E56AA8614EC"
+			rewards: [{
+				id: "05462AA5AB1867E3"
+				item: "terra_curio:lava_charm"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EE4C2AE3FE57D56"
+				item: {
+					Count: 1
+					id: "netherdepthsupgrade:lava_fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["351DA6DA7E10B43A"]
+			description: [
+				"    除底面外任意面与水接触即可运行，每 30 秒捕捞一次，产出物会从机器顶部排出"
+				"    提示：此配方中奖杯不消耗"
+			]
+			id: "5AD69A1960A7AE56"
+			rewards: [
+				{
+					id: "2A3C4F9ED03BB917"
+					item: "aquaculture:neptunium_ingot"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6309A7BE2A7FAAD4"
+					item: "alexsmobs:maggot"
+					type: "item"
+				}
+				{
+					id: "3FBC526106C7D60B"
+					item: "terra_curio:weather_radio"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "076A913B43BCE486"
+				item: "crabbers_delight_expand:fish_catcher"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "makit_better:coral_whisper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2D0659E2CDDEF2A3"
+			rewards: [{
+				id: "7D375CE5094377A3"
+				item: {
+					Count: 1
+					id: "makit_better:coral_whisper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BC8CE1214479553"
+				points: false
+				type: "xp"
+				value: 50L
+			}]
+			title: "兑换-珊瑚钓竿"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D9B30BD44E7B07E"]
+			description: [
+				"    除本模组鱼类以外的鱼类均可由旧版钓鱼直接获取，也可由捕星者钓竿获取；&l&a此模组鱼类只能由捕星者钓竿获取。"
+				"    捕星者钓竿无法由女仆操纵。"
+				"    鱼钩、鱼饵、浮标等配件通过&a钓具箱&r进行装配"
+			]
+			id: "2FBA2FE7E8BCAF3F"
+			rewards: [{
+				id: "5E40C2547FAF1B61"
+				item: "terra_curio:sextant"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "捕星者钓鱼的基础"
+			tasks: [{
+				id: "7155775036BB5D4E"
+				item: {
+					Count: 1
+					id: "starcatcher:starcatcher_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FBA2FE7E8BCAF3F"]
+			description: [
+				"    使用捕星者钓竿钓上来的鱼类均会在此记录；钓上来的鱼根据大小和重量有一个top值（按shift可以查看）表示此鱼的品质排名占前百分之多少。"
+				"    占前50%的鱼在&l&b【出售箱】&r出售时有200%的价格加成；金色品质的鱼价格翻十倍。"
+			]
+			id: "0FF6E3BB67823F49"
+			rewards: [{
+				id: "26C656C75AFD7299"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "这本书会提供所有有关捕星者钓鱼的知识"
+			tasks: [{
+				id: "2565A0CF52E24AAF"
+				item: "starcatcher:starcatcher_guide"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"    钓鱼分为&a原版钓鱼（传统钓鱼）&r和&6捕星者钓鱼&r（有钓鱼小游戏、收集系统、多人竞赛以及鱼的重量长度属性）。"
+				"    下面的任务：右侧为传统钓鱼相关，左侧为富有特色的捕星者钓鱼相关。"
+				" &e   提示：任何鱼竿的饵钓附魔和海之眷顾附魔不得过高，不得超出原版附魔极限，否则可能导致鱼竿报废，无法钓出鱼&r"
+			]
+			id: "6D9B30BD44E7B07E"
+			rewards: [{
+				id: "2819CA8B105B41F7"
+				item: "starcatcher:leaf_bobber"
+				type: "item"
+			}]
+			tasks: [{
+				id: "07578BAC7CC056CD"
+				title: "钓鱼系统"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6D9B30BD44E7B07E"]
+			id: "351DA6DA7E10B43A"
+			rewards: [{
+				id: "44B03C6DE9842032"
+				item: "terra_curio:fishermans_pocket_guide"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "3AF950F7B169B0B1"
+				item: {
+					Count: 1
+					id: "minecraft:fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4CF74ECA2289DC06"
+			rewards: [{
+				id: "4ECFBD5745BFCCA3"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [{
+				id: "075A3D7DDAB67F53"
+				item: {
+					Count: 1
+					id: "smc:rainbow_fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				optional_task: true
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			description: ["    在每日商店几率刷出"]
+			id: "118601650DE5FDDF"
+			optional: true
+			rewards: [{
+				id: "766224B5CD56B40D"
+				item: "terra_curio:weather_radio"
+				type: "item"
+			}]
+			subtitle: "扫描当前水域可以捕获到的鱼"
+			tasks: [{
+				id: "7DBCB9C414132506"
+				item: "starcatcher:fish_radar"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"{image:ftb:textures/fishing1.png width:180 height:120 align:center}"
+				"    要实现岩浆中钓鱼，需要将捕星者钓竿打上下界合金升级，或是使用紫水晶鱼钩"
+			]
+			id: "653E2E8321910783"
+			rewards: [{
+				id: "77BA13945ED91DBE"
+				item: "terra_curio:tsunami_in_a_bottle"
+				type: "item"
+			}]
+			subtitle: "在岩浆里钓鱼"
+			tasks: [
+				{
+					id: "3A99771C2463AB30"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+						tag: {
+							"starcatcher:catch_modifiers": ["starcatcher:survives_lava"]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "473532ADB3763BB4"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6EAA063641ADF21D"
+					item: {
+						Count: 1
+						id: "starcatcher:amethyst_hook"
+						tag: {
+							"starcatcher:catch_modifiers": ["starcatcher:survives_lava"]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "下界合金升级"
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"    使用外观锻造模板可以为你的鱼竿换皮肤，锻造模板通过捕星者钓竿钓取，对应的群系可以通过捕星者指南查看；也可以在每日商店购买。"
+				"    外观锻造模板可以通过特定物品进行复制，在锻造台处使用模板的升级材料即为复制此模板时用的材料。"
+				"{image:ftb:textures/fishing2.png width:200 height:90 align:center}"
+				"    例如：复制一个蓝晶外观锻造模板使用的材料为&b蓝晶背米诺鱼&r，那么在锻造台处，将你的捕星者鱼竿打上蓝晶外观时，就需要&b蓝晶背米诺鱼&r作为升级材料"
+				"{image:ftb:textures/fishing3.png width:200 height:110 align:center}"
+			]
+			id: "6EAFC0DDB4B98DE6"
+			rewards: [{
+				id: "650F692399D59C7C"
+				item: "starcatcher:pearl"
+				type: "item"
+			}]
+			subtitle: "获得稀有外观"
+			tasks: [{
+				id: "09CE2335ECAFE62F"
+				type: "checkmark"
+			}]
+			title: "鱼竿皮肤"
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"    每日商店每天更新，随机刷新渔币商品（渔具、实用道具以及旧版本黑市商品），也会有小概率刷新其它商品"
+				"{image:ftb:textures/fishing4.png width:200 height:100 align:center}"
+				"    如图，点击红箭头指向的按钮可以切换你想要的货币，&b渔币&r是每日商店的专属货币。"
+				"    &n&l&c点击左上角链接按钮可跳转至章节-钓鱼生活查看钓鱼的完整教程！"
+			]
+			id: "2DC2D4E166C66C18"
+			rewards: [{
+				id: "0B8650BABE684F8C"
+				item: "terra_curio:angler_earring"
+				type: "item"
+			}]
+			subtitle: "出售鱼类来获取渔币/绿宝石"
+			tasks: [
+				{
+					id: "60A80D054AC1E019"
+					item: "selling_bin:selling_bin"
+					type: "item"
+				}
+				{
+					id: "07071F9020065C02"
+					item: "dailyshop:daily_shop"
+					type: "item"
+				}
+			]
+			title: "出售箱/每日商店"
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"    制作一个&d钓具箱&r，将鱼竿放入，即可装上配件。"
+				"    各类鱼钩（&a例如重型鱼钩、回响鱼钩&r）和浮漂（例如&a滴水石浮漂、发光浮漂、&r&b透明浮漂&r）会为你的垂钓之旅提供极大的帮助。"
+				"    你也可以制作一个&c渔夫帽&r，同样为你提供钓鱼加成。"
+			]
+			id: "38FD628D38591775"
+			rewards: [{
+				count: 4
+				id: "2030194F82F4794F"
+				item: "starcatcher:pearl"
+				type: "item"
+			}]
+			subtitle: "制作配件"
+			tasks: [
+				{
+					id: "63C2CB1384421999"
+					item: "starcatcher:tackle_box"
+					type: "item"
+				}
+				{
+					id: "25293EEED4BCE086"
+					item: "starcatcher:bobber"
+					type: "item"
+				}
+				{
+					id: "7F07886CDB0E0949"
+					item: "starcatcher:hook"
+					type: "item"
+				}
+				{
+					id: "0320CDBF0D0E8FBC"
+					item: "starcatcher:fisherman_hat_red"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<grad>鱼竿强化"
+			x: -4.5d
+			y: 4.0d
+		}
+	]
+	title: "钓鱼生活"
+}

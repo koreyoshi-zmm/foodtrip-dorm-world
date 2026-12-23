@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "id": "learned_farmersdelight_rice_roll_medley_block",
+      "blocks": [
+        "farmersdelight:rice_roll_medley_block"
+      ],
+      "maturity": {
+        "type": "PROPERTY_RESET",
+        "property": "servings",
+        "minValue": 0,
+        "threshold": 0,
+        "value": "fruits",
+        "resetValue": 7,
+        "isBooleanReset": false
+      },
+      "action": "RIGHT_CLICK",
+      "replant": false
+    }
+  ]
+}

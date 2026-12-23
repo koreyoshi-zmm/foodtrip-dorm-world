@@ -1,0 +1,15 @@
+// Keep explosion damage to blocks separate from mobGriefing and normal farming.
+ForgeEvents.onEvent('net.minecraftforge.event.level.ExplosionEvent$Detonate', event => {
+    const blocks = event.getAffectedBlocks()
+    const count = blocks.size()
+    blocks.clear()
+    if (!global.dormProtectionChecked && count > 0) {
+        console.info('[Dorm] Block protection active, cleared ' + count + ' affected positions')
+        global.dormProtectionChecked = true
+    }
+    const mode = global.dormExplosionEntityProtection
+    if (mode !== 'players' && mode !== 'all') return
+    const entities = event.getAffectedEntities()
+    if (mode === 'all') entities.clear()
+    else entities.removeIf(entity => entity.isPlayer())
+})

@@ -1,0 +1,452 @@
+{
+	autofocus_id: "2BD2188DBF7314B6"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "45842A6B54273683"
+	group: "7C56FDB4A248D3E3"
+	id: "45842A6B54273683"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2BD2188DBF7314B6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EA2F977CA3307E5"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "25CDD9EEB9089ACB"
+				item: "tanukidecor:diy_workbench"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "286E331A6349FB8B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4C7377FD0DC35FD1"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 64
+					id: "12FEB2011CBC829F"
+					item: "cluttered:chalcedony_tiles"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "手持钻石右击即可换取扭蛋！"
+			tasks: [{
+				id: "75E45380846FE0F8"
+				item: "whimsy_deco:gatcha_machine"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			id: "658F4EB6F42D06F9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E1CF05BA860D6DE"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "382C092F2D826438"
+				item: "tanukidecor:red_wall_tarp"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "7D8F4B26EDF6FA0D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55E61B928DAB851C"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FFE06214935097C"
+				item: "cozyhome:oak_wall_mirror"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			id: "335610A06127882B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70B5C13231BCE4DE"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6867B609A62871FD"
+				item: "cozyhome:oak_wall_mirror"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			id: "587FADEB2ABD5AC5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3431CDE0199FE11C"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "624978B2BC8560A4"
+				item: "cozyhome:oak_grandfather_clock"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			id: "535BD2DE37FB8477"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2FF26DB1E2FC1C2B"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0689442FDE5CFD1C"
+					item: "collectorsreap:lunar_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6C08B0F42DB450BC"
+				item: "cozyhome:telescope"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "7A501D68F3EFCF7A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CB176481DDD596B"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E8D7EA97C3051A6"
+				item: "cluttered:pastel_light"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			id: "5937334772BE10CA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BA1B82622200650"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "743FDBEA413A1C82"
+				item: "cluttered:sea_gem_lantern"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			id: "2CA1923BFF97100B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37BE11F4177B4F9B"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01218BCE6B345ED3"
+				item: "cluttered:flower_desk_lamp"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			id: "5AD2D7AA3B6CA81E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "371283AC93790392"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "59E7671ED0F2D590"
+					item: "collectorsreap:lunar_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7C88C605652F416F"
+				item: "cluttered:antique_standing_lamp"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "0E75239A4FE056A2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4175411B49B96164"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "0358F0137919BE75"
+					item: "culturaldelights:hearty_salad"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "201DD8EC818E6EE0"
+				item: "cluttered:steampunk_lamp"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "11420E57123BFF2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E28AF3B13CC2272"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "117FAE59073EE0BC"
+				item: "cluttered:mermaid_pearl"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			id: "31DE948693F6BAC8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "558B8F5B7DF8156B"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "25D4FDAA43C6BCF8"
+					item: "delightful:baklava"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4765D734F1B906E9"
+				item: "cluttered:steampunk_globe"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "1350677DD2571A7A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08578C6070B0422A"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36C4659B722B10BC"
+				item: "cluttered:teddy_bear"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "6736ECA381D6A87C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "787B255855F582D2"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "241AB33BBF4A14F3"
+				item: "cluttered:sewing_machine_antique"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "6947FFB8C718E6CB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22E61847E82B6078"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73F34040DBE421DD"
+				item: "cluttered:lunar_observatory_globe"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "4565D93C47FE983F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6794D464A989A70C"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0982A5CB06422CA4"
+				item: "cluttered:armchair_lemon"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			id: "1F288702AFB63EF1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F3A60C618FEBB9E"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "44FE9753F6F8F631"
+				item: "cluttered:pastry_display_case"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "6FCA659C7E325C8E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B447988A4F8E559"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E320125029A5248"
+				item: "cluttered:sewing_table_with_tablecloth"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			id: "6D3D35E20D2B301C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19ABE75A99062C64"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C2530C9BCFA7A5C"
+				item: "cluttered:sewing_clutter"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			id: "10C47E89AB36BC74"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1010C7A4F78ACF84"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F8A3A151FDE4CB4"
+				item: "etcetera:prickly_can"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "6D0E7E47923F0D11"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A0B5497799F535D"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49662C121BF8676E"
+				item: "cluttered:glowshroom_terrarium_pink"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "7AB617CB895DD620"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CC87CB09D4AF143"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "31F67D5B501A266D"
+				item: "cluttered:red_mushroom_tv"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "737C9B7B589A00F5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D1B8A157B98E78E"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			tasks: [{
+				id: "011A3B5D9AB20BEC"
+				item: "cluttered:birdhouse_unpainted"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+	]
+	title: "装饰家居"
+}

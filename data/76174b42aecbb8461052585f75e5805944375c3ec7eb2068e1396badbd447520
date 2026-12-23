@@ -1,0 +1,62 @@
+{
+  "legionary": "军团",
+
+  "block.legionary.forgotten_bone_crate": "被遗忘的骨箱",
+  "block.legionary.golden_chain": "金锁链",
+  "block.legionary.golden_lantern": "金灯笼",
+  "block.legionary.golden_soul_lantern": "金色灵魂灯笼",
+  "block.legionary.golden_cupric_lantern": "金色铜灯笼",
+  "block.legionary.unbreakable_head": "不败之首",
+
+  "item.legionary.cudgel": "短棍",
+  "item.legionary.forgotten_bone": "被遗忘的骨头",
+  "item.legionary.thermal_stone": "温石",
+  "item.legionary.gold_shards": "金碎片",
+  "item.minecraft.tipped_arrow.effect.piercing": "穿刺之箭",
+  "item.minecraft.potion.effect.piercing": "穿刺药水",
+  "item.minecraft.splash_potion.effect.piercing": "喷溅型穿刺药水",
+  "item.minecraft.lingering_potion.effect.piercing": "滞留型穿刺药水",
+  "item.legionary.unbreakable_spawn_egg": "不败黑盾刷怪蛋",
+
+  "entity.legionary.unbreakable": "不败黑盾",
+  "entity.legionary.flaming_skull": "烈焰颅骨",
+  "entity.legionary.giant_magma_block": "巨型岩浆块",
+  "entity.legionary.wheel_of_death": "死亡之轮",
+  "entity.legionary.debris": "残骸",
+
+  "effect.legionary.pierced": "穿刺",
+
+  "painting.legionary.inferno.title": "炼狱",
+  "painting.legionary.inferno.author": "RanzhomCheese",
+
+  "advancements.broken.title": "破敌",
+  "advancements.broken.desc": "击败不败黑盾",
+
+  "attribute.legionary.sprinting_damage": "冲刺伤害",
+
+  "enchantment.legionary.reckless": "鲁莽",
+  "enchantment.legionary.reckless.desc": "蓄力攻击会以消耗自身生命为代价，额外伤害附近的生物",
+  "enchantment.legionary.ramming": "冲撞",
+  "enchantment.legionary.ramming.desc": "蓄力攻击会将你的动能传递给目标",
+
+  "subtitles.legionary.unbreakable.ambient": "不败黑盾呼吸",
+  "subtitles.legionary.unbreakable.hurt": "不败黑盾受伤",
+  "subtitles.legionary.unbreakable.hit": "不败黑盾命中",
+  "subtitles.legionary.unbreakable.death": "不败黑盾死亡",
+  "subtitles.legionary.unbreakable.awake": "不败黑盾苏醒",
+  "subtitles.legionary.unbreakable.jump": "不败黑盾跳跃",
+  "subtitles.legionary.unbreakable.enrage": "不败黑盾暴怒",
+  "subtitles.legionary.unbreakable.quake": "大地震颤",
+  "subtitles.legionary.unbreakable.aim": "不败黑盾瞄准",
+  "subtitles.legionary.unbreakable.shoot": "不败黑盾发射",
+  "subtitles.legionary.unbreakable.furnace_crackle": "不败黑盾的熔炉噼啪作响",
+  "subtitles.legionary.wheel_of_death.fall": "死亡之轮坠落",
+  "subtitles.legionary.wheel_of_death.bounce": "死亡之轮弹跳",
+  "subtitles.legionary.debris.impact": "残骸坠落",
+  "subtitles.legionary.cudgel.sprint_attack": "短棍蓄力攻击",
+  "subtitles.legionary.thermal_stone.ignite": "温石点燃",
+
+  "death.attack.annihilated": "%1$s 被 %2$s 湮灭了",
+  "death.attack.wheel_of_death": "%1$s 被 %2$s 碾死了",
+  "death.attack.reckless": "%1$s 太过鲁莽"
+}

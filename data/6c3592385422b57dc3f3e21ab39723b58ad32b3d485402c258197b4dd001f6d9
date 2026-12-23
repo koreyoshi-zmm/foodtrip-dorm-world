@@ -1,0 +1,55 @@
+{
+  "roll": {
+    "type": "constant",
+    "count": 1
+  },
+  "input1": {
+    "filter": "vefc:coin_fish",
+    "count": {
+      "type": "constant",
+      "count": 4
+    }
+  },
+  "output": [
+    {
+      "item": "crabbersdelight:crab",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "tarotcards:tarot_deck",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "crabbers_delight_expand:crab_cracker_no_1",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "crabbers_delight_expand:crab_cracker_no_2",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "buzzier_bees:buttercup",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "kaleidoscope_cookery:caterpillar",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "farmersdelight:rice_panicle",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    },
+    {
+      "item": "habitat:blowball",
+      "count": { "type": "constant", "count": 1 },
+      "weight": 1
+    }
+  ]
+}

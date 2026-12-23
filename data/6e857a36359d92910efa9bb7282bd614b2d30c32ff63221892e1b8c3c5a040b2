@@ -1,0 +1,90 @@
+
+[Common]
+	#If it's true, consuming boss food will not be interrupted by bosses attack.
+	FoodCDProtection = true
+
+[SoulSwordChanges]
+	#If it's true, Legendary Delight will be able to change the Soul Great Sword abilities.
+	#Including change throwing Soul Knives to launch Soul Blades, change parry CD and max parry time.
+	SwordSkillChange = true
+	#Define the max parry time of Soul Great Sword (in tick).
+	#Range: > 0
+	ParryTick = 6
+	#Define the max parry time of Soul Great Sword in possessed status (red) (in tick).
+	#Range: > 0
+	ParryTickPossessed = 15
+	#Define the parry CD of Soul Great Sword when you successfully parried.
+	#Range: > 0
+	ParrySuccessCD = 20
+	#Define the damage of soul blades from Soul Great Sword and Soul Dagger.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	SoulBladeDamage = 10.0
+	#Define the damage of soul blades from Soul Great Sword and Soul Dagger in possessed status (red).
+	#Range: 0.0 ~ 1.7976931348623157E308
+	SoulBladeDamagePossessed = 15.0
+	#Define the parry CD of Soul Great Sword when you successfully parried in possessed status (red).
+	#Range: > 0
+	PossessedParrySuccessCD = 10
+	#Define the parry CD of Soul Great Sword when you failed parrying.
+	#Range: > 0
+	ParryFailedCD = 20
+	#Define the parry CD of Soul Great Sword when you failed parrying in possessed status (red).
+	#Range: > 0
+	PossessedParryFailedCD = 100
+
+[Drinks]
+	#Define which effects can not be affected by Haunted Drink
+	HauntedDrinkBlacklist = ["legendary_monsters:unbreakable"]
+	#Define which effects can not be affected by Blood Mark
+	BloodMarkBlacklist = ["legendary_monsters:unbreakable"]
+	#Define which effects can not be cleared by Flawless Effect
+	FlawlessBlacklist = ["legendary_monsters:soul_fracture"]
+
+[CookingSets]
+	#Define the extra fortune level added by Annihilation Cutting Board (Particle Reconstructing Board)
+	#Range: 0 ~ 10
+	AnnihilationBoardExtra = 3
+	#Define the chance of increase output by 1 in Annihilation Stove (Nucleon Stove)
+	#Range: 0 ~ 100
+	AnnihilationStoveExtra = 25
+	#Define which items can not apply the ability of increase output by 1 in Annihilation Stove (and Ancient Cauldron)
+	AnnihilationStoveBlacklist = ["legendary_delicacies:flying_food"]
+	#Define the chance of not consuming inputs in Annihilation Cooking Pot (Molecule Synthesising Pot)
+	#Range: 0 ~ 100
+	AnnihilationPotExtra = 45
+	#Define which items can not apply the ability of not consuming inputs in Annihilation Cooking Pot
+	AnnihilationPotBlacklist = ["minecraft:barrier"]
+	#Define the cooking time of Indestructible Stove (in tick).
+	#Range: > 0
+	IndestructibleStoveTime = 20
+	#Define the cooking time multiplier of Royal Stove.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	RoyalStoveTimeMultiplier = 0.5
+	#Define the cooking time multiplier of Ancient Cauldron.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	AncientPotTimeMultiplier = 5.0
+	#If it's true, Ancient Cauldron will double the outputs.
+	AncientPotDouble = true
+	#If it's true, Ancient Cauldron will double the effect duration for foods with effect. That ability will replace the double outputs ability
+	AncientPotAbility = true
+
+[SoulSkillet]
+	#Define the max parry time of Soul Skillet (in tick).
+	#Range: > 0
+	SkilletParryTick = 10
+	#Define the parry CD of Soul Skillet when you successfully parried.
+	#Range: > 0
+	SkilletParrySuccessCD = 50
+	#Define the parry CD of Soul Skillet when you failed parrying.
+	#Range: > 0
+	SkilletParryFailedCD = 20
+
+[FoodAbilities]
+	#Define the chance of not consuming food when food has Fission ability
+	#Range: 0 ~ 100
+	FissionChance = 30
+	#Define which foods can not apply Breed ability
+	BreedBlacklist = ["legendary_delicacies:flying_food"]
+	#Define which foods can not apply Fission ability
+	FissionBlacklist = ["legendary_delicacies:flying_food"]
+

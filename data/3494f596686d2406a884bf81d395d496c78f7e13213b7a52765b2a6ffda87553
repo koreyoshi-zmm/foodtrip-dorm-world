@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "terramity:iridescent_shard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alexscaves:radiant_essence"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enlightened_end:iridescent_bismuth_gleam"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "delighto_flight:copper_thunder_fruit"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mermod:sea_crystal"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bosses_of_mass_destruction:brimstone_nectar"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "immortalers_delight:golden_fabric"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "composite_material:heart_of_the_dry"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:abyssal_sacrifice"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "kaleidoscope_cookery:gameplay/hero_of_the_village/chef_gift"
+}

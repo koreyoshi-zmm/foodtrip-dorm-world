@@ -1,0 +1,20 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:beach",
+    "minecraft:warm_ocean",
+    "minecraft:lukewarm_ocean",
+    "spawn:rocky_shore",
+    "spawn:tropical_island",
+    "spawn:volcanic_island",
+    "spawn:sandy_island"
+  ],
+  "spawners": [
+    {
+      "type": "spawn:clam",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+    "biomes": [
+        [
+            {
+                "type": "BIOME_TAG",
+                "negate": false,
+                "value": "forge:is_swamp"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:mangrove_swamp"
+            }
+        ],
+        [
+            {
+                "type": "BIOME_TAG",
+                "negate": false,
+                "value": "minecraft:is_river"
+            },
+            {
+                "type": "BIOME_TAG",
+                "negate": true,
+                "value": "forge:is_cold"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:tropical_shores"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:fungal_fen"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "biomeswevegone:cypress_swamplands"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:muddy_river"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:tropical_basin"
+            }
+        ]
+    ]
+}

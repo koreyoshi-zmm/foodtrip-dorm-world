@@ -1,0 +1,180 @@
+{
+	"items": [
+		{
+			"item": "kaleidoscope_world_liquor:absolut_vodka",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:smirnoff_red_vodka",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:jack_daniel",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:pina_colada",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:maotai",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:bacardi_carta_blanca",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:spiryt_vodka",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:skyy_vodka",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:carignan",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:ice_wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:polaris_sweet_white",
+			"hunger": 5
+		},
+		{
+			"item": "kaleidoscope_tavern:sherry",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:mother_snow",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:miners_star",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:honey_wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:madame_shexiang",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:sunset_glow",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:riesling_dry_white",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:luminous_bride",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:glowflower_brew",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:plum_wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:sweet_berry_wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:red_queen",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:vodka",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:whiskey",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:rum",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:cool_tea",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:cola",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:kwas_chlebowy",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:dassai",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:strongbow",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:lafite_1982",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_world_liquor:johnnie_walker",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:molotov",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:watermelon_juice",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:vinegar",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:sakura_wine",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:champagne",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:brandy",
+			"hunger": 8
+		},
+		{
+			"item": "kaleidoscope_tavern:carignan",
+			"hunger": 5
+		}
+	]
+}

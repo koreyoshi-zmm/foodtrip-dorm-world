@@ -1,0 +1,8 @@
+// 原版鱿鱼/发光鱿鱼：移除被 JEI 隐藏的重复食材（相关 mod 直接覆盖了 minecraft 命名空间的表）
+LootJS.modifiers(event => {
+    event.addLootTableModifier('minecraft:entities/squid')
+        .removeLoot('dumplings_delight:calamari')
+        .removeLoot('culturaldelights:squid')
+    event.addLootTableModifier('minecraft:entities/glow_squid')
+        .removeLoot('culturaldelights:glow_squid')
+})

@@ -1,0 +1,2588 @@
+{
+	autofocus_id: "17681791281CD80D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "77C96DAE3CFE7E76"
+	group: "33D52DAD71DC7B1D"
+	icon: {
+		Count: 1
+		id: "dungeonsdelight:netherite_cleaver"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "77C96DAE3CFE7E76"
+	images: [{
+		height: 20.0d
+		image: "citadel:textures/gui/book/book_pages.png"
+		rotation: 0.0d
+		width: 24.0d
+		x: -1.75d
+		y: 9.5d
+	}]
+	order_index: 1
+	quest_links: [{
+		id: "2BB9F353FC992A6F"
+		linked_quest: "5100BD234EE2C150"
+		shape: "netheritetier"
+		size: 1.5d
+		x: 1.5d
+		y: 9.0d
+	}]
+	quests: [
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Terramity&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d幽冥教堂（Chthonic Cathedral）&r"
+				"&b【召唤步骤】&r"
+				"1.通过击杀&4下界&r&d幽冥地牢&r的敌对生物获取&a神秘面纱&r  "
+				"2.通过&d幽冥缺口&r结构登上&4下界&r上层基岩的上方"
+				"3.在&d幽冥教堂&r的&a供奉祭坛&r处使用&a神秘面纱&r以召唤影法师团的两个小BOSS"
+				"4.击杀影法师团的两个小BOSS后，等待动画播放结束，甘道夫会出现"
+				"&b【菜品部分材料获取指引】&r"
+				"&a命运的宠儿&r：击杀&e&l大法师·甘道夫&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r "
+				"&c注意，请勿一次性召唤多个影法师团，否则会出现遗体不消失的bug&r"
+				"&b可以使用折跃珍珠前往幽冥教堂所在地的下侧"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1AD5B165EF6EDC4B\" } }"
+			]
+			icon: {
+				Count: 1
+				id: "terramity:gundalfs_hat_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "49FEF3A6A620AAB4"
+			rewards: [
+				{
+					id: "620B561B5A4C20B8"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0BC960779B36F560"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4B076E02A3C93CE7"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "20583D4600027C45"
+					item: "terramity:reverium"
+					type: "item"
+				}
+				{
+					id: "4F6ED5194EEAEF5F"
+					item: "terra_curio:brain_of_confusion"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "“魔法师的先祖”"
+			tasks: [
+				{
+					id: "4DE813FCC2D46BC2"
+					optional_task: true
+					structure: "terramity:chthonic_cathedral"
+					title: "发现结构：幽冥教堂"
+					type: "structure"
+				}
+				{
+					id: "5F6F56EBC24E487A"
+					item: "terramity:occult_fabric"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3D66BEF95ECF9D40"
+					item: "vefc:shadowfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=F0A0FF to=C060FF>大法师·甘道夫"
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 海灵物语（Aquamirae）&r"
+				"&b【性质】&r结构生成+自行召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【召唤步骤】&r"
+				"1.前往&d搁浅舰船&r，击杀船长室的&e&l掠夺者&r&r获取&a贝壳号角&r（不知道是哪个就全杀了）"
+				"2.前往&6冰冻深海&r，在岸边手持&a贝壳号角&r长按右键即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a覆雪紫藤&r：&4主世界&r的&d[海灵物语]避难所&r、&d雪屋&r（无法搜索）、&4暮色森林&r的&d极光城堡&r开箱获取"
+				"&a棘鱼&r：&6冰冻深海&r可见到少量活体&e&l棘鱼&r&r；"
+				"&a氧素草&r：&6冰冻深海&r海底可见"
+				""
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r"
+				"1.战胜她后，可获得定位&d避难所&r的地图和&a冻结的钥匙&r，可通过地图指引或&a探险者指南针&r前往此处，&d避难所&r位于地下，是一座有阁楼的木屋，阁楼上有一个&a冻结的箱子&r，用&a冻结的钥匙&r可以打开&e（钥匙建议先用来切棘鱼再去开箱子，不然可能需要重复挑战船长以再次获取钥匙）&r"
+				"{ \"text\": \"不想重复刷BOSS？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"2.召唤&e&l科妮莉亚船长的幽灵&r&r应该在&6冰冻深海&r进行，&6冻洋&r&c无效&r"
+			]
+			icon: "aquamirae:rune_of_the_storm"
+			id: "52E5614F0CFD9EE5"
+			optional: true
+			rewards: [
+				{
+					count: 5
+					id: "0B3D52ABF79CD164"
+					item: "terramity:lost_soul"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "37F7D479E761C050"
+					item: "terramity:virentium_alloy_ingot"
+					type: "item"
+				}
+				{
+					id: "3BB8783EDB924A48"
+					item: "aquamirae:golden_moth_jar"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2DBBC4E68EBD13A6"
+					item: "aquamirae:ship_graveyard_echo"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“被冰封的战士”"
+			tasks: [{
+				id: "55ACB9265F755D56"
+				item: "vefc:captainfood"
+				type: "item"
+			}]
+			title: "支线Boss：科妮莉亚船长的幽灵"
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex的生物（Alex's Mobs）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4末地&r"
+				"&b【召唤步骤】&r"
+				"1.前往&4主世界&r&6原始云杉针叶林&r，用带有精准采集附魔的工具获取&a灰化土&r，在&a砧板&r上处理出&a蛆&r"
+				"2.前往&4下界&r&6绯红森林&r，击杀&e&l绯红蚊子&r&r，10%概率获取&a绯红蚊子口器&r"
+				"{ \"text\": \"不想反复刷怪？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"3.前往末地外岛，寻找&e&l末影噬菌体&r&r，击杀获取&a衣壳体&r。如难以找到&e&l末影噬菌体&r&r，可击杀并食用&4末地&r空中群居的&e&l宇宙鳕鱼&r&r，获取末影流感buff，并在末地等到此buff结束，即可生成一只&e&l末影噬菌体&r&r。&a每日商店&r概率刷出&a末影噬菌体刷怪蛋&r&c（极限模式慎用末影流感法，末影流感buff结束后会给予玩家一次足以致死的伤害）&r"
+				"{ \"text\": \"点击查看-什么是每日商店？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2DC2D4E166C66C18\" } }"
+				"4.合成&a绯红孑孓&r，手持右键放入&a衣壳体&r中，等待其转化为&a神秘蠕虫&r"
+				"5.前往末地，把&a神秘蠕虫&r丢入虚空，即可召唤&e&l虚空蠕虫&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a虚空蠕虫大颚、虚空蠕虫之眼&r：击杀&e&l虚空蠕虫&r&r掉落"
+				"&a宇宙鳕鱼&r：在&4末地&r空中可见活体群，击杀掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤 "
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&a破碎的微观宇宙&r"
+				"2.&e&l虚空蠕虫&r&r身体挨打会分裂"
+				"3.&e&l虚空蠕虫&r&r死亡后的战利品会存在于空中，被包裹在粉紫色的&a传送残余物&r中，需自行挖掘开并捡起战利品"
+			]
+			icon: "alexsmobs:mysterious_worm"
+			id: "49F705E752C4CFF8"
+			rewards: [
+				{
+					id: "58EC7F1FED0A32B4"
+					item: "enigmaticlegacy:abyssal_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77D8F10F4AD859B6"
+					item: "enigmaticlegacy:earth_heart"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6AACC95CC252A597"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1DD4DF48CAB78A36"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+				{
+					id: "7E25B21D425E9F1F"
+					item: "alexsmobs:void_worm_eye"
+					type: "item"
+				}
+				{
+					id: "56873CAFDEEA9A78"
+					item: "terra_curio:worm_scarf"
+					type: "item"
+				}
+				{
+					id: "63A18D16D8D74BB2"
+					item: "terramity:cracked_microcosm"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "“穿梭维度的宇宙吞噬者”"
+			tasks: [
+				{
+					id: "494C9ED12505B9A8"
+					item: "alexsmobs:void_worm_eye"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5CEF78F23B30BCF0"
+					item: "vefc:wormfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=B060E0 to=7A2FA0>虚空蠕虫"
+			x: -7.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 新生魔艺（Ars Nouveau）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【召唤步骤】&r"
+				"1.手持&a荒野召唤之板&r右键&a仪式火盆&r"
+				"2.分别手持&a荒野之角&r、&a荒野膜翼&r、&a荒野尖刺&r右键一次&a仪式火盆&r"
+				"3.空手右键&a仪式火盆&r"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a荒野之角&r：击杀&e&l荒野猎手&r&r掉落"
+				"&a荒野膜翼&r：击杀&e&l荒野伏击者&r&r掉落"
+				"&a荒野尖刺&r：击杀&e&l荒野守卫者&r&r掉落"
+				"以上三个荒野小怪可通过执行上述BOSS的&b【召唤步骤】&r时&c跳过第2步，只执行第1、3步&r，以随机召唤"
+				"&a生奇美拉肉&r：用小刀击杀&e&l荒野奇美拉&r&r掉落"
+				"&a至高酱&r：&4暮色森林&r的&d巫妖怪塔&r开箱可获取到"
+				"&a稻米&r：在&d平原村庄（大/中）&r的田里可找到"
+				"{ \"text\": \"村庄搜索不到？点我查看原因！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"057CC5D0B9856411\" } }"
+				""
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+			]
+			icon: "ars_nouveau:wilden_tribute"
+			id: "3E120D30557E6425"
+			optional: true
+			rewards: [
+				{
+					ftb_money: 1000000L
+					id: "1BFF1719A93B035E"
+					type: "sdmshop:money"
+				}
+				{
+					count: 2
+					id: "4F255BB8A22D9039"
+					item: "arsdelight:chimera_horn"
+					type: "item"
+				}
+				{
+					id: "6B0A2930F1C8FC84"
+					item: "arsdelight:chimera_meat"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“魔法师的宿敌”"
+			tasks: [{
+				id: "16352183F7D28A06"
+				item: "arsdelight:honey_glazed_chimera"
+				type: "item"
+			}]
+			title: "支线Boss：荒野奇美拉"
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9Yazz's Dungeons: The Sequel&r"
+				"性质&b【结构召唤】&r"
+				"维度&4【主世界】&r"
+				"结构&d【远古城市】&r"
+				"&r&b【召唤方式】&r"
+				"1.前往结构&d【远古城市】&r中心的竞技场，找到&e&l扭曲尖啸体&r"
+				"2.击杀&e&l监守者&r会生成3~4个游荡的&b魂灵&r；破坏&e&l幽匿尖啸体&r也有10%概率出现&b魂灵&r"
+				"3.手持&b魂光灯&r右键&b魂灵&r捕获灵魂（一盏最多存5个）"
+				"4.手持装有灵魂的&b魂光灯&r右键&e&l扭曲尖啸体&r注入灵魂，首次需要5个"
+				"5.灵魂充满后，踩踏或触发&e&l扭曲尖啸体&r，等待尖啸结束即可召唤&e&l扭曲监守者&r"
+				""
+				"&b【核心材料获取指引】&r"
+				"&a莫测钢&r：玩家击败&e&l本Boss&r直接掉落"
+				"&a魂光灯&r：合成材料与配方见下方跳转"
+				"&b【复活方式】&r"
+				"用&b魂光灯&r重新收集&b10个灵魂&r注入同一&e&l扭曲尖啸体&r，再次触发尖啸即可重复召唤"
+				""
+				"&b【备注】&r"
+				"1.击败后可在商店-虹彩密域购买&d莫测钢"
+				"2.魂光灯合成：点击下方跳转"
+				"{ \"text\": \"点击跳转-魂光灯\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"19B40BED7FABE037\" } }"
+			]
+			icon: "deeperdarker:soul_crystal"
+			id: "2891CD6E6F6B2D82"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "34B8AEF0596E3377"
+					item: "terramity:fairy_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "729B981B373A7DDB"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“幽匿生物的真正首领”"
+			tasks: [
+				{
+					id: "5C4B47881A3AAFDF"
+					item: "ydtwo:wraithlight_lantern"
+					optional_task: true
+					type: "item"
+				}
+				{
+					icon: "ydtwo:twisted_shrieker"
+					id: "7B4AC0AC43B94985"
+					observe_type: 0
+					optional_task: true
+					timer: 10L
+					title: "观察扭曲尖啸体"
+					to_observe: "ydtwo:twisted_shrieker"
+					type: "observation"
+				}
+				{
+					id: "1EB15E0D38858553"
+					item: "lethality:improbability_steel"
+					type: "item"
+				}
+			]
+			title: "支线Boss：扭曲监守者"
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Terramity&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d试炼尖塔（Trial Spire）&r"
+				"&b【召唤步骤】&r"
+				"1.通过击杀&d试炼尖塔&r的&e&l地牢石像鬼&r&r获取&a尖塔钥匙&r  "
+				"2.前往&d试炼尖塔&r的-1层（从塔水面下的入口进入，用&a尖塔钥匙&r右键&a尖塔门锁&r开门）"
+				"3.找到&a试炼守护者挂锁&r，手持&a尖塔钥匙&r右键即可"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a消亡权杖&r：击杀&e&l试炼守护者&r&r掉落"
+				"&a腐芋&r：前往&d腐烂地牢&r，破坏&a野生腐芋&r或开箱获取&a腐芋作物&r，避光种植，等待成熟后手动破坏会产生&e&l山芋怪&r&r，击杀&e&l山芋怪&r&r掉落"
+				"&b【复活方式】&r"
+				"&b方法一&r：在&d试炼尖塔&r内手持&a试炼守护者的哀嚎&r右键空气或地面可再次召唤"
+				"&b方法二&r：手持&a尖塔钥匙&r右键&a试炼守护者挂锁&r"
+				""
+				"&b【备注】&r "
+				"1.&d试炼尖塔&r的塔顶其实不是尖的，是平顶的塔，此为其英文注册名直译所致"
+				"2.&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"64961ADDA1D0305B\" } }"
+			]
+			icon: "terramity:spire_key"
+			id: "0100F1AFC8A092D2"
+			rewards: [
+				{
+					command: "/curios add head @s 1"
+					elevate_perms: true
+					icon: "terramity:eyeglasses"
+					id: "1BD288EC3C65B466"
+					title: "头饰栏位+1"
+					type: "command"
+				}
+				{
+					id: "45EA14D6EC98C5CD"
+					item: "terra_curio:royal_gel"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "47FF9BDA236CCF5D"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "“尖塔之下的定海神针”"
+			tasks: [
+				{
+					id: "249750E1A4A04D04"
+					optional_task: true
+					structure: "terramity:trial_spire"
+					title: "发现结构：试炼尖塔"
+					type: "structure"
+				}
+				{
+					id: "717A26BA79854265"
+					item: "vefc:guardfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=5FF0FF to=2FA8FF>试炼守护者"
+			x: -10.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Terramity&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【召唤方式】&r"
+				"手持&a渎圣长矛&r，长按右键向天空投掷，即可召唤&e&l德天使&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a金苹蛋&r：&d铸造厂&r开箱获取"
+				"&a大天使光环&r：合成获取"
+				"&a天使之羽&r：击杀&e&l德天使&r&r掉落"
+				"&a稻米&r：在&d平原村庄（大/中）&r的田里可找到"
+				"{ \"text\": \"村庄搜索不到？点我查看原因！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"057CC5D0B9856411\" } }"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&a风化基岩粉&r、&a天使之羽&r"
+			]
+			icon: "terramity:angel_feather"
+			id: "11327B5A970FBCDC"
+			rewards: [
+				{
+					count: 10
+					id: "02579F875B470FF9"
+					item: "terramity:angel_feather"
+					type: "item"
+				}
+				{
+					id: "699451476F227622"
+					item: "enigmaticlegacy:angel_blessing"
+					type: "item"
+				}
+				{
+					id: "6D63D6F4D01C456A"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "3203ADB0AC754C68"
+					item: {
+						Count: 1
+						id: "terramity:excalibur"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36F0D83EF596AE37"
+					item: "terramity:occult_fabric"
+					type: "item"
+				}
+				{
+					id: "2638EEDA0D7CC431"
+					item: "terramity:archangel_halo"
+					type: "item"
+				}
+				{
+					id: "62C7B1E0DA0FAA9E"
+					item: "terra_curio:cross_necklace"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "“优雅的创世之灵”"
+			tasks: [
+				{
+					id: "48EE3B07165A28B3"
+					item: {
+						Count: 1
+						id: "terramity:unholy_lance"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7A0FB976AF4D9518"
+					item: "vefc:angelfood"
+					type: "item"
+				}
+			]
+			title: "<rainb f=0.5>德天使"
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&c 超级嗅探兽存在一个高概率发动的破坏方块的技能，此技能不受防生物破坏指令控制，请不要在家附近打"
+				""
+				"&b【BOSS隶属模组】&r&9 Terramity&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤步骤】&r"
+				"1.获取&a嗅探兽蛋&r并孵化出&e&l嗅探兽&r&r。&a嗅探兽蛋&r可前往&4主世界&r的&d荒古要塞&r大量获取，&a嗅探兽蛋&r放置于&a苔藓块&r上10分钟后孵化为幼年&e&l嗅探兽&r&r，其它方块则20分钟孵化"
+				"2.使用&a召雷法杖&r，对着&e&l嗅探兽&r&r（幼年的也可以）&c旁边的方块&r右键，使得闪电擦边劈中&e&l嗅探兽&r&r，即可召唤&e&l超级嗅探兽&r&r"
+				"3.&l&e超级嗅探兽&r&r第二管血降低到10%以下时，再次被闪电劈中即可变成&e&l究极嗅探兽&r&r"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a仙豆&r：击杀&l&e超级嗅探兽&r&r或&l&e究极嗅探兽&r&r掉落"
+				"&a究极嗅探兽的皮、龙之腕带&r：击杀&e&l究极嗅探兽&r&r&c&l概率&r&r掉落"
+				"{ \"text\": \"不想重复刷BOSS？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				""
+				"&b【备注】&r"
+				"1.&e&l超级嗅探兽&r&r和&e&l究极嗅探兽&r&r都各自拥有两管血，&c击杀二者获得的战利品存在差别&r。"
+				"2.不要令闪电直接击中&e&l嗅探兽&r&r，这会直接杀死它"
+				"3.雷雨天气的自然闪电也可把&l&e嗅探兽&r&r转化为&e&l超级嗅探兽&r&r，圈养&e&l嗅探兽&r&r时请务必注意防雷工作"
+			]
+			icon: "minecraft:sniffer_egg"
+			id: "5BA390EA4CFDF4EE"
+			rewards: [
+				{
+					count: 8
+					id: "5D3924D5F40B6AEA"
+					item: "minecraft:sniffer_egg"
+					type: "item"
+				}
+				{
+					id: "64FE610B515EA991"
+					item: "terra_curio:rifle_scope"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "“宇宙辐射的变异体”"
+			tasks: [{
+				id: "767A9308B7916554"
+				item: "vefc:snifood"
+				type: "item"
+			}]
+			title: "<grad from=2E3192 to=1BFFFF>超级嗅探兽、究极嗅探兽"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d灵魂锻造厂（Soul Black Smith)"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a恶兽犄角&r：击杀&l&e下界合金巨兽&r&r掉落"
+				"&a稻米&r：在&d平原村庄（大/中）&r的田里可找到"
+				"{ \"text\": \"村庄搜索不到？点我查看原因！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"057CC5D0B9856411\" } }"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e下界合金巨兽&r&r后，在其原本所在的平台上可见其对应的&aBOSS重生笼&r。手持&a恶兽之眼&r右键此&aBOSS重生笼&r，略作等待，即可再次召唤出&l&e下界合金巨兽&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e下界合金巨兽&r&r被&a收容罐&r收容，则不会留下&aBOSS重生笼&r"
+				"{ \"text\": \"点击查看-什么是收容？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"481FC254C6440E6F\" } }"
+			]
+			icon: "cataclysm:monstrous_eye"
+			id: "4CEF5CDD35F64792"
+			rewards: [
+				{
+					count: 2
+					id: "5EE81AD4DDF48B4E"
+					item: "enigmaticlegacy:earth_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "43C8863DDCD1564C"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "16106433280B1E63"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "4DD1105B17413498"
+					item: "terramity:raw_profanum"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "626D32D9A311992B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "01370777643A7937"
+					item: "terra_curio:lucky_horseshoe"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "695A9ED22B1B80B3"
+					item: "cataclysm:lava_power_cell"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "“灵魂锻造厂的残次品”"
+			tasks: [
+				{
+					id: "3C3326B7C1DA2B4A"
+					optional_task: true
+					structure: "cataclysm:soul_black_smith"
+					title: "发现结构：灵魂锻造厂"
+					type: "structure"
+				}
+				{
+					id: "564E8216E47A6675"
+					item: "lendersdelight:honey_glazed_horn"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50>下界合金巨兽"
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d远古工厂（Ancient Factory）"
+				"&b【召唤步骤】&r"
+				"1.（建议通过地图传送进入）如无法传送，寻找地图上&d远古工厂&r轮廓中三条T状岩浆区域所靠近的那个角落的长边，工厂大门大致位于此处。"
+				"2.找到&e&l先驱者&r&r后手持&a下界之星&r右键它即可激活"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a凋灵合金块&r：击杀&l&e先驱者&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e先驱者&r&r后，在其原本所在的平台上可见其对应的&aBOSS重生笼&r。手持&a机械之眼&r右键此&aBOSS重生笼&r，略作等待，即可再次召唤出已激活的&l&e先驱者&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e先驱者&r&r被&a收容罐&r收容，则不会留下&aBOSS重生笼&r"
+				"{ \"text\": \"点击查看-什么是收容？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"2.&e&l先驱者&r&r会主动攻击除了&e&l徘徊者&r&r、&e&l观测者&r&r之外的所有生物"
+				"3.击败此Boss掉落&e&l奇怪的光盘&r&r，放入物品栏即可在撰写台&d撰写此Boss的法术"
+				"4.完成后可在商店解锁&d凋零合金锭"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"44896DCD951BB0DD\" } }"
+			]
+			icon: "cataclysm:mech_eye"
+			id: "4FFF4A508E0DE4EA"
+			rewards: [
+				{
+					count: 16
+					id: "1AEF555698485AF2"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "555F9EC2C09549CD"
+					item: "terramity:circuit_board"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "27F06EBF411E5D49"
+					item: "terramity:hellspec_alloy"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "660A2FF8C7288D41"
+					item: "terramity:conductite"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "12C7F253814CC8CC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "143ADE1C1E76ECA0"
+					item: "terra_curio:treasure_magnet"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2A216B36265A5DD7"
+					item: "cataclysm_spellbooks:mechanical_scrap"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "&n&l完成后可在商店解锁&d凋零合金锭"
+			tasks: [
+				{
+					id: "1C159D6A9125B875"
+					optional_task: true
+					structure: "cataclysm:ancient_factory"
+					title: "发现结构：远古工厂"
+					type: "structure"
+				}
+				{
+					disable_toast: true
+					id: "07BE3ADA03517793"
+					item: "minecraft:nether_star"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "31EE2DA0ECC0D9A4"
+					item: "lendersdelight:pasta_with_witherite"
+					type: "item"
+				}
+			]
+			title: "<grad from=FF6B6B to=E03030>先驱者"
+			x: -8.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d烈焰竞技场（Burning Arena)"
+				"&b【召唤步骤】&r"
+				"1.前往&d烈焰竞技场&r二层，击杀&e&l燃魂&r&r获取&a炽燃余烬&r"
+				"2.手持&a炽燃余烬&r右键&d烈焰竞技场&r顶层中央的&a烈焰祭坛&r即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a焰魔之息&r：击杀&e&l焰魔&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"见召唤步骤"
+				""
+				"&b【备注】&r"
+				"1.&e&l焰魔&r&r被击杀后，&d下界要塞&r内将会罕见地刷出&e&l炽燃狂魂&r&r，击杀可得食材&a狂魂残块"
+				"2.击败此Boss掉落&e&l炽焰知识碎片&r&r，可合成&b炽焰手稿&r，放入物品栏即可在撰写台&d撰写此Boss的法术"
+				"&r&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4F56780587E09779\" } }"
+			]
+			icon: "cataclysm:flame_eye"
+			id: "04F45B9EE0A977BE"
+			rewards: [
+				{
+					count: 16
+					id: "3AD4978329BCB97B"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "03890EDB86C4BCF2"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					id: "1E971DA1D9E07D40"
+					item: "terramity:shadowflame_stone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "136AB3D8CFB6EF30"
+					item: "terramity:hellspec_alloy"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "4C4CCE7AC47EDA28"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "1038E744E1B07C50"
+					item: "terra_curio:band_of_regeneration"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "“原初之火的荣耀化身”"
+			tasks: [
+				{
+					id: "30018320AECD4631"
+					optional_task: true
+					structure: "cataclysm:burning_arena"
+					title: "发现结构：烈焰竞技场"
+					type: "structure"
+				}
+				{
+					id: "531D90BCC33212F3"
+					item: "cataclysm:burning_ashes"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "01D9846BAA8C5DC0"
+					item: "vefc:ignisfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>焰魔"
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d[灾变]沉没之城（Sunken City)"
+				"&b【召唤步骤】&r"
+				"1.自行合成&a深渊祭品&r"
+				"2.手持&a深渊祭品&r右键&d沉没之城&r中央水下的&a深渊祭坛&r即可召唤"
+				"&b【菜品部分材料获取指引】&r"
+				"&a深渊利齿&r：将&a远古守卫者尖刺&r丢出（默认为Q键），丢在搭建好并激活的&a潮涌核心&r附近等待即可获得。（关闭精妙背包的磁铁升级、玩家保持距离避免提前捡回）"
+				"&a仪式匕首&r：击杀&d沉没之城&r内的&e&l渊灵祭司&r&r或&e&l渊灵术士&r&r掉落"
+				"&a珊瑚碎块&r：击杀&d沉没之城&r内的&e&l珊瑚巨像&r&r掉落"
+				"&a利维坦鳍、深渊之卵&r：击杀&e&l利维坦&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"见召唤步骤"
+				""
+				"&b【备注】&r"
+				"1.&e&l利维坦&r&r离水后会无敌"
+				"2.&d[灾变]沉没之城&r必定刷新在水下而不是地底下，如果你到地方发现是个地下村庄，那么你去错地方了，你去的是隶属&9Trek&r模组的同名结构&d[Trek]沉没之城&r（英文名和&d[灾变]沉没之城&r一样，请勿混淆）"
+				"3.&e&l利维坦&r&r的某些攻击会赋予玩家特定的debuff，可通过食用&a受祝福的紫水晶蟹肉&r以免疫"
+				"{ \"text\": \"不知道紫水晶蟹肉如何获得？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2891CD6E6F6B2D82\" } }"
+				"4.&b可以使用折跃珍珠直接前往"
+				"5.在利维坦被首次击杀后，在任意海洋类生物群系中会稀有地自然生成珊瑚傀儡，击杀可获得&d晶化珊瑚碎片&r（深渊学派的核心材料，除此之外击败此Boss后也可在&d【商店-虹彩密域】&r购买）"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5084B4AE3E4F1BBC\" } }"
+			]
+			hide_until_deps_complete: false
+			icon: "cataclysm:abyss_eye"
+			id: "4273EBBB0B3A5BCA"
+			rewards: [
+				{
+					id: "5AC01F75C6F0A575"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2A71B32E05896AA1"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "793287640A4D17E8"
+					item: "terramity:opaline_moonstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0B29B9E1E5B1580E"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4F06447A292700AD"
+					item: "terramity:reverium"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "386D51A1F1BC5325"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "7512E01594B518F9"
+					item: "terra_curio:flipper"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "58A1C1212CF7A975"
+					item: "cataclysm:crystallized_coral_fragments"
+					type: "item"
+				}
+				{
+					id: "758D50779FF8F858"
+					item: "cataclysm_spellbooks:leviathans_blessing"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "“深海中沉睡的深渊巨物”"
+			tasks: [
+				{
+					id: "4D25EE9D1BD7187E"
+					optional_task: true
+					structure: "cataclysm:sunken_city"
+					title: "发现结构：沉没之城"
+					type: "structure"
+				}
+				{
+					id: "31F5306FE8330CDB"
+					item: "cataclysm:abyssal_sacrifice"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "02CF5D3CBC5BFD63"
+					item: "lendersdelight:leviathan_and_abyssal_egg"
+					type: "item"
+				}
+			]
+			title: "<neon><grad from=00F2FE to=4FACFE>利维坦"
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6此结构刷新相对遥远，建议通过折跃珍珠前往&r"
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d诅咒金字塔（Cursed Pyramid)"
+				"&b【召唤步骤】&r"
+				"1.获取&a沙漠项链&r"
+				"{ \"text\": \"点我领一个\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5B7285086889B403\" } }"
+				"在&d诅咒金字塔&r内的一些房间寻找&a可疑的沙子&r（外观与普通沙子有差别），手持&a刷子&r长按右键即可进行刷取（此行为称为“考古”）"
+				"2.前往&d诅咒金字塔&r顶端，破坏顶端，沿着中心竖直通道下到最底层"
+				"3.手持&a沙漠项链&r右键&e&l远古遗魂&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a遗魂头骨&r：击杀&l&e远古遗魂&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e远古遗魂&r&r后，在其原本所在的平台上可见其对应的&aBOSS重生笼&r。手持&a沙漠之眼&r右键此&aBOSS重生笼&r，略作等待，即可再次召唤出已激活的&l&e远古遗魂&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e远古遗魂&r&r被&a收容罐&r收容，则不会留下&aBOSS重生笼&r"
+				"{ \"text\": \"点击查看-什么是收容？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"2.完成后可在商店解锁&a荒古坚材&r、&a远古金属锭"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4E1D1571A3F83C1C\" } }"
+			]
+			icon: "cataclysm:desert_eye"
+			id: "0BE86E4688A775A2"
+			rewards: [
+				{
+					count: 16
+					id: "5E9FBC64ED33ADBB"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "00C55C17FFFE61B1"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2004F8E6D7610934"
+					item: "terramity:occult_fabric"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "3DFE7B6F4FC3A765"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "7D348BDD466879FB"
+					item: "terra_curio:titan_glove"
+					type: "item"
+				}
+				{
+					id: "27C80EB94DEA7EAD"
+					item: "cataclysm:vitality_ankh"
+					type: "item"
+				}
+				{
+					id: "5C3B694E3E5ECFA3"
+					item: {
+						Count: 1
+						id: "cataclysm_spellbooks:desert_spell_book"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "cataclysm_spellbooks:monolith_crash"
+										index: 0
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "cataclysm_spellbooks:desert_winds"
+										index: 1
+										level: 3
+										locked: 1b
+									}
+									{
+										id: "cataclysm_spellbooks:sandstorm"
+										index: 2
+										level: 3
+										locked: 1b
+									}
+									{
+										id: "cataclysm_spellbooks:thoths_witness"
+										index: 3
+										level: 1
+										locked: 1b
+									}
+									{
+										id: "cataclysm_spellbooks:pharaohs_wrath"
+										index: 4
+										level: 3
+										locked: 1b
+									}
+								]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "&l&n完成后可在商店解锁&d荒古坚材、远古金属锭"
+			tasks: [
+				{
+					id: "009D59BD28541BEE"
+					optional_task: true
+					structure: "cataclysm:cursed_pyramid"
+					title: "发现结构：诅咒金字塔"
+					type: "structure"
+				}
+				{
+					id: "5983C018180EC99A"
+					item: "cataclysm:necklace_of_the_desert"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "72CF7F9216FE2E8D"
+					item: "lendersdelight:glazed_remnant_skull"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFFF6B to=FFC02F>远古遗魂"
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d苦寒监牢（Frosted Prison)"
+				"&b【召唤步骤】&r"
+				"1.寻找楼梯一路往下走，直到到达一处宽阔的地下门廊，门廊尽头可见一个巨大的门（&a诅咒之门&r），有一个天蓝色菱形图标，有一&e&l冥府武弁&r&r守卫在门廊中。"
+				"2.击杀&e&l冥府武弁&r获得&r&a怪奇之钥&r，手持&a怪奇之钥&r右键&a诅咒之门&r即可开门"
+				"3.进入墓室右键&a被诅咒的墓碑&r"
+				"即可召唤&l&e咒翼灵骸&r&r"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a灵骸之心&r：击杀&l&e咒翼灵骸&r&r掉落"
+				"&a末影傀儡碎块&r：击杀&d废弃堡垒&r内的&e&l末影傀儡&r&r掉落"
+				"{ \"text\": \"点击查看-废弃堡垒是干什么的？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7E00398BC4A4B96A\" } }"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e咒翼灵骸&r&r后，&a被诅咒的墓碑&r会在原处出现，并且处于熄灭状态，等待1分钟后，墓碑亮起，右键，略作等待，即可再次召唤出&l&e咒翼灵骸&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e咒翼灵骸&r&r被&a收容罐&r收容，则不会留下&a被诅咒的墓碑&r"
+				"{ \"text\": \"点击查看-什么是收容？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"2.击败此Boss掉落&e&l冰封知识碎片&r&r，可合成&b覆冰石板&r，放入物品栏即可在撰写台&d撰写此Boss的法术"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"66A0E507A0389CB4\" } }"
+			]
+			icon: "cataclysm:cursed_eye"
+			id: "7D2B003417746ECB"
+			rewards: [
+				{
+					count: 16
+					id: "0404DC40F1C1938A"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					id: "58E40978075A280A"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "5E46EC37AD2BFCC6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "7BA6E97F515FC170"
+					item: "terra_curio:fast_clock"
+					type: "item"
+				}
+				{
+					id: "43547CF1F5A80A17"
+					item: "cataclysm:ring_of_grudged"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "&l&n完成后可在商店解锁&d咒魂锭"
+			tasks: [
+				{
+					id: "1082EF83F95C2E7A"
+					optional_task: true
+					structure: "cataclysm:frosted_prison"
+					title: "发现结构：苦寒监牢"
+					type: "structure"
+				}
+				{
+					id: "6BF020F899B0FA53"
+					item: "lendersdelight:ender_blood_glazed_maledictus_heart"
+					type: "item"
+				}
+			]
+			title: "<grad from=11998E to=38EF7D>咒翼灵骸"
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4末地&r"
+				"&b【结构】&r&d废弃堡垒（Ruined Citadel)"
+				"&b【结构探索流程】&r"
+				"在&d废弃堡垒&r范围内往下挖，来到一片由&a黑曜石砖块&r构成的圆形地下室，靠近地下室中央的&a虚空祭坛&r，即可挑战&l&e末影守卫&r&r"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a末影守卫水晶&r：击杀&l&e末影守卫&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e末影守卫&r&r后，战斗场地中央可见其对应的&aBOSS重生笼&r。手持&a虚空之眼&r右键此&aBOSS重生笼&r，略作等待，即可再次召唤出&l&e末影守卫&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e末影守卫&r&r被&a收容罐&r收容，则不会留下&aBOSS重生笼&r"
+				"{ \"text\": \"点击查看-什么是收容？\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2AFDBC0991080559\" } }"
+				"2.&d废弃堡垒&r地面层可找到3个&e&l末影傀儡&r&r，击杀可以获得完成&e&l咒翼灵骸&r&r任务所需的材料"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A2D72D4A65053F0\" } }"
+			]
+			icon: "cataclysm:void_eye"
+			id: "7E00398BC4A4B96A"
+			rewards: [
+				{
+					count: 2
+					id: "75D4F44DED6D8F0E"
+					item: "enigmaticlegacy:abyssal_heart"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "24B4866F7E0989E8"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+				{
+					id: "4F7D6CE413301C87"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2664417EC2352E13"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "716A19FD76EAD29A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "15C54436F971539B"
+					item: "terra_curio:gravity_globe"
+					type: "item"
+				}
+				{
+					id: "4F14DBB416365063"
+					item: "terramity:voidguard_pendant"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "“虚空的守卫者”"
+			tasks: [
+				{
+					id: "2CAE24444B8C9BA9"
+					optional_task: true
+					structure: "cataclysm:ruined_citadel"
+					title: "发现结构：废弃堡垒"
+					type: "structure"
+				}
+				{
+					id: "0EEDFE21C8578557"
+					item: "lendersdelight:ender_guardian_crystal"
+					type: "item"
+				}
+			]
+			title: "<grad from=00F2FE to=4FACFE>末影守卫"
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4末地&r"
+				"&b【结构】&r&d古老高塔遗迹（Soul Fortress Remains）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a侵染紫颂果&r：击杀末地外岛的&l&e末影侵染幼体&r&r掉落"
+				"&a侵染水晶&r：击杀&l&e末影使者&r&r掉落"
+				"&a巨大潜影壳&r：击杀&l&e潜影模仿者&r&r掉落"
+				"{ \"text\": \"点击查看-潜影模仿者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0DB46B03FC90B5B4\" } }"
+				"&b【复活方式】&r"
+				"在&d古老高塔遗迹&r内手持&a蔓延之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&6反棱柱"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5319ED8907F775A0\" } }"
+			]
+			icon: "legendary_monsters:eye_of_chorus"
+			id: "555BE206663C38C8"
+			rewards: [
+				{
+					count: 2
+					id: "11B53F825EDCEBCA"
+					item: "legendary_monsters:chorus_crystal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "26E97E21597B7E7E"
+					item: "legendary_monsters:infected_chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "70C091416DFBA018"
+					item: "unusualend:chorus_cane_flower"
+					type: "item"
+				}
+				{
+					id: "70A81EAF4A947EA9"
+					item: "terra_curio:star_cloak"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "完成后可在商店解锁&6反棱柱"
+			tasks: [
+				{
+					id: "7A5A62168E6EC311"
+					item: "legendary_monsters:eye_of_chorus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38C731632C991948"
+					item: "vefc:endfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=FF9A9E to=FECFEF>末影使者"
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构生成"
+				"&b【维度】&r&4末地&r"
+				"&b【结构】&r&d潜影高塔（Shulker Tower）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a侵染紫颂果&r：击杀末地外岛的&l&e末影侵染幼体&r&r掉落"
+				"&a侵染水晶&r：击杀&l&e末影使者&r&r掉落"
+				"{ \"text\": \"点击查看-末影使者\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"555BE206663C38C8\" } }"
+				"&a巨大潜影壳&r：击杀&l&e潜影模仿者&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d潜影高塔&r内手持&a潜影之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"1.完成后可在商店解锁&6反棱柱"
+				"&b可以使用折跃珍珠直接前往，击败后使用对应的眼睛右击地面可再次召唤"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3B42800A7341C234\" } }"
+			]
+			icon: "legendary_monsters:eye_of_shulker"
+			id: "0DB46B03FC90B5B4"
+			rewards: [
+				{
+					count: 2
+					id: "401D0E6826E03B55"
+					item: "legendary_monsters:large_shulker_shell"
+					type: "item"
+				}
+				{
+					id: "43C56DC81E953CC5"
+					item: "terra_curio:shield_of_cthulhu"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "完成后可在商店解锁&6反棱柱"
+			tasks: [
+				{
+					id: "449FD885A06DAE7C"
+					item: "legendary_monsters:eye_of_shulker"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B69754BBA01F042"
+					item: "vefc:endfood"
+					type: "item"
+				}
+			]
+			title: "<grad>潜影模仿者"
+			x: -8.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7D2B003417746ECB"
+				"7E00398BC4A4B96A"
+				"4CEF5CDD35F64792"
+				"4273EBBB0B3A5BCA"
+				"4FFF4A508E0DE4EA"
+				"5BA390EA4CFDF4EE"
+				"0BE86E4688A775A2"
+				"49FEF3A6A620AAB4"
+				"04F45B9EE0A977BE"
+				"3BEC48133E5A9C4E"
+			]
+			description: [
+				"&b【BOSS隶属模组】&r&9EEEAB的生物（EEEAB's Mobs）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"完成下方链接任务获取&a不朽者刷怪蛋&r"
+				"{ \"text\": \"不朽者刷怪蛋\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"67766331545A981C\" } }"
+				"&b【菜品部分材料获取指引】&r"
+				"&a不朽之骨、远古驱动水晶、幽冥钢锭&r：击杀&e&l不朽者&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.&l&o&e此BOSS是一个机制未完成的BOSS，请勿将其刷怪蛋放入刷怪笼，否则会召唤出完全无敌的不朽者&r&r&r"
+				"2.完成此任务后可在商店解锁&6幽冥钢"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "eeeabsmobs:netherworld_katana"
+				tag: {
+					BielGGSwordSpellSlot: 1b
+					CodeAddFlag: 1b
+					Damage: 0
+					Unbreakable: 1b
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "7A6568422D2806A1"
+			rewards: [
+				{
+					count: 8
+					id: "53A217A72F573812"
+					item: "eeeabsmobs:ghost_warrior_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0BDFEBA219E41D61"
+					item: "eeeabsmobs:immortal_bone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "038FA468EDA9CA28"
+					item: "eeeabsmobs:immortal_debris"
+					type: "item"
+				}
+				{
+					id: "7F2CF8486F6C8A6E"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 2.0d
+			subtitle: "“ 这是一场决斗”"
+			tasks: [{
+				id: "20283029B2C763DE"
+				item: "vefc:immortal_soulspores_with_rice"
+				type: "item"
+			}]
+			title: "<grad from=5FF0FF to=2FA8FF f=0.3><neon>不朽者"
+			x: 2.75d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&6此结构刷新相对遥远，建议通过折跃珍珠前往&r"
+				"&b【BOSS隶属模组】&r&9灾变（cataclysm）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d卫城（Acropolis）"
+				"&b【召唤步骤】&r"
+				"1.前往&d卫城&r顶楼"
+				"2.寻找一个大船锚，将准心对准船锚上下移动"
+				"3.屏幕上方显示为“斯库拉”时，右键召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a斯库拉的海蛇&r：击杀&l&e斯库拉&r&r掉落"
+				"&a水母莉亚伞帽&r：击杀&d卫城&r内的&l&e水母莉亚&r&r掉落"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&l&e斯库拉&r&r后，在其原本所在的平台上可见其对应的&aBOSS重生笼&r。手持&a风暴之眼&r右键此&aBOSS重生笼&r，略作等待，即可再次召唤出已激活的&l&e斯库拉&r&r"
+				""
+				"&b【备注】&r"
+				"1.若&l&e斯库拉&r&r被&a收容罐&r收容，则不会留下&aBOSS重生笼&r"
+				""
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2EED8997DC665600\" } }"
+			]
+			icon: "cataclysm:storm_eye"
+			id: "3BEC48133E5A9C4E"
+			rewards: [
+				{
+					id: "5153ED99E521B92C"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "751285229EAC3F7C"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3E2F431723E088AF"
+					item: "terramity:reverium"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "63CDBA4C81493127"
+					item: "cataclysm:lacrima"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "477CB16CC90E317F"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "19A99FE5A1C41A73"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "79599E1798B902BD"
+					item: "terra_curio:holy_water"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "“海市蜃楼内的远古回响”"
+			tasks: [
+				{
+					id: "52F1FB352AF455B3"
+					optional_task: true
+					structure: "cataclysm:acropolis"
+					title: "发现结构：卫城"
+					type: "structure"
+				}
+				{
+					id: "09AE04D12DEA0069"
+					item: "lendersdelight:scylla_snake_glazed_cindaria_hat"
+					type: "item"
+				}
+			]
+			title: "<grad from=00F2FE to=4FACFE>斯库拉"
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9祸乱鬼魅（Bosses of Mass Destruction）"
+				"&r&b【性质】&r结构召唤"
+				"&b【维度】&r&4末地&r"
+				"&b【结构】&r&d黑曜石浮岛（Obsidilith Arena）"
+				"&b【召唤方式】&r"
+				"在&d黑曜石浮岛&r上找到&a黑曜石祭坛&r，手持&a末影之眼&r右键&a黑曜石祭坛&r，等待召唤动画结束即可召唤"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a黑曜石符文&r：&l&e黑曜巨石柱&r&r在一定血量时会开盾，周围会出现方块形式存在的&a黑曜石符文&r，需要先将其挖掉"
+				"&a龙首&r：生成于原版MC的末地船的船首位置，也可完成末影龙BOSS任务后于商店购买"
+				""
+				"&b【复活方式】&r"
+				"在&d黑曜石浮岛&r上手持&a硫磺花蜜&r对空气长按右键，可产生新的&a黑曜石祭坛&r，后续操作见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.完成此任务后可在商店解锁&6黑物质、黑曜石洋葱"
+				"2.此BOSS的战利品将在BOSS死亡后出现在&d黑曜石浮岛&r上新产生的一根&a黑曜石&r柱子上，存放在一个&a战利品潜影盒&r中，请注意查收"
+				"3.此BOSS 死亡后产生的&a黑曜石&r柱子会&c强制将原处方块挤占掉&r，请不要把你的贵重方块或精妙背包以方块形式放下，以免造成不必要的损失"
+				"4.关于原版MC的末地船为何无法搜索/搜到的末地船为什么没有&a龙首&r的问题见此任务："
+				"{ \"text\": \"点击查看-末地城\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"29256FB67EF1A5F3\" } }"
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"414310767B5FF3CD\" } }"
+			]
+			icon: "bosses_of_mass_destruction:obsidian_heart"
+			id: "13C93D763D029735"
+			rewards: [
+				{
+					count: 16
+					id: "2F2D0BAAEBF1307B"
+					item: "composite_material:obsidian_steel_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72B1ED533D6618ED"
+					item: "bosses_of_mass_destruction:obsidian_heart"
+					type: "item"
+				}
+				{
+					id: "6935AF4C78C2C815"
+					item: "terra_curio:tabi"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "&l&n完成后可在商店解锁&6黑物质、黑曜石洋葱"
+			tasks: [{
+				id: "5F0DDB3E41AA7C37"
+				item: "bosses_delight:obsidian_glazed_dragon_head"
+				type: "item"
+			}]
+			title: "<grad from=E100FF to=7F00FF>黑曜巨石柱"
+			x: -10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7D2B003417746ECB"
+				"7E00398BC4A4B96A"
+				"4CEF5CDD35F64792"
+				"4FFF4A508E0DE4EA"
+				"4273EBBB0B3A5BCA"
+				"5BA390EA4CFDF4EE"
+				"3BEC48133E5A9C4E"
+				"0BE86E4688A775A2"
+				"04F45B9EE0A977BE"
+			]
+			description: [
+				"    击败&a超级嗅探兽&r、&d湮灭构造体&r以及&b灾变系列Boss&r以获得挑战不朽者的资格。"
+				"    点击左上角箭头可以查看前置完成情况。"
+				""
+				"&e&o由于某些特性，请勿将不朽者的刷怪蛋放入刷怪笼，否则会召唤出完全无敌的不朽者&r&r"
+			]
+			hide_dependency_lines: true
+			id: "67766331545A981C"
+			rewards: [{
+				count: 5
+				id: "4605C1BB19108DD1"
+				item: "eeeabsmobs:immortal_boss_egg"
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "664F7E6412580205"
+				type: "checkmark"
+			}]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3><shake a=0.3 f=1.5>迎战：不朽者"
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（LegendaryMonsters）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4末地&r"
+				"&b【结构】&r&d湮灭空间站（Space Station）"
+				"&b【召唤方式】&r"
+				"1.击杀&d湮灭空间站&r中央建筑最底层室内的&e&l湮灭猎影&r&r获取&a眼之水晶&r"
+				"2.前往&e&l湮灭猎影&r&r所在位置正上方一层室内，找到&a传送装置&r，手持&a眼之水晶&r右键即可"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a传送门碎片&r：击杀&l&e湮灭构造体&r&r掉落"
+				"&a黑曜石洋葱&r：击杀&l&e黑曜巨石柱&r&r获取"
+				"{ \"text\": \"点击查看-黑曜巨石柱\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"13C93D763D029735\" } }"
+				"&a生循迹兽肉&r：击杀&l&e循迹兽&r&r掉落，&l&e循迹兽&r&r少见于末地外岛下侧生有发光葫芦的地方"
+				"{ \"text\": \"找不着循迹兽？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"76F862657BD12E9F\" } }"
+				""
+				"&b【复活方式】&r"
+				"在&d湮灭空间站&r内手持&a湮灭之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"1.&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"29D5CD568D013FBF\" } }"
+			]
+			icon: "legendary_monsters:portal_shard"
+			id: "325654482F48024F"
+			rewards: [
+				{
+					count: 5
+					id: "69255D9040286D64"
+					item: "legendary_monsters:portal_shard"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2E4F849E32C88537"
+					item: "legendary_monsters:eye_crystal"
+					type: "item"
+				}
+				{
+					id: "247BC6C630B4D62A"
+					item: "dream_relics:endless_dream"
+					type: "item"
+				}
+				{
+					id: "5E82886990677738"
+					item: {
+						Count: 1
+						id: "legendary_spellbooks:annihilators_protocol"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "legendary_spellbooks:annihilation_geyser"
+										index: 0
+										level: 1
+										locked: 1b
+									}
+									{
+										id: "legendary_spellbooks:annihilation_beam"
+										index: 1
+										level: 3
+										locked: 1b
+									}
+								]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "毁灭性的虚构造物"
+			tasks: [
+				{
+					id: "5A7E0A5DADB0EF9F"
+					item: "legendary_monsters:eye_of_annihilation"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1FF4D98933A1B89C"
+					item: "vefc:rift_seared_steak"
+					type: "item"
+				}
+			]
+			title: "<grad from=11998E to=38EF7D><shake a=0.3 f=1.5>湮灭构造体"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9EEEAB的生物（EEEAB's Mobs）&r"
+				"&b【性质】&r结构生成/结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d机核哨站（Coreforge Ruins）"
+				"&b【结构探索流程】&r"
+				"1.尽量往&d机核哨站&r的下层区域走，使得M键小地图上可以见到结构内南北两侧一小一大两个圈"
+				"2.前往南方（地图下方）的小圈的位置，击杀&e&l遗迹歼击者&r&r获取&a链齿核心&r"
+				"3.前往北方（地图上方）的大圈的位置，用&a链齿核心&r开门，以挑战&e&l界域戍卫&r&r"
+				"&b【菜品部分材料获取指引】&r"
+				"&a戍卫核心&r：击杀&e&l界域戍卫&r&r掉落（合成魂光孢子时不消耗）"
+				""
+				"&b【复活方式】&r"
+				"在&d机核哨站&r内手持&a机核之眼&r右键空气或地面可再次召唤"
+				"&b【备注】&r"
+				"此Boss在旧版本名为【无名守卫者】，此版本我们保留了无名守卫者作为&7隐藏Boss&r供玩家挑战"
+				"&b可以使用折跃珍珠直接前往，击败后使用对应的眼睛右击地面可再次召唤"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"139E0CFA96ABBEAF\" } }"
+			]
+			icon: "eeeabsmobs:coreforge_ruins_eye"
+			id: "6120F8A0B7651373"
+			rewards: [
+				{
+					count: 16
+					id: "4421BB7517504D9A"
+					item: "terramity:conductite"
+					type: "item"
+				}
+				{
+					id: "55997A2071FD5545"
+					item: {
+						Count: 1
+						id: "smc:bot"
+						tag: {
+							SMCBotFixing: 0b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "07B76F0868316749"
+					item: "terra_curio:rifle_scope"
+					type: "item"
+				}
+				{
+					id: "3B3D4FCBDA427D05"
+					item: {
+						Count: 1
+						id: "lethality:sword_of_acclaim"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0A4B0C07E949323F"
+					item: "eeeabsmobs:sliding_door"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7146809CF5A9D4A5"
+					item: "vefc:soulspores"
+					type: "item"
+				}
+				{
+					id: "736A67CADFE42E10"
+					item: "eeeabsmobs:chain_gear"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			subtitle: "“鬼魂镇守机器”"
+			tasks: [
+				{
+					id: "187C9AA99101CBA2"
+					item: "eeeabsmobs:coreforge_ruins_eye"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4FECD04CC0131299"
+					item: "vefc:soulspores"
+					type: "item"
+				}
+			]
+			title: "<grad from=2E3192 to=1BFFFF>界域戍卫"
+			x: -10.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9传奇怪物（Legendary Monsters）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d覆灭王朝（Collapsed Kingdom)"
+				"&b【结构探索步骤】&r"
+				"1.击败地面建筑中身披铁甲的&e&l无头骑士&r&r和&e&l复生骑士&r&r获取&a阴沉钥匙刃&r和&a阴沉钥匙环&r，合成&a阴沉钥匙&r后用它打开&a阴沉活板门&r"
+				"2.在地下迷宫中寻找一处直直向下的通道，前往下方挑战身披金甲的&e&l无头骑士&r&r和&e&l复生骑士&r&r"
+				"3.打开金甲&e&l无头骑士&r&r和金甲&e&l复生骑士&r&r镇守的&a阴沉活板门&r，前往下方，即可找到沉眠的&e&l癫狂圣骑士&r&r"
+				"4.&c&l空手右键&r&r&e&l癫狂圣骑士&r&r，即可开始挑战"
+				"&b【菜品部分材料获取指引】&r"
+				"&a怨恨的/失落的/被诅咒的灵魂&r：商店购买"
+				"&a诅咒之魂&r：击杀&e&l癫狂圣骑士&r&r掉落"
+				"&b【复活方式】&r"
+				"在&d覆灭王朝&r内手持&a鬼魂之眼&r右键空气或地面可再次召唤"
+				""
+				"&b【备注】&r"
+				"1.挑战前可自备玻璃瓶，播放死亡动画时使用玻璃瓶右键来收集&c堕落血瓶"
+				"2. 完成后可在商店解锁&a蛋白月石"
+				"&r &b可以使用折跃珍珠直接前往&r"
+				""
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"08581E5261A3063A\" } }"
+			]
+			icon: "legendary_monsters:eye_of_ghost"
+			id: "09597623BFA94E4C"
+			rewards: [
+				{
+					id: "3152866B1F1EE979"
+					item: "legendary_monsters:corrupted_soul"
+					type: "item"
+				}
+				{
+					id: "70464E17B2C044B3"
+					item: "legendary_monsters:long_stick_half"
+					type: "item"
+				}
+				{
+					id: "28C6B16956C83F1F"
+					item: "legendary_monsters:knights_sword_blade_half"
+					type: "item"
+				}
+				{
+					id: "305212F59E2EAB61"
+					item: "legendary_monsters:molten_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "66668C48ECFD6208"
+					item: "terra_curio:paladins_shield"
+					type: "item"
+				}
+				{
+					id: "3A49021CE402AE4C"
+					item: "terramity:opaline_moonstone"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "“堕落灵魂的残存意志”"
+			tasks: [
+				{
+					id: "72128B3D99ADA6A4"
+					item: "legendary_monsters:eye_of_ghost"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1C657125A7BCB352"
+					item: "vefc:knightfood"
+					type: "item"
+				}
+			]
+			title: "<grad from=2E3192 to=1BFFFF>魄攫圣骑(癫狂圣骑士)"
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4异寂空谷&r"
+				"&b【召唤方式】&r"
+				"1.前往&r&4异寂空谷&r"
+				"2.借助一些手段令&e&l地底异教徒&r&r们抓住&l&e夜行蝠&r&r，随后&e&l地底异教徒&r&r会开始磕头进行黑暗仪式，等待仪式完成即可召唤。需要一定数量的&e&l地底异教徒&r&r参与仪式，如过久未召唤成功可重新抓捕"
+				"{ \"text\": \"不知道怎么抓生物？点我！\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"700AF62403BA9758\" } }"
+				"&b【菜品部分材料获取指引】&r"
+				"&a夜行蝠翼&r：击杀&e&l夜行蝠&r&r掉落"
+				"&a幽暗蛾&r：击杀&e&l幽暗蛾&r&r掉落"
+				"&a鼹鼠鼻子&r：击杀&e&l地底异教徒&r&r掉落"
+				"&a纯粹黑暗&r：击杀&e&l遗弃者&r&r掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r"
+				"1.如何去&4异寂空谷&r、以及上述提到的生物都在哪里等问题，请移步Alex洞穴章节"
+				"{ \"text\": \"点击跳转  Alex洞穴-异寂空谷\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"26E778C69C41C4E5\" } }"
+				"2.&e实在召不出来可以跳转Alex洞穴章节通过保底任务获取其刷怪蛋&r"
+				"{ \"text\": \"点击跳转  Alex洞穴保底任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6897B01E2ACF1610\" } }"
+			]
+			icon: "alexscaves:pure_darkness"
+			id: "72B736A04829F18D"
+			optional: true
+			rewards: [
+				{
+					id: "7320E4678B9B20E2"
+					item: "makit_better:immortal_stone"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E419E2C6D75FBE0"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "2B8683BA83C5DDA9"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“诡异仪式的产物”"
+			tasks: [{
+				id: "48C861B97937C0AF"
+				item: "vefc:dark_cuisine"
+				type: "item"
+			}]
+			title: "支线Boss：遗弃者"
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4原始洞穴&r"
+				"&b【召唤步骤】&r"
+				"1.自行合成&a灾厄触媒&r"
+				"2.把&a灾厄触媒&rQ键丢入&r&4原始洞穴&r地下可见的&d火山&r口即可（注意这个&d火山&r是结构，不是群系）"
+				"&b【菜品部分材料获取指引】&r"
+				"&a沉重骨头&r：击杀&e&l遗迹恐手龙、撼地龙、擎天龙&r&r均可掉落"
+				"&a琥珀&r：&r&4原始洞穴&r地下部分的洞顶可见"
+				"&a恐龙肉骨&r：击杀&e&l遗迹恐手龙、撼地龙、擎天龙、洞穴角龙&r&r均可掉落"
+				"&a板块碎片&r：击杀&e&l暝煌龙&r&r后会散落在击杀位置周围"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r"
+				"1.如何去&4原始洞穴&r、以及上述提到的生物都在哪里等问题，请移步Alex洞穴章节"
+				"{ \"text\": \"点击跳转  Alex洞穴-原始洞穴\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1E021E09FC0A308E\" } }"
+			]
+			icon: "alexscaves:ominous_catalyst"
+			id: "048871A2D27DFC2A"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "05C0A7B100082E8C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "409E7F4A4175BCC3"
+					item: "terramity:profanum"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“亘古之咆哮”"
+			tasks: [
+				{
+					id: "55EA67D74EDC8C5B"
+					item: "alexscaves:ominous_catalyst"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "51AB463CFDB69960"
+					item: "cavedelight:volcanic_chop"
+					type: "item"
+				}
+			]
+			title: "支线Boss：瞑煌龙"
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9 Alex's Caves&r"
+				"&b【性质】&r自然生成/自行召唤"
+				"&b【维度】&r&4渊海陷窟&r"
+				"&b【见面方式】&r"
+				"&b自行召唤&r：&a每日商店&r概率刷出&a碎船兽刷怪蛋"
+				"&b自然生成&r：&4渊海陷窟&r随机刷新。如未自然刷新，可以尝试驾驶&4渊海陷窟&r水底找到的&e&l潜水艇&r&r，开灯随便逛一会，&l&e碎船兽&r&r就会出现"
+				"&b【菜品部分材料获取指引】&r"
+				"&a永恒胚胎&r：击杀&e&l碎船兽&r&r掉落。&e&l碎船兽&r&r死亡后，&a永恒胚胎&r会从其口部喷出，如背包中没有请前往&e&l碎船兽&r&r死亡时口部朝的方向寻找。也可通过商店购买"
+				"&a薄暮/曙光/子夜海葵&r：&r&4渊海陷窟&r海底可见"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				"&b【备注】&r"
+				"1.如何去&4渊海陷窟&r等问题，请移步Alex洞穴章节"
+				"{ \"text\": \"点击跳转  Alex洞穴-渊海陷窟\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"05106B0807AB0617\" } }"
+			]
+			icon: "alexscaves:immortal_embryo"
+			id: "588F43CD5C998475"
+			optional: true
+			rewards: [
+				{
+					id: "2B46E6580088B51A"
+					item: "alexscaves:immortal_embryo"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5770F8754BD95D71"
+					item: "aquaculture:neptunium_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "“深海的碎船者”"
+			tasks: [{
+				id: "4B3C851E8DB7ED0B"
+				item: "vefc:abyss_medley"
+				type: "item"
+			}]
+			title: "支线Boss：碎船兽"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6120F8A0B7651373"]
+			description: [
+				"&b【BOSS隶属模组】&r&9EEEAB的生物（EEEAB's Mobs）&r"
+				"&b【性质】&r自行召唤"
+				"&b【维度】&r&4任意&r"
+				"&b【召唤方式】&r"
+				"JEI搜索&a魂光孢子&r，左键前往商店购买，右键以查看&a无名守卫者刷怪蛋&r配方"
+				""
+				"&b【核心材料获取指引】&r"
+				"&a守卫者核心&r：玩家击败&e&l本Boss&r直接掉落"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤方式"
+				""
+				"&b【备注】&r"
+				"1.此BOSS及其原本所在结构&d古陵（Guling）&r在0.98版本及以上的&9EEEAB的生物&r模组中被正式移除，&c不再自然生成，若需要挑战请见召唤方式自行合成刷怪蛋以挑战"
+				"&r2.由于其被改为了隐藏生物，故JEI不能搜索到&a无名守卫者刷怪蛋&r等与之相关的物品，请通过JEI中右键&a魂光孢子&r的方式查看&a无名守卫者刷怪蛋&r配方。同时，&d古陵&r也已不可能再搜索到，请不要浪费时间试图找到&d古陵&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "eeeabsmobs:guardian_core"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "19DF1242B6FFDCA8"
+			rewards: [
+				{
+					count: 16
+					id: "76DF9A85C7C88CE9"
+					item: "terramity:conductite"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "04DE51EDEAEF4444"
+					item: "vefc:soulspores"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "不再存在于世间的守卫者"
+			tasks: [{
+				id: "593DB344ED717E28"
+				item: {
+					Count: 1
+					id: "eeeabsmobs:guardian_core"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "支线Boss：无名守卫者"
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9铁魔法（irons_spellbooks）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4主世界&r"
+				"&b【结构】&r&d地下墓穴 （Catacombs）"
+				"&b【召唤步骤】&r"
+				"进入&d地下墓穴&r的Boss大厅（许多诅咒盔甲架会生成在大厅两旁），&a死者之王遗体&r会生成在大厅尽头，当被&a右键点击&r或&a受到伤害且附近存在玩家时&r，死者之王遗体会复活为死者之王。"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a遗忘药剂&r：击杀&l&e不详形态的死者之王&r&r掉落(见备注)"
+				"&a原初琼浆&r：通过&d炼金锅&r合成获取"
+				"{ \"text\": \"点击查看-炼金锅\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CED4BC828D11589\" } }"
+				""
+				"&b【复活方式】&r"
+				"正常击杀&e&l死者之王&r&r后，它会变作&l&e死者之王的灵魂&r&r并停留在原来死者之王遗体所在的位置。激活地下墓穴的&l&a试炼刷怪笼&r&r或使用骸骨钥匙（击败死者之王必定掉落）开启&a&l骸骨宝库&r&r，有几率获取&9&l死者之王命匣碎片&r&r，可合成为&9&l死者之王命匣&r&r，右击&l&e死者之王的灵魂&r&r即可将其复活。"
+				""
+				"&b【备注】&r"
+				"处于生存模式的玩家，在带有&9不祥之兆效果&r时让死者之王遗体复活，便可召唤出&e不祥形态的死者之王&r。&e不祥形态的死者之王&r会得到巨大加强，并且会产出其&6专属掉落物&r。"
+				"{ \"text\": \"点击跳转-获取不祥之兆效果\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"369157350B31B236\" } }"
+				""
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5B60D919693378F7\" } }"
+			]
+			icon: "irons_spellbooks:dead_king_phylactery"
+			id: "12BA7F792D079D5B"
+			rewards: [
+				{
+					count: 30
+					id: "25B0A48573CE5A92"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2583B3E23CBFB92E"
+					item: "irons_spellbooks:tincture_of_forgetfulness"
+					type: "item"
+				}
+				{
+					id: "622C0561D34BEB2C"
+					item: "irons_spellbooks:wicked_bone_ring"
+					type: "item"
+				}
+				{
+					id: "04C94FAF701E48BA"
+					item: "irons_spellbooks:blood_staff"
+					type: "item"
+				}
+				{
+					id: "15895DF47CCBA5EC"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:necronomicon_spell_book"
+						tag: {
+							"irons_spellbooks:affinity_data": {
+								bonuses: {
+									"irons_spellbooks:raise_dead": 2
+								}
+							}
+							"irons_spellbooks:spell_container": {
+								data: [
+									{
+										id: "irons_spellbooks:blood_slash"
+										index: 0
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:blood_step"
+										index: 1
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:ray_of_siphoning"
+										index: 2
+										level: 5
+										locked: 1b
+									}
+									{
+										id: "irons_spellbooks:blaze_storm"
+										index: 3
+										level: 5
+										locked: 1b
+									}
+								]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4E1F447C9620E83D"
+					item: "farmers_spell:catacombs_wine"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "574E52066A2EB79C"
+					item: "irons_spellbooks:blank_rune"
+					type: "item"
+				}
+				{
+					id: "516B0AF43F57A0B8"
+					item: "irons_spellbooks:dead_king_phylactery"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "3CAEE1C1C00031A8"
+					optional_task: true
+					structure: "irons_spellbooks:catacombs"
+					title: "发现结构：地下墓穴"
+					type: "structure"
+				}
+				{
+					id: "72B9BEC5D91C9DA8"
+					item: "farmers_spell:glutton_hotchpotch"
+					type: "item"
+				}
+			]
+			title: "<grad from=6B6BFF to=3F3FD0>死者之王"
+			x: -5.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"&b【BOSS隶属模组】&r&9铁魔法（irons_spellbooks）&r"
+				"&b【性质】&r结构召唤"
+				"&b【维度】&r&4下界&r"
+				"&b【结构】&r&d城堡 （Citadel）"
+				"&b【召唤步骤】&r"
+				"进入&a城堡&r内部上楼梯后，可以到达三楼&a竞技场&r。在中心会固定生成&6炽魂符文&r方块，在其附近使用&6&l寻魂烬铃&r即可召唤提洛斯回响·原初受火者。"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				"&a神圣灵魂碎片&r：击杀&l&e提洛斯回响·原初受火者&r&r掉落"
+				"&a黯淡皇冠&r：击杀&e&l亡灵术士&r&r几率掉落；在&d地下墓穴&r中会自然生成亡灵术士刷怪笼"
+				"{ \"text\": \"点击查看-地下墓穴相关信息\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"12BA7F792D079D5B\" } }"
+				""
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见召唤步骤&r "
+				""
+				"&b【备注】&r"
+				"提洛斯回响·原初受火者对于&6炽焰学派&r的法术拥有 50% 法术抗性"
+				""
+				"&b可以使用折跃珍珠直接前往"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2E568FD900C03CFB\" } }"
+			]
+			icon: "irons_spellbooks:cinderous_soulcaller"
+			id: "17681791281CD80D"
+			rewards: [
+				{
+					id: "484E8469C537DF41"
+					item: "enigmaticlegacy:cosmic_heart"
+					type: "item"
+				}
+				{
+					count: 30
+					id: "41C42E868E30E714"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1F59195D812208DD"
+					item: "irons_spellbooks:divine_soulshard"
+					type: "item"
+				}
+				{
+					id: "01085159BA3C1257"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:decrepit_scythe"
+						tag: {
+							BielGGSwordSpellSlot: 1b
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "048F9F35A122AD72"
+					item: "irons_spellbooks:betrayer_signet"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51281C76BF23A4C0"
+					item: "irons_spellbooks:decrepit_key"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "2199EE8A46DD96B0"
+					optional_task: true
+					structure: "irons_spellbooks:citadel"
+					title: "发现结构：城堡"
+					type: "structure"
+				}
+				{
+					id: "12C148475D77700E"
+					item: "irons_spellbooks:cinderous_soulcaller"
+					type: "item"
+				}
+				{
+					id: "2D3F7D825EE3778B"
+					item: "farmers_spell:red_velvet_cake"
+					type: "item"
+				}
+			]
+			title: "<grad from=FFD700 to=FF7F50 f=0.3>提洛斯回响·原初受火者"
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"&b【&ke&r&b隶属&kdf&r&b】&r&9BielGG的铁魔法附属（BielGG's spells Addon）&r"
+				"&b【&kdffde&r&b】&r结构召唤"
+				"&b【&kdffde&r&b】&r&4主世界&r"
+				"&b【&kdffde&r&b】&r&d研究点 （Research Point）"
+				"&b【？？崩、溃步骤】&r"
+				"在主世界&d红树林&r有极低几率&kdffdsd&r成这个&kdsd&r秘的结&kdffdsd&r构。&kdfd&r火盆里隐藏着一些秘&kdff&r密，右击火盆下&kdffdd&r方的&a基座&r方块即可取下&kdffdsd&r，&b召唤&r&kdffdsddddd&r？？？游戏崩溃？&kdffdsd&r锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷"
+				""
+				"&b【文本崩溃】&r"
+				"&a食灵奶酪&r：喂食食灵，令食灵满意时有&kdffdefaw&r的概率获取1个"
+				""
+				"&b【文本崩溃】&r"
+				"重复挑&kdffdefaw&r战方式？？长&kd&r按F3+C触发崩溃，会不断弹出文本提示，在最后一秒时松开(不会真的崩溃)，获得&e一杯Java&r，合成&dMissing&r方块&kdffw&r"
+				""
+				"&b【光敏性癫痫警告】&r"
+				"&kdffdefaw&r&l&4？？警示：挑战此Boss前你需要做的最重要准备：#‘将耳机音量调小/&b并且关闭光影&r/&c确保你已获得创造飞行能力"
+				""
+				"&a如何关闭此Boss的视效&r："
+				"ESC--->模组--->搜索“BielGG”--->点击Client的修改按钮--->Visuals--->全部改为关闭即可"
+				""
+				"？？&b使用折跃珍珠直接前往&kdffdefaw&r&kdffdefaw&r&kdffdefaw&r&4无法前往&r"
+				"{ \"text\": \"点击跳转-Boss电话本\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"&kdffdefaw&r\" } }"
+			]
+			icon: "bielgg_spells:unstable_rune"
+			id: "693D7D247FFD374E"
+			rewards: [
+				{
+					count: 30
+					id: "428730FFB45BE607"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "68B270B1576A1372"
+					item: "bielgg_spells:script_fragment"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5EB5A2CF69A69659"
+					item: "bielgg_spells:unstable_rune"
+					type: "item"
+				}
+				{
+					id: "450A16A76601D84F"
+					item: "bielgg_spells:taskontrol_ring"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "&kdffdefaw&r"
+			tasks: [
+				{
+					id: "63C519B3791EC8D3"
+					optional_task: true
+					structure: "bielgg_spells:research_point"
+					title: "发现结构：研究点（⚠请保证有足够战力后进入⚠）"
+					type: "structure"
+				}
+				{
+					id: "2C1556D92824F0F2"
+					item: "vefc:missing_food"
+					type: "item"
+				}
+				{
+					id: "08CDEA1BFE4F7385"
+					item: "bielgg_spells:missing"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "<grad from=E100FF to=7F00FF><glitch>破碎脚本"
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000001E"]
+			description: [
+				"&b【BOSS隶属模组】&r&9车万女仆：万法皆通（Touhou Little Maid: Spell）&r"
+				"&b【性质】&r自然生成/自行挑战"
+				"&b【维度】&r&4末地&r"
+				"&b【见面方式】&r"
+				"&b自然生成&r：&4星途终岸&r结构场地中央固定生成，坐姿待机"
+				"&b自行挑战&r：手持&a星芒短剑&r右键&e&l星之魔女酒狐&r&r触发挑战，胜利后解锁与其的交易"
+				"&l&a星芒短剑&r&r：通过&6仪式剑柄&r和&b星陨石&r合成获取，其中：&6仪式剑柄&r可在末地结构&d观星塔&r内获取；&b星陨石&r可在主世界结构&d星落之庭&r顶端获取，建议在【商店-下一世代】中购买"
+				""
+				"&b【挑战机制】&r"
+				"血量降至50%由&e&l星影法杖&r&r远程转入&e&l星影长剑&r&r近战；战斗中&c不会杀死&r玩家与玩家的女仆（玩家血量≤1或女仆被击败会立即终止并复位）"
+				"&b【梦云水晶部分材料获取指引】&r"
+				"&a星云核心&r：常规挑战胜利必掉（需自身伤害占比≥40%、且未使用真伤手段），可兑换&e&l星影法杖&r&r与&e&l星影长剑&r&r"
+				"&a其它&r：均可通过祭坛合成"
+				"祭坛搭建参阅&c《记忆中的幻想乡》"
+				"&b【复活方式】&r"
+				"不存在“复活”，重复挑战方式见自行挑战步骤&r"
+				"&b【备注】&r"
+				"1.以常规手段挑战胜利三次（其中一次不带女仆战胜）后，手持&a归星&r之戒右键她，可与其签下“誓约”"
+				"2.&4星途终岸&r请使用探险家指南针搜索"
+				""
+				"{@pagebreak}"
+				"    <grad from=5FF0FF to=2FA8FF f=0.3><shake a=0.3 f=1.5>她在漫漫长途中一直等待与你「在星海之上共舞」。"
+			]
+			icon: "touhou_little_maid_spell:stellar_witch_spawn_egg"
+			id: "56CAC8EA792AF1FB"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "784E205DF5E39DA8"
+					item: "terramity:fairy_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04AC6E0FFD87E340"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "33647D4244B1D71C"
+					item: {
+						Count: 1
+						id: "touhou_little_maid_spell:star_shadow_longsword"
+						tag: {
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "touhou_little_maid_spell:void_phase"
+									index: 0
+									level: 1
+									locked: 1b
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68ABE13B660385C6"
+					item: {
+						Count: 1
+						id: "touhou_little_maid_spell:star_shadow_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2402BC467D4622DD"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "女仆法术线的终局试炼"
+			tasks: [
+				{
+					id: "23D49F2B6B069308"
+					item: "touhou_little_maid_spell:starglint_dagger"
+					type: "item"
+				}
+				{
+					id: "19B6BAB6A1164A55"
+					item: "touhou_little_maid_spell:dream_cat_crystal"
+					type: "item"
+				}
+			]
+			title: "支线Boss：星之魔女酒狐"
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5100BD234EE2C150"
+				"325654482F48024F"
+				"7A6568422D2806A1"
+			]
+			description: [
+				"&b【BOSS隶属模组】&r&9 神明吞噬者（DoG / Devourer of Gods）&r"
+				"&b【性质】&r自行召唤（使用&a宇宙之虫&r）"
+				"&b【维度】&r&4主世界&r"
+				"&b【召唤步骤】&r"
+				"1.&a龙魂碎片&r：灌注合成，需要两个<rainb f=0.5>浩劫余烬"
+				"{ \"text\": \"点击跳转  浩劫余烬获取\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"64B4013049DDF05B\" } }"
+				"2.以&a龙魂碎片&r为核，配合&d不朽者&r、&d灾变系列Boss&r、&d湮灭构造体&r等掉落材料，合成&a宇宙之虫&r"
+				"3.前往&4主世界&r，在&a头顶可见天空&r处使用&a宇宙之虫&r，即可召唤&e&l神明吞噬者&r&r"
+				""
+				"&b【菜品部分材料获取指引】&r"
+				""
+				"&b【复活方式】&r"
+				"宇宙之虫默认不消耗，一条可反复召唤；若消耗则需重新合成"
+				""
+				"&b【备注】&r"
+				"1.该Boss体型极其庞大（约340格长），建议将视距调至12及以上，否则它可能在持续攻击时隐身"
+				"2.战斗分为两个阶段，进入第二阶段后它的速度与伤害都会大幅提升"
+			]
+			hide_dependency_lines: true
+			icon: "dog:cosmic_worm"
+			id: "194566D10CE9A032"
+			rewards: [{
+				id: "533A96B0F6544A34"
+				type: "xp_levels"
+				xp_levels: 500
+			}]
+			shape: "netheritetier"
+			size: 3.0d
+			subtitle: "<rainb f=0.8>最终试炼"
+			tasks: [
+				{
+					id: "0A0F1A902B3B8527"
+					item: "dog:cosmic_worm"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "78EF221FA7034114"
+					item: "dog:music_disc_eulogy"
+					type: "item"
+				}
+			]
+			title: "<neon><grad from=F0A0FF to=C060FF><shake a=0.3 f=1.5>神明吞噬者"
+			x: 6.0d
+			y: 6.0d
+		}
+	]
+	subtitle: [
+		"击败Boss，把它们制作成专属的特殊菜肴！"
+		"注意：击败Boss后的战利品请优先用于制作对应料理！"
+		"制作Boss料理完成任务后，方可在商店&d虹彩密域&r无限购买Boss战利品"
+		"因此推进Boss任务线的基本方式为：&6击败Boss——制作料理——领取任务——解锁商店——再次购买Boss掉落物——制作其他物品"
+	]
+	title: "讨伐之路-末影龙后"
+}

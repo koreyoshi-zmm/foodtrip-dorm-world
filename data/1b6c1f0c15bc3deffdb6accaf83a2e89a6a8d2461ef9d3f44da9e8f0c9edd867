@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "smc:chicken_tail_feather"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "smc:divine_shard",
+      "nbt": "{SMCShardChallenge:5}"
+    },
+    {
+      "item": "smc:chicken_tail_feather"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "smc:divine_shard",
+      "nbt": "{SMCShardChallenge:6}"
+    },
+    {
+      "item": "terramity:archangel_halo"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "smc:divine_shard",
+      "nbt": "{SMCShardChallenge:7}"
+    },
+    {
+      "item": "smc:chicken_tail_feather"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "smc:divine_shard",
+      "nbt": "{SMCShardChallenge:8}"
+    },
+    {
+      "item": "smc:chicken_tail_feather"
+    }
+  ],
+  "result": {
+    "item": "smc:divine_halo"
+  }
+}

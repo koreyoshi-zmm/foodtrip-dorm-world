@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    },
+	{
+      "type": "forge:mod_loaded",
+      "modid": "aquaculture"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "aquaculturedelight:small_turtles"
+    }
+  ],
+  "result": [
+    {
+      "count": 1,
+      "item": "aquaculturedelight:small_turtle_meat"
+    },
+    {
+      "chance": 0.2,
+      "count": 1,
+      "item": "alexsmobsdelight:terrapin_shell"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

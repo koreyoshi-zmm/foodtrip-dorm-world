@@ -1,0 +1,12 @@
+{
+  "item.irons_restrictions.shadow_manuscript": "暗影手稿",
+  "item.irons_restrictions.shadow_manuscript_desc": "用于学习暗影法术",
+  "item.irons_restrictions.shadow_crystal_manuscript": "暗影水晶手稿",
+  "item.irons_restrictions.shadow_crystal_manuscript_desc": "用于学习暗影水晶法术",
+  "item.irons_restrictions.unstable_manuscript": "不稳定手稿",
+  "item.irons_restrictions.unstable_manuscript_desc": "用于学习不稳定法术",
+  "item.irons_restrictions.relicron_manuscript": "遗械手稿",
+  "item.irons_restrictions.relicron_manuscript_desc": "用于学习遗械法术",
+  "item.irons_restrictions.infinity_manuscript": "无限手稿",
+  "item.irons_restrictions.infinity_manuscript_desc": "用于学习无限法术"
+}

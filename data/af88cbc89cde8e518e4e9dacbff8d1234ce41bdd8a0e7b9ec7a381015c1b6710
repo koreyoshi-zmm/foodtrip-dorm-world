@@ -1,0 +1,6 @@
+
+#| Mod integrations | 模组联动 |
+[integrations]
+	#| Load Iron's Spellbooks spells and scroll recipes | 加载铁魔法法术与卷轴配方 |
+	irons_spellbooks = true
+

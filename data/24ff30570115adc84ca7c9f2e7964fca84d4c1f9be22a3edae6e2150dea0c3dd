@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "cook_tick": 200,
+  "ingredient": {
+    "item": "farmersdelight:cod_slice"
+  },
+  "result": {
+    "item": "farmersdelight:cooked_cod_slice"
+  }
+}

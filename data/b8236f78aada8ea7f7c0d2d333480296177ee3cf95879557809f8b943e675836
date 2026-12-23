@@ -1,0 +1,17 @@
+// for 1.18 pls use: onEvent("morejs.villager.trades", (event) => { ... })
+MoreJSEvents.villagerTrades((event) => {
+    /*
+     * Will remove all mod trades. You can also just remove them for specific professions.
+     */
+    event.removeModdedTrades(['minecraft:farmer'], 1);
+    event.removeModdedTrades(['minecraft:farmer'], 2);
+    event.removeModdedTrades(['minecraft:farmer'], 3);
+    event.removeModdedTrades(['minecraft:farmer'], 4);
+    event.removeModdedTrades(['minecraft:farmer'], 5);
+    event.removeModdedTrades(['kaleidoscope_cookery:chef'], 1);
+    event.removeModdedTrades(['minecraft:weaponsmith'], 1);
+    event.removeModdedTrades(['minecraft:fisherman'], 5);
+    
+    const trade = event.addTrade('kaleidoscope_cookery:chef', 1, ['minecraft:emerald'], 'kaleidoscope_cookery:caterpillar');
+    event.addTrade('minecraft:farmer', 1, ['minecraft:emerald'], 'kaleidoscope_cookery:caterpillar');
+});

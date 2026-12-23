@@ -1,0 +1,155 @@
+// ============================================================
+// boss_post_dragon_buff.js —— Boss料理师「讨伐之路-末影龙后」Boss 强化
+// ------------------------------------------------------------
+// 章节：config/ftbquests/quests/chapters/77C96DAE3CFE7E76.snbt
+// 作用：为末影龙后时期的 Boss 额外附加最大生命与防御属性。
+// 实现：实体加入世界时挂上「固定 UUID 的永久属性修饰符」，
+//   ① 幂等：每次先按 UUID 删除旧修饰符再重新添加，重复加载区块、
+//      反复进出游戏结果完全一致，不会滚雪球（不再依赖实体 tag，
+//      也不动属性基础值，因此与 InControl 的倍率可以安全叠加）；
+//   ② 修饰符随 NBT 存档保存，区块重载后属性依然正确；
+//   ③ 加成按比例换算当前血量，避免刚生成就掉血。
+// 调整数值：直接改下方常量即可。
+// ============================================================
+
+// 最大生命加成（0.5 = +50%，乘算）
+var HEALTH_MULTIPLY = 0.5
+// 护甲值（1 点护甲 ≈ 4% 减伤，受韧性影响）
+var ARMOR_ADD = 12.0
+// 护甲韧性（提高高伤害下的护甲有效性）
+var ARMOR_TOUGHNESS_ADD = 8.0
+// 击退抗性（0.1 = 10%）
+var KNOCKBACK_RESISTANCE_ADD = 0.1
+
+var EPSILON = 0.0001
+
+// 兼容旧实现：旧版本是把加成直接写进属性「基础值」并打上此标记。
+// 这类实体加成已生效，若再挂修饰符就会双重加成，故直接跳过。
+var LEGACY_TAG = 'kjs_boss_post_dragon'
+
+// 末影龙后 Boss 清单（章节内每个 Boss 任务对应的实体）
+var BOSSES = {
+    'terramity:gundalf': true,                    // 大法师·甘道夫
+    'terramity:trial_guardian': true,              // 试炼守护者
+    'terramity:virtue': true,                      // 德天使
+    'terramity:super_sniffer': true,               // 超级嗅探兽
+    'terramity:ultra_sniffer': true,               // 究极嗅探兽
+    'aquamirae:captain_cornelia': true,            // 科妮莉亚船长的幽灵
+    'alexsmobs:void_worm': true,                   // 虚空蠕虫
+    'ars_nouveau:wilden_boss': true,               // 荒野奇美拉
+    'cataclysm:amethyst_crab': true,               // 紫水晶巨蟹
+    'cataclysm:netherite_monstrosity': true,       // 下界合金巨兽
+    'cataclysm:the_harbinger': true,               // 先驱者
+    'cataclysm:ignis': true,                       // 焰魔
+    'cataclysm:the_leviathan': true,               // 利维坦
+    'cataclysm:ancient_remnant': true,             // 远古遗魂
+    'cataclysm:maledictus': true,                  // 咒翼灵骸
+    'cataclysm:ender_guardian': true,              // 末影守卫
+    'cataclysm:scylla': true,                      // 斯库拉
+    'legendary_monsters:endersent': true,          // 末影使者
+    'legendary_monsters:shulker_mimic': true,      // 潜影模仿者
+    'legendary_monsters:the_obliterator': true,    // 湮灭构造体
+    'legendary_monsters:posessed_paladin': true,   // 魄攫圣骑
+    'eeeabsmobs:immortal': true,                   // 不朽者
+    'eeeabsmobs:realm_warden': true,               // 界域戍卫
+    'eeeabsmobs:nameless_guardian': true,          // 无名守卫者
+    'bosses_of_mass_destruction:obsidilith': true, // 黑曜巨石柱
+    'irons_spellbooks:dead_king': true,            // 死者之王
+    'irons_spellbooks:fire_boss': true,            // 提洛斯回响·原初受火者
+    'bielgg_spells:broken_script': true,           // 破碎脚本
+    'alexscaves:forsaken': true,                   // 遗弃者
+    'alexscaves:hullbreaker': true,                // 碎船兽
+    'alexscaves:luxtructosaurus': true,            // 瞑煌龙
+    'touhou_little_maid_spell:stellar_witch': true,// 星之魔女酒狐
+    'dog:devourer_head': true                      // 神明吞噬者（主体）
+}
+
+var UUIDClass = Java.loadClass('java.util.UUID')
+var Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+var AttributeModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+var Operation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+var LivingEntityClass = Java.loadClass('net.minecraft.world.entity.LivingEntity')
+
+// 每条修饰符使用写死的 UUID：既保证幂等，也不会与其他模组的修饰符冲突
+var BUFFS = [
+    {
+        attribute: Attributes.MAX_HEALTH,
+        uuid: UUIDClass.fromString('3d5b7c21-8f4e-4a6b-9c02-7e1a5b9d4c11'),
+        name: 'kjs_boss_pd_health',
+        amount: HEALTH_MULTIPLY,
+        operation: Operation.MULTIPLY_TOTAL
+    },
+    {
+        attribute: Attributes.ARMOR,
+        uuid: UUIDClass.fromString('3d5b7c21-8f4e-4a6b-9c02-7e1a5b9d4c12'),
+        name: 'kjs_boss_pd_armor',
+        amount: ARMOR_ADD,
+        operation: Operation.ADDITION
+    },
+    {
+        attribute: Attributes.ARMOR_TOUGHNESS,
+        uuid: UUIDClass.fromString('3d5b7c21-8f4e-4a6b-9c02-7e1a5b9d4c13'),
+        name: 'kjs_boss_pd_toughness',
+        amount: ARMOR_TOUGHNESS_ADD,
+        operation: Operation.ADDITION
+    },
+    {
+        attribute: Attributes.KNOCKBACK_RESISTANCE,
+        uuid: UUIDClass.fromString('3d5b7c21-8f4e-4a6b-9c02-7e1a5b9d4c14'),
+        name: 'kjs_boss_pd_knockback',
+        amount: KNOCKBACK_RESISTANCE_ADD,
+        operation: Operation.ADDITION
+    }
+]
+
+/**
+ * 挂上一条永久修饰符（不存在该属性则跳过）。
+ * 先按 UUID 删除旧修饰符再添加，任意次数调用结果相同。
+ * 返回是否真正改动（值已一致时不动，避免无谓重算）。
+ */
+function applyBuff(entity, buff) {
+    try {
+        var instance = entity.getAttribute(buff.attribute)
+        if (instance == null) return false
+        var existing = instance.getModifier(buff.uuid)
+        if (existing != null && Math.abs(existing.getAmount() - buff.amount) < EPSILON) return false
+        if (existing != null) instance.removeModifier(buff.uuid)
+        instance.addPermanentModifier(
+            new AttributeModifier(buff.uuid, buff.name, buff.amount, buff.operation))
+        return true
+    } catch (e) {
+        console.error('[boss-buff] 修改属性失败: ' + e)
+        return false
+    }
+}
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null || !(entity instanceof LivingEntityClass)) return
+
+    var id = String(entity.type)
+    if (!BOSSES[id]) return
+
+    try {
+        // 旧版本已把加成写进基础值的实体，跳过以免双重加成
+        if (entity.getTags().contains(LEGACY_TAG)) return
+
+        var oldMax = entity.getMaxHealth()
+
+        var changed = false
+        for (var i = 0; i < BUFFS.length; i++) {
+            if (applyBuff(entity, BUFFS[i])) changed = true
+        }
+        if (!changed) return // 已强化过（区块重新加载）则跳过
+
+        // 按比例换算当前血量：满血生成仍是满血，已受伤的保持原比例
+        var newMax = entity.getMaxHealth()
+        if (oldMax > 0 && newMax > 0 && Math.abs(newMax - oldMax) > EPSILON) {
+            var ratio = entity.getHealth() / oldMax
+            entity.setHealth(Math.min(newMax, ratio * newMax))
+        }
+        console.info('[boss-buff] 已强化 ' + id + '（生命 ' + oldMax + ' → ' + newMax + '）')
+    } catch (e) {
+        console.error('[boss-buff] 强化 ' + id + ' 异常: ' + e)
+    }
+})

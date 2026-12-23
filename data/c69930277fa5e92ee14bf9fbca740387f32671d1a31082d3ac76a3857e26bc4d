@@ -1,0 +1,15 @@
+[Unit]
+Description=FoodTrip players snapshot
+After=network-online.target mc-foodtrip.service
+StartLimitIntervalSec=4h
+StartLimitBurst=6
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/foodtrip/archive.py players
+Nice=12
+IOSchedulingClass=idle
+CPUQuota=120%
+MemoryMax=1500M
+TimeoutStartSec=45min
+Restart=on-failure
+RestartSec=15min

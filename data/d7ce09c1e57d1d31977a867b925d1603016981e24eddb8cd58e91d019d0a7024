@@ -1,0 +1,394 @@
+{"armorer_rew_skysplitter_sword": {
+    "type": "item",
+    "content": "lethality:skysplitter_sword",
+    "rarity": "EPIC",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 15000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_rew_sword_of_acclaim": {
+    "type": "item",
+    "content": "lethality:sword_of_acclaim",
+    "rarity": "EPIC",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 15000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_rew_sword_of_splendor": {
+    "type": "item",
+    "content": "lethality:sword_of_splendor",
+    "rarity": "EPIC",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 15000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_rew_sword_of_majesty": {
+    "type": "item",
+    "content": "lethality:sword_of_majesty",
+    "rarity": "EPIC",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 15000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_spiky_shield": {
+    "type": "item",
+    "content": "legendary_monsters:spiky_shield",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_frostbitten_shield": {
+    "type": "item",
+    "content": "legendary_monsters:frostbitten_shield",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_dinosaur_bone_shield": {
+    "type": "item",
+    "content": "legendary_monsters:dinosaur_bone_shield",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_fiery_boots": {
+    "type": "item",
+    "content": "legendary_monsters:fiery_boots",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_atmospheric_boots": {
+    "type": "item",
+    "content": "legendary_monsters:atmospheric_boots",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_withered_ribcage": {
+    "type": "item",
+    "content": "legendary_monsters:withered_ribcage",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_mossy_chestplate": {
+    "type": "item",
+    "content": "legendary_monsters:mossy_chestplate",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_blastproof_helmet": {
+    "type": "item",
+    "content": "legendary_monsters:blastproof_helmet",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 4000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_mossy_hammer": {
+    "type": "item",
+    "content": "legendary_monsters:mossy_hammer",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_axe_of_lightning": {
+    "type": "item",
+    "content": "legendary_monsters:axe_of_lightning",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_fiery_jaw": {
+    "type": "item",
+    "content": "legendary_monsters:fiery_jaw",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_golden_halbert": {
+    "type": "item",
+    "content": "legendary_monsters:golden_halbert",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_the_great_frost": {
+    "type": "item",
+    "content": "legendary_monsters:the_great_frost",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_dinosaur_bone_club": {
+    "type": "item",
+    "content": "legendary_monsters:dinosaur_bone_club",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_monstrous_anchor": {
+    "type": "item",
+    "content": "legendary_monsters:monstrous_anchor",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_soul_great_sword": {
+    "type": "item",
+    "content": "legendary_monsters:soul_great_sword",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_knights_sword": {
+    "type": "item",
+    "content": "legendary_monsters:knights_sword",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_sand_cannon": {
+    "type": "item",
+    "content": "legendary_monsters:sand_cannon",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_wand_of_clouds": {
+    "type": "item",
+    "content": "legendary_monsters:wand_of_clouds",
+    "rarity": "UNCOMMON",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 8000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_the_tesseract": {
+    "type": "item",
+    "content": "legendary_monsters:the_tesseract",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_buckler_of_annihilation": {
+    "type": "item",
+    "content": "legendary_monsters:buckler_of_annihilation",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_atom_splitter": {
+    "type": "item",
+    "content": "legendary_monsters:atom_splitter",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_chorus_cannon": {
+    "type": "item",
+    "content": "legendary_monsters:chorus_cannon",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_shulker_helmet": {
+    "type": "item",
+    "content": "legendary_monsters:shulker_helmet",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_shulker_shield": {
+    "type": "item",
+    "content": "legendary_monsters:shulker_shield",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_chorus_blade": {
+    "type": "item",
+    "content": "legendary_monsters:chorus_blade",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "armorer_obj_chorus_mask": {
+    "type": "item",
+    "content": "legendary_monsters:chorus_mask",
+    "rarity": "RARE",
+    "amount": {
+      "min": 1,
+      "max": 1
+    },
+    "unitWorth": 12000,
+    "nbt": "{Damage:0}"
+  },
+  "metal_obj_pickaxe_heater": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:pickaxe_heater",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_golden_hook": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:golden_hook",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_fire_gauntlet": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:fire_gauntlet",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_power_glove": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:power_glove",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_feral_claws": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:feral_claws",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_vampiric_glove": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:vampiric_glove",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+}
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "eeeabsmobs:immortal_debris"
+    },
+    {
+      "item": "eeeabsmobs:ghost_steel_ingot"
+    },
+    {
+      "item": "forbidden_tiers:ancient_ink"
+    },
+    {
+      "item": "eeeabsmobs:immortal_bone"
+    },
+    {
+      "item": "dog:draconic_soul_fragment"
+    },
+    {
+      "item": "bielgg_spells:script_fragment"
+    },
+    {
+      "item": "cataclysm:cursium_ingot"
+    },
+    {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    {
+      "item": "legendary_monsters:portal_shard"
+    }
+  ],
+  "result": {
+    "item": "dog:cosmic_worm",
+    "count": 1
+  }
+}

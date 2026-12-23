@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "darkerdepths:sandy_catacombs",
+  "spawners": [
+    {
+      "type": "darkerdepths:body_snatcher",
+      "weight": 120,
+      "minCount": 1,
+      "maxCount": 3
+    },
+    {
+      "type": "darkerdepths:void_soul",
+      "weight": 100,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

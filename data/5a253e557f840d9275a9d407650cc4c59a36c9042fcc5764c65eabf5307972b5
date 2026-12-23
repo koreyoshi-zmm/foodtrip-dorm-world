@@ -1,0 +1,2565 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dessert"
+	group: "5D0E5C1B9C47EF62"
+	icon: "minecraft:apple"
+	id: "7B4E2A9C3D1F85AE"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f热带水果食材树·椰子"
+				"&7获取：在海滩/热带生物群系寻找&f椰子树&r采集椰子。"
+			]
+			id: "3A7E1C9D4B2F85A1"
+			rewards: [{
+				id: "5C1A2B3D4E6F8790"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·椰子"
+			tasks: [{
+				id: "6D2A1B3C4E5F8791"
+				item: "beachparty:coconut"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A7E1C9D4B2F85A1"]
+			description: ["&7获取：右键敲开椰子，得到去壳椰肉（开椰子），是众多椰子甜品的原料。"]
+			id: "3A7E1C9D4B2F85A2"
+			rewards: [{
+				id: "5C1A2B3D4E6F8792"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6D2A1B3C4E5F8793"
+				item: "beachparty:coconut_open"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3A7E1C9D4B2F85A2"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "3A7E1C9D4B2F85A3"
+			rewards: [
+				{
+					id: "5C1A2B3D4E6F8794"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D2A1B3C4E5F8795"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·酱料"
+			tasks: [{
+				id: "6D2A1B3C4E5F8796"
+				item: "natures_delight:coconut_sauce"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A7E1C9D4B2F85A2"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "3A7E1C9D4B2F85A4"
+			rewards: [
+				{
+					id: "5C1A2B3D4E6F8797"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D2A1B3C4E5F8798"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·面包"
+			tasks: [{
+				id: "6D2A1B3C4E5F8799"
+				item: "natures_delight:coconut_bread"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A7E1C9D4B2F85A2"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "3A7E1C9D4B2F85A5"
+			rewards: [
+				{
+					id: "5C1A2B3D4E6F879A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D2A1B3C4E5F879B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜点"
+			tasks: [{
+				id: "6D2A1B3C4E5F879C"
+				item: "natures_delight:cocada"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A7E1C9D4B2F85A2"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "3A7E1C9D4B2F85A6"
+			rewards: [
+				{
+					id: "5C1A2B3D4E6F879D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D2A1B3C4E5F879E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎烙"
+			tasks: [{
+				id: "6D2A1B3C4E5F879F"
+				item: "natures_delight:coconut_pancakes"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f果味甜品·草莓"
+				"&7获取：种植&f草莓&r作物（Lets Do 农艺魅力）收获草莓。"
+				"&7也可用 KubeJS 配方将隐藏的 neapolitan 草莓转换为草莓。"
+			]
+			id: "6C2D8F1E5A4B93B7"
+			rewards: [{
+				id: "7A3B1C2D4E6F08A0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·草莓"
+			tasks: [{
+				id: "7A3B1C2D4E6F08A1"
+				item: "farm_and_charm:strawberry"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C2D8F1E5A4B93B7"]
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "6C2D8F1E5A4B93B8"
+			rewards: [
+				{
+					id: "7A3B1C2D4E6F08A2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A3B1C2D4E6F08A3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "7A3B1C2D4E6F08A4"
+				item: "collectorsreap:strawberry_gummy"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "6C2D8F1E5A4B93B9"
+			rewards: [
+				{
+					id: "7A3B1C2D4E6F08A5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A3B1C2D4E6F08A6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "7A3B1C2D4E6F08A7"
+				item: "collectorsreap:banana_gummy"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "6C2D8F1E5A4B93BA"
+			rewards: [
+				{
+					id: "7A3B1C2D4E6F08A8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A3B1C2D4E6F08A9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜粥"
+			tasks: [{
+				id: "7A3B1C2D4E6F08AA"
+				item: "kitchenkarrot:fruit_cereal_porridge"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C1F000000000003"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "6C2D8F1E5A4B93BB"
+			rewards: [
+				{
+					id: "7A3B1C2D4E6F08AB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7A3B1C2D4E6F08AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "果味·沙拉"
+			tasks: [{
+				id: "7A3B1C2D4E6F08AD"
+				item: "fruitsdelight:mango_salad"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f果味甜品·苹果"
+				"&7获取：破坏橡树/深色橡树叶掉落苹果；或采集苹果树果实。"
+			]
+			id: "5C1F000000000001"
+			rewards: [{
+				id: "5C2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·苹果"
+			tasks: [{
+				id: "5C4F000000000001"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C1F000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成(派)。"]
+			id: "5C1F000000000002"
+			rewards: [
+				{
+					id: "5C2F000000000002"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5C3F000000000002"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·甜点"
+			tasks: [{
+				id: "5C4F000000000002"
+				item: "vanillacookbook:apple_pie"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·芒果"
+				"&7获取：种植/采集芒果树(果实丰收)收获芒果。"
+			]
+			id: "5C1F000000000003"
+			rewards: [{
+				id: "5C2F000000000003"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·芒果"
+			tasks: [{
+				id: "5C4F000000000003"
+				item: "fruitsdelight:mango"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&f坚果食材树·核桃"
+				"&7获取：采集/种植核桃树(丰收集市)收获核桃。"
+			]
+			id: "5C1F000000000004"
+			rewards: [{
+				id: "5C2F000000000004"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·核桃"
+			tasks: [{
+				id: "5C4F000000000004"
+				item: "bountifulfares:walnut"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C1F000000000004"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "5C1F000000000005"
+			rewards: [
+				{
+					id: "5C2F000000000005"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5C3F000000000005"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·干果"
+			tasks: [{
+				id: "5C4F000000000005"
+				item: "vanillacookbook:trail_mix"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5C1F000000000005"]
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "5C1F000000000006"
+			rewards: [
+				{
+					id: "5C2F000000000006"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5C3F000000000006"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·三明治"
+			tasks: [{
+				id: "5C4F000000000006"
+				item: "delightful:nut_butter_and_jam_sandwich"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·青柠"
+				"&7获取：种植/采集青柠树或青柠灌木(泰国乐事)收获青柠。"
+			]
+			id: "5E1F000000000001"
+			rewards: [{
+				id: "5E2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·青柠"
+			tasks: [{
+				id: "5E4F000000000001"
+				item: "muffins_thaidelight:lime"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5E1F000000000001"]
+			description: ["&7获取：将青柠切片（见 JEI，泰国乐事）。"]
+			id: "5E1F000000000002"
+			rewards: [{
+				id: "5E2F000000000002"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5E4F000000000002"
+				item: "muffins_thaidelight:lime_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5E1F000000000002"]
+			description: ["&f烹饪方式：&b见 JEI&r(泰国乐事)。"]
+			id: "5E1F000000000003"
+			rewards: [
+				{
+					id: "5E2F000000000003"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5E3F000000000003"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "5E4F000000000003"
+				item: "muffins_thaidelight:lime_juice"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·木瓜"
+				"&7获取：种植/采集木瓜树(泰国乐事)收获木瓜。"
+			]
+			id: "5E1F000000000004"
+			rewards: [{
+				id: "5E2F000000000004"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·木瓜"
+			tasks: [{
+				id: "5E4F000000000004"
+				item: "muffins_thaidelight:papaya"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5E1F000000000004"]
+			description: ["&7获取：将木瓜切片（见 JEI，泰国乐事）。"]
+			id: "5E1F000000000005"
+			rewards: [{
+				id: "5E2F000000000005"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "5E4F000000000005"
+				item: "muffins_thaidelight:papaya_slice"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5E1F000000000005"]
+			description: ["&f烹饪方式：&b见 JEI&r(泰国乐事)。"]
+			id: "5E1F000000000006"
+			rewards: [
+				{
+					id: "5E2F000000000006"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5E3F000000000006"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "5E4F000000000006"
+				item: "muffins_thaidelight:somtam"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5E1F000000000005"]
+			description: ["&f烹饪方式：&b见 JEI&r(泰国乐事)。"]
+			id: "5E1F000000000007"
+			rewards: [
+				{
+					id: "5E2F000000000007"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5E3F000000000007"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "5E4F000000000007"
+				item: "muffins_thaidelight:papaya_juice"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f薯类甜点食材树·香芋"
+				"&7获取：采集野生香芋(香芋乐事，丛林作物)，或种植香芋收获。"
+			]
+			id: "6D1F000000000001"
+			rewards: [{
+				id: "6D2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "薯类·香芋"
+			tasks: [{
+				id: "6D4F000000000001"
+				item: "ubesdelight:ube"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6D1F000000000001"]
+			description: ["&f烹饪方式：&b烤垫&r烘焙(香芋乐事)。"]
+			id: "6D1F000000000002"
+			rewards: [
+				{
+					id: "6D2F000000000002"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D3F000000000002"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·饼干"
+			tasks: [{
+				id: "6D4F000000000002"
+				item: "ubesdelight:cookie_ube"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6D1F000000000001"]
+			description: ["&f烹饪方式：&b烤垫&r烘焙(香芋乐事)。"]
+			id: "6D1F000000000003"
+			rewards: [
+				{
+					id: "6D2F000000000003"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D3F000000000003"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·蛋糕"
+			tasks: [{
+				id: "6D4F000000000003"
+				item: "ubesdelight:ube_cake_slice"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6D1F000000000001"]
+			description: ["&f烹饪方式：&b见 JEI&r(香芋乐事)。"]
+			id: "6D1F000000000004"
+			rewards: [
+				{
+					id: "6D2F000000000004"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D3F000000000004"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "6D4F000000000004"
+				item: "ubesdelight:milk_tea_ube"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6D1F000000000001"]
+			description: ["&f烹饪方式：&b烤垫&r烘焙(香芋乐事)。"]
+			id: "6D1F000000000005"
+			rewards: [
+				{
+					id: "6D2F000000000005"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6D3F000000000005"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·点心"
+			tasks: [{
+				id: "6D4F000000000005"
+				item: "ubesdelight:hopia_ube"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f瓜类食材树·哈密瓜"
+				"&7获取：切开哈密瓜得哈密瓜片(果实丰收)。"
+			]
+			id: "6F1F000000000001"
+			rewards: [{
+				id: "6F2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "瓜果·哈密瓜"
+			tasks: [{
+				id: "6F4F000000000001"
+				item: "fruitsdelight:hamimelon_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000002"
+			rewards: [
+				{
+					id: "6F2F000000000002"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000002"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品·果汁"
+			tasks: [{
+				id: "6F4F000000000002"
+				item: "fruitsdelight:hamimelon_juice"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000003"
+			rewards: [
+				{
+					id: "6F2F000000000003"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000003"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰品·冰棒"
+			tasks: [{
+				id: "6F4F000000000003"
+				item: "fruitsdelight:hamimelon_popsicle"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000004"
+			rewards: [
+				{
+					id: "6F2F000000000004"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000004"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰品·冰沙"
+			tasks: [{
+				id: "6F4F000000000004"
+				item: "fruitsdelight:hamimelon_shaved_ice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000001"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000005"
+			rewards: [
+				{
+					id: "6F2F000000000005"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000005"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "果酱"
+			tasks: [{
+				id: "6F4F000000000005"
+				item: "fruitsdelight:hamimelon_jelly"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·榴莲"
+				"&7获取：采集或种植榴莲(果实丰收)。"
+			]
+			id: "6F1F000000000006"
+			rewards: [{
+				id: "6F2F000000000006"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "热带水果·榴莲"
+			tasks: [{
+				id: "6F4F000000000006"
+				item: "fruitsdelight:durian"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000006"]
+			description: ["&7获取：切开榴莲得榴莲肉。"]
+			id: "6F1F000000000007"
+			rewards: [{
+				id: "6F2F000000000007"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F4F000000000007"
+				item: "fruitsdelight:durian_flesh"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["6F1F000000000007"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000008"
+			rewards: [
+				{
+					id: "6F2F000000000008"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000008"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·点心"
+			tasks: [{
+				id: "6F4F000000000008"
+				item: "fruitsdelight:durian_pie"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000007"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000009"
+			rewards: [
+				{
+					id: "6F2F000000000009"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000009"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "果酱"
+			tasks: [{
+				id: "6F4F000000000009"
+				item: "fruitsdelight:durian_jelly"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000007"]
+			description: ["&f烹饪方式：&b营火/烟熏炉&r烧炼。"]
+			id: "6F1F00000000000A"
+			rewards: [
+				{
+					id: "6F2F00000000000A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000000A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧炼"
+			tasks: [{
+				id: "6F4F00000000000A"
+				item: "fruitsdelight:baked_durian"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000007"]
+			description: ["&f烹饪方式：&b机械灌注&r(Create)。"]
+			id: "6F1F00000000000B"
+			rewards: [
+				{
+					id: "6F2F00000000000B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000000B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "果冻"
+			tasks: [{
+				id: "6F4F00000000000B"
+				item: "fruitsdelight:durian_jello"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f浆果食材树·蔓越莓"
+				"&7获取：采集或种植蔓越莓(果实丰收)。"
+			]
+			id: "6F1F00000000000C"
+			rewards: [{
+				id: "6F2F00000000000C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "浆果·蔓越莓"
+			tasks: [{
+				id: "6F4F00000000000C"
+				item: "fruitsdelight:cranberry"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F00000000000C"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000000D"
+			rewards: [
+				{
+					id: "6F2F00000000000D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000000D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·饼干"
+			tasks: [{
+				id: "6F4F00000000000D"
+				item: "fruitsdelight:cranberry_cookie"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F00000000000C"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F00000000000E"
+			rewards: [
+				{
+					id: "6F2F00000000000E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000000E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "果酱"
+			tasks: [{
+				id: "6F4F00000000000E"
+				item: "fruitsdelight:cranberry_jelly"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F00000000000C"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F00000000000F"
+			rewards: [
+				{
+					id: "6F2F00000000000F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000000F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·玛芬"
+			tasks: [{
+				id: "6F4F00000000000F"
+				item: "fruitsdelight:cranberry_muffin"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f瓜类食材树·海绵瓜"
+				"&7获取：切开海绵瓜得海绵瓜片(丰饶物语)。"
+			]
+			id: "6F1F000000000010"
+			rewards: [{
+				id: "6F2F000000000010"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "瓜果·海绵瓜"
+			tasks: [{
+				id: "6F4F000000000010"
+				item: "bountifulfares:spongekin_slice"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000010"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000011"
+			rewards: [
+				{
+					id: "6F2F000000000011"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000011"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·杂拌"
+			tasks: [{
+				id: "6F4F000000000011"
+				item: "bountifulfares:coastal_medley"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f奇果食材树·朽老苹果"
+				"&7获取：采集朽老苹果(丰饶物语)。"
+			]
+			id: "6F1F000000000012"
+			rewards: [{
+				id: "6F2F000000000012"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "奇果·朽老苹果"
+			tasks: [{
+				id: "6F4F000000000012"
+				item: "bountifulfares:hoary_apple"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6F1F000000000012"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000013"
+			rewards: [
+				{
+					id: "6F2F000000000013"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000013"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜品·奶冻"
+			tasks: [{
+				id: "6F4F000000000013"
+				item: "bountifulfares:ancient_custard"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F000000000012"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000014"
+			rewards: [
+				{
+					id: "6F2F000000000014"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000014"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "腌渍·罐头"
+			tasks: [{
+				id: "6F4F000000000014"
+				item: "bountifulfares:hoary_compote_jar"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F000000000012"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000015"
+			rewards: [
+				{
+					id: "6F2F000000000015"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000015"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "6F4F000000000015"
+				item: "bountifulfares:hoary_pie"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·蛋黄果"
+				"&7获取：采集或种植蛋黄果(丰收藏家)。"
+			]
+			id: "6F1F000000000016"
+			rewards: [{
+				id: "6F2F000000000016"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "热带水果·蛋黄果"
+			tasks: [{
+				id: "6F4F000000000016"
+				item: "collectorsreap:lucuma"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6F1F000000000016"]
+			description: ["&f烹饪方式：&b烹饪锅&r/Create混合。"]
+			id: "6F1F000000000017"
+			rewards: [
+				{
+					id: "6F2F000000000017"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000017"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "6F4F000000000017"
+				item: "collectorsreap:lucuma_gummy"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F000000000016"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000018"
+			rewards: [
+				{
+					id: "6F2F000000000018"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000018"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·蛋糕"
+			tasks: [{
+				id: "6F4F000000000018"
+				item: "collectorsreap:lucuma_cake"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F000000000016"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000019"
+			rewards: [
+				{
+					id: "6F2F000000000019"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000019"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰品·冰淇淋"
+			tasks: [{
+				id: "6F4F000000000019"
+				item: "collectorsreap:lucuma_ice_cream"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F000000000016"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000001A"
+			rewards: [
+				{
+					id: "6F2F00000000001A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000001A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜品·布丁"
+			tasks: [{
+				id: "6F4F00000000001A"
+				item: "collectorsreap:lucuma_pudding"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f沙漠果实食材树·仙人掌果"
+				"&7获取：采集仙人掌上的仙人掌果(生态学)。"
+			]
+			id: "6F1F00000000001B"
+			rewards: [{
+				id: "6F2F00000000001B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "沙漠果实·仙人掌果"
+			tasks: [{
+				id: "6F4F00000000001B"
+				item: "ecologics:prickly_pear"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6F1F00000000001B"]
+			description: ["&f烹饪方式：&b熔炉/营火&r烧炼。"]
+			id: "6F1F00000000001C"
+			rewards: [
+				{
+					id: "6F2F00000000001C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000001C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧炼"
+			tasks: [{
+				id: "6F4F00000000001C"
+				item: "ecologics:cooked_prickly_pear"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F00000000001B"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F00000000001D"
+			rewards: [
+				{
+					id: "6F2F00000000001D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000001D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "6F4F00000000001D"
+				item: "collectorsreap:prickly_pear_gummy"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f海底坚果食材树·海花生"
+				"&7获取：采集海花生(水母农)。"
+			]
+			id: "6F1F00000000001E"
+			rewards: [{
+				id: "6F2F00000000001E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "海底坚果·海花生"
+			tasks: [{
+				id: "6F4F00000000001E"
+				item: "jellyfishing:seanut"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6F1F00000000001E"]
+			description: ["&f烹饪方式：&b烹饪锅&r/工作台合成。"]
+			id: "6F1F00000000001F"
+			rewards: [{
+				id: "6F2F00000000001F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F4F00000000001F"
+				item: "jellyfishing:seanut_butter"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["6F1F00000000001E"]
+			description: ["&f烹饪方式：&b熔炉/营火&r烧炼。"]
+			id: "6F1F000000000020"
+			rewards: [
+				{
+					id: "6F2F000000000020"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000020"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧炼"
+			tasks: [{
+				id: "6F4F000000000020"
+				item: "jellyfishing:roasted_seanut"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F00000000001F"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000021"
+			rewards: [
+				{
+					id: "6F2F000000000021"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000021"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "糖果·脆"
+			tasks: [{
+				id: "6F4F000000000021"
+				item: "jellyfishing:seanut_brittle"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6F1F00000000001F"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000022"
+			rewards: [
+				{
+					id: "6F2F000000000022"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000022"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "甜品·布丁"
+			tasks: [{
+				id: "6F4F000000000022"
+				item: "jellyfishingdelight:seanut_pudding"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 22.0d
+		}
+		{
+			description: [
+				"&f奇果食材树·姬海棠果"
+				"&7获取：采集或种植姬海棠果(千古乐事)。"
+			]
+			id: "6F1F000000000023"
+			rewards: [{
+				id: "6F2F000000000023"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "奇果·姬海棠果"
+			tasks: [{
+				id: "6F4F000000000023"
+				item: "immortalers_delight:himekaido"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F1F000000000023"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000024"
+			rewards: [{
+				id: "6F2F000000000024"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F4F000000000024"
+				item: "immortalers_delight:himekaido_jelly"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F1F000000000023"]
+			description: ["&f烹饪方式：&b见 JEI&r(千古乐事·冷却器)。"]
+			id: "6F1F000000000025"
+			rewards: [
+				{
+					id: "6F2F000000000025"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000025"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "糖果"
+			tasks: [{
+				id: "6F4F000000000025"
+				item: "immortalers_delight:himekandy"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F000000000023"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000026"
+			rewards: [
+				{
+					id: "6F2F000000000026"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000026"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·茶泡饭"
+			tasks: [{
+				id: "6F4F000000000026"
+				item: "immortalers_delight:himekaido_chazuke"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F000000000023"]
+			description: ["&f烹饪方式：&b见 JEI&r(千古乐事·冷却器)。"]
+			id: "6F1F000000000027"
+			rewards: [
+				{
+					id: "6F2F000000000027"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000027"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰品·冰淇淋"
+			tasks: [{
+				id: "6F4F000000000027"
+				item: "immortalers_delight:scarlet_gelato"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F000000000024"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000028"
+			rewards: [
+				{
+					id: "6F2F000000000028"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000028"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "6F4F000000000028"
+				item: "immortalers_delight:himekaido_yogurt_pie"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f热带水果食材树·棱蕉"
+				"&7获取：采集或种植棱蕉(千古乐事)。"
+			]
+			id: "6F1F000000000029"
+			rewards: [{
+				id: "6F2F000000000029"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "热带水果·棱蕉"
+			tasks: [{
+				id: "6F4F000000000029"
+				item: "immortalers_delight:pearlip"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F1F000000000029"]
+			description: ["&7获取：由棱蕉加工得棱珠。"]
+			id: "6F1F00000000002A"
+			rewards: [{
+				id: "6F2F00000000002A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F4F00000000002A"
+				item: "immortalers_delight:pearlipearl"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F1F000000000029"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000002B"
+			rewards: [
+				{
+					id: "6F2F00000000002B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000002B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "蒸煮·饭盒"
+			tasks: [{
+				id: "6F4F00000000002B"
+				item: "immortalers_delight:banana_box_cod"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F00000000002A"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000002C"
+			rewards: [
+				{
+					id: "6F2F00000000002C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000002C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "6F4F00000000002C"
+				item: "immortalers_delight:pearlip_pie"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F00000000002A"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F00000000002D"
+			rewards: [
+				{
+					id: "6F2F00000000002D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000002D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·蛋挞"
+			tasks: [{
+				id: "6F4F00000000002D"
+				item: "immortalers_delight:pearlipearl_tart"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F000000000029"]
+			description: ["&f烹饪方式：&b见 JEI&r(千古乐事·冷却器)。"]
+			id: "6F1F00000000002E"
+			rewards: [
+				{
+					id: "6F2F00000000002E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000002E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "糖果"
+			tasks: [{
+				id: "6F4F00000000002E"
+				item: "immortalers_delight:chocolate_pearlip_sticks"
+				type: "item"
+			}]
+			x: 33.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f葡萄食材树·氧葡萄"
+				"&7获取：采集或种植氧葡萄(千古乐事)。"
+			]
+			id: "6F1F00000000002F"
+			rewards: [{
+				id: "6F2F00000000002F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "葡萄·氧葡萄"
+			tasks: [{
+				id: "6F4F00000000002F"
+				item: "immortalers_delight:oxygrape"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F1F00000000002F"]
+			description: ["&f烹饪方式：&b熔炉/营火/烟熏&r烧炼。"]
+			id: "6F1F000000000030"
+			rewards: [{
+				id: "6F2F000000000030"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F4F000000000030"
+				item: "immortalers_delight:oxyraisins"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F1F000000000030"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000031"
+			rewards: [
+				{
+					id: "6F2F000000000031"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000031"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·玛芬"
+			tasks: [{
+				id: "6F4F000000000031"
+				item: "immortalers_delight:oxygrape_evolutcorn_muffin"
+				type: "item"
+			}]
+			x: 37.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F1F00000000002F"]
+			description: ["&f烹饪方式：&b见 JEI&r(千古乐事·冷却器)。"]
+			id: "6F1F000000000032"
+			rewards: [
+				{
+					id: "6F2F000000000032"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000032"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品·气泡水"
+			tasks: [{
+				id: "6F4F000000000032"
+				item: "immortalers_delight:sparkling_water"
+				type: "item"
+			}]
+			x: 38.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f酿酒葡萄食材树·青提葡萄"
+				"&7获取：采集青提葡萄(万花筒酒馆)。"
+			]
+			id: "6F1F000000000033"
+			rewards: [{
+				id: "6F2F000000000033"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "葡萄·青提葡萄"
+			tasks: [{
+				id: "6F4F000000000033"
+				item: "kaleidoscope_tavern:green_grape"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000033"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F000000000034"
+			rewards: [
+				{
+					id: "6F2F000000000034"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000034"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·干白"
+			tasks: [{
+				id: "6F4F000000000034"
+				item: "kaleidoscope_tavern:riesling_dry_white"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000033"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F000000000035"
+			rewards: [
+				{
+					id: "6F2F000000000035"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000035"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·干白"
+			tasks: [{
+				id: "6F4F000000000035"
+				item: "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f酿酒葡萄食材树·冰葡萄"
+				"&7获取：采集冰葡萄(万花筒酒馆)。"
+			]
+			id: "6F1F000000000036"
+			rewards: [{
+				id: "6F2F000000000036"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "葡萄·冰葡萄"
+			tasks: [{
+				id: "6F4F000000000036"
+				item: "kaleidoscope_tavern:ice_grape"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F1F000000000036"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F000000000037"
+			rewards: [
+				{
+					id: "6F2F000000000037"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000037"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·甜白"
+			tasks: [{
+				id: "6F4F000000000037"
+				item: "kaleidoscope_tavern:ice_wine"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F000000000036"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F000000000038"
+			rewards: [
+				{
+					id: "6F2F000000000038"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000038"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·雪莉"
+			tasks: [{
+				id: "6F4F000000000038"
+				item: "kaleidoscope_tavern:sherry"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F000000000036"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F000000000039"
+			rewards: [
+				{
+					id: "6F2F000000000039"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000039"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·甜白"
+			tasks: [{
+				id: "6F4F000000000039"
+				item: "kaleidoscope_tavern:polaris_sweet_white"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F000000000036"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F00000000003A"
+			rewards: [
+				{
+					id: "6F2F00000000003A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000003A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·甜白"
+			tasks: [{
+				id: "6F4F00000000003A"
+				item: "kaleidoscope_tavern:mother_snow"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f酿酒葡萄食材树·黄金葡萄"
+				"&7获取：采集黄金葡萄(万花筒酒馆)。"
+			]
+			id: "6F1F00000000003B"
+			rewards: [{
+				id: "6F2F00000000003B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "葡萄·黄金葡萄"
+			tasks: [{
+				id: "6F4F00000000003B"
+				item: "kaleidoscope_tavern:gold_grape"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F1F00000000003B"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F00000000003C"
+			rewards: [
+				{
+					id: "6F2F00000000003C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000003C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·果酒"
+			tasks: [{
+				id: "6F4F00000000003C"
+				item: "kaleidoscope_tavern:sunset_glow"
+				type: "item"
+			}]
+			x: 30.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F00000000003B"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F00000000003D"
+			rewards: [
+				{
+					id: "6F2F00000000003D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000003D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·果酒"
+			tasks: [{
+				id: "6F4F00000000003D"
+				item: "kaleidoscope_tavern:miners_star"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F00000000003B"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F00000000003E"
+			rewards: [
+				{
+					id: "6F2F00000000003E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000003E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·果酒"
+			tasks: [{
+				id: "6F4F00000000003E"
+				item: "kaleidoscope_tavern:madame_shexiang"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F00000000003B"]
+			description: ["&f酿造方式：&b压榨得汁&r后&b酒桶&r陈酿。"]
+			id: "6F1F00000000003F"
+			rewards: [
+				{
+					id: "6F2F00000000003F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000003F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "陈酿·蜜酒"
+			tasks: [{
+				id: "6F4F00000000003F"
+				item: "kaleidoscope_tavern:honey_wine"
+				type: "item"
+			}]
+			x: 33.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f神秘果实食材树·门多山竹"
+				"&7获取：采集门多山竹荚果(新生魔艺)。"
+			]
+			id: "6F1F000000000040"
+			rewards: [{
+				id: "6F2F000000000040"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "神秘果实·门多山竹"
+			tasks: [{
+				id: "6F4F000000000040"
+				item: "ars_nouveau:mendosteen_pod"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F1F000000000040"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000041"
+			rewards: [
+				{
+					id: "6F2F000000000041"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000041"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "6F4F000000000041"
+				item: "cosmopolitan:mendosteen_gummy"
+				type: "item"
+			}]
+			x: 37.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F000000000040"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000042"
+			rewards: [
+				{
+					id: "6F2F000000000042"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000042"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·蛋糕"
+			tasks: [{
+				id: "6F4F000000000042"
+				item: "cosmopolitan:recovery_lava_cake"
+				type: "item"
+			}]
+			x: 38.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F1F000000000040"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000043"
+			rewards: [
+				{
+					id: "6F2F000000000043"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000043"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·挞"
+			tasks: [{
+				id: "6F4F000000000043"
+				item: "cosmopolitan:mendosteen_tart"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f神秘果实食材树·堡垒果"
+				"&7获取：采集堡垒果荚果(新生魔艺)。"
+			]
+			id: "6F1F000000000044"
+			rewards: [{
+				id: "6F2F000000000044"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "神秘果实·堡垒果"
+			tasks: [{
+				id: "6F4F000000000044"
+				item: "ars_nouveau:bastion_pod"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000044"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000045"
+			rewards: [
+				{
+					id: "6F2F000000000045"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000045"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·面包"
+			tasks: [{
+				id: "6F4F000000000045"
+				item: "cosmopolitan:shielding_butter_bun"
+				type: "item"
+			}]
+			x: 37.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000044"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "6F1F000000000046"
+			rewards: [
+				{
+					id: "6F2F000000000046"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000046"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "软糖"
+			tasks: [{
+				id: "6F4F000000000046"
+				item: "cosmopolitan:bastion_gummy"
+				type: "item"
+			}]
+			x: 38.0d
+			y: 16.0d
+		}
+		{
+			description: [
+				"&f魔源浆果食材树·魔源浆果"
+				"&7获取：采集魔源浆果丛(新生魔艺)。"
+			]
+			id: "6F1F000000000047"
+			rewards: [{
+				id: "6F2F000000000047"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "魔源浆果·魔源浆果"
+			tasks: [{
+				id: "6F4F000000000047"
+				item: "ars_nouveau:sourceberry_bush"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F1F000000000047"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000048"
+			rewards: [
+				{
+					id: "6F2F000000000048"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000048"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·派"
+			tasks: [{
+				id: "6F4F000000000048"
+				item: "ars_nouveau:source_berry_pie"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000047"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F000000000049"
+			rewards: [
+				{
+					id: "6F2F000000000049"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F000000000049"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烘焙·卷"
+			tasks: [{
+				id: "6F4F000000000049"
+				item: "ars_nouveau:source_berry_roll"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000047"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000004A"
+			rewards: [
+				{
+					id: "6F2F00000000004A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000004A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "冰品·冰淇淋"
+			tasks: [{
+				id: "6F4F00000000004A"
+				item: "cosmopolitan:source_berry_ice_cream"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6F1F000000000047"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6F1F00000000004B"
+			rewards: [
+				{
+					id: "6F2F00000000004B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6F3F00000000004B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "6F4F00000000004B"
+				item: "cosmopolitan:mana_salad"
+				type: "item"
+			}]
+			x: 26.0d
+			y: 16.0d
+		}
+	]
+	title: "水果"
+}

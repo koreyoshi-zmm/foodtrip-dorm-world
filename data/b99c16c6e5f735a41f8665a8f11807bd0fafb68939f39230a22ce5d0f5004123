@@ -1,0 +1,779 @@
+{
+	autofocus_id: "76A6438006DF68D3"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "15626D1B98616EA1"
+	group: "62F43E3FAF2D030C"
+	icon: "makit_better:titanium_anvil"
+	id: "15626D1B98616EA1"
+	images: [
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 19.5d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			height: 2.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 3.0d
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+	order_index: 2
+	quest_links: [
+		{
+			id: "30FBB46DDD369B1F"
+			linked_quest: "3756F5AD589B0E24"
+			shape: "diamondtier"
+			size: 1.5d
+			x: 17.25d
+			y: 2.25d
+		}
+		{
+			id: "0C14948B71BBF51D"
+			linked_quest: "658DE10886414F62"
+			shape: "netheritetier"
+			size: 1.5d
+			x: 21.75d
+			y: 2.25d
+		}
+		{
+			id: "67097566A79F39D4"
+			linked_quest: "64B4013049DDF05B"
+			shape: "netheritetier"
+			size: 1.5d
+			x: 26.25d
+			y: 2.25d
+		}
+		{
+			id: "76A6438006DF68D3"
+			linked_quest: "07EFA40E703EF8F1"
+			shape: "goldtier"
+			size: 1.5d
+			x: 8.25d
+			y: 2.25d
+		}
+		{
+			id: "0371526BED690491"
+			linked_quest: "726395B012524C13"
+			shape: "irontier"
+			size: 1.5d
+			x: -0.75d
+			y: 2.25d
+		}
+		{
+			id: "07074FDCE9C8552A"
+			linked_quest: "6DF1D42A289CD2F9"
+			shape: "irontier"
+			size: 1.5d
+			x: -5.25d
+			y: 2.25d
+		}
+		{
+			id: "6E6CF9D8165B011D"
+			linked_quest: "78CB32205F586C7C"
+			shape: "diamondtier"
+			size: 1.5d
+			x: 12.75d
+			y: 2.25d
+		}
+		{
+			id: "71685FA02B937099"
+			linked_quest: "288E205F1BE38E55"
+			shape: "goldtier"
+			size: 1.5d
+			x: 3.75d
+			y: 2.25d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"    将黄金染上鲜血以制作。"
+				"    血橙的获取请移步&a作物图鉴&r。"
+			]
+			id: "46C91278DB650FEB"
+			rewards: [
+				{
+					id: "563495F55351BF36"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "3F30891159151CA7"
+					item: "makit_better:blood_gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "血腥金属锭"
+			tasks: [{
+				id: "423CF5F92CD623DE"
+				item: "makit_better:blood_gold_ingot"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			description: ["    由金锭在珊瑚混融块 （击败Boss-钛之心获得）处活化而来，可以制作两用工具——镐斧，用它制成的工具放入珊瑚混融块也可以进行活化。"]
+			id: "5A7FE5AF4F61B286"
+			rewards: [
+				{
+					id: "351F8F286C71C6DB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "06892FE67AD34725"
+					item: "makit_better:coral_gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "它是活的"
+			tasks: [{
+				id: "354248BC8B0C8B8F"
+				item: "makit_better:coral_gold_ingot"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"    可将远古潮涌升级模板丢进装有熔融钛的炼药锅中进行钛活化。（熔融钛：将钛块放入炼药锅，下面放置岩浆或篝火等火源，等待即可）"
+				"    可以用于制作修复盔甲(需要整套)的盔甲柜，不会损坏且节省经验的钛合金砧。"
+			]
+			id: "7A8226514616126F"
+			rewards: [
+				{
+					id: "07AAEB079E72C662"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "7F1CF621ACE9D60A"
+					item: "makit_better:titanium_alloy_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "强大且耐用"
+			tasks: [{
+				id: "3F827CEE8C5B2AB2"
+				item: "makit_better:titanium_alloy_ingot"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"    用它做成的桌子能复原上面的蛋糕。"
+				"    使用糖和铁粒直接合成。"
+			]
+			id: "3B9A6D12C446467A"
+			rewards: [
+				{
+					id: "663A279FFA05355C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "3DA453C80D6E6DD9"
+					item: "makit_better:sugar_steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "甘蔗味儿的金属"
+			tasks: [{
+				id: "10B5D8220B55D84B"
+				item: "makit_better:sugar_steel_ingot"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"    能制作成具有宇宙力量的装备。"
+				"    结构【陨石坑】是该矿物的唯一来源。"
+			]
+			id: "6A682C5E76592B8E"
+			rewards: [
+				{
+					id: "5AE99A5ADC22B7D0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "3F0088E9C726CB53"
+					item: "makit_better:auriferometeorite_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "摸上去尚有余温"
+			tasks: [{
+				id: "5430C8357563715A"
+				item: "makit_better:auriferometeorite_ingot"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"    由铜和金打造而成的一种漂亮的金属，同时具有双方的优点，为前期良好的过渡套件。"
+				"    玫瑰晶核：使用未知溶液转化玫瑰丛来获得，或使用玫瑰金直接合成。"
+			]
+			id: "7427F7384310116B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B43AA209F93B343"
+					table_id: 3250926027231885L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "349A204F3874220E"
+					item: "makit_better:rose_gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "美丽而轻盈"
+			tasks: [{
+				id: "10E3B6B5ABF33060"
+				item: "makit_better:rose_gold_ingot"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"    厨神最爱的饮料。获得它以证明你的热忱，&d可以通过击杀部分前期boss获取，也可以通过合成获取"
+				"    白桦树液获取方法：使用斧子右键白桦原木去皮有几率产生&b满溢树液的白桦原木&r，使用玻璃瓶盛装即可，注意去皮时不要使用连锁，不要使用瑞士军刀，&c一定是要给白桦原木去皮，注意区分木头种类&r"
+				"    &l&6完成以解锁古代作物的购买"
+				"    &a首次饮用&r绝酿四海一家鸡尾酒会给予玩家永久的任意一个buff，持续到玩家死亡或该buff被用特殊手段消除"
+			]
+			id: "1C1A23CEE3A5A952"
+			rewards: [
+				{
+					command: "/curios add necklace @s 1"
+					elevate_perms: true
+					icon: "terramity:diamond_pendant"
+					id: "78C84ADC0FACA407"
+					title: "项链栏位+1"
+					type: "command"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "1F5E7040306E9B55"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "diamondtier"
+			size: 4.0d
+			tasks: [{
+				id: "0EB07957F23A3AA9"
+				item: "cosmopolitan:enchanted_cosmopolitan_cocktail"
+				type: "item"
+			}]
+			title: "获取绝酿四海一家鸡尾酒-解锁古代作物"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"1C1A23CEE3A5A952"
+				"78CB32205F586C7C"
+			]
+			description: [
+				"    常伴厨神左右的酒饮，获得它以接受厨神的认可。"
+				"    合成获取，其中&6灵液瓶&r的上位材料&6纯净之心&r和&d灵液滴&r可在商店购买；&d星尘&r、&b天体果实&r及其切片均可在末地城搜刮获取；"
+				"{ \"text\": \"点击查看-天体果实与星辰木相关信息\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4A40F7E70CF57EA4\" } }"
+				"    种植出星辰木后即可量产上述材料——&b天体果实、星尘、星辰木叶片&r均产自&d星辰木&r。"
+				"    &l&6完成以解锁至臻作物的购买(Boss掉落作物需要击败Boss)"
+				"    &c需要解锁前置：绝酿四海一家鸡尾酒、指引-以太"
+				"{ \"text\": \"点击跳转-以太\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"78CB32205F586C7C\" } }"
+			]
+			hide_dependency_lines: true
+			icon: "toward_deeper_abyss:starry_vintage"
+			id: "79EB951B68340B1C"
+			rewards: [
+				{
+					command: "/curios add ring @s 1"
+					elevate_perms: true
+					icon: "terramity:diamond_ring"
+					id: "3153FA404A20E984"
+					title: "戒指栏位+1"
+					type: "command"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "1486B828BEBDE0E6"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "netheritetier"
+			size: 4.0d
+			subtitle: "创造新的上限吧！"
+			tasks: [
+				{
+					id: "45BB11096D892FB3"
+					item: "toward_deeper_abyss:fermentation_tank"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2031DBB1984DC4EB"
+					item: "toward_deeper_abyss:starry_vintage"
+					type: "item"
+				}
+			]
+			title: "获取醉星佳酿-解锁至臻作物"
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"    本章节展示了以制作材料为标志的发展线路。"
+				""
+				"    在本章也可以学习作物的解锁顺序，大部分种子可直接从种子商店中购买，其中&5高级作物&r、&b海洋作物&r、&d远古作物&r、&6至臻作物&r需要推进任务解锁。"
+				"{ \"text\": \"点击跳转-作物图鉴\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1E72BAAD81C37DCB\" } }"
+				""
+				"    将鼠标悬在作物上方可以显示作物目前的价格，此时按U跳转至JEI界面，在上方分页处找到FTB任务书，即可跳转至作物图鉴查看作物的具体信息。"
+				""
+				"    点击本任务左上角链接可直接跳转至【章节-阶段顺序】来查看完整发展线路。"
+			]
+			id: "711C4C12694EEEED"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "156CDBB85E6071C0"
+				table_id: 4613976537724896682L
+				type: "choice"
+			}]
+			shape: "woodtier"
+			size: 1.5d
+			subtitle: "阶段顺序"
+			tasks: [{
+				id: "21659B011C61D6A1"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: -9.75d
+			y: 2.25d
+		}
+		{
+			id: "76645799E0380041"
+			shape: "none"
+			tasks: [{
+				id: "464F4FC39F78ECCF"
+				item: "deeperdarker:reinforced_echo_shard"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			id: "5A07D60E038DC57D"
+			shape: "none"
+			tasks: [{
+				id: "4AE90F08A003C7C1"
+				item: "dragonloot:dragon_scale"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "21916AC7C4B9DD3C"
+			shape: "none"
+			tasks: [{
+				id: "1EBD377177914D78"
+				item: "terramity:virentium_alloy_ingot"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "6E58E11648C5D027"
+			shape: "none"
+			tasks: [{
+				id: "5AE2637023DBB27B"
+				item: "terramity:dimlite_ingot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "45CC8630198F8552"
+			shape: "none"
+			tasks: [{
+				id: "5875102CE8F39473"
+				item: "terramity:cosmilite_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "3BAA8951ECD2B05F"
+			shape: "none"
+			tasks: [{
+				id: "5CC5DDED17FF8553"
+				item: "terramity:hellspec_alloy"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			id: "41BEB05483226DF6"
+			shape: "none"
+			tasks: [{
+				id: "062235043BD85FF2"
+				item: "terramity:conductite"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			id: "42B9685CA6D7258F"
+			shape: "none"
+			tasks: [{
+				id: "53E13331943F6637"
+				item: "terramity:void_alloy"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			id: "2672C1FF1C0CC23C"
+			shape: "none"
+			tasks: [{
+				id: "175F0E492C67D15C"
+				item: "composite_material:primitive_tenacity"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			id: "7844C10304E1AF2F"
+			shape: "none"
+			tasks: [{
+				id: "162691CD8F90E0D6"
+				item: "composite_material:echoium_ingot"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			id: "21CB37C97BD0DD62"
+			shape: "none"
+			tasks: [{
+				id: "5FDC0E35E7A64A8E"
+				item: "terramity:profanum"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			id: "7143289A9234A703"
+			shape: "none"
+			tasks: [{
+				id: "30E413749EABD472"
+				item: "lethality:annihilation_alloy"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 1.5d
+		}
+		{
+			id: "5BC7E1D5F2B89AAB"
+			shape: "none"
+			tasks: [{
+				id: "545F9B2FCA812C36"
+				item: "composite_material:evolutium"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 3.5d
+		}
+		{
+			id: "727FE74B36942022"
+			shape: "none"
+			tasks: [{
+				id: "77459721EF92CD52"
+				item: "composite_material:dungeon_steel_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			id: "54A5567F17BB79AA"
+			shape: "none"
+			tasks: [{
+				id: "63E02F1603619FEE"
+				item: "composite_material:obsidian_steel_ingot"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "0A54C33BB9C40D6F"
+			shape: "none"
+			tasks: [{
+				id: "4068BDB7BC3A6F6A"
+				item: "composite_material:allay_steel_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			id: "63EFB624934E1CE1"
+			shape: "none"
+			tasks: [{
+				id: "51A4F48F3B05AA5F"
+				item: "composite_material:prismarine_alloy_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "64EFAD501C982A29"
+			shape: "none"
+			tasks: [{
+				id: "325FD91CADD43ADA"
+				item: "makit_better:elder_prismarine_keratin"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "124E85E6D72D9C96"
+			shape: "none"
+			tasks: [{
+				id: "2396FA9831C8957F"
+				item: "composite_material:perkin"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "26382832D526FE49"
+			shape: "none"
+			tasks: [{
+				id: "467423CCB5454BB0"
+				item: "smc:perkin_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5C8C5A912A8427F9"]
+			id: "263BC46C3C5B0583"
+			rewards: [{
+				count: 4
+				id: "27B633524E9B1928"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 2.0d
+			tasks: [{
+				id: "77402EF02FDAB1A2"
+				item: "kubejs:spell_core_ii"
+				type: "item"
+			}]
+			title: "<grad from=FF6B6B to=E03030><neon>二级魔咒核心"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			description: ["{ \"text\": \"点击跳转-材料获取\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6120F8A0B7651373\" } }"]
+			id: "5C8C5A912A8427F9"
+			rewards: [{
+				count: 3
+				id: "732FF7739549106F"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 2.0d
+			tasks: [{
+				id: "74331154EA8229EA"
+				item: "kubejs:spell_core_i"
+				type: "item"
+			}]
+			title: "<grad><shake a=0.3 f=1.5>一级魔咒核心"
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["263BC46C3C5B0583"]
+			description: [
+				"材料分别来自Boss&d末影龙、凋灵、远古守卫者、不败黑盾、监守者"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3CF75D57E0BDE11E\" } }"
+			]
+			id: "4C62C50CDAFD860F"
+			rewards: [{
+				count: 10
+				id: "0BEF8459145079CF"
+				item: "forbidden_tiers:mythic_ink"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 2.0d
+			tasks: [{
+				id: "0125A7C927244043"
+				item: "kubejs:spell_core_iii"
+				type: "item"
+			}]
+			title: "<grad from=F0A0FF to=C060FF>三级魔咒核心"
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4C62C50CDAFD860F"]
+			id: "3E7A751930C70109"
+			rewards: [
+				{
+					count: 64
+					id: "3CCDFA377989843F"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "075C66DEA3529715"
+					item: "irons_spellbooks:cinder_essence"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 2.0d
+			tasks: [{
+				id: "455F6E19BF7314F5"
+				item: "kubejs:spell_core_iv"
+				type: "item"
+			}]
+			title: "<rainb f=0.5>四级魔咒核心"
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E7A751930C70109"]
+			description: ["{ \"text\": \"点击跳转-材料获取\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"743EE4B1B80E7864\" } }"]
+			id: "5EA182E336BF0371"
+			rewards: [
+				{
+					count: 2
+					id: "1287BC49D6EFE342"
+					item: "composite_material:evolutium"
+					type: "item"
+				}
+				{
+					id: "20EAC2459E624669"
+					type: "xp_levels"
+					xp_levels: 300
+				}
+			]
+			shape: "netheritetier"
+			size: 2.0d
+			tasks: [{
+				id: "06DC626F02916610"
+				item: "kubejs:spell_core_v"
+				type: "item"
+			}]
+			title: "<fade a=0.6 f=1.5><grad from=5FF0FF to=2FA8FF f=0.3>五级魔咒核心"
+			x: 21.0d
+			y: 9.0d
+		}
+	]
+	subtitle: ["展示了以&l材料&r分级的游戏阶段"]
+	title: "阶段顺序（作物与材料）"
+}

@@ -1,0 +1,1086 @@
+{
+	autofocus_id: "66D8C44FA22A7ABF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "10A1D01B17C5C4B1"
+	group: "130A53A3296FF5C0"
+	icon: "minecraft:bee_nest"
+	id: "10A1D01B17C5C4B1"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    蜂巢内部，敬畏生命吧。"
+				"    推荐使用光影:Photon-GAMS"
+			]
+			id: "66D8C44FA22A7ABF"
+			rewards: [
+				{
+					count: 8
+					id: "5118935DC8AB02AA"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "minecraft:honeycomb"
+					}
+					type: "item"
+				}
+				{
+					id: "2E6CB201316941E6"
+					item: "terra_curio:honey_comb"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "对蜂巢或蜂箱投掷末影珍珠即可进入"
+			tasks: [{
+				dimension: "the_bumblezone:the_bumblezone"
+				icon: "minecraft:bee_nest"
+				id: "7425FEF25C19B919"
+				title: "进入蜜蜂领域"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			id: "753F26D002A3F977"
+			rewards: [{
+				id: "3299EB9F10B5116C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "41EFDB95BE644352"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:pollen_puff"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			id: "6FC7278780C10120"
+			rewards: [{
+				id: "4C339E9E9D0EEEC7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "752DFCAC160172CE"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:honey_crystal_shards"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65495B05D2D98051"]
+			description: [
+				"此指南针激活时，将指引你前往离激活位置最近的&5巢室迷宫&r结构"
+				"&5巢室迷宫&r中的&9蜂蜜茧&r就是本模组的“箱子”，内有一些战利品"
+				"有几率开到前往&5王座尖柱&r的&9蜂蜜指南针-王座柱&r"
+			]
+			id: "1D286CAB6061FF48"
+			optional: true
+			rewards: [
+				{
+					id: "0AD9812DF5A21ADD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "713479739659949E"
+					item: "makit_better:sugar_core"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "前往巢室迷宫"
+			tasks: [{
+				id: "114335885DBEF831"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:honey_compass"
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			id: "76C9F1533626BAA7"
+			rewards: [{
+				id: "6F231D0F39E86C49"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "24656B6B86B36D82"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:honey_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			id: "70B52834E58FC694"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "61C20B1C5EEE5997"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6A7E3B17838CCE16"
+					item: "terra_curio:hive_pack"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "29D9BD9647E440F7"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:crystalline_flower"
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			id: "200DEDC916A0090B"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A08F579CC43EF76"
+				table_id: 6490794429142742517L
+				type: "choice"
+			}]
+			shape: "goldtier"
+			subtitle: "在巨大蜜蜂屋中找到"
+			tasks: [{
+				id: "69C8188E61FBE057"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:bee_cannon"
+					tag: {
+						BeesStored: [ ]
+						Damage: 0
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1D286CAB6061FF48"]
+			description: [
+				"蜜蜂女王并非只有一只，如果一不小心杀了，可以去另一个王座尖柱结构再找一只"
+				""
+				"可以使用探险者指南针寻找结构"
+			]
+			icon: {
+				Count: 1
+				id: "the_bumblezone:honey_compass"
+				tag: {
+					CompassType: "structure"
+					CustomDescription: "item.the_bumblezone.honey_compass_throne_description"
+					CustomName: "item.the_bumblezone.honey_compass_throne_structure"
+					Locked: 1b
+					TargetDimension: "the_bumblezone:the_bumblezone"
+					TargetPos: {
+						X: -1152
+						Y: 0
+						Z: -1104
+					}
+				}
+			}
+			id: "41649A522D828864"
+			optional: true
+			rewards: [{
+				id: "5F5618114204EB35"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "trailandtales_delight:sniffer_eggshell"
+				}
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "76B63B9B3E22F445"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "the_bumblezone:honey_compass"
+						tag: {
+							CompassType: "structure"
+							CustomDescription: "item.the_bumblezone.honey_compass_throne_description"
+							CustomName: "item.the_bumblezone.honey_compass_throne_structure"
+							Locked: 1b
+							TargetDimension: "the_bumblezone:the_bumblezone"
+							TargetPos: {
+								X: -1152
+								Y: 0
+								Z: -1104
+							}
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "03A77968433905A6"
+					structure: "the_bumblezone:throne_pillar"
+					title: "抵达王座尖柱"
+					type: "structure"
+				}
+				{
+					icon: "the_bumblezone:bee_queen_spawn_egg"
+					id: "76486F30D12680F7"
+					observe_type: 5
+					timer: 16L
+					title: "面见女王"
+					to_observe: "the_bumblezone:bee_queen"
+					type: "observation"
+				}
+			]
+			title: "抵达王座尖柱"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D286CAB6061FF48"]
+			description: ["注意，巢室迷宫能找到两款蜜蜂套装，且一个巢室迷宫只能找到一套，请注意你找到的那一套和任务这一套是否相同"]
+			id: "5CD76DA57448FD37"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "556607A3ADE22FC0"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "359F28228748B2E2"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "terramity:exodium_superalloy"
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "可以从巢室迷宫的盔甲架上获取到"
+			tasks: [
+				{
+					id: "4FA856B8A297B9F4"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "the_bumblezone:stingless_bee_helmet_2"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60A8688DF8482057"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "the_bumblezone:honey_bee_leggings_2"
+						tag: {
+							Damage: 0
+							pollinated: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5064CC48B108F645"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "the_bumblezone:carpenter_bee_boots_2"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EF9FB3382002090"
+					item: {
+						Count: 1
+						id: "the_bumblezone:bumble_bee_chestplate_2"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E9E904DA4BA11D8"
+					item: {
+						Count: 1
+						id: "the_bumblezone:stinger_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "嗡嗡战士套装！"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "565239A24697B5DD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "35397FD223ABBF51"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "30085E5DD37504D7"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "obscure_api:astral_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6992777A07A27162"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"celestisynth:celestisynthitemstackcapabilities": {
+								cs.aquaSkin: 0
+							}
+						}
+						id: "terramity:exodium_superalloy"
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "好喝兄弟"
+			tasks: [{
+				id: "3E6A91C07219660C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "the_bumblezone:royal_jelly_bottle"
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66D8C44FA22A7ABF"]
+			description: [
+				"寻找&9蜜脾育幼块&r，喂食若干糖水以获得蜂群之护效果"
+				"&9蜜脾育幼块&r可见于很多地方，多在墙壁上找找"
+				""
+				"未持有蜂群之护情况下，面见女王会存在挖掘疲劳"
+			]
+			id: "65495B05D2D98051"
+			rewards: [{
+				id: "3089EEF42E24FAC4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			subtitle: "让蜜蜂与女王认为你是无害的"
+			tasks: [
+				{
+					id: "4DC48CAA58344022"
+					item: "the_bumblezone:sugar_water_bottle"
+					type: "item"
+				}
+				{
+					icon: "the_bumblezone:honeycomb_brood_block"
+					id: "1EA577B4804A4026"
+					observe_type: 0
+					optional_task: true
+					timer: 50L
+					title: "观察蜜脾育幼块"
+					to_observe: "the_bumblezone:honeycomb_brood_block"
+					type: "observation"
+				}
+			]
+			title: "糖水瓶与育幼块"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D286CAB6061FF48"]
+			id: "7537E5C856C7E191"
+			rewards: [{
+				id: "24F0A742A7E1E95F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "goldtier"
+			subtitle: "蜜蜂指南针-神秘结构所指之处"
+			tasks: [{
+				id: "1666E39E94DF96F2"
+				title: "到底有多神秘？"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["41649A522D828864"]
+			description: [
+				"蜜蜂女王可通过手持有效物品右键进行交易"
+				""
+				"完成一次交易即可开启统称为“女王的愿望”的16个进度的进度线（进度俗称“成就”，默认按L键打开）"
+				""
+				"在进度中找到“嗡嗡作响的蜜蜂世界”，在此进度章节的偏右下侧可找到以蜜蜂女王刷怪蛋为图标的一条进度线"
+				""
+				"一共16个进度，不会一下全部显示出来，也不需要按顺序做，但是一定要做满16个"
+				""
+				"&c此任务仅用于教程，判定完成与否请查看进度线，任务书及本任务线不会对维度有任何影响&r"
+				""
+				"完成16个进度后，右键蜜蜂女王以获取&9蜜蜂精华&r，&l吃掉即可&r"
+			]
+			id: "608CF7FFCE98428D"
+			shape: "goldtier"
+			subtitle: "一定要看清楚任务描述"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/the_beginning"
+				criterion: ""
+				id: "6FB8FCF0BDD7BA86"
+				title: "完成一次交易（成功交易后可完成名为“女王的愿望”的成就，即为本任务的判定）"
+				type: "advancement"
+			}]
+			title: "女王的愿望-教程"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "1342573560E39FA7"
+			rewards: [{
+				id: "14D4466E6DC04585"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "做6个蜂箱或蜂巢，要用工作台做，用终端做的无效"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/flooding_the_housing_market"
+				criterion: ""
+				id: "51CAB00E1EFE2C75"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-1"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "11316DE9C54A9A62"
+			rewards: [{
+				id: "3AFEADA6F08CB10D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "杀32只蜘蛛，只能杀原版的蜘蛛，洞穴蜘蛛不算"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/too_many_legs"
+				criterion: ""
+				id: "7A6577395C5500F1"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-2"
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "6BB424B544321582"
+			rewards: [{
+				id: "023E70A576A334AB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "喝下8瓶蜂蜜"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/honey_drunk"
+				criterion: ""
+				id: "1C1B6C9D3FA79796"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-3"
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			id: "51F6C62FEAC45505"
+			rewards: [{
+				id: "2B2A598D69E7445D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "用花粉球丢中生物24次，一直对着同一个生物丢也行"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/pollen_fight"
+				criterion: ""
+				id: "45E93E1AAF194986"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-4"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "6BAF7DBD33B2402A"
+			subtitle: "击杀8只蠹虫"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/fighting_the_swarm"
+				criterion: ""
+				id: "7CE59AF48E25894F"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-5"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			id: "350DAB224FBFE637"
+			subtitle: "射出32根蜂刺，背包里有蜂刺时，弓和弩会先装填蜂刺"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/poison_warfare"
+				criterion: ""
+				id: "06B453E91362ED6C"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-6"
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			id: "7A267F4B6CA2E9E1"
+			subtitle: "用糖繁殖6只蜂蜜史莱姆"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/slimy_mitosis"
+				criterion: ""
+				id: "13885BEE17753E9C"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-7"
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			id: "04F81D9D220CB12F"
+			rewards: [{
+				id: "04617DD6C9027304"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "杀16只洞穴蜘蛛"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/terror_fangs"
+				criterion: ""
+				id: "77E0B3A6012CE16D"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-8"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			description: ["实际上可以对同一只蜜蜂右键16次，也不需要有过攻击行为的蜜蜂，任意蜜蜂都可以"]
+			id: "0EB4837F2144F399"
+			rewards: [{
+				id: "238BFD6A25681F0D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "手持蜂刺右键蜜蜂以“装备”上"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/back_in_action"
+				criterion: ""
+				id: "3425BE789094332B"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-9"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "623C3BB9A2B52338"
+			rewards: [{
+				id: "780EE1194E08CC9E"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "用花粉团右键任意花，繁殖16朵"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/the_crazy_florist"
+				criterion: ""
+				id: "60ED4122C5D17523"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-10"
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			id: "6B65FB76CF157757"
+			rewards: [{
+				id: "5E6545F77C341944"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "用螯针长矛给凋灵最后一击"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/peak_inefficiency"
+				criterion: ""
+				id: "538452D72D71D575"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-11"
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			id: "3D25B07E7C47DE3B"
+			rewards: [{
+				id: "1A4A3C01F03756DC"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "喂24瓶糖水给蜜蜂，可以一直喂同一只蜜蜂"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/hungry_hungry_bees"
+				criterion: ""
+				id: "5E13B4BFE8C14142"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-12"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"不要一次喂一群蜜蜂，容易导致交配混乱"
+				"使得一只幼蜜蜂都没有"
+			]
+			id: "46632C2C74E54B04"
+			rewards: [{
+				id: "0355B1494D6353D3"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "繁殖8只幼蜜蜂，必须在主世界做"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/love_bees"
+				criterion: ""
+				id: "1F1EC44C76A2ACA9"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-13"
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			id: "6065665B78E66878"
+			rewards: [{
+				id: "63272C2870753269"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "杀死6只末影螨"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/otherworldly_mites"
+				criterion: ""
+				id: "4EA6E437FAB033ED"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-14"
+			x: 5.5d
+			y: 7.5d
+		}
+		{
+			id: "4BF9DAB202A73344"
+			rewards: [{
+				id: "1D0674D232D04A38"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "身穿蜜蜂套击杀末影龙"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/the_great_dragon_slayer"
+				criterion: ""
+				id: "2BFD4A5E39A0C4D7"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-15"
+			x: 8.5d
+			y: 7.5d
+		}
+		{
+			description: [
+				"你没忘上面关于蜜蜂女王交易的提醒罢"
+				"当你有“她手上拿的东西我不认识，无法交易”的疑问时，说明你遗忘了或是根本没看交易教程"
+			]
+			id: "31FDE0880E7EA29D"
+			rewards: [{
+				id: "5EF113A99F396E9E"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "与蜜蜂女王交易256次"
+			tasks: [{
+				advancement: "the_bumblezone:the_queens_desire/crazy_trader"
+				criterion: ""
+				id: "715B19D258AF12C2"
+				type: "advancement"
+			}]
+			title: "蜜蜂女王16任务-16"
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["608CF7FFCE98428D"]
+			description: [
+				"手持有效物品右键蜜蜂女王即可完成1次交易"
+				""
+				"在JEI中搜索蜜蜂女王刷怪蛋，右键，在上方选项找到“蜜蜂女王交易”，可以看到蜜蜂女王的交易内容"
+				""
+				"蜜蜂女王在一定的时间内会存在“额外交易”，此期间蜜蜂女王会捧着东西，用她捧着的这个东西交易可以获取三倍收益"
+				""
+				"&c额外交易期间，其它交易正常开放，不会禁用，可以按需交易&r"
+			]
+			id: "691384870BBDF1F9"
+			shape: "goldtier"
+			tasks: [{
+				id: "24EC584CD1E477E6"
+				title: "交易教程"
+				type: "checkmark"
+			}]
+			title: "蜜蜂女王交易教程"
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["608CF7FFCE98428D"]
+			description: [
+				"    永恒圣所的本身结构大差不差，入口在上侧，一路往下，找到对应颜色的精华块，朝它走过去即可开始挑战"
+				"&e如未食用过蜜蜂精华，会被里面的守卫创出高额伤害"
+				""
+				"    &r如果实在不想走迷宫的话从下方挖掘也行，只不过方块很硬。探险者指南针的传送可能会直接把玩家传送到精华块脸上，然后直接开始挑战"
+				""
+				"    挑战期间，&b无法飞行，无法放置方块，无法放弃挑战&r"
+				"（有作弊可以传送跑路以放弃）"
+				"    无论挑战成功与否，均允许重复挑战"
+				""
+				"完成永恒圣所挑战可获得对应的精华道具奖励"
+			]
+			id: "3BC2D5E815AC41C1"
+			rewards: [
+				{
+					id: "050D8116BF3E5FDC"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					count: 5
+					id: "1339298B48AD04F3"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.0d
+			subtitle: "恭喜完成蜜蜂女王16任务，准备挑战六大永恒圣所"
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/bee_essence_infusion"
+					criterion: ""
+					id: "19DB7DCBDF4C3A02"
+					optional_task: true
+					type: "advancement"
+				}
+				{
+					id: "0BD4163572840CD7"
+					item: "the_bumblezone:essence_of_the_bees"
+					type: "item"
+				}
+			]
+			title: "探访永恒圣所的准备"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"    在8分20秒内，击杀挑战房间内的6颗宇宙水晶即可"
+				"    部分攻击动画期间，宇宙水晶无敌"
+			]
+			id: "4A2A9890EABB158C"
+			rewards: [{
+				id: "31B73811A2D31A9F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "战斗型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_continuity"
+				criterion: ""
+				id: "18D8596BEA072C64"
+				type: "advancement"
+			}]
+			title: "白色永恒圣所"
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			description: ["    在各种形状的尖刺阵中存活4分10秒即可"]
+			id: "659AE3E9BC6CDEDA"
+			rewards: [{
+				id: "39AF91210D0A76EE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "耐力型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_knowing"
+				criterion: ""
+				id: "5C90A0C7590D7071"
+				type: "advancement"
+			}]
+			title: "紫色永恒圣所"
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"    9分钟内杀够一定数量怪物即可"
+				"    如9分钟内无法杀够一定数量，判定失败"
+			]
+			id: "5E872412A8C510CF"
+			rewards: [{
+				id: "7429066513636135"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "战斗型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_raging"
+				criterion: ""
+				id: "4BA9CE8D0BD90F00"
+				type: "advancement"
+			}]
+			title: "红色永恒圣所"
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"    你走上方台，定站中央，5分钟内，击打抛来之土球以杀对手，如可做到，方可过关"
+				""
+				"（站到台上，像打球一样击打对面怪物抛来的土球以伤害怪物，5分钟内用此方法击杀即可）"
+			]
+			id: "4F67B3EA1B2B6CC1"
+			rewards: [{
+				id: "0030986E5CA2253F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "耐力型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_life"
+				criterion: ""
+				id: "49262AE3969E6864"
+				type: "advancement"
+			}]
+			title: "绿色永恒圣所"
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"    在注满水的房间内，9分钟之内杀够足够的溺尸即可"
+				"    如9分钟内无法杀够一定数量，判定失败"
+			]
+			id: "7A2ADFF13E88EED5"
+			rewards: [{
+				id: "5C100027D9534E60"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "战斗型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_calming"
+				criterion: ""
+				id: "27272B11906C02C8"
+				type: "advancement"
+			}]
+			title: "蓝色永恒圣所"
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"    5分钟之内，在恼鬼的干扰下，穿过一定量的电环即可"
+				""
+				"&o马戏团驯兽...？&r"
+			]
+			id: "40BBF6CE5D9CD488"
+			rewards: [{
+				id: "1CF7CDAA8A0EF871"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "耐力型"
+			tasks: [{
+				advancement: "the_bumblezone:essence/essence_radiance"
+				criterion: ""
+				id: "43F38FD29CAB5C78"
+				type: "advancement"
+			}]
+			title: "黄色永恒圣所"
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3BC2D5E815AC41C1"]
+			description: [
+				"&9蓝色-平静精华&r-使得怪物对玩家的仇恨降低，玩家疾跑或受到攻击会逐渐提高怪物对玩家的仇恨"
+				""
+				"&c红色-暴怒精华&r-击杀任意生物获得力量效果，此后会有目标生物被红色轮廓标记，击杀可使力量效果等级+1，最高达到VIII级（8级），此后再击杀任意生物重置为I级力量，如此循环。未保持击杀时，力量效果在15秒后消失"
+				""
+				"白色-连续精华-濒死时传送回出生点，并给一本书告诉你你怎么死的"
+				""
+				"&e黄色-光辉精华&r-在光照亮度≥13且露天的情况下获得再生I、饱和I、速度I、急迫II和抗性提升II，同时还会恢复你盔甲的耐久度"
+				""
+				"&5紫色-全知精华&r-高亮附近的实体（白色为掉落物、橙色为友善与部分中立生物、红色为怪物）和特殊方块（任何容器、可疑的方块、虫蚀方块等）。如果你身处结构中，左下角会显示结构完整英文名"
+				""
+				"&a绿色-生命精华&r-使得周围的作物和树苗生长，复活枯死的树苗变为随机一种树苗，治疗被驯服的生物、同队伍中的其他生物和玩家。此外，还会治愈玩家自己，以及周围生物的中毒和凋零效果"
+			]
+			id: "6F151FFC01A3C16C"
+			rewards: [{
+				id: "771D7D56BF345E5C"
+				type: "xp_levels"
+				xp_levels: 40
+			}]
+			shape: "diamondtier"
+			size: 1.0d
+			subtitle: "六色精华的使用方法均为放在副手以起效"
+			tasks: [{
+				id: "133402FBCAFC44FB"
+				title: "六色精华的使用方法"
+				type: "checkmark"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+	]
+	title: "蜜蜂领域"
+}

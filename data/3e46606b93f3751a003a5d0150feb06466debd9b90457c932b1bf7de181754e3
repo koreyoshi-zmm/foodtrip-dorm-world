@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "smc:zinc_hammer"
+    },
+    {
+      "item": "vefc:immortal_crystal"
+    },
+    {
+      "item": "smc:frostium_axe"
+    },
+    {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    {
+      "item": "smc:sugarcane_rod"
+    },
+    {
+      "item": "irons_spellbooks:divine_soulshard"
+    }
+  ],
+  "result": {
+    "item": "smc:ruyi_jingu_bang"
+  }
+}

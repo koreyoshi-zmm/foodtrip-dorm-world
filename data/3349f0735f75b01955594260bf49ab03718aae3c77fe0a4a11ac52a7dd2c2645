@@ -1,0 +1,690 @@
+// ============================================================
+// issattribute.js —— 统一修改 Iron's Spellbooks 相关属性
+// ------------------------------------------------------------
+// 统一处理「铁魔法 (Iron's Spellbooks)」体系护甲的属性注入，
+// 并为多套 mod 法术护甲按件添加法强 / 法术抗性 / 冷却缩减 /
+// 法力值等 AttributeModifier。
+//
+// 方案说明：
+//   · 护甲类继承自 vanilla ArmorItem，通过反射读写
+//     ArmorItem.defaultModifiers 字段写入属性（Rhino 无法直接
+//     调用 kjs$ 方法，故统一走反射）。即便某护甲覆写了属性读取
+//     方法（如 Relicron / Etherite），其内部也通过 putAll(super)
+//     汇总 defaultModifiers，故注入仍然生效。
+//   · 法强 / 抗性 / 冷却缩减为百分比，使用 MULTIPLY_BASE；
+//     法力值 (max_mana) 为固定值，使用 ADDITION。
+//   · 每个 (物品, 属性) 使用独立确定性 UUID，避免整套装备
+//     同属性因 UUID 冲突被覆盖。
+//
+// 保留：灵魂撕裂者法杖 (cataclysm_spellbooks:spirit_sunderer)
+//   冰霜法强 → 雷霆法强（该武器属性硬编码于 StaffItem 的
+//   private final defaultModifiers 字段，需反射重建）。
+//
+// 依赖：Iron's Spellbooks + Cataclysm Spellbooks + KubeJS 6
+// 注意：ItemEvents.modification 是 startup 事件，修改后需完全
+//       重启游戏（/kubejs reload 不生效）。
+// ============================================================
+
+var AttributeRegistry = Java.loadClass('io.redspace.ironsspellbooks.api.registry.AttributeRegistry')
+var CSAttributeRegistry = Java.loadClass('net.acetheeldritchking.cataclysm_spellbooks.registries.CSAttributeRegistry')
+var LSAttributeRegistry = Java.loadClass('dev.higurashi.legendary_spellbooks.registries.LSAttributeRegistry')
+var FA = null           // farmers_spell ModAttributes（饕魔法强）
+var FA_GLUTTONY = null  // 单独引用，避免 FA 为 null 时访问炸掉
+
+// farmers_spell 的 GLUTTONY_SPELL_POWER —— 可能因模组装法/注册时序不可用
+try {
+    var FSAttrs = Java.loadClass('com.chenjdy.farmers_spell.init.ModAttributes')
+    if (FSAttrs && FSAttrs.GLUTTONY_SPELL_POWER) {
+        FA = FSAttrs
+        FA_GLUTTONY = FA.GLUTTONY_SPELL_POWER
+        console.info('[issattribute] farmers_spell GLUTTONY_SPELL_POWER 已加载')
+    } else {
+        console.warn('[issattribute] farmers_spell 加载但 GLUTTONY_SPELL_POWER 不可用')
+    }
+} catch (e) {
+    console.warn('[issattribute] farmers_spell 加载失败: ' + e.message)
+}
+var AttributeModifierClass = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+var OperationClass = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+var UUIDClass = Java.loadClass('java.util.UUID')
+var ArrayListMultimapClass = Java.loadClass('com.google.common.collect.ArrayListMultimap')
+var ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+
+// TerraCurio（泰拉饰品）可选依赖：用于把 terra_curio:magic_damage 桥接到 spell_power
+var TCAttributes = null
+try {
+    TCAttributes = Java.loadClass('org.confluence.terra_curio.misc.ModAttributes')
+} catch (e) {
+    console.warn('[issattribute] terra_curio 未安装，魔法伤害桥接已跳过')
+}
+
+var MULTIPLY_BASE = OperationClass.MULTIPLY_BASE
+var MULTIPLY_TOTAL = OperationClass.MULTIPLY_TOTAL
+var ADDITION = OperationClass.ADDITION
+
+var AR = AttributeRegistry
+var CA = CSAttributeRegistry
+var LA = LSAttributeRegistry
+
+var ARMOR_MODIFIER_NAME = 'ISS armor attribute'
+var CURIO_MODIFIER_NAME = 'ISS curio attribute'
+
+// —— 属性引用（应用时调用 .get()，规避注册时序问题）——
+// 百分比属性：value 为百分比/100，MULTIPLY_BASE
+function pct(attr, value) { return [attr, value, MULTIPLY_BASE] }
+// 固定值属性：value 为数值，ADDITION（法力值）
+function flat(attr, value) { return [attr, value, ADDITION] }
+
+// —— 护甲系列配置：items + 每件要加的一组修饰符 ——
+// 2026-10-02 大改：etherium 新增、三套翻倍、etherite/hellspec/conductite/void_mage/iridium 重调
+var ARMOR_SERIES = [
+    // —— 以太合金（enigmaticlegacy）新增：末影系专属 ——
+    {
+        name: 'enigmaticlegacy:etherium 末影法强 +15% / 末影抗性 +10% / 法力恢复 +5% / 法力 +120',
+        items: ['enigmaticlegacy:etherium_helmet', 'enigmaticlegacy:etherium_chestplate', 'enigmaticlegacy:etherium_leggings', 'enigmaticlegacy:etherium_boots'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.15),
+            pct(AR.ENDER_MAGIC_RESIST, 0.10),
+            pct(AR.MANA_REGEN, 0.05),
+            flat(AR.MAX_MANA, 120)
+        ]
+    },
+    {
+        name: 'bielgg_spells:relicron 雷霆法强 +10%',
+        items: ['bielgg_spells:relicron_helmet', 'bielgg_spells:relicron_chestplate', 'bielgg_spells:relicron_leggings', 'bielgg_spells:relicron_boots'],
+        mods: [
+            pct(AR.LIGHTNING_SPELL_POWER, 0.10)
+        ]
+    },
+    // —— 异维术士：法强×2 / 抗性×2 / 法力×2 ——
+    {
+        name: 'terramity:exodium_warlock 通用法强 +30% / 通用抗性 +10% / 法力恢复 +10% / 法力 +400',
+        items: ['terramity:exodium_warlock_helmet', 'terramity:exodium_warlock_chestplate', 'terramity:exodium_warlock_leggings', 'terramity:exodium_warlock_boots'],
+        mods: [
+            pct(AR.SPELL_POWER, 0.30),
+            pct(AR.SPELL_RESIST, 0.10),
+            pct(AR.MANA_REGEN, 0.10),
+            flat(AR.MAX_MANA, 400)
+        ]
+    },
+    // —— 以太合金套（composite_material）：数值上调 + 保留原法力恢复/冷却 ——
+    {
+        name: 'composite_material:etherite 通用法强 +50% / 通用抗性 +20% / 法力恢复 +15% / 冷却 -5% / 法力 +320',
+        items: ['composite_material:etherite_helmet', 'composite_material:etherite_chestplate', 'composite_material:etherite_leggings', 'composite_material:etherite_boots'],
+        mods: [
+            pct(AR.SPELL_POWER, 0.50),
+            pct(AR.SPELL_RESIST, 0.20),
+            pct(AR.MANA_REGEN, 0.15),
+            pct(AR.COOLDOWN_REDUCTION, 0.05),
+            flat(AR.MAX_MANA, 320)
+        ]
+    },
+    // —— 悦灵钢：唤魔 / 通用 法强 + 吟唱 / 冷却 缩减 ——
+    {
+        name: 'composite_material:allay_steel 唤魔法强 +10% / 通用法强 +10% / 法力 +75 / 吟唱缩减 +10% / 冷却缩减 +10%',
+        items: ['composite_material:allay_steel_helmet', 'composite_material:allay_steel_chestplate', 'composite_material:allay_steel_leggings', 'composite_material:allay_steel_boots'],
+        mods: [
+            pct(AR.EVOCATION_SPELL_POWER, 0.10),
+            pct(AR.SPELL_POWER, 0.10),
+            flat(AR.MAX_MANA, 75),
+            pct(AR.CAST_TIME_REDUCTION, 0.10),
+            pct(AR.COOLDOWN_REDUCTION, 0.10)
+        ]
+    },
+    // —— 回声合金：邪术 / 通用 法强 + 吟唱 / 冷却 缩减 ——
+    {
+        name: 'composite_material:echoium 邪术法强 +25% / 通用法强 +10% / 法力 +150 / 吟唱缩减 +10% / 冷却缩减 +10%',
+        items: ['composite_material:echoium_helmet', 'composite_material:echoium_chestplate', 'composite_material:echoium_leggings', 'composite_material:echoium_boots'],
+        mods: [
+            pct(AR.ELDRITCH_SPELL_POWER, 0.25),
+            pct(AR.SPELL_POWER, 0.10),
+            flat(AR.MAX_MANA, 150),
+            pct(AR.CAST_TIME_REDUCTION, 0.10),
+            pct(AR.COOLDOWN_REDUCTION, 0.10)
+        ]
+    },
+    // —— 虚荣合金：与 etherite 基础加成一致，额外注入湮灭系属性 ——
+    {
+        name: 'composite_material:vanitatium 通用法强 +50% / 通用抗性 +20% / 法力恢复 +15% / 冷却 -5% / 法力 +370 / 湮灭法强 +20% / 吟唱缩减 +10% / 冷却缩减 +10%',
+        items: ['composite_material:vanitatium_helmet', 'composite_material:vanitatium_chestplate', 'composite_material:vanitatium_leggings', 'composite_material:vanitatium_boots'],
+        mods: [
+            // —— 与 etherite 一致的基础加成 ——
+            pct(AR.SPELL_POWER, 0.50),
+            pct(AR.SPELL_RESIST, 0.20),
+            pct(AR.MANA_REGEN, 0.15),
+            pct(AR.COOLDOWN_REDUCTION, 0.05),
+            flat(AR.MAX_MANA, 320),
+            // —— 额外：湮灭法强 + 吟唱/冷却缩减 + 法力 ——
+            flat(AR.MAX_MANA, 50),
+            pct(LA.ANNIHILATION_SPELL_POWER, 0.20),
+            pct(AR.CAST_TIME_REDUCTION, 0.10),
+            pct(AR.COOLDOWN_REDUCTION, 0.10)
+        ]
+    },
+    // —— 虚空学者：法强各+5% / 法力+50 ——
+    {
+        name: 'terramity:void_mage 末影法强 +25% / 深渊法强 +10% / 法力 +150 / 深渊抗性 +5%',
+        items: ['terramity:void_mage_helmet', 'terramity:void_mage_chestplate', 'terramity:void_mage_leggings', 'terramity:void_mage_boots'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.25),
+            pct(CA.ABYSSAL_MAGIC_POWER, 0.10),
+            flat(AR.MAX_MANA, 150),
+            pct(CA.ABYSSAL_MAGIC_RESIST, 0.05)
+        ]
+    },
+    // —— 械术守卫：法强各+5% / 法力+50 ——
+    {
+        name: 'terramity:conductite 雷霆法强 +20% / 械术法强 +15% / 法力 +150 / 械术抗性 +5%',
+        items: ['terramity:conductite_scouter_helmet', 'terramity:conductite_armor_chestplate', 'terramity:conductite_armor_leggings', 'terramity:conductite_armor_boots'],
+        mods: [
+            pct(AR.LIGHTNING_SPELL_POWER, 0.20),
+            pct(CA.TECHNOMANCY_MAGIC_POWER, 0.15),
+            flat(AR.MAX_MANA, 150),
+            pct(CA.TECHNOMANCY_MAGIC_RESIST, 0.05)
+        ]
+    },
+    // —— 地狱合金：法强各+5% / 法力+50 ——
+    {
+        name: 'terramity:hellspec 炽焰法强 +20% / 血腥法强 +15% / 法力 +150 / 血腥抗性 +5%',
+        items: ['terramity:hellspec_helmet', 'terramity:hellspec_chestplate', 'terramity:hellspec_leggings', 'terramity:hellspec_boots'],
+        mods: [
+            pct(AR.FIRE_SPELL_POWER, 0.20),
+            pct(AR.BLOOD_SPELL_POWER, 0.15),
+            flat(AR.MAX_MANA, 150),
+            pct(AR.BLOOD_MAGIC_RESIST, 0.05)
+        ]
+    },
+    {
+        name: 'terramity:conjuror 唤魔法强 +10% / 血腥法强 +5% / 法力 +75',
+        items: ['terramity:conjuror_helmet', 'terramity:conjuror_chestplate', 'terramity:conjuror_leggings', 'terramity:conjuror_boots'],
+        mods: [
+            pct(AR.EVOCATION_SPELL_POWER, 0.10),
+            pct(AR.BLOOD_SPELL_POWER, 0.05),
+            flat(AR.MAX_MANA, 75)
+        ]
+    },
+    // —— 铱合金：法力+20 ——
+    {
+        name: 'terramity:iridium_armor 通用法强 +10% / 通用抗性 +5% / 法力 +100',
+        items: ['terramity:iridium_armor_helmet', 'terramity:iridium_armor_chestplate', 'terramity:iridium_armor_leggings', 'terramity:iridium_armor_boots'],
+        mods: [
+            pct(AR.SPELL_POWER, 0.10),
+            pct(AR.SPELL_RESIST, 0.05),
+            flat(AR.MAX_MANA, 100)
+        ]
+    },
+    {
+        name: 'terramity:virentium_armor 自然法强 +10% / 通用抗性 +5% / 法力 +80',
+        items: ['terramity:virentium_armor_helmet', 'terramity:virentium_armor_chestplate', 'terramity:virentium_armor_leggings', 'terramity:virentium_armor_boots'],
+        mods: [
+            pct(AR.NATURE_SPELL_POWER, 0.10),
+            pct(AR.SPELL_RESIST, 0.05),
+            flat(AR.MAX_MANA, 80)
+        ]
+    },
+    {
+        name: 'terramity:cosmilite_armor 末影法强 +10% / 通用抗性 +5% / 法力 +80',
+        items: ['terramity:cosmilite_armor_helmet', 'terramity:cosmilite_armor_chestplate', 'terramity:cosmilite_armor_leggings', 'terramity:cosmilite_armor_boots'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.10),
+            pct(AR.SPELL_RESIST, 0.05),
+            flat(AR.MAX_MANA, 80)
+        ]
+    },
+    {
+        name: 'terramity:dimlite 邪术法强 +10% / 通用抗性 +5% / 法力 +80',
+        items: ['terramity:dimlite_helmet', 'terramity:dimlite_chestplate', 'terramity:dimlite_leggings', 'terramity:dimlite_boots'],
+        mods: [
+            pct(AR.ELDRITCH_SPELL_POWER, 0.10),
+            pct(AR.SPELL_RESIST, 0.05),
+            flat(AR.MAX_MANA, 80)
+        ]
+    },
+    // —— 圣骑士：法强×2 / 抗性×2 / 法力×2 ——
+    {
+        name: 'terramity:reverium_paladin 神圣法强 +40% / 通用抗性 +10% / 法力 +240',
+        items: ['terramity:reverium_paladin_helmet', 'terramity:reverium_paladin_chestplate', 'terramity:reverium_paladin_leggings', 'terramity:reverium_paladin_boots'],
+        mods: [
+            pct(AR.HOLY_SPELL_POWER, 0.40),
+            pct(AR.SPELL_RESIST, 0.10),
+            flat(AR.MAX_MANA, 240)
+        ]
+    },
+    // —— 幽夜骑士：法强×2 / 法力×2 ——
+    {
+        name: 'terramity:nyxium_knight 末影法强 +40% / 法力 +240 / 冷却 -5%',
+        items: ['terramity:nyxium_knight_helmet', 'terramity:nyxium_knight_chestplate', 'terramity:nyxium_knight_leggings', 'terramity:nyxium_knight_boots'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.40),
+            flat(AR.MAX_MANA, 240),
+            pct(AR.COOLDOWN_REDUCTION, 0.05)
+        ]
+    }
+]
+
+// —— 饰品（Curio）配置：每件饰品一组修饰符 ——
+// Curio 饰品继承 vanilla Item 或 mod 的 ItemBase（均无 defaultModifiers 字段），
+// 无法像护甲那样用反射改字段；改由 Curios 的 CurioAttributeModifierEvent
+// （文件末尾的 ForgeEvents.onEvent）在运行时 addModifier 注入属性。
+var CURIO_SERIES = [
+    // —— 末影系 ——
+    {
+        name: 'enigmaticlegacy:ender_ring 末影法强 +10% / 末影抗性 +10% / 吟唱冷却 -10%',
+        items: ['enigmaticlegacy:ender_ring'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.10),
+            pct(AR.ENDER_MAGIC_RESIST, 0.10),
+            pct(AR.CAST_TIME_REDUCTION, 0.10)
+        ]
+    },
+    {
+        name: 'enigmaticlegacy:eye_of_nebula 末影法强 +15% / 末影抗性 +15% / 法力 +400',
+        items: ['enigmaticlegacy:eye_of_nebula'],
+        mods: [
+            pct(AR.ENDER_SPELL_POWER, 0.15),
+            pct(AR.ENDER_MAGIC_RESIST, 0.15),
+            flat(AR.MAX_MANA, 400)
+        ]
+    },
+    {
+        name: 'enigmaticlegacy:void_pearl 末影抗性 +20%',
+        items: ['enigmaticlegacy:void_pearl'],
+        mods: [
+            pct(AR.ENDER_MAGIC_RESIST, 0.20)
+        ]
+    },
+    // —— 寒霜 / 自然 / 深渊 ——
+    {
+        name: 'enigmaticaddons:forgotten_ice 寒霜法强 +10% / 寒霜抗性 +10%',
+        items: ['enigmaticaddons:forgotten_ice'],
+        mods: [
+            pct(AR.ICE_SPELL_POWER, 0.10),
+            pct(AR.ICE_MAGIC_RESIST, 0.10)
+        ]
+    },
+    {
+        name: 'enigmaticlegacy:ocean_stone 寒霜法强 +15% / 寒霜抗性 +15% / 自然法强 +20% / 法力 +150 / 法力恢复 +10%',
+        items: ['enigmaticlegacy:ocean_stone'],
+        mods: [
+            pct(AR.ICE_SPELL_POWER, 0.15),
+            pct(AR.ICE_MAGIC_RESIST, 0.15),
+            pct(AR.NATURE_SPELL_POWER, 0.20),
+            flat(AR.MAX_MANA, 150),
+            pct(AR.MANA_REGEN, 0.10)
+        ]
+    },
+    // —— 血腥 ——
+    {
+        name: 'enigmaticlegacy:charm_of_blood 血腥法强 +15% / 血腥抗性 +15%',
+        items: ['enigmaticlegacy:charm_of_blood'],
+        mods: [
+            pct(AR.BLOOD_SPELL_POWER, 0.15),
+            pct(AR.BLOOD_MAGIC_RESIST, 0.15)
+        ]
+    },
+    {
+        name: 'enigmaticaddons:illusion_lantern 法力恢复 +15% / 冷却 -15% / 吟唱冷却 -10% / 法力 +100',
+        items: ['enigmaticaddons:illusion_lantern'],
+        mods: [
+            pct(AR.MANA_REGEN, 0.15),
+            pct(AR.COOLDOWN_REDUCTION, 0.15),
+            pct(AR.CAST_TIME_REDUCTION, 0.10),
+            flat(AR.MAX_MANA, 100)
+        ]
+    },
+    // —— 烈焰 ——
+    {
+        name: 'enigmaticaddons:scorched_charm 烈焰法强 +30% / 烈焰抗性 +30% / 法力 +250',
+        items: ['enigmaticaddons:scorched_charm'],
+        mods: [
+            pct(AR.FIRE_SPELL_POWER, 0.30),
+            pct(AR.FIRE_MAGIC_RESIST, 0.30),
+            flat(AR.MAX_MANA, 250)
+        ]
+    },
+    {
+        name: 'enigmaticlegacy:blazing_core 烈焰法强 +20% / 烈焰抗性 +20% / 法力 +300',
+        items: ['enigmaticlegacy:blazing_core'],
+        mods: [
+            pct(AR.FIRE_SPELL_POWER, 0.20),
+            pct(AR.FIRE_MAGIC_RESIST, 0.20),
+            flat(AR.MAX_MANA, 300)
+        ]
+    },
+    // —— 自然 / 唤魔 / 通用 ——
+    {
+        name: 'enigmaticaddons:earth_promise 自然法强 +20% / 唤魔法强 +20%',
+        items: ['enigmaticaddons:earth_promise'],
+        mods: [
+            pct(AR.NATURE_SPELL_POWER, 0.20),
+            pct(AR.EVOCATION_SPELL_POWER, 0.20)
+        ]
+    },
+    {
+        name: 'enigmaticaddons:etherium_core 法力 +600 / 通用抗性 +25% / 法力恢复 +20%',
+        items: ['enigmaticaddons:etherium_core'],
+        mods: [
+            flat(AR.MAX_MANA, 600),
+            pct(AR.SPELL_RESIST, 0.25),
+            pct(AR.MANA_REGEN, 0.20)
+        ]
+    },
+    // —— 饕魔（farmers_spell GLUTTONY_SPELL_POWER + Iron's ELDRITCH 抗性）——
+    // FA_GLUTTONY 为 null 时 pct(null, x) 返回 [null, x, MULTIPLY_BASE]，
+    // 处理代码里 if (!m || !m[0]) 会跳过，不会炸。
+    {
+        name: 'enigmaticdelicacy:hungry_charm 饕魔法强 +15% / 邪术抗性 +15%',
+        items: ['enigmaticdelicacy:hungry_charm'],
+        mods: [
+            FA_GLUTTONY ? pct(FA_GLUTTONY, 0.15) : null,
+            pct(AR.ELDRITCH_MAGIC_RESIST, 0.15)
+        ]
+    },
+    {
+        name: 'enigmaticdelicacy:gluttony_charm 饕魔法强 +35% / 邪术抗性 +35%',
+        items: ['enigmaticdelicacy:gluttony_charm'],
+        mods: [
+            FA_GLUTTONY ? pct(FA_GLUTTONY, 0.35) : null,
+            pct(AR.ELDRITCH_MAGIC_RESIST, 0.35)
+        ]
+    },
+    // —— 终极 / 神圣 ——
+    {
+        name: 'enigmaticlegacy:enigmatic_item 法力 +1000 / 通用法强 +100% / 通用抗性 +100% / 冷却 -50% / 吟唱冷却 -50% / 法力恢复 +40%',
+        items: ['enigmaticlegacy:enigmatic_item'],
+        mods: [
+            flat(AR.MAX_MANA, 1000),
+            pct(AR.SPELL_POWER, 1.00),
+            pct(AR.SPELL_RESIST, 1.00),
+            pct(AR.COOLDOWN_REDUCTION, 0.50),
+            pct(AR.CAST_TIME_REDUCTION, 0.50),
+            pct(AR.MANA_REGEN, 0.40)
+        ]
+    },
+    {
+        name: 'enigmaticlegacy:angel_blessing 神圣法强 +30% / 邪术抗性 +20% / 法力恢复 +10%',
+        items: ['enigmaticlegacy:angel_blessing'],
+        mods: [
+            pct(AR.HOLY_SPELL_POWER, 0.30),
+            pct(AR.ELDRITCH_MAGIC_RESIST, 0.20),
+            pct(AR.MANA_REGEN, 0.10)
+        ]
+    }
+]
+
+// —— 武器（Staff / Blade）配置：每件武器一组修饰符 ——
+// 法杖类继承 Item 基类（部分是 WeaponItem 子类），
+// 同样通过反射改 Item.defaultModifiers (SRG: f_40383_) 注入属性。
+var WEAPON_SERIES = [
+    // —— SMC Excalibur ——
+    {
+        name: 'smc:excalibur 神圣法强 +20% / 神圣抗性 +20% / 通用法强 +30%',
+        items: ['smc:excalibur'],
+        mods: [
+            pct(AR.HOLY_SPELL_POWER, 0.20),
+            pct(AR.HOLY_MAGIC_RESIST, 0.20),
+            pct(AR.SPELL_POWER, 0.30)
+        ]
+    },
+    // —— 星影法杖 ——
+    {
+        name: 'touhou_little_maid_spell:star_shadow_staff 通用法强 +40%',
+        items: ['touhou_little_maid_spell:star_shadow_staff'],
+        mods: [
+            pct(AR.SPELL_POWER, 0.40)
+        ]
+    },
+    // —— 真·鬼妖村正（原名 Murasama）——
+    {
+        name: 'cataclysm_spellbooks:murasama_blade 通用法强 +20%',
+        items: ['cataclysm_spellbooks:murasama_blade'],
+        mods: [
+            pct(AR.SPELL_POWER, 0.20)
+        ]
+    }
+]
+
+// —— 确定性 UUID 生成（同一顺序每次启动一致）——
+var uuidCounter = 0
+function nextUuid() {
+    var n = uuidCounter++
+    var hex = n.toString(16)
+    while (hex.length < 12) hex = '0' + hex
+    return UUIDClass.fromString('a1f0b1e2-0001-4000-8000-' + hex)
+}
+
+// —— 反射：从对象运行时类型向上遍历父类，返回声明了 fieldName 的可写 Field ——
+// 说明：Java.loadClass 对 java.lang.Class 会被 ClassFilter 拒绝，故改用
+//       item.getClass() 获取 Class 对象（经 Rhino 包装为 NativeJavaObject，
+//       可调用 getDeclaredField 等实例方法）。
+function getField(obj, fieldName) {
+    // 支持传入字符串或字符串数组：按顺序依次尝试每个候选字段名，
+    // 兼容 vanilla Item 的 SRG 名（f_40383_）与 ironsspellbooks 等模组的 mapped 名（defaultModifiers）。
+    var names = (typeof fieldName === 'string') ? [fieldName] : fieldName
+    var clazz = obj.getClass()
+    while (clazz) {
+        for (var i = 0; i < names.length; i++) {
+            try {
+                var field = clazz.getDeclaredField(names[i])
+                field.setAccessible(true)
+                return field
+            } catch (e) { /* 尝试下一个候选名 */ }
+        }
+        clazz = clazz.getSuperclass()
+    }
+    return null
+}
+
+// ============================================================
+// ItemEvents.modification：startup 事件
+// ============================================================
+ItemEvents.modification(event => {
+
+    // —— 1) 灵魂撕裂者法杖：冰霜法强 → 雷霆法强（反射重建）——
+    event.modify('cataclysm_spellbooks:spirit_sunderer', item => {
+        try {
+            var iceAttr = AR.ICE_SPELL_POWER.get()
+            var lightningAttr = AR.LIGHTNING_SPELL_POWER.get()
+            if (!iceAttr || !lightningAttr) {
+                console.error('[issattribute] 法杖属性未注册 (ice=' + iceAttr + ', lightning=' + lightningAttr + ')')
+                return
+            }
+
+            var field = getField(item, 'defaultModifiers')
+
+            var oldMap = field.get(item)
+            var newMap = ArrayListMultimapClass.create(oldMap)
+
+            newMap.removeAll(iceAttr)
+            newMap.put(lightningAttr, new AttributeModifierClass(
+                UUIDClass.fromString('667ad88f-901d-4691-b2a2-3664e42026d3'),
+                'Weapon modifier',
+                0.25,
+                MULTIPLY_BASE
+            ))
+
+            field.set(item, newMap)
+            console.info('[issattribute] 灵魂撕裂者 +25% 冰霜法强 → +25% 雷霆法强')
+        } catch (e) {
+            console.error('[issattribute] 灵魂撕裂者属性替换失败: ' + e)
+        }
+    })
+
+    // —— 2) 护甲属性注入（反射读写 ArmorItem.defaultModifiers）——
+    ARMOR_SERIES.forEach(series => {
+        series.items.forEach(itemId => {
+            event.modify(itemId, item => {
+                try {
+                    // vanilla ArmorItem 的 defaultModifiers 字段在运行时为 SRG 名 f_40383_
+                    var field = getField(item, 'f_40383_')
+                    var oldMap = field.get(item)
+                    var newMap = ArrayListMultimapClass.create(oldMap)
+                    var ok = true
+                    series.mods.forEach(m => {
+                        var attr = m[0].get()
+                        if (!attr) {
+                            console.error('[issattribute] 属性未注册，跳过: ' + itemId + ' (mod ' + m[0] + ')')
+                            ok = false
+                            return
+                        }
+                        newMap.put(attr, new AttributeModifierClass(nextUuid(), ARMOR_MODIFIER_NAME, m[1], m[2]))
+                    })
+                    field.set(item, newMap)
+                    if (ok) console.info('[issattribute] ' + itemId + ' <=' + series.name)
+                } catch (e) {
+                    console.error('[issattribute] 处理失败 ' + itemId + ': ' + e)
+                }
+            })
+        })
+    })
+
+    // —— 3) 饰品（Curio）属性注入 ——
+    // 饰品基类无 defaultModifiers 字段，反射不可行；改由 Curios 的
+    // CurioAttributeModifierEvent 在运行时注入，见文件末尾的 ForgeEvents.onEvent。
+
+    // —— 4) 武器属性注入（照搬 spirit_sunderer 模式）——
+    WEAPON_SERIES.forEach(series => {
+        series.items.forEach(itemId => {
+            event.modify(itemId, item => {
+                try {
+                    // SwordItem 子类（如 smc:excalibur）运行时字段为 SRG 名 f_43267_，
+                    // ironsspellbooks 系武器则用 mapped 名 defaultModifiers。
+                    var field = getField(item, ['f_40383_', 'f_43267_', 'defaultModifiers'])
+                    if (!field) {
+                        console.warn('[issattribute][weapon] 无 defaultModifiers 字段，跳过: ' + itemId + ' class=' + item.getClass().getName())
+                        return
+                    }
+                    var oldMap = field.get(item)
+                    var newMap = ArrayListMultimapClass.create(oldMap)
+                    var ok = true
+                    series.mods.forEach(m => {
+                        if (!m || !m[0]) {
+                            console.error('[issattribute][weapon] 修饰符无效，跳过: ' + itemId)
+                            ok = false
+                            return
+                        }
+                        var attr = m[0].get()
+                        if (!attr) {
+                            console.error('[issattribute][weapon] 属性未注册，跳过: ' + itemId + ' (mod ' + m[0] + ')')
+                            ok = false
+                            return
+                        }
+                        newMap.put(attr, new AttributeModifierClass(nextUuid(), 'ISS weapon attribute', m[1], m[2]))
+                    })
+                    field.set(item, newMap)
+                    if (ok) console.info('[issattribute][weapon] ' + itemId + ' <=' + series.name)
+                } catch (e) {
+                    console.error('[issattribute][weapon] 处理失败 ' + itemId + ': ' + e)
+                }
+            })
+        })
+    })
+})
+
+// ============================================================
+// 饰品（Curio）属性注入 —— Curios 的 CurioAttributeModifierEvent
+// ------------------------------------------------------------
+// Curio 饰品继承 vanilla Item 或 mod 的 ItemBase（均无 defaultModifiers
+// 字段），反射改字段不可行；改用 Curios 在计算饰品属性时向
+// MinecraftForge.EVENT_BUS 发布的 CurioAttributeModifierEvent，
+// 通过 event.addModifier(attribute, modifier) 注入属性。
+//
+// 注意：ForgeEvents.onEvent 只能在 startup 脚本首次加载时注册；
+// 事件在运行时（玩家穿/脱饰品）才触发，此时属性已注册，故在回调内调用 attr.get()。
+// ============================================================
+// —— 魔咒核心（物品注册见 spell_core.js，装备于「法术核心」an_focus 槽）——
+// 使用 MULTIPLY_TOTAL（value = N-1）：在全部加法/百分比加成结算完毕后对总法强做最终 ×N。
+// 非 +N00% 加法：MULTIPLY_TOTAL 是最终整体乘算，×1.5→value=0.5(+50%)、×2→1.0、×4→3.0、×5→4.0、×10→9.0。
+var SPELL_CORE_LEVELS = [
+    { id: 'kubejs:spell_core_i',   mult: 1.5 },
+    { id: 'kubejs:spell_core_ii',  mult: 2 },
+    { id: 'kubejs:spell_core_iii', mult: 4 },
+    { id: 'kubejs:spell_core_iv',  mult: 5 },
+    { id: 'kubejs:spell_core_v',   mult: 10 }
+]
+SPELL_CORE_LEVELS.forEach(lv => {
+    CURIO_SERIES.push({
+        name: lv.id + ' 魔咒核心 总法强 ×' + lv.mult,
+        items: [lv.id],
+        mods: [[AR.SPELL_POWER, lv.mult - 1, MULTIPLY_TOTAL]]
+    })
+})
+
+var CURIO_LOOKUP = {}
+var curioUuid = 0
+function nextCurioUuid() {
+    var n = curioUuid++
+    var hex = n.toString(16)
+    while (hex.length < 12) hex = '0' + hex
+    return UUIDClass.fromString('b2e1c0d1-0001-4000-8000-' + hex)
+}
+CURIO_SERIES.forEach(series => {
+    series.items.forEach(itemId => {
+        var mods = []
+        series.mods.forEach(m => {
+            if (m && m[0]) {
+                mods.push({ attr: m[0], value: m[1], op: m[2], uuid: nextCurioUuid() })
+            }
+        })
+        CURIO_LOOKUP[itemId] = mods
+    })
+})
+
+// —— TerraCurio 魔法伤害 → 铁魔法法强 ——
+// terra_curio:magic_damage 是 TerraCurio 自己的属性，只在它的伤害结算里生效
+// （ModAttributes.applyMagicDamage 仅识别 minecraft:magic / minecraft:indirect_magic），
+// 而铁魔法用的是独立的伤害类型与 spell_power 属性，两端互不相通，
+// 所以饰品面板上的「魔法伤害 +N%」不会体现在任何铁魔法法术上。
+// 处理方式：在同一个饰品属性事件里读取饰品自带的 magic_damage 修饰符，
+// 原样镜像到 irons_spellbooks:spell_power（数值与运算方式保持一致，
+// 两边的 MULTIPLY_TOTAL 都是最终倍率），从而让巫师徽章/天界石等饰品
+// 的魔法伤害加成对铁魔法法术生效。数值取自饰品自身，改 TerraCurio 配置也能同步。
+// 同一槽位在穿/脱时会被 Curios 反复求值（取旧饰品属性用于移除、取新饰品属性用于添加），
+// 两次必须拿到同一个 UUID，否则旧修饰符移除不掉会无限叠加（重复 UUID 还会直接抛异常）。
+// 因此按「槽位标识 + 槽位序号 + 修饰符序号」缓存确定性 UUID，作用域为本进程生命周期。
+var terraMirrorUuidCache = {}
+function terraMirrorUuid(slotContext, index) {
+    var key = slotContext.identifier() + '#' + slotContext.index() + '#' + index
+    var u = terraMirrorUuidCache[key]
+    if (!u) {
+        u = nextCurioUuid()
+        terraMirrorUuidCache[key] = u
+    }
+    return u
+}
+
+function mirrorTerraMagicDamage(e) {
+    if (!TCAttributes) return
+    try {
+        var magicAttr = TCAttributes.getMagicDamage()
+        var spellPower = AR.SPELL_POWER.get()
+        if (!magicAttr || !spellPower) return
+        var list = e.getOriginalModifiers().get(magicAttr)
+        if (!list || list.isEmpty()) return
+        var slotContext = e.getSlotContext()
+        var it = list.iterator()
+        var index = 0
+        while (it.hasNext()) {
+            var m = it.next()
+            e.addModifier(spellPower, new AttributeModifierClass(
+                terraMirrorUuid(slotContext, index++), CURIO_MODIFIER_NAME,
+                m.getAmount(), m.getOperation()))
+        }
+    } catch (err) {
+        console.error('[issattribute] TerraCurio 魔法伤害 → 法强桥接失败: ' + err)
+    }
+}
+
+ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioAttributeModifierEvent', e => {
+    var stack = e.getItemStack()
+    if (!stack || stack.isEmpty()) return
+    mirrorTerraMagicDamage(e)
+    var itemId = ForgeRegistries.ITEMS.getKey(stack.getItem()).toString()
+    var mods = CURIO_LOOKUP[itemId]
+    if (!mods) return
+    mods.forEach(m => {
+        var attr = m.attr.get()
+        if (!attr) return
+        e.addModifier(attr, new AttributeModifierClass(m.uuid, CURIO_MODIFIER_NAME, m.value, m.op))
+    })
+})

@@ -1,0 +1,15 @@
+{
+  "type": "forge:remove_features",
+  "biomes": [
+    "minecraft:snowy_beach",
+    "biomeswevegone:basalt_barrera",
+    "biomeswevegone:dacite_shore",
+    "biomeswevegone:rainbow_beach",
+    "natures_spirit:tropical_shores",
+    "regions_unexplored:gravel_beach",
+    "regions_unexplored:grassy_beach",
+    "spawn:rocky_shore"
+  ],
+  "features": "bountifulfares:beach_walnut_placed",
+  "step": "vegetal_decoration"
+}

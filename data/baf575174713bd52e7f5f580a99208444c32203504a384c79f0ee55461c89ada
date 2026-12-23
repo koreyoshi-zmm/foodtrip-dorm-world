@@ -1,0 +1,37 @@
+
+#异次元之胃 - 属性配置
+[attributes]
+	#基础饱食度乘数，食物饱食度 * 此值 = 基础加成值
+	#Range: 0.0 ~ 10.0
+	nutritionMultiplier = 0.25
+	#特殊槽位倍率，每9个槽位中的第5个为特殊槽位，加成 = 普通加成 * 此值
+	#Range: 1.0 ~ 100.0
+	specialSlotMultiplier = 2.0
+
+	#攻击之胃（红色）
+	[attributes.red]
+		#攻击力加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 10.0
+		attackMultiplier = 0.2
+		#血量加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 10.0
+		healthMultiplier = 0.5
+
+	#速度之胃（蓝色）
+	[attributes.blue]
+		#攻速加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 10.0
+		attackSpeedMultiplier = 0.001
+		#击退抗性加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 1.0
+		knockbackResistMultiplier = 0.05
+
+	#敏捷之胃（黄色）
+	[attributes.yellow]
+		#移速加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 1.0
+		movementSpeedMultiplier = 2.0E-4
+		#护甲加成 = 基础加成值 * 此值
+		#Range: 0.0 ~ 10.0
+		armorMultiplier = 0.2
+

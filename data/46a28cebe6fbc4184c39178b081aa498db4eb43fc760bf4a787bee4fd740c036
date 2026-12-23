@@ -1,0 +1,301 @@
+// ============================================================
+// cf_spawn_data.js —— Creature Feature 生物生成「单一数据源」
+// ------------------------------------------------------------
+// 本表驱动：
+//   kubejs/server_scripts/src/creaturefeature/cf_biome_modifiers.js
+//   → 生成 data/creaturefeature/forge/biome_modifier/*.json
+// 注意：刷怪蛋 tooltip 已改为在 tooltips_spawnegg.js 里直接写死，
+//   改生成时除了本表，还要手动同步那边的群系文案。
+// 原则：
+//   · 不跨维度（dim 固定）
+//   · 主世界优先整合包群系，仅保留「繁茂洞穴-绮丽之灵」「溶洞-金丝雀」
+//     两个高度契合的原版例外
+//   · time: day 白天 / night 夜晚 / any 全天（洞穴与下界、末地无昼夜）
+// ============================================================
+
+// 末地群系（含末地扩展模组）
+var CF_END_BIOMES = [
+    'minecraft:end_highlands',
+    'minecraft:end_midlands',
+    'minecraft:small_end_islands',
+    'minecraft:end_barrens',
+    'endergetic:poise_forest',
+    'unusualend:gloopstone_lands',
+    'unusualend:warped_reef'
+]
+
+// 群系中文名（与各模组自带 zh_cn 一致；缺失者用整合包既有译名）
+global.CF_BIOME_NAMES = {
+    // ---- 原版 ----
+    'minecraft:lush_caves': '繁茂洞穴',
+    'minecraft:dripstone_caves': '溶洞',
+    'minecraft:nether_wastes': '下界荒地',
+    'minecraft:warped_forest': '诡异森林',
+    'minecraft:end_highlands': '末地高地',
+    'minecraft:end_midlands': '末地内陆',
+    'minecraft:small_end_islands': '末地小岛',
+    'minecraft:end_barrens': '末地荒岛',
+    // ---- Biomes We've Gone ----
+    'biomeswevegone:baobab_savanna': '猴面包热带草原',
+    'biomeswevegone:weeping_witch_forest': '哭泣女巫之森',
+    'biomeswevegone:forgotten_forest': '遗忘之森',
+    'biomeswevegone:enchanted_tangle': '魔法蔓林',
+    'biomeswevegone:mojave_desert': '莫哈韦沙漠',
+    'biomeswevegone:windswept_desert': '风袭沙漠',
+    'biomeswevegone:rugged_badlands': '崎岖恶地',
+    'biomeswevegone:sierra_badlands': '锯齿恶地',
+    'biomeswevegone:atacama_outback': '阿塔卡玛旱地',
+    'biomeswevegone:rose_fields': '玫瑰原野',
+    'biomeswevegone:allium_shrubland': '绒球葱灌丛地',
+    'biomeswevegone:coconino_meadow': '可可尼诺草甸',
+    'biomeswevegone:cika_woods': '锡卡树林',
+    'biomeswevegone:frosted_taiga': '覆雪针叶林',
+    'biomeswevegone:redwood_thicket': '红杉密林',
+    'biomeswevegone:canadian_shield': '加拿大地盾',
+    'biomeswevegone:bayou': '河沼',
+    'biomeswevegone:cypress_swamplands': '柏木沼泽',
+    'biomeswevegone:cypress_wetlands': '柏木湿地',
+    'biomeswevegone:white_mangrove_marshes': '白色红树林草沼',
+    'biomeswevegone:shattered_glacier': '破碎冰川',
+    'biomeswevegone:crimson_tundra': '绯红苔原',
+    'biomeswevegone:jacaranda_jungle': '蓝花楹丛林',
+    'biomeswevegone:fragment_jungle': '柱峦丛林',
+    'biomeswevegone:tropical_rainforest': '热带雨林',
+    'biomeswevegone:red_rock_valley': '红岩山谷',
+    'biomeswevegone:lush_stacks': '繁茂石拱林',
+    // ---- Regions Unexplored ----
+    'regions_unexplored:blackwood_taiga': '黑树针叶林',
+    'regions_unexplored:silver_birch_forest': '垂枝桦林',
+    'regions_unexplored:bayou': '湖沼',
+    'regions_unexplored:fungal_fen': '真菌洼沼',
+    'regions_unexplored:flower_fields': '繁花原野',
+    'regions_unexplored:poppy_fields': '虞美人原野',
+    'regions_unexplored:clover_plains': '三叶草平原',
+    'regions_unexplored:joshua_desert': '短叶丝兰沙漠',
+    'regions_unexplored:saguaro_desert': '巨人柱沙漠',
+    'regions_unexplored:eucalyptus_forest': '桉树林',
+    'regions_unexplored:rainforest': '雨林',
+    'regions_unexplored:sparse_rainforest': '稀疏雨林',
+    'regions_unexplored:rocky_reef': '裸岩岸礁',
+    'regions_unexplored:chalk_cliffs': '白垩山崖',
+    // ---- Nature's Spirit ----
+    'natures_spirit:oak_savanna': '橡木热带草原',
+    'natures_spirit:prairie': '大草原',
+    'natures_spirit:coniferous_covert': '静谧针叶林',
+    'natures_spirit:stratified_desert': '层蚀沙漠',
+    'natures_spirit:scorched_dunes': '焦草丘陵',
+    'natures_spirit:drylands': '旱地',
+    'natures_spirit:carnation_fields': '康乃馨原野',
+    'natures_spirit:lavender_fields': '薰衣草原野',
+    'natures_spirit:marigold_meadows': '万寿菊草甸',
+    'natures_spirit:floral_ridges': '繁花山脊',
+    'natures_spirit:blooming_highlands': '繁花山丘',
+    'natures_spirit:fir_forest': '冷杉树林',
+    'natures_spirit:redwood_forest': '红杉林',
+    'natures_spirit:sugi_forest': '柳杉树林',
+    'natures_spirit:cedar_thicket': '雪松灌木林',
+    'natures_spirit:windswept_sugi_forest': '风蚀柳杉林',
+    'natures_spirit:marsh': '草本沼泽',
+    'natures_spirit:bamboo_wetlands': '竹林湿地',
+    'natures_spirit:tundra': '苔原',
+    'natures_spirit:sleeted_slopes': '积雪雪坡',
+    'natures_spirit:snowcapped_red_peaks': '雪顶红岩山峰',
+    'natures_spirit:tropical_woods': '热带森林',
+    'natures_spirit:sparse_tropical_woods': '稀疏桃花心森林',
+    'natures_spirit:tropical_basin': '热带盆地',
+    'natures_spirit:tropical_shores': '热带海岸',
+    'natures_spirit:blooming_dunes': '繁花沙丘',
+    'natures_spirit:lively_dunes': '生机沙丘',
+    // ---- 繁茂类 ----
+    'biomeswevegone:overgrowth_woodlands': '繁茂林地',
+    'biomeswevegone:temperate_grove': '温带树林',
+    'natures_spirit:blooming_sugi_forest': '樱花柳杉林',
+    'natures_spirit:wisteria_forest': '紫藤树林',
+    // ---- 洞穴（水晶/晶簇/岩洞类）----
+    'regions_unexplored:prismachasm': '虹晶洞穴',
+    'regions_unexplored:ancient_delta': '远古三角洲',
+    'regions_unexplored:redstone_caves': '红石洞穴',
+    'galosphere:crystal_canyons': '水晶峡谷',
+    'galosphere:pink_salt_caves': '粉红盐洞',
+    'galosphere:lichen_caves': '地衣洞穴',
+    // ---- 末地扩展 ----
+    'endergetic:poise_forest': '幽仪森林',
+    'unusualend:gloopstone_lands': '颂黏石高地',
+    'unusualend:warped_reef': '诡异礁脉'
+}
+
+global.CF_SPAWN = [
+    // ===== 主世界：夜晚 =====
+    {
+        id: 'creaturefeature:minds', name: '心智僵尸', egg: 'creaturefeature:minds_spawn_egg',
+        file: 'minds', dim: 'overworld', time: 'night',
+        biomes: ['biomeswevegone:baobab_savanna', 'natures_spirit:oak_savanna', 'natures_spirit:prairie', 'regions_unexplored:clover_plains'],
+        weight: 20, min: 2, max: 3
+    },
+    {
+        id: 'creaturefeature:sinister', name: '阴险之镜', egg: 'creaturefeature:sinister_spawn_egg',
+        file: 'sinister', dim: 'overworld', time: 'night',
+        biomes: ['biomeswevegone:weeping_witch_forest', 'biomeswevegone:forgotten_forest', 'biomeswevegone:enchanted_tangle', 'regions_unexplored:blackwood_taiga', 'natures_spirit:coniferous_covert'],
+        weight: 6, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:detritus', name: '残屑僵尸', egg: 'creaturefeature:detritus_spawn_egg',
+        file: 'detritus', dim: 'overworld', time: 'night',
+        biomes: ['biomeswevegone:mojave_desert', 'biomeswevegone:windswept_desert', 'biomeswevegone:rugged_badlands', 'biomeswevegone:sierra_badlands', 'biomeswevegone:atacama_outback', 'regions_unexplored:joshua_desert', 'regions_unexplored:saguaro_desert', 'natures_spirit:stratified_desert', 'natures_spirit:scorched_dunes', 'natures_spirit:drylands'],
+        weight: 6, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:vertigo', name: '眩晕兽', egg: 'creaturefeature:vertigo_spawn_egg',
+        file: 'vertigo', dim: 'overworld', time: 'night',
+        biomes: ['biomeswevegone:cika_woods', 'biomeswevegone:frosted_taiga', 'biomeswevegone:redwood_thicket', 'biomeswevegone:canadian_shield', 'regions_unexplored:blackwood_taiga', 'regions_unexplored:silver_birch_forest', 'natures_spirit:fir_forest', 'natures_spirit:redwood_forest', 'natures_spirit:sugi_forest', 'natures_spirit:cedar_thicket', 'natures_spirit:coniferous_covert', 'natures_spirit:windswept_sugi_forest'],
+        weight: 6, min: 1, max: 2
+    },
+    {
+        id: 'creaturefeature:coat_of_arms', name: '致命外衣', egg: 'creaturefeature:coat_of_arms_spawn_egg',
+        file: 'coat_of_arms', dim: 'overworld', time: 'night',
+        biomes: ['biomeswevegone:bayou', 'biomeswevegone:cypress_swamplands', 'biomeswevegone:cypress_wetlands', 'biomeswevegone:white_mangrove_marshes', 'regions_unexplored:bayou', 'regions_unexplored:fungal_fen', 'natures_spirit:marsh', 'natures_spirit:bamboo_wetlands'],
+        weight: 8, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:trichael', name: '颤栗舞王', egg: 'creaturefeature:trichael_spawn_egg',
+        file: 'trichael', dim: 'overworld', time: 'night',
+        biomes: ['minecraft:desert', 'minecraft:badlands', 'minecraft:eroded_badlands', 'minecraft:wooded_badlands',
+            'biomeswevegone:mojave_desert', 'biomeswevegone:windswept_desert', 'biomeswevegone:rugged_badlands',
+            'biomeswevegone:sierra_badlands', 'biomeswevegone:atacama_outback', 'biomeswevegone:red_rock_valley',
+            'regions_unexplored:joshua_desert', 'regions_unexplored:saguaro_desert',
+            'natures_spirit:stratified_desert', 'natures_spirit:scorched_dunes', 'natures_spirit:xeric_plains'],
+        weight: 6, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:wraith', name: '幽魂', egg: 'creaturefeature:wraith_spawn_egg',
+        file: 'wraith', dim: 'overworld', time: 'night',
+        biomes: ['minecraft:beach', 'minecraft:snowy_beach', 'minecraft:stony_shore', 'minecraft:plains', 'minecraft:sunflower_plains', 'minecraft:meadow',
+            'biomeswevegone:amaranth_grassland', 'biomeswevegone:prairie',
+            'natures_spirit:prairie', 'natures_spirit:shrubland', 'natures_spirit:flowering_shrubland',
+            'regions_unexplored:clover_plains',
+            'natures_spirit:tropical_shores', 'regions_unexplored:chalk_cliffs'],
+        weight: 6, min: 1, max: 1
+    },
+
+    // ===== 主世界：白天 =====
+    {
+        id: 'creaturefeature:fend', name: '御卫', egg: 'creaturefeature:fend_spawn_egg',
+        file: 'fend', dim: 'overworld', time: 'day',
+        biomes: ['biomeswevegone:rose_fields', 'biomeswevegone:allium_shrubland', 'biomeswevegone:coconino_meadow', 'regions_unexplored:flower_fields', 'regions_unexplored:poppy_fields', 'natures_spirit:carnation_fields', 'natures_spirit:lavender_fields', 'natures_spirit:marigold_meadows', 'natures_spirit:floral_ridges', 'natures_spirit:blooming_highlands'],
+        weight: 8, min: 1, max: 2
+    },
+    {
+        id: 'creaturefeature:mockingbird', name: '嘲鸫', egg: 'creaturefeature:mockingbird_spawn_egg',
+        file: 'mockingbird', dim: 'overworld', time: 'day',
+        biomes: ['biomeswevegone:frosted_taiga', 'biomeswevegone:shattered_glacier', 'biomeswevegone:crimson_tundra', 'natures_spirit:tundra', 'natures_spirit:sleeted_slopes', 'natures_spirit:snowcapped_red_peaks'],
+        weight: 10, min: 1, max: 2
+    },
+    {
+        id: 'creaturefeature:blossom', name: '花灵', egg: 'creaturefeature:blossom_spawn_egg',
+        file: 'blossom', dim: 'overworld', time: 'day',
+        biomes: ['biomeswevegone:jacaranda_jungle', 'biomeswevegone:fragment_jungle', 'biomeswevegone:tropical_rainforest', 'regions_unexplored:eucalyptus_forest', 'regions_unexplored:rainforest', 'regions_unexplored:sparse_rainforest', 'natures_spirit:tropical_woods', 'natures_spirit:sparse_tropical_woods', 'natures_spirit:tropical_basin'],
+        weight: 8, min: 1, max: 2
+    },
+    {
+        id: 'creaturefeature:stained_glass', name: '彩璃魔', egg: 'creaturefeature:stained_glass_spawn_egg',
+        file: 'stained_glass', dim: 'overworld', time: 'day',
+        // 地表沙漠仅白天；水晶类洞穴无昼夜，全天可刷
+        biomes: ['biomeswevegone:mojave_desert', 'biomeswevegone:windswept_desert', 'biomeswevegone:red_rock_valley', 'regions_unexplored:joshua_desert', 'regions_unexplored:saguaro_desert', 'natures_spirit:stratified_desert', 'natures_spirit:blooming_dunes', 'natures_spirit:lively_dunes', 'natures_spirit:scorched_dunes'],
+        anyTimeBiomes: ['regions_unexplored:prismachasm', 'galosphere:crystal_canyons', 'galosphere:pink_salt_caves'],
+        weight: 5, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:cannonball_crab', name: '奔逃蟹', egg: 'creaturefeature:runaway_spawn_egg',
+        file: 'runaway', dim: 'overworld', time: 'day',
+        // 明确排除原版海滩、彩虹海岸与 spawn 模组的海岛群系
+        biomes: ['natures_spirit:tropical_shores', 'biomeswevegone:lush_stacks', 'regions_unexplored:rocky_reef', 'regions_unexplored:chalk_cliffs'],
+        weight: 10, min: 1, max: 1
+    },
+
+    // ===== 主世界：原版例外（洞穴无昼夜）=====
+    {
+        id: 'creaturefeature:beauty', name: '绮丽之灵', egg: 'creaturefeature:beauty_spawn_egg',
+        file: 'beauty', dim: 'overworld', time: 'any',
+        biomes: ['minecraft:lush_caves', 'biomeswevegone:overgrowth_woodlands', 'biomeswevegone:temperate_grove', 'natures_spirit:blooming_sugi_forest', 'natures_spirit:wisteria_forest'],
+        weight: 40, min: 1, max: 2
+    },
+    {
+        id: 'creaturefeature:canary', name: '金丝雀', egg: 'creaturefeature:canary_spawn_egg',
+        file: 'canary', dim: 'overworld', time: 'any',
+        biomes: ['minecraft:dripstone_caves', 'regions_unexplored:ancient_delta', 'regions_unexplored:redstone_caves', 'galosphere:lichen_caves'],
+        weight: 4, min: 1, max: 1
+    },
+
+    // ===== 下界 =====
+    {
+        id: 'creaturefeature:fiend', name: '恶魔', egg: 'creaturefeature:fiend_spawn_egg',
+        file: 'fiend', dim: 'nether', time: 'any',
+        biomes: ['minecraft:nether_wastes'],
+        weight: 6, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:friend', name: 'Friend', egg: 'creaturefeature:friend_spawn_egg',
+        file: 'friend', dim: 'nether', time: 'any',
+        biomes: ['#minecraft:is_nether'],   // 保持模组原设定
+        weight: 1, min: 1, max: 1           // 极低刷新率
+    },
+    {
+        id: 'creaturefeature:machination', name: '诡异机械', egg: 'creaturefeature:machination_spawn_egg',
+        file: 'machination', dim: 'nether', time: 'any',
+        biomes: ['minecraft:warped_forest'],
+        weight: 4, min: 1, max: 1
+    },
+
+    // ===== 末地（无昼夜）=====
+    {
+        id: 'creaturefeature:blitz', name: '音速人', egg: 'creaturefeature:blitz_spawn_egg',
+        file: 'blitz', dim: 'end', time: 'any',
+        biomes: CF_END_BIOMES, weight: 2, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:eeper', name: '花力怕', egg: 'creaturefeature:eeper_spawn_egg',
+        file: 'eeper', dim: 'end', time: 'any',
+        // 削减：权重 2→1，每组 1–2 → 1；
+        // 另在 cf_spawn_gate.js 里追加概率拒绝 + 数量上限 + 末地主岛/龙前封锁
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:nothing', name: '虚无灵', egg: 'creaturefeature:nothing_spawn_egg',
+        file: 'nothing', dim: 'end', time: 'any',
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:saint_solis', name: '灼星兽', egg: 'creaturefeature:saint_solis_spawn_egg',
+        file: 'saint_solis', dim: 'end', time: 'any',
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:minedflayer', name: '剥离怪', egg: 'creaturefeature:minedflayer_spawn_egg',
+        file: 'minedflayer', dim: 'end', time: 'any',
+        // 极度稀有：权重已是最低 1，群组也压到 1；
+        // 另在 startup_scripts/src/creaturefeature/cf_spawn_gate.js 里
+        // 追加 98.5% 概率拒绝 + 64 格内最多 1 只 + 末地主岛/龙前封锁
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:dreamweaver', name: '织梦蛛', egg: 'creaturefeature:dreamweaver_spawn_egg',
+        file: 'dreamweaver', dim: 'end', time: 'any',
+        // 削减：权重 2→1，每组 1–2 → 1；
+        // 另在 cf_spawn_gate.js 里追加概率拒绝 + 数量上限 + 末地主岛/龙前封锁
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+    {
+        id: 'creaturefeature:fisheye', name: '鱼眼怪', egg: 'creaturefeature:fisheye_spawn_egg',
+        file: 'fisheye', dim: 'end', time: 'any',
+        // 削减：权重已是最低 1，每组 1–2 → 1；
+        // 另在 cf_spawn_gate.js 里追加概率拒绝 + 数量上限 + 末地主岛/刷新范围/龙前封锁
+        biomes: CF_END_BIOMES, weight: 1, min: 1, max: 1
+    },
+
+    // ===== 核原体：不参与群系刷怪 =====
+    {
+        id: 'creaturefeature:pathogen', name: '核原体', egg: 'creaturefeature:pathogen_spawn_egg',
+        file: null, dim: 'overworld', time: 'any', spawn: false,
+        biomes: [], weight: 0, min: 0, max: 0
+    }
+]

@@ -1,0 +1,135 @@
+#version 330
+
+// ============ 可调参数（The Sift 深色版：霓虹粉 + 霓虹青，深空底色） ============
+#define parallaxIntensity 5.0                // 滚动时各层视差强度（越大纵深越明显）
+
+#define BASE_COLOR  vec4(0.015, 0.020, 0.100, 1.0) // 深蓝黑虚空底色
+#define NEBULA_PINK vec3(1.00, 0.10, 0.55)          // 霓虹品红（星云 A）
+#define NEBULA_CYAN vec3(0.00, 0.90, 1.00)          // 霓虹青（星云 B）
+#define NEBULA_GLOW 1.9                             // 星云亮度增益（越高越霓虹）
+
+#define STAR_TINT     vec3(0.82, 0.90, 1.00)  // 星点冷白偏青
+#define STAR_SIZE_MAX 4.0                     // 最大星点尺寸（越大越醒目）
+#define STAR_STEP     0.4                     // 星点层递减步长（越小层越多→越密集）
+// ===================================================================
+
+uniform mat4 ModelViewMat;
+uniform mat4 ProjMat;
+uniform vec2 size;
+uniform vec2 scrollOffset;
+uniform vec2 scrollSize;
+uniform float time;
+uniform float zoom;
+
+in vec2 texCoord0;
+out vec4 fragColor;
+
+// --- 噪声 / hash（程序化随机） ---
+uint hash(uint x) {
+    x += (x << 10u);
+    x ^= (x >> 6u);
+    x += (x << 3u);
+    x ^= (x >> 11u);
+    x += (x << 15u);
+    return x;
+}
+uint hash(uvec2 v) { return hash(v.x ^ hash(v.y)); }
+
+float floatConstruct(uint m) {
+    const uint ieeeMantissa = 0x007FFFFFu;
+    const uint ieeeOne = 0x3F800000u;
+    m &= ieeeMantissa;
+    m |= ieeeOne;
+    return uintBitsToFloat(m) - 1.0;
+}
+
+float random(vec2 v) { return floatConstruct(hash(floatBitsToUint(v))); }
+
+vec2 random2(vec2 v) {
+    return vec2(
+        floatConstruct(hash(floatBitsToUint(v))),
+        floatConstruct(hash(floatBitsToUint(v * 2.0)))
+    ) * 2.0 - 1.0;
+}
+
+float noise(vec2 st) {
+    vec2 i = floor(st);
+    vec2 f = fract(st);
+    vec2 u = f * f * (3.0 - 2.0 * f);
+    return mix(
+        mix(dot(random2(i + vec2(0.0, 0.0)), f - vec2(0.0, 0.0)),
+            dot(random2(i + vec2(1.0, 0.0)), f - vec2(1.0, 0.0)), u.x),
+        mix(dot(random2(i + vec2(0.0, 1.0)), f - vec2(0.0, 1.0)),
+            dot(random2(i + vec2(1.0, 1.0)), f - vec2(1.0, 1.0)), u.x),
+        u.y
+    ) * 0.40 + 0.02;
+}
+
+// fbm 累积噪声，用于星云
+float clouds(vec2 uv) {
+    vec2 pos = vec2(2.0 * uv);
+    return (
+        noise(pos) +
+        0.5 * noise(pos * 2.0) +
+        0.25 * noise(pos * 4.0) +
+        0.125 * noise(pos * 8.0)
+    ) / 1.875;
+}
+
+void main() {
+    // --- 1. 坐标 & 缩放（窗口视角，通常不改） ---
+    vec2 fragCoord = texCoord0 * size;
+    vec2 center = size / 2.0;
+    float scale = zoom / 16.0;
+    vec2 relative = fragCoord - center;
+    relative /= scale;
+    vec2 zoomed_frag = relative + center;
+    vec2 base_uv = zoomed_frag / size;
+    float aspect = size.x / size.y;
+    base_uv.x *= aspect;
+    vec2 zoomed_uv = base_uv;
+
+    // --- 2. 滚动位置（视差用） ---
+    vec2 scrollPos = vec2(0.0);
+    if (scrollSize.x > 0.0) scrollPos.x = scrollOffset.x / scrollSize.x;
+    if (scrollSize.y > 0.0) scrollPos.y = scrollOffset.y / scrollSize.y;
+
+    // --- 3. 底色 ---
+    fragColor = BASE_COLOR;
+
+    // --- 4. 双色霓虹星云（粉、青 各自成块，非混合） ---
+    vec2 clouds_uv = zoomed_uv + (scrollPos * 0.01 * parallaxIntensity) / scale;
+    // 两个独立的噪声场，分别控制粉色区块与青色区块
+    float fieldPink = clouds(clouds_uv);
+    float fieldCyan = clouds(clouds_uv * 0.62 + vec2(23.5, 11.8));
+    float pinkMask = smoothstep(0.04, 0.26, fieldPink);
+    float cyanMask = smoothstep(0.04, 0.26, fieldCyan);
+    vec3 nebula = NEBULA_PINK * (pinkMask * NEBULA_GLOW)
+                + NEBULA_CYAN * (cyanMask * NEBULA_GLOW);
+    fragColor += clamp(vec4(nebula, 1.0), 0.0, 1.0);
+
+    // --- 5. 程序化星点（多层视差：近大远小、近快远慢） ---
+    vec4 stars = vec4(0.0);
+    for (float starsize = STAR_SIZE_MAX; starsize > 0.0; starsize -= STAR_STEP) {
+        float cellsize = starsize * 100.0;
+        float ratio = starsize / cellsize;
+        float c1 = random(vec2(starsize)) * 500.0;
+        float c2 = 50.0 * starsize;
+        vec2 coord = zoomed_frag + vec2(c1, c1) + (scrollPos * vec2(c2, c2) * parallaxIntensity) / scale;
+        vec2 luv = mod(coord, cellsize) / cellsize;
+        vec2 cell = floor(coord / cellsize);
+        float r1 = random(cell + vec2(1.0));
+        float r2 = random(cell);
+        vec2 col = luv - clamp(vec2(r1, r2), ratio, 1.0 - ratio);
+        col /= ratio * 0.7;
+        float lensq = dot(col, col);
+        float core = exp(-lensq);
+        float glow2 = 1.0 / (1.0 + lensq);
+        float intensity = core + 0.3 * glow2;
+        stars += vec4(STAR_TINT * intensity, 1.0);
+    }
+    fragColor += stars;
+
+    // 使用 time，避免 uniform 被 GLSL 优化移除而破坏渲染
+    fragColor.rgb *= 1.0 + 0.0001 * sin(time);
+}

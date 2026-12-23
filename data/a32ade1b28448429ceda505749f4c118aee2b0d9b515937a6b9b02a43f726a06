@@ -1,0 +1,15 @@
+{
+	chapter_groups: [
+		{ id: "35073D240BEA65B2", title: "&d冒险之旅" }
+		{ id: "62F43E3FAF2D030C", title: "&d神兵宝鉴" }
+		{ id: "33D52DAD71DC7B1D", title: "&dBoss料理师" }
+		{ id: "1A12ABFBCF549D23", title: "&d纪念品长廊" }
+		{ id: "3E080546E785CD75", title: "&a财富宝典" }
+		{ id: "7A5FD5EA889A4DC5", title: "&a作物图鉴" }
+		{ id: "5D0E5C1B9C47EF62", title: "&a食录逸闻" }
+		{ id: "7C56FDB4A248D3E3", title: "&b闲情雅致" }
+		{ id: "130A53A3296FF5C0", title: "&b异界故事" }
+		{ id: "054631A7BED36AC6", title: "&b其它" }
+		{ id: "7D11BAB60131C034", title: "&6特别鸣谢页" }
+	]
+}

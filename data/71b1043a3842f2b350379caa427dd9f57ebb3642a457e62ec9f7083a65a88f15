@@ -1,0 +1,10 @@
+
+[manaCosts]
+	#All installed Iron's Spellbooks spells, including addons. 1 = unchanged, 0 = free.
+	#Applied after per-spell overrides and before equipment discounts.
+	#Range: 0.0 ~ 1000.0
+	globalMultiplier = 1.0
+	#Absolute mana per cast/channel payment, at every spell level: namespace:spell=cost.
+	#Example: irons_spellbooks:firebolt=15. Empty list preserves original level scaling.
+	spellCosts = []
+

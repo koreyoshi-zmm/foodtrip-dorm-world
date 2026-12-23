@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:block",
+  "pools": [],
+  "random_sequence": "braziliandelight:blocks/sparse_dry_grass"
+}

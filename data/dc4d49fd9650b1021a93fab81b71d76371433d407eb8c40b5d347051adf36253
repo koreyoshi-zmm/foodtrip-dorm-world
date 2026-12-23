@@ -1,0 +1,768 @@
+{
+	autofocus_id: "2C495727136D1402"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qsa"
+	group: "1A12ABFBCF549D23"
+	icon: {
+		Count: 1
+		id: "lethality:hf_meowrasama"
+		tag: {
+			BielGGSwordSpellSlot: 1b
+			CustomModelData: 0
+			Damage: 0
+			"irons_spellbooks:spell_container": {
+				data: [ ]
+				maxSpells: 1
+				mustEquip: 0b
+				spellWheel: 1b
+			}
+		}
+	}
+	id: "727383DC0E21F371"
+	images: [{
+		height: 16.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 32.0d
+		x: 4.0d
+		y: 0.0d
+	}]
+	order_index: 1
+	quest_links: [
+		{
+			id: "2C495727136D1402"
+			linked_quest: "64B4013049DDF05B"
+			shape: "netheritetier"
+			size: 2.0d
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "4439571A41AC4040"
+			linked_quest: "5100BD234EE2C150"
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -3.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "557ECD9C7773368C"
+			rewards: [
+				{
+					count: 16
+					id: "09ACFA6EBE68B3E0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "armamentarium:glory"
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "50EC2D6188D38F9E"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "071BD87D4A53E3C1"
+				item: {
+					Count: 1
+					id: "lethality:gaels_greatsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "54CBF1FFAC098348"
+			rewards: [
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "3C831616A84FA54C"
+					title: "护符栏位+1"
+					type: "command"
+				}
+				{
+					id: "1A82E2155AE6CEAF"
+					item: "composite_material:creative_reinforced_book"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "4FB7B0A697EE56BF"
+				item: {
+					Count: 1
+					id: "lethality:hf_meowrasama"
+					tag: {
+						CustomModelData: 0
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "4D5B259FEDFC5A13"
+			rewards: [{
+				count: 64
+				id: "09E73CD1406AEC61"
+				item: "lethality:soft_cloth"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "749D56239EDD5652"
+				item: {
+					Count: 1
+					id: "lethality:nightfall"
+					tag: {
+						Damage: 0
+						HadIronWill: 0b
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "4A0B687977E53F10"
+			rewards: [{
+				count: 64
+				id: "363E542C1C2B664F"
+				item: "lethality:alfajor_de_maicena"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			subtitle: "=）"
+			tasks: [{
+				id: "05CFDB34DCE3E236"
+				item: {
+					Count: 1
+					id: "lethality:real_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			id: "4B80538194B54412"
+			rewards: [{
+				count: 64
+				id: "327ED2A8812B3FFA"
+				item: "lethality:improbability_steel"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "2E11ADA6D5744E0E"
+				item: {
+					Count: 1
+					id: "lethality:devils_devastation"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "2EF836BEA4AFE2AA"
+			rewards: [{
+				count: 64
+				id: "0BDDB2E2AD52AE05"
+				item: "lethality:improbability_steel"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "31CC443A6E535ADE"
+				item: {
+					Count: 1
+					id: "lethality:defiled_greatsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "594F8B92F7774A34"
+			rewards: [
+				{
+					count: 16
+					id: "30BF889006881DA2"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "armamentarium:glory"
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "12B2C57C43A824DC"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "0DFAE1D40EECC771"
+				item: {
+					Count: 1
+					id: "lethality:gamblers_blade"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "04D771A04045B4C6"
+			rewards: [
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "1C734AFE760056C2"
+					title: "护符栏位+1"
+					type: "command"
+				}
+				{
+					id: "23EE0A7B88115E1D"
+					item: "composite_material:creative_reinforced_book"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "1E086DA6E20B62B5"
+				item: {
+					Count: 1
+					id: "lethality:nightmare_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "71E6D0181A4C67DE"
+			rewards: [
+				{
+					command: "/curios add head @s 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "royalvariations:royal_knight_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "77E0D7B768212DAA"
+					title: "头饰栏位+1"
+					type: "command"
+				}
+				{
+					command: "/curios add body @s 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "royalvariations:royal_knight_cuirass"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "03DD240ECDCB3B14"
+					title: "胸饰栏位+1"
+					type: "command"
+				}
+				{
+					id: "7AABB3B4E70DEF51"
+					item: "composite_material:creative_reinforced_book"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "769B0D22EE55F090"
+				item: {
+					Count: 1
+					id: "lethality:starlight"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2EF836BEA4AFE2AA"
+				"04D771A04045B4C6"
+				"54CBF1FFAC098348"
+				"4B80538194B54412"
+				"4A0B687977E53F10"
+				"4D5B259FEDFC5A13"
+				"71E6D0181A4C67DE"
+				"557ECD9C7773368C"
+				"594F8B92F7774A34"
+			]
+			hide_dependency_lines: true
+			id: "6C11154C758C84BC"
+			rewards: [{
+				count: 2
+				id: "15270F2D2161535E"
+				item: "vefc:the_ash"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 2.0d
+			tasks: [{
+				id: "2108B8B638DDCF4F"
+				title: "制作所有异界神器"
+				type: "checkmark"
+			}]
+			title: "<rainb f=0.5>制作所有异界神器"
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "47D843E9ED46880C"
+			rewards: [
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "3DE6DBF0D761A625"
+					title: "护符栏位+1"
+					type: "command"
+				}
+				{
+					id: "2F96E56061765DBF"
+					item: "lethality:pixie_alloy"
+					type: "item"
+				}
+				{
+					id: "223A18D5CDC58A23"
+					item: "zenith:true_wooden_sword"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "27483320764E6F17"
+				item: "zenith:zenith"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "66584C220B70969D"
+			rewards: [
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "6FEB74A2A700EBEA"
+					title: "护符栏位+1"
+					type: "command"
+				}
+				{
+					id: "5DF2F6A43C28CA96"
+					item: "lethality:pixie_alloy"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "2AA09293B7BB8077"
+				item: {
+					Count: 1
+					id: "lethality:horseless_headless_horsemanns_headtaker"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			id: "25E478AE3CB8D761"
+			rewards: [{
+				count: 4
+				id: "016B1A9039847295"
+				item: "lethality:annihilation_alloy"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "3477450C2F8D66AD"
+				item: {
+					Count: 1
+					id: "smc:meowmere"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"    自然生成于&d圣剑之基&r结构中。圣剑之基是一种在森林、繁花森林、桦木森林、原始桦木森林 、黑森林​、雪林中生成的结构，由在地表的石剑雕像、下方的主室以及连通它们的竖井组成，其地下部分被黑曜石包裹。"
+				"    &6力量V&r可通过&aJQKA的叉烧猪肘饭&r来获取。"
+				"&l必须完成&6主线任务-传说中的金属&r&l来获取拔出此剑的资格。"
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3756F5AD589B0E24\" } }"
+				"&6誓约圣剑&r可由石中剑耐久耗尽后转化而来，也可通过石中剑+进化源质合成。"
+				"    完成此任务后，即可在【商店-房产置办】解锁&6中式庭院&r。"
+			]
+			icon: {
+				Count: 1
+				id: "smc:excalibur"
+				tag: {
+					BielGGSwordSpellSlot: 1b
+					Damage: 0
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "18F812D9D0E9321F"
+			rewards: [{
+				count: 16
+				id: "29D5D2F981131143"
+				item: "smc:frostium_ingot"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			subtitle: "拥有Ⅴ级或以上的力量效果时，右击石中剑（方块）获得"
+			tasks: [
+				{
+					id: "686EEA3E87A71416"
+					item: {
+						Count: 1
+						id: "smc:calibur"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06507ABF09B62307"
+					item: {
+						Count: 1
+						id: "smc:excalibur"
+						tag: {
+							BielGGSwordSpellSlot: 1b
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "石中剑/誓约圣剑"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "6D537DAF501D5086"
+			rewards: [
+				{
+					count: 16
+					id: "7A500844C9690994"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "armamentarium:glory"
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/curios add charm @s 1"
+					elevate_perms: true
+					icon: "terramity:gaias_grace"
+					id: "09C7311C45EDB5D1"
+					title: "护符栏位+1"
+					type: "command"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "3E0C3C3ED9A50F2A"
+				item: {
+					Count: 1
+					id: "cataclysm_spellbooks:murasama_blade"
+					tag: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "cataclysm_spellbooks:quick_strike"
+									index: 0
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "cataclysm_spellbooks:final_rend"
+									index: 1
+									level: 1
+									locked: 1b
+								}
+							]
+							maxSpells: 2
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "smc:devour_sword"
+				tag: {
+					BielGGSwordSpellSlot: 1b
+					Damage: 0
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "77B1A2D7EC5C2392"
+			rewards: [{
+				count: 4
+				id: "77F1DD3B54C3A65C"
+				item: "lethality:annihilation_alloy"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			subtitle: "在物品栏中左键拿起该武器，移动到刀类工具上右键可将其吞噬"
+			tasks: [
+				{
+					id: "0DA5137A0FC259BB"
+					item: {
+						Count: 1
+						id: "smc:devour_sword"
+						tag: {
+							BielGGSwordSpellSlot: 1b
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55A84B34B18CE60F"
+					item: {
+						Count: 1
+						id: "smc:devour_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "千刃锻刀/千刃锻锋"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "703620920020B2AC"
+			tasks: [{
+				id: "4787F3C9FAE856E9"
+				title: "湮灭合金系列"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			id: "2F1556DDAC2E3C70"
+			tasks: [{
+				id: "0CA6962230EA3C81"
+				title: "仙灵注魔合金系列"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["64B4013049DDF05B"]
+			hide_dependency_lines: true
+			id: "2E8E48E26CE25792"
+			rewards: [
+				{
+					id: "70B7779C045F9221"
+					item: "composite_material:creative_reinforced_book"
+					type: "item"
+				}
+				{
+					id: "58D3061AC1FDFB5C"
+					item: "simplehats:rainboworbiters"
+					type: "item"
+				}
+				{
+					id: "42E30E0F10370C86"
+					item: "smc:salt_fish_block"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "79EE27006B9A9E75"
+				item: {
+					Count: 1
+					id: "smc:zenish"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "3B04C7C6DBA24127"
+			rewards: [{
+				count: 4
+				id: "39C737C390F4BD7F"
+				item: "lethality:annihilation_alloy"
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "6BA2C8D8D1967A8E"
+				item: {
+					Count: 1
+					id: "smc:ruyi_jingu_bang"
+					tag: {
+						BielGGSwordSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"钻石边框的四把武器需要的关键材料为：&l&6湮灭合金&r"
+		"下界合金边框的五把武器需要的关键材料为：&l&d仙灵注魔合金&r"
+	]
+	title: "&l异界神器库"
+}

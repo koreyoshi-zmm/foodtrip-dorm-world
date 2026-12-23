@@ -1,0 +1,4 @@
+#Maximum distinct seasonings accepted by one cooking batch.
+#Range: 1 ~ 64
+maxSeasoningTypes = 3
+

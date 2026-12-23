@@ -1,0 +1,8 @@
+ServerEvents.recipes(event => {
+    event.smithing('simplyswords:waking_lichblade','cataclysm:void_forge', 'cataclysm:essence_of_the_storm', 'simplyswords:slumbering_lichblade')
+    event.smithing('simplyswords:awakened_lichblade', 'cataclysm:void_forge', 'simplyswords:contained_remnant', 'simplyswords:waking_lichblade')
+    event.smithing('simplyswords:magiblade', 'legendary_monsters:mossy_hammer', 'terramity:angel_feather', 'simplyswords:decaying_relic')
+    event.smithing('simplyswords:magispear', 'legendary_monsters:mossy_hammer', 'enigmaticlegacy:astral_dust', 'simplyswords:decaying_relic')
+    event.smithing('simplyswords:magiscythe', 'legendary_monsters:mossy_hammer', 'terramity:opaline_moonstone', 'simplyswords:decaying_relic')
+
+})

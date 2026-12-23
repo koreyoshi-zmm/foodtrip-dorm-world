@@ -1,0 +1,6223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "371D0EB13BDCB02A"
+	group: "1A12ABFBCF549D23"
+	id: "371D0EB13BDCB02A"
+	images: [{
+		height: 25.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 25.0d
+		x: -1.75d
+		y: 3.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "449DE00416B62297"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "69B82DD74507CB4C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "07CEAB4C391EF065"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "28EC2447A7B8181B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1FFC85DC8A58FE7D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3841FF7ECCB3D66F"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "105E417ABA88F40E"
+				item: "bosses_delight:obsidian_rune_puree"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r九种骨头同锅，小火熬到汤色乳白，舀起来能挂勺，骨香里浮着一层油光。"
+				"&b【备注】&r骨头来源横跨好几个维度和结构，平时遇见记得顺手收集。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a骨头&r：原版骷髅类生物"
+				"&a刺骨&r：群系&e冰冻深海&r获取棘鱼，食用后会剩下锋利骨头。也可在避难所的木桶和箱子中获取，或通过击杀深渊巨口、鮟鱇鱼和迷宫之母来掉落"
+				"&a沉重骨头&r：原始洞穴的&e&l遗迹恐手龙、撼地龙、擎天龙&r"
+				"&a凋零骨头&r：击杀主线Boss&e憎恶凋灵&r掉落"
+				"&a恐龙骨头&r：击杀主线Boss&e骷髅巨龙&r掉落"
+				"&a幽匿骨头&r：幽邃深暗维度的幽匿生物掉落"
+				"&a不朽之骨&r：击杀主线Boss&e不朽者&r掉落"
+				"&a皇家骨头&r：击杀&e皇家骷髅&r获取"
+				"&a骷髅狗头人之骨&r：前往结构-诅咒金字塔击杀&e骸龙&r获取"
+				"&7汤锅以水为汤底，投入九种骨头煮制，一次可得 3 碗"
+				"&7也可通过&a悬赏板-耕种悬赏令&r获得"
+			]
+			id: "1986EDF4C6085EE4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2DCE6A59226B20F3"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "270A85573C17B5BC"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "03FDF2612FCDC353"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "312B8155757E9CA9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "391219B64D409BA1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "73B429E50983DE84"
+					item: "dream_relics:rare_gold_bracelet"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "3EFE48C02D9F22F9"
+				item: "vefc:super_bone_broth"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			id: "3A18A91FBAE510AB"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "694C0F88AD79F236"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6ADAA9960F57DE42"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "15E74E5F74160260"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "78627FB746512096"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "159031B33AD167AF"
+					item: "dream_relics:icarus_wings"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "006F1E97534DB481"
+				item: "twilightdelight:grilled_ghast"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			id: "40EDCDB88A120B89"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7F6E44A6E3F6E3E2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7C33E745B7153A28"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7810D8CE07138ABB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE1F8ABA1DB0270"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "60C0CF14F15DAB2D"
+				item: "twilightdelight:grilled_tomahawk_smeak"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.5d
+		}
+		{
+			id: "04033B36D4437DC8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "69F944096CAA4613"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "74A31D9FE488D47E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2E323C31269EAAD6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7C8D329D118AB559"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E8C4ADBD7AB3D90"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "45380D02FD68B85F"
+				item: "brewinandchewin:fiery_fondue_pot"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			id: "51CD94B849A64EFA"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46D0B0057965DC1D"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "76D9A2ADD9CC0AAF"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "590FB692F7AD472D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "354D3BF802D094E3"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "4DA0A1A88750EC39"
+				item: "slime_delight:nether_stew_1"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 11.0d
+		}
+		{
+			id: "352DBB49704707C6"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57466ED32C272298"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "65A16EC77D148CFD"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "666BE3A7B97CEA66"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "26B240FCD9F66BDB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "021E15580E2BE7CF"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "5840D4070CF2B4E6"
+				item: "ubesdelight:leaf_feast_ensaymada_ube"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 9.5d
+		}
+		{
+			id: "0DBA21848CDA1FC7"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1921A3F6C3D2D277"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "675E6740EF83F82B"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1DD0668CBC2D12E6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "49C890C4826A88EC"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "0972060A43678C06"
+				item: "oceanic_delight:paella_plate"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			id: "7122CAFE21DB7A3F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B5945E6B666AF0A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "44FC2336CA8799B7"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7A04432C059D89D8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "48E218C56EE3A77E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BCE425318F11429"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "1C5609D531D1AD9F"
+					item: "dream_relics:awaken_dream_bracelet"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "434C09CF2F5132D0"
+				item: "delighto_flight:mushroom_hotpot_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r多种虾、金鱼和金蛋分层码在炒饭上，海味压着蛋香，一勺能吃到好几种口感。"
+				"&b【备注】&r驯螳螂虾和等它炒饭最花时间，可以先把稻米和燃料备好。后期，螳螂虾可使用星辰花驯服。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"虾炒饭：与螳螂虾互动获得。"
+				""
+				"1.驯服一只螳螂虾(&a喂食 10 到 30 条热带鱼有概率驯服&r，驯服后用&b龙虾尾&r来繁殖)，然后Shift+右键螳螂虾把&d稻米/恶魂长米&r给予螳螂虾"
+				""
+				"2.螳螂虾接着会自动寻找附近的熔炉、烟熏炉、高炉、营火和灵魂营火（熔炉、烟熏炉、高炉需在工作状态）。"
+				""
+				"3.如果是熔炉、烟熏炉和高炉螳螂虾就会爬上去，如果是营火和灵魂营火则螳螂虾会待在附近。"
+				""
+				"4.接下来螳螂虾就开始炒饭，10秒后完成，右击螳螂虾即可获取虾炒饭。"
+			]
+			id: "4AC336EAA5E6B066"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3FDB0E32AD2CE54F"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "494C977E2F55EC6B"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "08E91F4B686F02AF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "54F331E399FCFA6B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58376330DF53B7E0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "4C4EEC6CCDE1F8B7"
+					item: "dream_relics:royal_crown"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "1F46B662BB7470BD"
+				item: "vefc:super_shrimp_fried_rice"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			id: "599C3D5A0CF327AE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "791EFA9DE380A788"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7814B14B6995BCAB"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "600B5E7DC40F9DFE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7A7E314D6593841D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "39A55694C4E6883A"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "5679C3F8FF468A99"
+				item: "jellyfishingdelight:rock_stew"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 9.5d
+		}
+		{
+			id: "584FE6973A448B62"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6DB8860CB8796597"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5C1775CF40673C6C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3A135FD17F63A26D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "3ADC05AEF283A843"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "5DD4E97B48567E62"
+				item: "mynethersdelight:roast_stuffed_hoglin"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 3.5d
+		}
+		{
+			description: ["    巨型荷花可在可以在暮色森林的沼泽中找到"]
+			id: "4516A14C831107DD"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18D7DBC97D58F28E"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "66F340E68FF92974"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "185B4F2CE9EE0B25"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6F14A8075428A6DF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69BA2BA6D8826FA6"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "54B2F66226D9A74E"
+				item: "twilightdelight:lily_chicken_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r传送薯、灵液根质和金胡萝卜同锅炖软，糖与救赎药水把甜咸拉到一处，汤色发亮。"
+				"&b【备注】&r材料分散在不同路线，关键：&6灵液（下界）&r和&d星尘（末地）&r，做到这一章时多半已有存货。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a传送薯、灵液根质&r：工作台合成"
+				"&a救赎药水&r：&e禁忌之果&r合成"
+				"&a金胡萝卜、糖&r：原版种植与合成"
+				"&7农夫乐事锅慢炖 1200 刻，以碗盛装"
+			]
+			id: "5A89E279E67E294A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CD28D97040647AF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "19C05495628C5E62"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "29ACD610712ADF85"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "1C397B57A5DC11B7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "720F9A796580F206"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "03D2275EE7DCDB2E"
+				item: "enigmaticdelicacy:balanced_stewed_soup_block"
+				type: "item"
+			}]
+			x: -5.25d
+			y: 2.75d
+		}
+		{
+			id: "5094EFA43EBD3520"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1CDD11FEDE84B9D4"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0699BE71FD401FEB"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0ADAE7B71B5C8D7C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "030F8AB6FD092D69"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F6E3D2B5F9921D0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "5DC2D421165EAA26"
+					item: "dream_relics:ocean_current_blessing"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "19095AF9013C1D31"
+				item: "crabbers_delight_expand:coconut_crab_stew"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			id: "6ADB1433C3DD28C6"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6915DA3B8A677671"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1F9DA5CE00FD85DE"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "766E12BE2D7B2352"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "11A5BE78287D5CD0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CCAB05CA9988E5D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6037F616A81A6A08"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "5D8FD3680F6E4B4E"
+				item: "alexsmobsdelight:cthulhus_breakfast"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.5d
+		}
+		{
+			id: "181145E1119C9FD5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53014E3FFE7DCD66"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6CFAC07B49721D8E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "174D528C29249F88"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "5786998485A48C99"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "33FE12713B3E0BD3"
+				item: "kaleidoscope_cookery:cold_cut_ham_slices"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			id: "7E34D01988F1B5C0"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B0489975D7F31CA"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "44BE2385A0E9E572"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3403CEDDEF5B144C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "60FB320078A84A29"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "49643CA7B2548FD4"
+				item: "muffins_thaidelight:spicy_minced_meat_salad_feast"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -5.5d
+		}
+		{
+			id: "631D8DC05C6C71D7"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0110F57EF906702A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4C0DA62E41D623BD"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "17662D680C3E0404"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B8A7E37724778B4"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "0F2EB0F753E88C0A"
+				item: "muffins_thaidelight:crab_fried_rice_feast"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			id: "30A86DEF6866E7D7"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6755B7902CCC02A3"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5FE18B8F4576F9EF"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2F3676623FF50151"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "20ED238F6B456B54"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "62D9835EC65CF445"
+				item: "braziliandelight:stroganoff_pot"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			id: "7D1A4D91486B630E"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "09FC5EBFF24D793F"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "741A77A533E0A38E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "721929A9DC0467F6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1229FA1224B3E03E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33B454D6FD60C559"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2312CF41D49691F8"
+				item: "casualness_delight:sweet_rice"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 5.0d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-三叶虾\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"51084446F33515A5\" } }"
+			]
+			id: "3323E1A5F5D376C3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6631546E7D87F964"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2615863E8A8F43B3"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "67FCF07CDB2F01CB"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "167049BD183F6D8A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "62F8ED7947FA8F1B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2407E91E8BD94B44"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "2C30D4A878F614E6"
+				item: "kaleidoscope_cavescookery:oil_splashed_trilocaris"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"生长在灵魂沙、灵魂土上的诡怨桂植株成熟时会产生下界咒焰，将5×5格内水转化为怨泉，可以使用铁桶装取获得怨泉桶。"
+				"怨泉下方存在热源或处于下界时，会进入沸腾状态，产生水雾粒子效果。按照JEI配方将对应食材丢入沸腾的怨泉中可被加工为对应食物。"
+			]
+			id: "32955E7465C5C6FD"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "041F4027323A40FA"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3757AA8C16A69A55"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "410A0FDF43D0F96D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "032473BE02B0744F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "43845F9B21AEFCE8"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4D5D0CBA6DB88114"
+				item: "ltc2:drakefire_spring"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			id: "428A3A8995CDD2D5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3380B301F7B25F86"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0847A415F97DC3D3"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "368419D47B80EE19"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5D23E54072B1F822"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "35E7D362C3945266"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "250E780E9A36E79E"
+				item: "fruitsdelight:pineapple_fried_rice"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 9.5d
+		}
+		{
+			id: "12B1929F65DDEAE5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "320752FE2EF5C646"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "38348D422E5D5F63"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "07920C03E34ABF98"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7625DBBB0CA77ECB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "05BB10896870E34A"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "16CB0AB2BA8D739F"
+				item: "ubesdelight:halo_halo_feast"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			id: "6A6C47B970DD486C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1943AF400B9F0B96"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "785B4EA4311B2637"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0997B07AB7259E69"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "54C4AE5151CA2FEB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38088F0D8FDC1A0E"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "有几率在古城箱子中刷新"
+			tasks: [{
+				id: "35D5F8D60EEE3D1D"
+				item: "vintagedelight:century_egg"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			id: "4ADA642F316884B8"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "432AC3F09E0EB8FB"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3CC0B4359884336A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "48F56DFA410AFA92"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "03D05B0E82D2D0F7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0BF1E16ABB58517B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "058D7A4BBAF66A1F"
+				item: "ends_delight:grilled_shulker_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r奶香托着瓜甜，颜色红得透亮，入口软滑，甜度压过咸味，更像一道甜点。"
+				"&b【备注】&r食用后获得永久+4盔甲韧性、+10% 击退抗性、额外生命恢复。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a神秘凝胶&r：神秘果×2 + 粘液球 + 糖 + 奶，神秘果详见作物图鉴"
+				"&a西瓜汁&r：农夫乐事"
+				"&a闪烁西瓜片、金苹果、蜜脾&r：原版"
+				"&7农夫乐事锅煮制 400 刻"
+			]
+			id: "57BE5EFFCFAC0E83"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51F9A03C15972A60"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1C71F4385805554E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "601F6E43478DB608"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "17C07B0D84356B02"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23B895D540DE5E9F"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "19D5583D47565505"
+				item: "enigmaticdelicacy:bloody_custard"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "25819BE2DFEEAC42"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3792E9B2C5ADDB77"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7703FECBF9BCA51F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "0717FDA0AEA542D0"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7BD16BC054800F0C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "486FBB6D24F205B8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "75CD7FA35D6E5312"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "228534535C0A386B"
+				item: "casualness_delight:stargazy_pie"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r深渊之心、扭曲之心和邪恶精髓一同炖煮，汤色发黑，味道厚重，喝完舌根还留着余韵。"
+				"&b【备注】&r三样核心材料中有两种在商店购买，需击杀对应Boss、完成特定任务。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a扭曲之心&r：大地之心合成"
+				"&a深渊之心&r：龙后商店购买"
+				"&a邪恶精髓&r：击败凋灵后商店购买"
+				"&a糖、红石&r：原版"
+				"&7农夫乐事锅慢炖 1200 刻"
+			]
+			id: "24DE3987557F2D97"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D2FE72F508F9072"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5D8875B74E86AA20"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "7D2D1F66AB99AF0F"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "23307515996F2986"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "0D188DD42374D5F4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67C174929C1CF04F"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "0DDF905D93127655"
+					item: {
+						Count: 1
+						id: "dream_relics:dark_whisper_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "5E711EE76193AA1A"
+				item: "enigmaticdelicacy:abyssal_stew"
+				type: "item"
+			}]
+			x: 1.75d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r天体果实和灵液做馅，烤成整盘，切开时甜香先冒出来，果肉还带着一点光。"
+				"&b【备注】&r食用后得到永久抗性提升Ⅱ；永久生命恢复；永久力量Ⅲ；永久生命提升Ⅴ；有概率获得一个随机饰品栏位，永久效果死亡后消失。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a天体果实&r：作物图鉴查看获取"
+				"&a灵液瓶&r：&e纯净之心和灵液合成&r，纯净之心使用大地之心合成获取，灵液前往下界获取"
+				"&7工作台合成"
+			]
+			id: "3B634F02B63F025E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "68C5AC8BE134B41B"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "087C73369E27B9F3"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "2F3B8C2D2FB72F89"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6278B747F4440FF1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "765B61F919F01EEC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "40DB22AED0753AE3"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "36865C03DD54DF81"
+				item: "enigmaticdelicacy:divine_fruit_pie_block"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			id: "63EEC4C714D13A39"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4DCE7DC11CD2766C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "268B92FB2B2F2975"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6DAB68B547F59551"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "446A704AA9AE9719"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "06EFE53BF0222B90"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "37FB99B707DFA172"
+				item: "enigmaticdelicacy:passion_fried_rice"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			id: "71F5A65818D0C6D0"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B41DBCDAC60483B"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4A45CC620C685BA9"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2C0C1D17DF8DD8A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1785E0DDEE9DFD46"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "726C69E86199BC53"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4809A02B82254C52"
+				item: "sniffer:s_4"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			id: "3A2CE685127CD306"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "448229876C854809"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3DC2EFDBCE6FFB50"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "5204C7A19316B3BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "26F652F5324F847D"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "4FC965A59AC9701B"
+					item: "dream_relics:echo_earring"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "13DF2471EF01F971"
+				item: "silentsdelight:plated_warden_heart"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			id: "67227AA8DA7C4A0D"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "301B9FFD6892A8BF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "666DDB3AD3C50FF1"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "55338E5F60E61278"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6817D1BA45A1663A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "11F7555B8A4D1917"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "6802EF2B0E18C8A8"
+				item: "enigmaticdelicacy:sticky_pie"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r六色蟹黄堡围成一圈，颜色各归各位，蟹黄的鲜味压在最前面。"
+				"&b【备注】&r可先制作足够数量的蟹黄堡，染料可利用探险家指南针前往花海类群系搜集。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a蟹黄堡&r：面包夹煎肉饼、卷心菜、洋葱、番茄与海腌黄瓜"
+				"&a煎肉饼&r：牛肉 + 鸡蛋 + 牛奶打浆后煎熟"
+				"&a六色蟹黄堡&r：用刀把蟹黄堡切成迷你肉饼，再分别用六种染料染色"
+				"&a海腌黄瓜&r：海洋群系"
+				"&7用碗把六色蟹黄堡摆盘"
+			]
+			id: "0372CEF28133DCAC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "777D1ABAE95EE952"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "54F0AF74A3FB818C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "54A6D1940CA373A7"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "481DDA22EACDDEA2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "63D0A66BEEA8A71C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "65D4DE73F2676151"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "0DFCA4C4FB1422B7"
+				item: "jellyfishingdelight:colorful_krabby_pattys"
+				type: "item"
+			}]
+			x: -1.75d
+			y: -0.75d
+		}
+		{
+			id: "16D2F8D84DA6F8EE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1ACBB6F71A99C290"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "376EF442A6B999AB"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "44D3E142ADAE28AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1314FA5AEB054A65"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E486EBA60E8D649"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1118BF9493B9AFD0"
+				item: "muffins_thaidelight:somtam_feast"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			id: "55AE78EAAD99662C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "316981FBAC9F70B6"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3BAAC37F46F00F04"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0CEB263CF38A1C63"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "77AAFE438CAE2637"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3101C8EAE2EEB431"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "74383015F04C6FB6"
+				item: "festive_delight:festive_chicken_block"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 8.0d
+		}
+		{
+			id: "07DCEB4E55D179E4"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4477331DD5289758"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7EF3671F603FA5F6"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "4107A7F62CA22F64"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4DFC94D7ED47F292"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "589E291BE254C48F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "535F22202447F3D6"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "31D126E6C8477EAB"
+				item: "braziliandelight:sweet_love_apple_tray"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 6.5d
+		}
+		{
+			id: "2ECF87D0DC41191E"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "791D6C54EBA2143A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "161647D9F29CD495"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0724A22F853267E0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "17461F238BF1F9DF"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "5C2E2D0B2688124D"
+					item: "dream_relics:observe_self_eye"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "4E75EA2E5A16A08E"
+				item: "undergardendelight:gronglet_with_roasted_veggies"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 6.5d
+		}
+		{
+			id: "7A8DB7299DE7F775"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "498BAA960A051230"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2337D03CAE7E399F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6423636BC23329C4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2F445B74D35C3111"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1012D0AED9A29703"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "67B3CE42B4182BAF"
+				item: "mynethersdelight:ghasta_with_cream"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			id: "52A8EFFBF3212990"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3541D20ADF8CB486"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3FBA1F7F88CD72F6"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1001F9608DDDA71E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7BD52972ED3E6FC1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D0746437AE27ECE"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "542258A42FC870E3"
+					item: "dream_relics:tassel_ring"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "57626DFB2FA7E3E7"
+				item: "youkaisfeasts:seven_colored_yokan"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "3ECC9DC3B1E2D8EF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D5DE50069D22020"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5DCD372359A5082C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "748B769E0E3BB793"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "17355CBAD7198C8B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2CEAF642830DA838"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "61E8240E333A57DD"
+				item: "ends_delight:dragon_meat_stew_block"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			id: "17CEEFF067CC2C2E"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E3FAC3AB7C10DA9"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "190E14631ED938DC"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6FB35790AA0EAA62"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5D163E88C6E11782"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38F5FD4F1A58B137"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "157B25C17E5173DF"
+				item: "braziliandelight:feijoada_pot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r把整只洞穴角龙填满馅料，架在火山石上烤，外皮焦脆，里面的肉还锁着汁水。"
+				"&b【备注】&r猎龙到架火流程较长，关键材料基本都在远古洞穴。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a恐龙肉骨、坚韧兽皮&r：击杀&e&l洞穴角龙&r掉落"
+				"&a沉重骨头&r：击杀&e&l遗迹恐手龙、撼地龙、擎天龙&r掉落"
+				"&a生全龙&r：原始头盔×1 + 恐龙肉骨×4 + 沉重骨头×2 + 坚韧兽皮×2（无序合成）"
+				"&a原始头盔&r：骨头块×3 + 坚韧兽皮 + 沉重骨头×2"
+				"&7填馅与火山石烤制按 JEI 与游戏内结构提示操作"
+				"{ \"text\": \"点击查看-洞穴角龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42322F0DD46FA163\" } }"
+				"{ \"text\": \"点击查看-遗迹恐手龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0913A5D123DCB2EB\" } }"
+				"{ \"text\": \"点击查看-撼地龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"390BFCBDA773D9DC\" } }"
+				"{ \"text\": \"点击查看-擎天龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"49F8170C0EEC4FB7\" } }"
+			]
+			icon: "kaleidoscope_cavescookery:volcanic_roasted_grottoceratops"
+			id: "148B641F376A309F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14C50FB4C33FC664"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "612AF001534D86D6"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "0A5E67FE52AE8B89"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "41342FCD9C36E5BA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "247D228261DB91BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2728D3A92D33815D"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "3C47325A3A99C72C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dream_relics:years_amber_item_handler": {
+								Items: [ ]
+								Size: 4
+							}
+						}
+						id: "dream_relics:years_amber"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "15E3DC405491F9F2"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [
+				{
+					id: "4F6F084A77D9CE30"
+					item: "kaleidoscope_cavescookery:raw_grottoceratops"
+					type: "item"
+				}
+				{
+					id: "51B9E27BBB7E41DD"
+					item: "kaleidoscope_cavescookery:stuffed_grottoceratops"
+					type: "item"
+				}
+				{
+					id: "5E5BEC772DB8771F"
+					item: "kaleidoscope_cavescookery:volcanic_roasted_grottoceratops"
+					type: "item"
+				}
+			]
+			title: "火山石烤全龙"
+			x: 1.75d
+			y: -0.75d
+		}
+		{
+			id: "13EB0D82F315BD5F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3076A10CEAA9C9A5"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "726C4B62EDB9B9D5"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "036B41AEB6D55065"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "44DA44D1241DEEC7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4844058F6C4437F7"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "6FED776FF44A3A28"
+				item: "untameddelight:doner_kebab_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r面包夹彩蛋兔煎蛋，甜咸口，咬开是软和的，做法不花哨，但彩色煎蛋时刻在提醒你这个三明治并非寻常。"
+				"&b【备注】&r成本主要在彩蛋兔的彩蛋，获得仙灵注魔合金后解锁。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a彩蛋兔煎蛋&r：把彩蛋兔彩蛋煎熟"
+				"&a面包、糖、牛奶&r：原版"
+				"&7工作台合成：面包×2 + 煎蛋 + 糖 + 牛奶"
+			]
+			id: "33266B2E7DD5E790"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "23AD21F323C7DA5C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4907203014975522"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "347BD06617500041"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "0B457B6097EB047E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23714B427BB9EB3D"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "6C296863F6EF8EC9"
+					item: "dream_relics:royal_lens"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "1038F8140DB7B6FD"
+				item: "smc:easter_bunny_egg_sandwich"
+				type: "item"
+			}]
+			x: 1.75d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r星尘、霜冻莓和西兰花冻成冰淇淋，甜里带一点青涩，凉意从舌尖一直往下走。"
+				"&b【备注】&r前期可合成，获取钻石后即可制作星尘（注意不要与神秘遗物的星尘混淆）。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a霜冻莓、西兰花&r：作物图鉴查看获取"
+				"&a星尘&r：完成&e主线-钻石&r即可解锁珀金，合成获取星尘"
+				"&a冰块&r：工作台、切石机获取"
+				"&a牛奶、糖、碗&r：原版"
+				"&7也可用&a星辰冰淇凌&r + 西兰花 + 霜冻莓&r简化合成"
+			]
+			id: "31F00612BEFD8673"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "311CEEF4C9D35985"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "725224DEB912B47C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "4F90616BFFBDA877"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "0DC1F9A74D060823"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "689094E887A1ADE2"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "71E2008035C79ACD"
+					item: "dream_relics:sleeping_star_seed"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "4E381732C376001A"
+				item: "smc:smc_ice_cream"
+				type: "item"
+			}]
+			x: 1.75d
+			y: 2.75d
+		}
+		{
+			description: [
+				"&6【珍馐】&r利用远古科技搭建回转台，中央摆放碎船兽的肉，上面铺满深海寿司，分量巨大，来自渊海的盛宴。"
+				"&b【备注】&r绝大部分材料来自渊海陷窟维度，碎船兽的肉要备好潜水装备和武器再取材。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"    初次制作本菜肴，无法通过直接合成，需搭建多方块结构："
+				"底层（5×3，从上看）："
+				""
+				"铜  铜  铜  铜  铜"
+				"铜  废  引 废  铜"
+				"铜  铜  铜  铜  铜"
+				""
+				"上层（与底层对齐）："
+				""
+				"盘  盘  盘  盘  盘"
+				"盘  骨  骨  骨  盘"
+				"盘  盘  盘  盘  盘"
+				""
+				"- 铜 = 普通铜块或打蜡铜块"
+				"- 废 = 废金属块（在&b磁场洞穴&r维度击杀&a富铁史莱姆&r掉落&b富铁黏液球&r，合成&b金属砂&r再烧制）"
+				"- 引 = 奥秘引擎（由&b碎船兽&r被击杀后掉落）"
+				"- 骨 = 海怪肉骨（完整）"
+				"- 盘 = 寿司小盘（完整）；12 个盘位里放齐8种深海寿司（也就是用于合成&b豪华深海寿司拼盘的8种&r），其余可以空着"
+				""
+				"    海怪肉骨由肉排合成。海怪肉排用刀具&b梦之献祭&r攻击碎船兽几率掉落。梦之献祭本身也是深潜者厨师易货的回礼之一：在&a渊海陷窟&r维度找到&d深潜者厨师&r，在附近的渊海祭坛上放珍珠或海洋之心 ，厨师会来取走并回礼"
+				""
+				"    点击右下角箭头查看搭建示意图"
+				"{@pagebreak}"
+				"{image:ftb:textures/pinpan2.png width:170 height:100 align:center}"
+				"{image:ftb:textures/pinpan1.png width:170 height:100 align:center}"
+				"后续即可直接合成获取"
+				""
+				"{ \"text\": \"点击查看-碎船兽\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"00599CD4066EBD6B\" } }"
+				"{ \"text\": \"点击查看-深潜者厨师\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6D6E09C4C6AD9967\" } }"
+				"{ \"text\": \"点击查看-富铁史莱姆\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7442677F5DDA341F\" } }"
+			]
+			icon: "kaleidoscope_cavescookery:hullbreaker_ikizukuri_conveyor_sushi"
+			id: "267343471E25ED14"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B9F88246F385332"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4682D26750696E47"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "55BA85696231CF06"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "24AF8F97D3CB98AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2AC01D1BB8E70BD9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "29C2017A7849FDA1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [
+				{
+					id: "340F4FC23458EE86"
+					item: "kaleidoscope_cavescookery:hullbreaker_ikizukuri_conveyor_sushi"
+					optional_task: true
+					type: "item"
+				}
+				{
+					icon: "kaleidoscope_cavescookery:hullbreaker_ikizukuri_conveyor_sushi"
+					id: "2CE5890E972298CA"
+					observe_type: 0
+					timer: 40L
+					title: "观察-海怪活造回转寿司"
+					to_observe: "kaleidoscope_cavescookery:hullbreaker_ikizukuri_conveyor_sushi"
+					type: "observation"
+				}
+			]
+			x: -1.75d
+			y: 6.25d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-海猪\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"324504C1FE34A185\" } }"
+			]
+			id: "5F85F35404C939DC"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08F1A789B6F92A36"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "23EB98989677613A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "4A5DCCDB091EFCC9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "6C7C4DC61C47CD22"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "5696262ED45F73CB"
+				item: "vefc:seafood"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-洞穴角龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42322F0DD46FA163\" } }"
+			]
+			id: "3F4BBE04365A8DB5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "61E1FD333378335A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "58863B68718B8E58"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "56DE45C0589E4B66"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2B3743A9D56F36F6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "343B3D19468B5FD1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "6C54607EAA04E3AA"
+				item: "cavedelight:roasted_grottoceratops"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			id: "2A7FB5775BA9837C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "014BBE4E1B69A600"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "12943968DE000E6F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "27F3CB18BA579CD0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CEF2B74BBBC5972"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D1361F70D99411B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "食材来自野猎商店"
+			tasks: [{
+				id: "2E361C753237B15A"
+				item: "untameddelight:sour_sunfish_broth_block"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			id: "39D196C3A68540B2"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1BE3C8B4987FDB1F"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "675DC93403E6930E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "08670E0671768D05"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0EDE0D3F89984EE0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "24123310809BAD77"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "04C83BAFA84E3B26"
+				item: "lendersdelight:ham_of_berserker"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			id: "604A370CF46BD762"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5C8D5243C4623C34"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "06A92F934DCBDE01"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6FBF9D396FF9748D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "0D29A267CABB9722"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "5755D3ADD2B795AA"
+				item: "untameddelight:roasted_leg_block"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			id: "04F08649E68BEEAB"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52B772D78DBABF96"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6ADA504EE9BBDF3F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0F2257A7D2EF3666"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "58D03AEF7578B886"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2DD00911944B36AC"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "食材来自野猎商店"
+			tasks: [{
+				id: "466C43C5313BE1CD"
+				item: "untameddelight:golden_arowana"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r不朽之骨和远古驱动水晶熬成酱，裹住每一根意面，带一点金属气息。"
+				"&b【备注】&r材料集中在 EEEAB 的两个Boss里，推进Boss任务线时一并收集即可。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a守卫者核心&r：无名守卫者"
+				"&a不朽之骨、幽冥钢&r：不朽者"
+				"&a远古驱动水晶、魂光孢子&r：界域守卫"
+				"&a意面&r：带&e#forge:pasta&r标签的任意意面"
+				"&7农夫乐事锅煮制，以幽冥钢锭盛装"
+			]
+			id: "6F7FF88B1F31FB5B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "725C7C23CB1A7C5A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1882C6DD3EB28BB8"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1425E9943D4A789E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "7A583FE4673168D0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3114901289BBBBA8"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "48C147023615FE56"
+					item: "dream_relics:dark_whisper_ring"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "359E13EBE6D9A7FD"
+				item: "vefc:immortal_soul_pasta"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 1.0d
+		}
+		{
+			description: ["    遗落的触手：大王乌贼与抹香鲸战斗时有概率从大王乌贼身上遗落，大王乌贼可以通过雷劈鱿鱼来转化"]
+			id: "61C2F081E4D1A599"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A898775E02B1231"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6039C7C688090B58"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "508497FD4F6C11BD"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "46B9E9519F95171D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F19F99468A85B4C"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "7CC65DAAC0F3DA9C"
+				item: "alexsmobsdelight:whale_meat_with_tentacles"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			id: "356D1AE705DBEE43"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "00A56567DCE782AE"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1975F222A43F1916"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "5F1625A1CFD8F616"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "508DEB16A09164BC"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "710D38776791924F"
+				item: "ramadandelight:bourek_block"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 8.0d
+		}
+		{
+			id: "2FD0E010A1943AE9"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4D67D8774FB2671D"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "60DB4F8BF709F62A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "15935BD7FA3FA392"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "7D28583D3B0FAE08"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "698F4C1AACFFD3B0"
+				item: "ramadandelight:makloba_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-三叶虾\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"51084446F33515A5\" } }"
+			]
+			id: "624499E72E2B5D98"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B19D24ABB9F1D94"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5A33042828A1A79E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7E78DEFFCF419BEA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "3E4AD7163FAD6F51"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "3CB8B85985B4642C"
+				item: "cavedelight:boiled_trilocaris"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 11.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r风暴精华提供辣味，茄子炖得绵软，牛肉饼和奶酪垫在下面，一口下去层次分明。"
+				"&b【备注】&r风暴精华用量不小，制作前先确认库存。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a风暴精华&r：击败&e灾变&rBoss斯库拉获取"
+				"&a茄子&r：可在作物图鉴查看获取"
+				"&a牛肉饼、奶酪&r：农夫乐事与常规"
+				"&7工作台按 3×3 摆盘"
+			]
+			id: "0F891A186F7F1441"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "669CCC3FCD9CC0F9"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "144D3B79F69ABC19"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "5D60803658DE70D1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "40AE5CBB5CE3B36A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "08B236F546375CDC"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "1B959024D12B9D77"
+				item: "vefc:tsunamifood"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.75d
+		}
+		{
+			id: "26596DFCBCA87EF4"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5F41D1B6D61781C2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4FBD47F08CCA271A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "060294FCB66AB7BB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "29CB4E55872B0727"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BD5C683D6633C94"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "454553D33AFAFE1A"
+				item: "trailandtales_delight:stuffed_sniffer_egg_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "1BD60FEE34895EA3"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "168547422F55D76D"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "220CE9DF3FFDC82C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "4B6B6312E585D3BC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "307008A3D38DE073"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "2D16307AE27AB60D"
+				item: "culturaldelights:eggplant_parmesan_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			id: "334310B7780B49C4"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D1C01F78F65BBEA"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0290D00DF00CB872"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "73017A07C2D96CF9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B2FFD1A56E21E61"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "6F67F06EC8DE1E21"
+				item: "aquamirae_delight:abyssal_risotto"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 9.5d
+		}
+		{
+			id: "099ED6D8AF26D0F5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7EFF824A9B1F51B6"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "65C813BEAADCC480"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6274AD5695502834"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "74FA0425F18E1AD5"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "105714E84053B8E4"
+				item: "netherexp:nether_pizza"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			id: "1E4F53B4CAC76398"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6859C0DC9EA183CD"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1A66C351B79AC2A6"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "41C1B7C66D46B1D8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "0BA86E3558EB8D0D"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "7FED97486D5E2471"
+				item: "jadensnetherexpansiondelight:honey_glazed_hogham_block"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -5.5d
+		}
+		{
+			id: "03985E3A01D5359B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "64042E50E714A326"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4E3BA98F129CE2DC"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "759721E29B620E65"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "454ACD38EC3D166E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "35D95D5A016E4587"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "08D55E304A9BAAA2"
+				item: "arsdelight:horn_roll"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "0145A0DC94EBF043"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "241F1BE0BBAB7E5A"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "595CBF74C4B0D503"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "136872C73937AC6B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6B4C5EB0243E63BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "26703883BBA3DDB1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "28AF32C90985F7BA"
+				item: "arsdelight:wilden_salad"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			id: "4210DC3E5153DE26"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3795DE21C0B2894E"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6D1C0237F93067EC"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "69251C2EAF8E70A0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "252405B05A0A9C3C"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "69521EA5025AFD0D"
+				item: "dungeonsdelight:hydra_fricassee"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-舐脑魔\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"25801BC1CED48DBF\" } }"
+				"{ \"text\": \"点击查看-撼地斯拉\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"754DC5D462E3A05A\" } }"
+			]
+			id: "27185782B51AEB36"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "611A17CAD563C3D8"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4F2F7690602F27D1"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "42E42EE4204FBC12"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "689C1F568072A966"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "305810539F3F92DB"
+				item: "vefc:radiant_stew"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			id: "1B724079F6DC0B68"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0250F6C05716862B"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "41D93837962B369C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "01FE371C7B12DDF5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2EAB30AD89D8BB15"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "28EB5C8864DE3360"
+				item: "dungeonsdelight:aurora_ice_cream"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"&a碎船兽&r：渊海陷窟；用刀具&b梦之献祭&r攻击可掉落生碎船兽排。梦之献祭通过深潜者厨师回礼获得"
+				"&a灯笼鱼、三脚鱼、海猪&r：渊海陷窟水域"
+				"&a熟碎船兽排&r：生碎船兽排烧制或烟熏"
+				"&a深海寿司卷&r：深海鱼与海带制作"
+				"&a米饭、深渊海砖&r"
+				"{ \"text\": \"点击查看-碎船兽\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"00599CD4066EBD6B\" } }"
+				"{ \"text\": \"点击查看-灯笼鱼\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6A2D8F4C1B9E7350\" } }"
+				"{ \"text\": \"点击查看-海猪\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"324504C1FE34A185\" } }"
+				"{ \"text\": \"点击查看-三脚鱼\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A516EABEC6A219F\" } }"
+				"{ \"text\": \"点击查看-深潜者厨师\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6D6E09C4C6AD9967\" } }"
+			]
+			id: "2108BE97486B9065"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1BA26D80AA735AD0"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4BA38074E11F5A06"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "57D9AE1CA10FBBE4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "32864792B0D505EA"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "4538D7D6C61B6336"
+				item: "kaleidoscope_cavescookery:rlyeh_kaiseki"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			id: "79F671AD2C8D23C0"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "343CDB5C011BCC00"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5DBD0F222BE2E1E3"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 10
+					id: "457A810659F58ADF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2943675CF50EFCAD"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1E383CF88CB2090A"
+				item: "immortalers_delight:millenian_bamboo"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			id: "03E4678F756F4D88"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44B53A213121E06C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6D54661DD8A67337"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7C436AEB208F71DE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "1BF45159A1B05EE1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "2C4F346A19C434DC"
+				item: "immortalers_delight:braised_spider_eyes_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			id: "496A5DAAEC716D55"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "63966464490FF107"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0134DBCC732FC21A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "573DB79C340894D6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "736ABD4DE6F52B2B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "3ACF1E89F085DDFE"
+				item: "immortalers_delight:nether_bread_cream_soup"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			id: "632A979FFFB2AD54"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3789CA9FD3D10E7E"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "061551D3187A4E2A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0BEE09D101D7FE18"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "47E9CD9100197DFD"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "63CD7BE9E970505B"
+				item: "immortalers_delight:cheese_melon_juice"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			id: "7034A75163A4D3DA"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "50A61B814EA9F9B8"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "30F61D8EBAE1DA2D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "37B1F0727BAC4D92"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "40728CD6763EA28A"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "6922865D26F9063D"
+				item: "dungeonsdelight:silverfish_and_chips_block"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r凝聚四道BOSS料理的精华，味道一层压一层，祸乱鬼魅毕业料理。"
+				"&b【备注】&r四道菜各自独立，按 Boss 任务线推进即可。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a巫妖冰沙&r：&b古代灵魂&r×2 + 浮冰×2 + 灵魂之星×2，骷髅头盛装"
+				"&a黑曜石龙首&r：龙息 +&b 破碎的黑曜石之心&r×2 + 黑曜石秘制酱 + 紫颂果 + 龙首"
+				"&a水晶果方块&r：&b水晶果实&r×3 + 紫水晶块 + 面团 + 奶"
+				"&a高悬火腿&r：番茄酱 +&b 烈焰之眼碎片&r×2 + 火腿 + 烈焰粉 + 火药"
+				"&a米饭×2&r：农夫乐事"
+				"&7农夫乐事锅煮制，一次 3 份"
+			]
+			id: "28B9C76AEB5D2089"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "10592A350C01CD8E"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "277F688B126717AA"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1516A9A617B0F4F9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "51B52CF7D6ADB97C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3F425DD1804407D6"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "4C9ED8228BEEFA23"
+				item: "bosses_delight:bosses_hodgepodge"
+				type: "item"
+			}]
+			x: -5.25d
+			y: 1.0d
+		}
+		{
+			id: "505AE9692A14029F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "31B76627B6784557"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "355B369F9966CAE2"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "52420216B6CBDAC0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "79324CAF36510275"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "1136EC2183FDB166"
+				item: "delighto_flight:thunder_fruit_stew_block"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			id: "298A672FEB557919"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "549331F06D5C5A46"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "4D62B7F8289D530D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "45E32B90988D8DA6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "32033ED2556B7116"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "373B3A345AC1FCB1"
+				item: "legendary_delicacies:desert_fried_rice"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			id: "1A5964984C6E9A6A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "042DF900F0E1DF74"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "292CEE43A2B21E3D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2F1A9E377784B754"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2E6E4C9CA04ABEF4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D81E92005DEDEF0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "5C26A075A9F9F364"
+				item: "youkaisfeasts:chest_of_heart_throbbing_surprise"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			id: "6F86390B8B4C1822"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "234CB4DBAEC09DEF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "43187C806857E2FD"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7ACF2F685353F0A2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "7247ABF1825B034B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "144246B5CA99FCFC"
+				item: "dungeonsdelight:ossobuco_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			id: "129951FB9172022B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4C23EBE3598F1C26"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "690C173D5210BBBB"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1C71206FC97F5DDC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "664AF0708920EA74"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "75BA23CDD55B7228"
+				item: "dungeonsdelight:monster_cake"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -1.0d
+		}
+		{
+			id: "0F7703A37CF9609B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "429C175F330EE464"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1D2FE5C85405C2E4"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3ABA0F4E1F06CC8C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "58F64EA71A89C9D0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "21B74776F04F47E1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "31246A7983C93776"
+				item: "dungeonsdelight:glow_berry_gelatin_block"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			id: "68D48395F7CD317A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "19AEF5C6499A6EBC"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2C474C9BBF21403D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "774D93ADD7048CDF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1B318EFB07604DAB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2EF5D8DA330DC84C"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "33D50F47E545D150"
+				item: "youkaisfeasts:rainbow_roll"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r圣灵黄油和镀金神圣酱裹住整鸡，番茄和洋葱在底下提供酸甜。“先生，这很体面。”"
+				"&b【备注】&r需要食灵奶酪，喂食食灵获取（部分食物会写有提示“食灵也许会喜欢这个”）。食灵：放置炽魂炉灶吸引。"
+				"&7先生，您说的一点都对。"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a圣灵黄油&r：金粒 + 紫晶甜菜种子 + 奶，需&e神圣学派&r奥术烹饪"
+				"&a镀金神圣酱&r：圣灵黄油 + 食灵奶酪 + 金胡萝卜 + 紫晶甜菜"
+				"&a番茄酱、洋葱、熟鸡肉×2&r"
+				"&7炼金烹饪锅制作，以碗盛装"
+			]
+			id: "7332CB7CE286A799"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "059D46650356D331"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "226DBAB9E82DD0A0"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "4292058098672F24"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "2A0151BFC56E4F27"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F5B9B4057151104"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "14BB5315F8ED274F"
+				item: "farmers_spell:saingezi_chicken"
+				type: "item"
+			}]
+			x: -5.25d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r熔烬烤馕通过怨泉的洗礼，吸收了亡魂的精华，味道更加浓重。"
+				"&b【备注】&r怨泉附近危险，可以先清理周围敌怪再制作，但更建议按下页指示人造怨泉。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&e熔烬烤馕&r的获取方法："
+				"{ \"text\": \"点击跳转\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3FB5D24A4F895719\" } }"
+				"    生长在灵魂沙、灵魂土上的诡怨桂植株成熟时会产生下界咒焰，将5×5格内水转化为怨泉，可以使用铁桶装取获得怨泉桶。"
+				"    怨泉下方存在热源或处于下界时，会进入沸腾状态，产生水雾粒子效果。按照JEI配方将对应食材丢入沸腾的怨泉中可被加工为对应食物。"
+			]
+			icon: "immortalers_delight:jeng_nanu"
+			id: "1A7FD6C478A4B823"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1038584C28389E09"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "210D0F496A3C83B5"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 25
+					id: "066E6603D18EA8DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D0008E5CF2669E5"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2E41C40D0622DFFB"
+					item: "enigmaticlegacy:soul_dust"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "350B66245B6DBB69"
+				item: "immortalers_delight:jeng_nanu"
+				type: "item"
+			}]
+			x: -5.25d
+			y: -0.75d
+		}
+		{
+			id: "3D1373DE76D36E4F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2C83350EBE09199F"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "580FE2BE13C6BE72"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6C1F3F341DE74FCC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "56D95A453851B08C"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "10724A7492CFBCE1"
+				item: "immortalers_delight:universal_chicken_soup"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			id: "0E65610DE8E4D5BE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "21DAD9ADEC2031E0"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2EA3320C35F8CC0B"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "72DF0F9E0FF97473"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "791815644AC355DB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6829701F25D00880"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "0EA7F79F8CCDB4C6"
+					item: "dream_relics:moment_stone"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "3371B498760C4A6E"
+				item: "legendary_delicacies:blood_feast"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			id: "444F627EF4A9B407"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C75C51D13F8E448"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "5F5A0B7E2F310C1E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "42A85181C671B8A6"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2E783A2B19285A71"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "56B77DA75F551EB6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02278CDA04994221"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "070870F8B3A18A6B"
+				item: "immortalers_delight:pearlip_rice_roll_boat"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -1.0d
+		}
+		{
+			id: "23C040817E77CC88"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "33E54821F6DCCAB2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "104992FEE5B6C042"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "25974079EF98A467"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4EC02D2997582CB9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "358D1E36D3EF88C0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "258F59EA8DAA4A48"
+				item: "immortalers_delight:stewed_rotten_meat_pot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			id: "2DA57B89F7F0F02B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "33051BC8DBEAD2BF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "18091098F1CDFA5D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "35861A8D82BB7CDA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "74A31C1546D1B0BF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "370F8D0158D6A3F0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "7BB74D39E1766BA2"
+				item: "smc:rainbow_cake"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r星海与明月的颜色。"
+				"&b【备注】&r主要食材均来自作物图鉴。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a星辉浆果、月影玫瑰、映月瓜&r：作物图鉴查看获取"
+				"&7无序合成"
+				"{ \"text\": \"点击查看-星辉浆果\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42E9A5BCB7D90E0B\" } }"
+				"{ \"text\": \"点击查看-月影玫瑰\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"69504151768F71A4\" } }"
+				"{ \"text\": \"点击查看-映月瓜\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3E0FA7710DF7EA08\" } }"
+			]
+			id: "187771B934BB3762"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "62EFF2AB1244DB03"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "61AF1D23C9B0285D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "21DCD83F7C02824B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "7C7887AA7436985A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "28FE4822D082EF85"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "0469EFBBAFABD626"
+				item: "delighto_flight:celestial_pudding"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.75d
+		}
+		{
+			id: "007115FED46ABEFC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "15E89CB4550866BE"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "347EF471D66D2C53"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7AC742CB1EB6900C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5E01A88ED7ACD026"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5F411DFAB4732266"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "食材来自野猎商店"
+			tasks: [{
+				id: "0B90FC766C1D9265"
+				item: "untameddelight:steamed_king_crab_block"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			id: "6BED2ACEDF7D472C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "542C020A2DB38B76"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0A46D7BE90C6BE2B"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3953C01D952F26E7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "700CABEE5C0AE20B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "35BEB45D8A979E43"
+				item: "youkaisfeasts:kaguya_hime"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&l&d（Alex洞穴相关材料需要前往对应维度，详见任务书【异界故事-Alex的洞穴】）&r"
+				""
+				"{ \"text\": \"点击查看-洞穴角龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42322F0DD46FA163\" } }"
+				"{ \"text\": \"点击查看-遗迹恐手龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0913A5D123DCB2EB\" } }"
+				"{ \"text\": \"点击查看-撼地龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"390BFCBDA773D9DC\" } }"
+				"{ \"text\": \"点击查看-擎天龙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"49F8170C0EEC4FB7\" } }"
+			]
+			id: "2C59AFAD65123F78"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "386D01F9A5C9B4DA"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3FAE2C243B12FAF5"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "12C0F4C74F6A3069"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2E705B1D707101D2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "477C838DF9C48D71"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2BF4B2D0AAAFEDB0"
+				item: "kaleidoscope_cavescookery:volcanic_kebabs"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			id: "1C2C4A52A911297C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "76BFDC1D985C0415"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "673948FBF060E8B1"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2CCBE6A66202137E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0CD7B1FAF665476F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BE7C38DCC8A563B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "696D5FB1F8415DE6"
+				item: "alexsmobsdelight:steamed_stuffed_crocodile"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			id: "3428521DAD7EE95E"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "41101B9BDC9E7922"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3D7D1119A80CC76A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "30F3E67E13EDC26D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "373947177F25424E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "462D07BC07E72CBF"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "3BC94D384C5F2A16"
+				item: "kaleidoscope_end:dragon_head_with_sauce"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			id: "48671C59FAB660F9"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C89FE3DC4007BD2"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "52501F463951C5C6"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "636DE2CF7483CAE7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BDB3D88DE4C759A"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "567FBECCA5F7B5C0"
+				item: "ends_delight:steamed_dragon_egg_block"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.0d
+		}
+		{
+			id: "45454F15077EB22C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4B40617DEF39E942"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "6F8A42A82B356048"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "221A424601D0F8C3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "28149C6E7C25BAAE"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "70D21CA7AACA312D"
+				item: "alexsmobsdelight:mushrooms_braised_with_centipede"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 11.0d
+		}
+		{
+			id: "68A7E3AE43C0F25B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44F21EB1E4042769"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "54B8634DE86657DE"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3CE7A5D423CA97EB"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "1C6209A89AD57ACB"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "1ADCDCFAC942EBE3"
+				item: "alexsmobsdelight:stuffed_grilled_anaconda"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 11.0d
+		}
+		{
+			id: "2D31B07C324A047F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3DF1364EF4F668BD"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "49D689E38922A916"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "357B1B1B6EE5F09B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "19381877BC2CAC20"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "5726897225B65733"
+				item: "ltc2:hotaurum_kwat_toast"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 11.0d
+		}
+		{
+			id: "162001CB21750257"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5FDD290EDD23D026"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "092C2A3D8653C4C9"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2C3B5CDDA550AF12"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					id: "796C86DBFFB2E045"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "64A67C536905C292"
+				item: "immortalers_delight:frosty_crown_mousse"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 11.0d
+		}
+		{
+			id: "3BC2C83DC503FE8D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0BEF4CA86B028599"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3568F19B424C038F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "60468D3443D3F193"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7997D50689B20A7F"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1C0CA00DB9D7E85C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "329AC134D9CE5EF0"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "32DCA6195945825B"
+				item: "casualness_delight:paper_wrapped_fish"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"    制作步骤:"
+				"1.合成&e馕坯&r"
+				"2.放置，手持&e岩浆块&r右键（不是围住它，是右键它）后会变成&e火馕坑&r"
+				"3.等待火馕坑熄灭"
+				"4.准备&d空盘&r：双手分别持&e汤勺&r&c（不是大汤勺）&r和&e碗&r，右键任意完整方块上侧即可放置为“空盘”"
+				"5.火馕坑熄灭后，变成&e可疑的灰堆&r，手持刷子长按右键刷取&e熔烬烤馕&r"
+				"6.将熔烬烤馕放置于&d空盘&r上"
+				"7.用本模组的刀（锈蚀古刀、新硎古刀、灾厄匕首、骨质匕首）切块食用"
+			]
+			icon: "immortalers_delight:ku_mesh_non"
+			id: "3FB5D24A4F895719"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "274F564C4787C12F"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "27441AAEEF40CC89"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "70D6D8F35B665095"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7E7DB2E2E14D0607"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "70BA641CC675E281"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "49DE952C5C5A4791"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "42ECA59034F6D6E9"
+					item: "immortalers_delight:nan_dough"
+					type: "item"
+				}
+				{
+					id: "6913DE8D2021DD3B"
+					item: "immortalers_delight:ku_mesh_non"
+					type: "item"
+				}
+			]
+			title: "熔烬烤馕"
+			x: -8.5d
+			y: 0.5d
+		}
+		{
+			id: "3B0F557A73003249"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "099B2E80164503B0"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7E564DBF2D5A25BF"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "6C07660E0B80736B"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0663C484346267B6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4C65CF389F2AEB91"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "01969328A44F3904"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "40981C24ED7A6812"
+				item: "immortalers_delight:piglin_odori_sake"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			id: "6B106BD961A0787D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "17DA96B2FD509511"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "20396A1AE213864B"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "26C75F79DAA35C8A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2B0D7275C99FD8FC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "427F0362C368C3B3"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "095A32703E99C04C"
+				item: "ltc2:sculk_mint_milk_green"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 8.0d
+		}
+		{
+			id: "28AB6FAE832A63F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6621AEFC64433401"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "188DECD1A7401732"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "6CB0D185039190AF"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "392A3002003743F9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2CE4588723ED8074"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "258FD18FF6D4FDC1"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "72A302CFBDDFD9DF"
+				item: "legendary_delicacies:iced_rice_medley"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			id: "7649DB02329D339F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03EDB3E90875F4C3"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "098A076BC4C1722D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "6DD445CE0B417482"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1BFCEE4FECAD08E0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6F8E210109A8952B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "7F370EC7482DD985"
+				item: "alexsmobsdelight:whale_meat_stewed_with_pork"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "512C4866CCFE24BD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "55B9C164A5555C36"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "652039D56607DC4A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "413F5E6B3BB0AF0D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6DC53D18087AF6F3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "279A8E7CA1C6BC47"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "1337FDE18BF54019"
+				item: "bosses_delight:magic_frozen_noodles_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"生长在灵魂沙、灵魂土上的诡怨桂植株成熟时会产生下界咒焰，将5×5格内水转化为怨泉，可以使用铁桶装取获得怨泉桶。"
+				""
+				"怨泉下方存在热源或处于下界时，会进入沸腾状态，产生水雾粒子效果。按照JEI配方将对应食材丢入沸腾的怨泉中可被加工为对应食物。"
+			]
+			id: "3A8CF10553BE4CA9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4F9053EFCD2CA1C1"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "440CA4BB8B264A0A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "437DEAEB848E0085"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2010A6D93D149F7C"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7221302610112BED"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "29013BB5D1581737"
+				item: "immortalers_delight:this_side_down"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r鲜鱼铺在盘底，热油泼上辣椒，做法直接而简单。"
+				"&b【备注】&r鱼种要求宽松，平时钓鱼的存货就能用，成本不高，前期即可合成的气派大菜。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a任意生鱼×6&r：&e#forge:raw_fishes&r标签，钓鱼或海洋生物"
+				"&a辣椒×2&r：作物图鉴查看获取"
+				"&a碗&r"
+				"&7森罗厨房炒锅，搅拌 3 次"
+			]
+			id: "2BE402CDA0864831"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "016A8200725AA294"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2887C23A3044A149"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "1459C9E63D4504A1"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "31B388CF20BEA671"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "716D9F373BEA46E2"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "4BFC4DBCFBA336A3"
+				item: "kaleidoscope_cookery:oil_splashed_fish"
+				type: "item"
+			}]
+			x: -5.25d
+			y: 6.25d
+		}
+		{
+			description: [
+				"&6【珍馐】&r蘑菇兔的耳和腿，加上红蘑菇与迷之炖菜同炖，用蘑菇帽盛装，味鲜偏甜。"
+				"&b【备注】&r材料均可在蘑菇岛群系获取。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a生蘑菇兔耳、生蘑菇兔腿、蘑菇帽&r：击杀蘑菇兔掉落"
+				"&a迷之炖菜&r：由红色蘑菇、棕色蘑菇、碗和任意小型花合成获得"
+				"&a红蘑菇&r"
+				"&7农夫乐事锅煮制"
+			]
+			id: "1334B2B5D00E25AA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6A28BD16A0961A5C"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "406B767467809239"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "612B3E26F6DC17BC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "71D9539F350942F8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "353E8E9D899323F4"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "1BA025278FCD12AA"
+				item: "alexsmobsdelight:bunfungus_hodgepodge"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.25d
+		}
+		{
+			description: [
+				"&6【珍馐】&r牛排浸满缠魂羹，配合巨剑装盘，在灵魂营火上充分受热，热气里带一点凉意。"
+				"&b【备注】&r巨剑和长柄是主要门槛，来自Boss魄攫圣骑。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a熟牛肉×2、甜浆果×2&r"
+				"&a缠魂羹&r：&e堕落灵魂&r合成而来，堕落灵魂击杀Boss魄攫圣骑获取"
+				"&a灵魂巨剑、长碎柄×2&r：击败&e魄攫圣骑&r获取"
+				"&a灵魂营火&r"
+				"&7工作台合成"
+			]
+			id: "00A7B551774CA494"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1BE9D91531518658"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "27AD6DDFD093E4BF"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7C2B18E494114502"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "34D9054653A1C73D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4D00DABAEC08F709"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "79E0A6510B68E648"
+					item: "legendary_delicacies:haunted_netherite_debris"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "7B5143CB2ECF6D8C"
+				item: "legendary_delicacies:haunted_knight_steak"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.25d
+		}
+		{
+			description: [
+				"&6【珍馐】&r星辰花、辰星滴露和天体果实切片发酵，酒色很深，晃动时带一点微光。"
+				"&b【备注】&r材料均来自星辰树。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a琉璃杯&r：合成获取"
+				"&a辰星滴露×4&r：合成获取"
+				"&a星辰花、天体果实切片×16、星辰木叶片×3&r：来自&e星辰树&r，前往作物图鉴查看获取"
+				"&a星尘&r：&e神秘遗物&r，作为催化剂不消耗"
+				"&7在发酵桶中发酵15s"
+			]
+			id: "5B4004A53E90BBC7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30EA122F72301464"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "03337A7F3F19C720"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "590615D68F2E5AF6"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "15D24BB257B7A30B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5DEDF2BC3749ECB9"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				disable_toast: true
+				id: "72515498C1C3FFB6"
+				item: "toward_deeper_abyss:starry_vintage"
+				type: "item"
+			}]
+			x: 1.75d
+			y: 6.25d
+		}
+		{
+			description: [
+				"&6【珍馐】&r将六份滴水石怪肉穿在锚把手上，再铺上煎蛋，造型特殊，肉香扎实。"
+				"&b【备注】&r滴水石怪肉通过尖刺蠕虫获取，前期探索过一般都会获得。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a熟滴水石怪肉×6&r：&e在古老守护者的Boss结构荒古要塞中，击杀尖刺蠕虫死亡后掉落尖刺蠕虫，砧板处理即可得到&r"
+				"&a锚把手&r：&e击败Boss古老守护者掉落，击败后也可在商店-虹彩密域购买&r"
+				"&a烈焰粉、煎蛋&r"
+				"&7工作台合成"
+			]
+			id: "3B7BD30B17544B1A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57F40E0E2E263163"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0B58889CF5D4CF32"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "0088156DE1659CB8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "75286243E58AB3B9"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7D8BBC19DB2DF8AA"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					id: "6F49F6F10BB0D856"
+					item: {
+						Count: 1
+						id: "legendary_monsters:anchor_handle"
+						tag: {
+							BielGGSwordSpellSlot: 1b
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "1DC59DC910491F81"
+				item: "legendary_delicacies:ancient_kebab_stand"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: ["需要先对寒霜潜伏者造成伤害触发其防卫姿态，待其将身上的冰刺全部发射后，再击杀才会掉落食材"]
+			id: "4B92657FABA3C0DA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2E9639C1DFBCEDAB"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0559BF9945DD5EA7"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3CE9DC4E7E8867C3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "632143F793604CEC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "210C433FEEDA7D77"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.0d
+			tasks: [{
+				id: "5A7A201876091926"
+				item: "alexsmobsdelight:cold_roasted_froststalker_meat"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&6【珍馐】&r异教徒心脏和番茄、下界疣同炖，用凋灵骷髅头骨盛装，汤色暗红，味道发沉，散发着诡异的气息。"
+				"&b【备注】&r前期即可合成。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a异教徒的心脏&r：&e野猎商店&r购买"
+				"&a番茄酱、下界疣&r"
+				"&7农夫乐事锅煮制，以凋灵骷髅头骨盛装"
+			]
+			id: "7509032771044CAB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C9171D55822F065"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2E92BA49EE575F5F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "59D942C202ABFC42"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "56DD4F3003EA6417"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2E3F53F3B18E2647"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "182F346294ED0498"
+				item: "vefc:heart_of_pagan_stew_block"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6【珍馐】&r传送门碎片和眼之水晶拼成的匣子，里面装着湮灭的无限力量。"
+				"&b【备注】&r材料大多来自Boss湮灭构造体对应结构，可按任务详情页规划路线，善用探险者指南针。"
+				"&7（下一页查看制作具体事项）"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a传送门碎片×3&r：击败&e湮灭构造体&r获取"
+				"&a眼之水晶&r：击败&e小Boss湮灭猎影&r获取"
+				"&a湮灭之瓶&r：击败&e流焰重炮、飘荡魔眼&r获取"
+				"&a粘液球×2、紫颂花&r"
+				"&7工作台合成"
+			]
+			id: "50AE599059D39388"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4366568381B5CA27"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1AABE578B53A235D"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "58F9CDDEDF9C57FF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "6CDFEE6B2C2E5FF5"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4759EC08C4902B5D"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "61B7AA3849DF3309"
+					item: "legendary_monsters:portal_shard"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "5BCFFDCA320C60B8"
+				item: "legendary_delicacies:annihilation_box"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 2.75d
+		}
+		{
+			description: [
+				"&6【珍馐】&r将面包挖空成船，填进霜皮冰淇淋，铺上浆果和曲奇，凉甜里带一点点脆。"
+				"&b【备注】&r需要食灵奶酪，喂食食灵获取（部分食物会写有提示“食灵也许会喜欢这个”）。食灵：放置炽魂炉灶吸引。"
+				"&7（下一页查看制作具体事项）"
+				"{ \"text\": \"点击查看-炽魂炉灶\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"64073BA4D7DEEA32\" } }"
+				"{@pagebreak}"
+				"&b【材料来源】&r"
+				"&a浆果×3、面包×2、曲奇&r"
+				"&a冰霜冰淇淋桶×3&r：&e农夫与咒术&r冰霜学派奥术烹饪（霜皮蛋可在作物图鉴查看获取）"
+				"&a食灵奶酪&r：喂食食灵获取"
+				"&7工作台合成"
+			]
+			id: "64C2490586DFCFEC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E646038F7F00D7E"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1351C8C323D31679"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "43F747775B903141"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "19B0004E5E4B58AC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "26FE6606B9FA60A4"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>厨神钦点-传世珍馐"
+			tasks: [{
+				id: "08B0A263291A85C2"
+				item: "farmers_spell:icebreaker_bread"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "4902CC959F214DE8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "49DA19EC3EFC6BE5"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "287ABAA7E9BD83B0"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "426F8241557EEEBF"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6C394E25FD24CB57"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "675F90D7181D8EB5"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "09A372614393DA5E"
+				item: "legendary_delicacies:mossy_cobblestone_cake"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			id: "5BB491944FBB5C50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2BD070C156615211"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "2F786C9B25E5159C"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "7189CAF5FAEE93A4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5290B22A568ECB0D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38A5315875A561FA"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "2FFF07A80F19E935"
+				item: "legendary_delicacies:cumulonimbus_pancakes"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"裹泥叫花鸸鹋分为熟成与未熟成两种状态，将未熟成的裹泥叫花鸸鹋放置在任意热源方块上，过段时间即可转化为熟成状态的裹泥叫花鸸鹋。"
+				"左键将其破坏后，即可获得叫花鸸鹋。"
+			]
+			icon: "alexsmobsdelight:beggars_emu"
+			id: "73B58C9720842AC0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D32157B224870CC"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "1A46BCDB71B6FAD3"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2868487BD4F3A0DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "01E72E931D579F81"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4CDD8A6E590A2B1E"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "37EFBA3AD4804806"
+					item: "alexsmobsdelight:beggars_emu_in_the_mud"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0168FAB7E9972740"
+					item: "alexsmobsdelight:beggars_emu"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			id: "38B6E8E89C425AD4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0C176DF40E39BE15"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "67467763A2658753"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "3FBAD74C06B3D7F2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "73BE8036E822AFD2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "052C640B4AD9B679"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "7413E421B6746064"
+				item: "farmers_spell:dragon_pizza"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "5E8DC5C675CEACC4"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BD19DD6ACAB97E9"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "56A8839A1611B4AD"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "63CBB8C649FCDA66"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5D038F38C0E8080D"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D0BCBD42A8354CF"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1244D86A886FA0B6"
+				item: "alexsmobsdelight:mushroom_bunfungus_ear_pie"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			id: "6999ED8FEE1CF806"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "50B2320E21C1C202"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "320798516FDD65AD"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "57FAEF11F30FD613"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "295DA3336377BCC2"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12098AD26EDE5402"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "010050C869C16123"
+				item: "irons_spellbooks:cooked_ice_spider_egg"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.5d
+		}
+		{
+			id: "41061738C2708B2D"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "32DB316EC7AFCADF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "0E191C5C47935585"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "47D2A01DEC258418"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "52D88C2AE3235795"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2909A08D38B5DE04"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "6A090181F9B63A58"
+				item: "farmers_spell:pumpkin_soup"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			id: "701DCE32B2895F67"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2DCE5E29105A48FF"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "06855731A48480EF"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "4FB7CA20FC605F47"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2676EC0D16627990"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5765B7601A824F05"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1E65457934341907"
+				item: "farmers_spell:mozhao"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			id: "4569787D660B5AFD"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "64C25C7224F14FC5"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "7846012C69FAADAE"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2C23151DEB06BFF8"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "739C843507B08D88"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "4910F7D9D4AA58B4"
+				item: "casualness_delight:bobo_chicken"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 9.5d
+		}
+		{
+			id: "1FD41DE4E55F5F5B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0EB743212370915D"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "26B2303C3927F910"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "349A9A9542A04C77"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6584B3AF5E50BF5B"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "6BA13F9478BA38AA"
+				item: "farmersdelight:gleaming_salad_block"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			id: "02FA62D42FEE679C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2E1DA44100E21D96"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "311D8FE1E2E4C82E"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "2E925CB4E4D20365"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0D7742FE56D86DA9"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "2FDA8B7976E0028E"
+				item: "dungeonsdelight:guardian_angel_block"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			id: "6C1EE5789DF72F3F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3D9896DD09746632"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "3D292EA48D64DD9A"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					count: 5
+					id: "33409C69355191C0"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D27CD752CE7BEC4"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "1CC7923F8BD59CFC"
+				item: "toward_deeper_abyss:starry_cake"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			id: "478CAC188719F823"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2BA40806EB7CCE98"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					ftb_money: 2000L
+					id: "05219E275CD6F16F"
+					random_bonus: 2000
+					type: "sdmshop:money"
+				}
+				{
+					id: "3273F343853B102E"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "23E6F31DB4BE3DC7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2D431100761C00CC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2FBE89627DC64986"
+					item: "vefc:immortal_medal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "65B1F08367635BA2"
+				item: "legendary_delicacies:devils_palm"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -2.5d
+		}
+	]
+	subtitle: [
+		"完成任务以获得厨神证章，证明你是最强厨师！"
+		"鼠标悬停在食材上面按B键即可跳转到百科页面！"
+		"外圈任务均为可选任务，中间部分任务必做且奖励更丰厚！"
+	]
+	title: "&l厨神之证"
+}

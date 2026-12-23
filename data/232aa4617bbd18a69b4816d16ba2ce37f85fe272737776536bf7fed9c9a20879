@@ -1,0 +1,31 @@
+{
+  "type": "herbalbrews:kettle_brewing",
+  "ingredients": [
+    {
+      "tag": "forge:tea_leaves/yellow"
+    },
+    {
+      "tag": "forge:tea_leaves/yellow"
+    },
+    {
+      "tag": "forge:tea_leaves/yellow"
+    },
+    {
+      "tag": "forge:tea_leaves/yellow"
+    }
+  ],
+  "result": {
+    "item": "youkaisfeasts:yellow_tea"
+  },
+  "fluid": [
+    {
+      "amount": 20
+    }
+  ],
+  "heat_needed": [
+    {
+      "amount": 50
+    }
+  ],
+  "crafting_duration": 20
+}

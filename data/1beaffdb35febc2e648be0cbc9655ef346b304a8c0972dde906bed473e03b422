@@ -1,0 +1,17 @@
+{
+	id: "ce15b60a-5154-4801-b073-d133c1c642d9"
+	type: "player"
+	player_name: "zzzby35"
+	ranks: {
+		ce15b60a-5154-4801-b073-d133c1c642d9: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "zzzby35"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFE659"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

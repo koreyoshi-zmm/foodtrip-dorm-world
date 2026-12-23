@@ -1,0 +1,964 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	default_repeatable_quest: true
+	filename: "boss"
+	group: "33D52DAD71DC7B1D"
+	icon: {
+		Count: 1
+		id: "patchouli:guide_book"
+		tag: {
+			"patchouli:book": "simplyswords:runic_grimoire"
+		}
+	}
+	id: "78EFC3FA5C56E859"
+	images: [{
+		height: 9.0d
+		image: "ars_nouveau:textures/gui/spell_book_template.png"
+		rotation: 0.0d
+		width: 14.0d
+		x: 16.5d
+		y: 3.5d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EED8997DC665600"
+			optional: true
+			rewards: [{
+				id: "36E9AE3727D2307B"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:acropolis"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "6750BCBF312C55B3"
+				item: "cataclysm:storm_eye"
+				type: "item"
+			}]
+			title: "卫城（斯库拉）"
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			id: "4E1D1571A3F83C1C"
+			optional: true
+			rewards: [{
+				id: "56978FB44116A77D"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:cursed_pyramid"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "19F39C9D2E8456AB"
+				item: "cataclysm:desert_eye"
+				type: "item"
+			}]
+			title: "诅咒金字塔（远古遗魂）"
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			id: "5084B4AE3E4F1BBC"
+			optional: true
+			rewards: [{
+				id: "616228173FE83FA2"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:sunken_city"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "37B57E16C8F6307C"
+				item: "cataclysm:abyss_eye"
+				type: "item"
+			}]
+			title: "沉没之城（利维坦）"
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			id: "481FC254C6440E6F"
+			optional: true
+			rewards: [{
+				id: "132E8ADB66821FE9"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:soul_black_smith"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "1029F6BEFC293AF0"
+				item: "cataclysm:monstrous_eye"
+				type: "item"
+			}]
+			title: "灵魂锻造厂（下界合金巨兽）"
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			id: "44896DCD951BB0DD"
+			optional: true
+			rewards: [{
+				id: "236616502EF28E5C"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:ancient_factory"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "7A754C0E9E83DBF2"
+				item: "cataclysm:mech_eye"
+				type: "item"
+			}]
+			title: "远古工厂（先驱者）"
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			id: "4F56780587E09779"
+			optional: true
+			rewards: [{
+				id: "64CC98D1E3C3C4F8"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:burning_arena"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "4A4202DC5DA6F34D"
+				item: "cataclysm:flame_eye"
+				type: "item"
+			}]
+			title: "烈焰竞技场（焰魔）"
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			id: "3A2D72D4A65053F0"
+			optional: true
+			rewards: [{
+				id: "4DA3846211C92A2E"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:ruined_citadel"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "074C11D6FD4354C8"
+				item: "cataclysm:void_eye"
+				type: "item"
+			}]
+			title: "废弃堡垒（末影守卫）"
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			id: "66A0E507A0389CB4"
+			optional: true
+			rewards: [{
+				id: "1231D48838640E98"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "cataclysm:frosted_prison"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "06F28331571023E8"
+				item: "cataclysm:cursed_eye"
+				type: "item"
+			}]
+			title: "苦寒监牢（咒翼灵骸）"
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			id: "5319ED8907F775A0"
+			optional: true
+			rewards: [{
+				id: "235B0B706161493F"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:ancient_tower_remains"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "2716D3620E587E5E"
+				item: "legendary_monsters:eye_of_chorus"
+				type: "item"
+			}]
+			title: "古老高塔遗迹（末影使者）"
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			id: "2FB8968972F26F1C"
+			optional: true
+			rewards: [{
+				id: "162127A7AD42C4CE"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:ruined_pyramid"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "433C5A6CBC5A95C6"
+				item: "legendary_monsters:eye_of_sandstorm"
+				type: "item"
+			}]
+			title: "荒废金字塔（沙丘哨兵）"
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			id: "08581E5261A3063A"
+			optional: true
+			rewards: [{
+				id: "3E466FB7C8A2550E"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:collapsed_kingdom"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "51C64CA11AB7AE90"
+				item: "legendary_monsters:eye_of_ghost"
+				type: "item"
+			}]
+			title: "覆灭王朝（魄攫圣骑(癫狂圣骑士)）"
+			x: 19.5d
+			y: 3.0d
+		}
+		{
+			id: "7367F44709198829"
+			optional: true
+			rewards: [{
+				id: "7C7A9553B676D17A"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:ancient_stronghold"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "311FAA8D040B36BB"
+				item: "legendary_monsters:eye_of_many_ribs"
+				type: "item"
+			}]
+			title: "荒古要塞（古老守卫者）"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "2E8EB1E22EF74939"
+			optional: true
+			rewards: [{
+				id: "4C2473309D87F782"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:mossy_temple"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "4EE1640425F4D332"
+				item: "legendary_monsters:eye_of_moss"
+				type: "item"
+			}]
+			title: "覆苔神殿（狂生巨像）"
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			id: "12D3C6DE0F08E5B9"
+			optional: true
+			rewards: [{
+				id: "589B182F7F22E945"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:cloudy_temple"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "0763F7210542B8F7"
+				item: "legendary_monsters:eye_of_air"
+				type: "item"
+			}]
+			title: "浮云神殿（云傀）"
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			id: "38C250783097D3F8"
+			optional: true
+			rewards: [{
+				id: "0FBC7B57A6A9FED0"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:frostbitten_temple"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "7AF8056D168B46B8"
+				item: "legendary_monsters:eye_of_frost"
+				type: "item"
+			}]
+			title: "霜冻神殿（冰冻魔像）"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "37B83AE834346315"
+			optional: true
+			rewards: [{
+				id: "3066DDCE38514E66"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:lava_eater_spawn"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "6C69AC4306F00CEB"
+				item: "legendary_monsters:eye_of_magma"
+				type: "item"
+			}]
+			title: "熔岩食者巢穴（熔岩食者）"
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			id: "48BF9E1F5DCB14E1"
+			optional: true
+			rewards: [{
+				id: "4607331436E75022"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:soul_fortress_remains"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "600BAB793B1F89AF"
+				item: "legendary_monsters:eye_of_soul"
+				type: "item"
+			}]
+			title: "灵魂要塞遗迹（憎恶凋灵）"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			id: "3A1A4D5092AEC878"
+			optional: true
+			rewards: [{
+				id: "4F81527A6E25350A"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:skeletosaurus_nest"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "63ABC714D7C290A8"
+				item: "legendary_monsters:eye_of_bones"
+				type: "item"
+			}]
+			title: "骷髅蜥龙巢穴（骷髅巨龙）"
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			id: "3B42800A7341C234"
+			optional: true
+			rewards: [{
+				id: "353839625AEE44E5"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:shulker_tower"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "15696E89B1D4CAFC"
+				item: "legendary_monsters:eye_of_shulker"
+				type: "item"
+			}]
+			title: "潜影高塔（潜影模仿者）"
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			id: "77B4977D21BACDB8"
+			optional: true
+			rewards: [{
+				id: "06A45E39D0EA8FE6"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "bosses_of_mass_destruction:gauntlet_arena"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "4FD9BB58844D5DF6"
+				item: "minecraft:polished_blackstone_bricks"
+				type: "item"
+			}]
+			title: "下界铁掌竞技场（下界铁掌）"
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			id: "1DA4DF365F74EC5E"
+			optional: true
+			rewards: [{
+				id: "376DED6A7D01CBC0"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "bosses_of_mass_destruction:lich_tower"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "70928E043714E9D2"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			title: "巫妖塔（暗夜巫妖）"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			id: "6E8B0D80388E93AD"
+			optional: true
+			rewards: [{
+				id: "6DB51EC0A07F94C2"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "bosses_of_mass_destruction:void_blossom"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "3766FB2A1B333F32"
+				item: "bosses_of_mass_destruction:void_lily"
+				type: "item"
+			}]
+			title: "虚空之花洞穴（虚空之花）"
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			id: "414310767B5FF3CD"
+			optional: true
+			rewards: [{
+				id: "2BCE92D398A85EAF"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "bosses_of_mass_destruction:obsidilith_arena"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "62E302FECDED006D"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			title: "黑曜石浮岛（黑曜巨石柱）"
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			id: "1AD5B165EF6EDC4B"
+			optional: true
+			rewards: [{
+				id: "52777C7446F91423"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "terramity:chthonic_cathedral"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "39D043CBC22B72E1"
+				item: "terramity:occult_fabric"
+				type: "item"
+			}]
+			title: "幽冥教堂（大法师甘道夫）"
+			x: 19.5d
+			y: 6.0d
+		}
+		{
+			id: "5E4FD1F71B158C7C"
+			optional: true
+			rewards: [{
+				id: "6390F7D9E2CECA9C"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "terramity:court_of_gnomes"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "0C2BBC33B37020EA"
+				item: "terramity:fairy_dust"
+				type: "item"
+			}]
+			title: "地精王宫（地精之王）"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			id: "64961ADDA1D0305B"
+			optional: true
+			rewards: [{
+				id: "19D35E9D33A65B92"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "terramity:trial_spire"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "7229EBA6CF9C9772"
+				item: "terramity:daemonium"
+				type: "item"
+			}]
+			title: "试炼尖塔（试炼守护者）"
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			icon: "minecraft:echo_shard"
+			id: "0E8F0F0593967278"
+			optional: true
+			rewards: [{
+				id: "0142296D98C51EF7"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "minecraft:ancient_city"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "3B4E3519BD6A3639"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			title: "古代城市（监守者）"
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			icon: "minecraft:ender_eye"
+			id: "2DCA82DCD6BC6CE3"
+			optional: true
+			rewards: [{
+				id: "3B1BD20865318CAA"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "minecraft:stronghold"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "6BD4E7DBB3736A8A"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			title: "要塞（末地传送门）"
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			icon: "minecraft:cod"
+			id: "4E373D1E22697CD9"
+			optional: true
+			rewards: [{
+				id: "23F29CA0B4D6124B"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "minecraft:monument"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "52F847E599D0A8DD"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			title: "海底遗迹（远古守卫者）"
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			id: "139E0CFA96ABBEAF"
+			optional: true
+			rewards: [{
+				id: "51B172BFD8746B94"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "eeeabsmobs:coreforge_ruins"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "36133DF9C962703B"
+				item: "eeeabsmobs:coreforge_ruins_eye"
+				type: "item"
+			}]
+			title: "机核哨站（界域戍卫）"
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: false
+			description: [
+				"    使用对应的物品可兑换折跃珍珠，右键使用，等待片刻，可直接传送至对应Boss的结构！"
+				"    注意：只能兑换一次，弄丢后需要使用兑换物合成获取（不败黑盾和无名守卫者除外）。"
+				"    传送到对应结构附近，可能存在高度、地形上的偏差，请带上挖掘工具！"
+				"    在讨伐之前请做好充足的准备！"
+			]
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "simplyswords:runic_grimoire"
+				}
+			}
+			id: "1DB867131D1054C0"
+			shape: "gear"
+			tasks: [{
+				id: "237F11D1EA0B53AB"
+				type: "checkmark"
+			}]
+			title: "Boss电话本"
+			x: 16.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			icon: "minecraft:netherite_ingot"
+			id: "160954D2010D4539"
+			optional: true
+			rewards: [{
+				id: "6F9F282556D0E3A1"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legionary:bastion_arena"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "5F4EF483D8258ECC"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			title: "堡垒竞技场（不败黑盾）"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			icon: "legendary_monsters:eye_of_annihilation"
+			id: "29D5CD568D013FBF"
+			optional: true
+			rewards: [{
+				id: "2732FFC3F4DF08F1"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "legendary_monsters:space_station"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "09E4068A6070A390"
+				item: "legendary_monsters:eye_of_annihilation"
+				type: "item"
+			}]
+			title: "湮灭空间站（湮灭构造体）"
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			icon: "minecraft:soul_lantern"
+			id: "5B60D919693378F7"
+			optional: true
+			rewards: [{
+				id: "5A421EC15FCB9D44"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "irons_spellbooks:catacombs"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "4CE00AC62005D3AC"
+				item: "minecraft:soul_lantern"
+				type: "item"
+			}]
+			title: "地下墓穴（死者之王）"
+			x: 21.0d
+			y: 3.0d
+		}
+		{
+			icon: "irons_spellbooks:cinderous_soulcaller"
+			id: "2E568FD900C03CFB"
+			optional: true
+			rewards: [{
+				id: "3D2A7B7693E4E178"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "irons_spellbooks:citadel"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "6D7692F04C5F3E83"
+				item: "irons_spellbooks:cinder_essence"
+				type: "item"
+			}]
+			title: "城堡（提洛斯回响·原初受火者）"
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			icon: "galosphere:pink_salt_shard"
+			id: "40425A50B66D2E1E"
+			optional: true
+			rewards: [{
+				id: "3D0E3DA9002B4046"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "galosphere:pink_salt_shrine"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "5262BB2EA2C635B7"
+				item: "galosphere:pink_salt_shard"
+				type: "item"
+			}]
+			title: "粉盐圣殿（狂暴盐尸）"
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			icon: "irons_spellbooks:icy_fang"
+			id: "1B91BEBFB4771721"
+			optional: true
+			rewards: [{
+				id: "63E23971B21FDAA2"
+				item: {
+					Count: 1
+					id: "cflt:warp_pearl"
+					tag: {
+						CFLTWarpPearlStructure: "irons_spellbooks:ice_spider_den"
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				consume_items: true
+				id: "48A06C57DA9E3AFC"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			title: "冰霜蜘蛛巢穴（冰霜蜘蛛）"
+			x: 15.0d
+			y: 2.0d
+		}
+	]
+	title: "Boss电话本"
+}

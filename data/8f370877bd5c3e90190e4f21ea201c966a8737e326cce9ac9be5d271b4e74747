@@ -1,0 +1,7 @@
+[Unit]
+Description=FoodTrip restart Beijing
+[Timer]
+OnCalendar=*-*-* 04:50:00 Asia/Shanghai
+AccuracySec=1s
+[Install]
+WantedBy=timers.target

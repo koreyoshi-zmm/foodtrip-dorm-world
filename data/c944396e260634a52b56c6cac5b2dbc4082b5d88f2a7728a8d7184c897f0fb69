@@ -1,0 +1,10 @@
+#The recipe book: the tab each station's book opens on, its size and place; written by the game.
+#Mon Dec 21 00:16:10 CST 2026
+KegBook.recent=cosmopolitan\:brewinandchewin/fermenting/wildberry_punch
+alchemist_pot.recent=caves_delight\:cooking/meth,cosmopolitan\:farmersdelight/cooking/abc_soup,undergardendelight\:cooking/slop_bowl
+book.size=1.0
+book.x=-0.21280746
+book.y=-0.5935855
+handson_delight\:cutting_board=knife
+handson_delight\:youkai_board.recent=youkaisfeasts\:raw_kaguya_hime
+youkai_tank.recent=youkaisfeasts\:kjs/8rbzui0qjk3m0khv0izus6dha,youkaisfeasts\:red_wine,youkaisfeasts\:mead

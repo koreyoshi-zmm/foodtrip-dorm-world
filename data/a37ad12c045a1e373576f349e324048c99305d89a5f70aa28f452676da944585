@@ -1,0 +1,23 @@
+{
+  "item.alexs_caves_spellbooks.dread_robes_boots": "恐惧靴子",
+  "item.alexs_caves_spellbooks.dread_robes_leggings": "恐惧护腿",
+  "item.alexs_caves_spellbooks.dread_robes_chestplate": "恐惧胸甲",
+  "item.alexs_caves_spellbooks.dread_robes_helmet": "恐惧兜帽",
+  "item.alexs_caves_spellbooks.primordial_mage_leggings": "原始法师长袍",
+  "item.alexs_caves_spellbooks.primordial_mage_chestplate": "原始法师胸甲",
+  "item.alexs_caves_spellbooks.primordial_mage_helmet": "原始法师头盔",
+  "item.alexs_caves_spellbooks.vallumraptor_hide": "阔鼻迅猛龙皮",
+  "item.alexs_caves_spellbooks.elder_vallumraptor_hide": "长老阔鼻迅猛龙皮",
+  "spell.alexs_caves_spellbooks.summon_vesper": "召唤夜行蝠",
+  "spell.alexs_caves_spellbooks.summon_grottoceratops": "召唤洞穴角龙",
+  "spell.alexs_caves_spellbooks.aspect_of_tremorsaurus": "撼地龙之相",
+  "spell.alexs_caves_spellbooks.summon_vesper.guide": "召唤一只夜行蝠为你作战。夜行蝠会主动攻击附近的敌人，可再次施法追加召唤。",
+  "spell.alexs_caves_spellbooks.summon_grottoceratops.guide": "召唤一只洞穴角龙为你冲锋陷阵，冲撞并击退沿途的敌人。",
+  "spell.alexs_caves_spellbooks.aspect_of_tremorsaurus.guide": "获得撼地龙之怒效果，并震慑周围的生物，使其短时间内不敢靠近。",
+  "item.alexs_caves_spellbooks.dinosaurium": "恐龙图鉴",
+  "creativetab.alexs_caves_spellbooks_tab": "Alex 的洞穴 - 法术书",
+  "entity.alexs_caves_spellbooks.summoned_vesper": "召唤出的夜行蝠",
+  "entity.alexs_caves_spellbooks.summoned_grottoceratops": "召唤出的洞穴角龙",
+  "advancements.alexs_caves_spellbooks.dinosaurium.title": "恐龙图鉴",
+  "advancements.alexs_caves_spellbooks.dinosaurium.description": "获得一本古老的恐龙图鉴。"
+}

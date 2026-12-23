@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "dragonloot:dragon_scale"
+  },
+  "base": {
+    "item": "composite_material:obsidian_sword"
+  },
+  "result": {
+    "item": "composite_material:obsidian_sword_reinforced"
+  },
+  "template": {
+    "item": "composite_material:evolutium_smithing_template"
+  }
+}

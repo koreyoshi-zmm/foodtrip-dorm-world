@@ -1,0 +1,144 @@
+#version 330
+
+// ============ 可调参数（The Sift 金色星空版：橙金 + 橙黄 + 暖香槟，深蓝夜空） ============
+#define parallaxIntensity 5.0                // 滚动时各层视差强度（越大纵深越明显）
+
+#define BASE_COLOR  vec4(0.06, 0.05, 0.11, 1.0) // 深邃夜空底色（微暖）
+#define NEBULA_PINK vec3(1.00, 0.52, 0.10)        // 橙金（星云 A）
+#define NEBULA_CYAN vec3(0.98, 0.66, 0.18)        // 橙黄（星云 B）
+#define NEBULA_AZURE vec3(0.90, 0.68, 0.30)       // 暖橙香槟（星云 C）
+#define NEBULA_GLOW 1.0                           // 星云混合强度（金色星云完整呈现）
+
+#define STAR_TINT     vec3(1.00, 0.86, 0.55)  // 橙金星点
+#define STAR_SIZE_MAX 4.0                     // 最大星点尺寸（越大越醒目）
+#define STAR_STEP     0.4                     // 星点层递减步长（越小层越多→越密集）
+
+#define BRIGHTNESS    1.0                     // 整体亮度增益（深底不上调不压暗）
+// ======================================================================================
+
+uniform mat4 ModelViewMat;
+uniform mat4 ProjMat;
+uniform vec2 size;
+uniform vec2 scrollOffset;
+uniform vec2 scrollSize;
+uniform float time;
+uniform float zoom;
+
+in vec2 texCoord0;
+out vec4 fragColor;
+
+// --- 噪声 / hash（程序化随机） ---
+uint hash(uint x) {
+    x += (x << 10u);
+    x ^= (x >> 6u);
+    x += (x << 3u);
+    x ^= (x >> 11u);
+    x += (x << 15u);
+    return x;
+}
+uint hash(uvec2 v) { return hash(v.x ^ hash(v.y)); }
+
+float floatConstruct(uint m) {
+    const uint ieeeMantissa = 0x007FFFFFu;
+    const uint ieeeOne = 0x3F800000u;
+    m &= ieeeMantissa;
+    m |= ieeeOne;
+    return uintBitsToFloat(m) - 1.0;
+}
+
+float random(vec2 v) { return floatConstruct(hash(floatBitsToUint(v))); }
+
+vec2 random2(vec2 v) {
+    return vec2(
+        floatConstruct(hash(floatBitsToUint(v))),
+        floatConstruct(hash(floatBitsToUint(v * 2.0)))
+    ) * 2.0 - 1.0;
+}
+
+float noise(vec2 st) {
+    vec2 i = floor(st);
+    vec2 f = fract(st);
+    vec2 u = f * f * (3.0 - 2.0 * f);
+    return mix(
+        mix(dot(random2(i + vec2(0.0, 0.0)), f - vec2(0.0, 0.0)),
+            dot(random2(i + vec2(1.0, 0.0)), f - vec2(1.0, 0.0)), u.x),
+        mix(dot(random2(i + vec2(0.0, 1.0)), f - vec2(0.0, 1.0)),
+            dot(random2(i + vec2(1.0, 1.0)), f - vec2(1.0, 1.0)), u.x),
+        u.y
+    ) * 0.40 + 0.02;
+}
+
+// fbm 累积噪声，用于星云
+float clouds(vec2 uv) {
+    vec2 pos = vec2(2.0 * uv);
+    return (
+        noise(pos) +
+        0.5 * noise(pos * 2.0) +
+        0.25 * noise(pos * 4.0) +
+        0.125 * noise(pos * 8.0)
+    ) / 1.875;
+}
+
+void main() {
+    // --- 1. 坐标 & 缩放（窗口视角，通常不改） ---
+    vec2 fragCoord = texCoord0 * size;
+    vec2 center = size / 2.0;
+    float scale = zoom / 16.0;
+    vec2 relative = fragCoord - center;
+    relative /= scale;
+    vec2 zoomed_frag = relative + center;
+    vec2 base_uv = zoomed_frag / size;
+    float aspect = size.x / size.y;
+    base_uv.x *= aspect;
+    vec2 zoomed_uv = base_uv;
+
+    // --- 2. 滚动位置（视差用） ---
+    vec2 scrollPos = vec2(0.0);
+    if (scrollSize.x > 0.0) scrollPos.x = scrollOffset.x / scrollSize.x;
+    if (scrollSize.y > 0.0) scrollPos.y = scrollOffset.y / scrollSize.y;
+
+    // --- 3. 底色（深蓝夜空） ---
+    fragColor = BASE_COLOR;
+
+    // --- 4. 金色星云（琥珀金、金黄、香槟金 各自成块，逐色 mix） ---
+    vec2 clouds_uv = zoomed_uv + (scrollPos * 0.01 * parallaxIntensity) / scale;
+    float fieldPink = clouds(clouds_uv);
+    float fieldCyan = clouds(clouds_uv * 0.62 + vec2(23.5, 11.8));
+    float fieldAzure = clouds(clouds_uv * 0.46 + vec2(7.3, 31.5));
+    float pinkMask = smoothstep(0.04, 0.16, fieldPink);
+    float cyanMask = smoothstep(0.04, 0.16, fieldCyan);
+    float azureMask = smoothstep(0.04, 0.16, fieldAzure);
+    vec3 col = fragColor.rgb;
+    col = mix(col, NEBULA_PINK,  pinkMask  * NEBULA_GLOW);
+    col = mix(col, NEBULA_CYAN,  cyanMask  * NEBULA_GLOW);
+    col = mix(col, NEBULA_AZURE, azureMask * NEBULA_GLOW);
+    fragColor.rgb = col;
+
+    // --- 5. 程序化星点（多层视差：近大远小、近快远慢） ---
+    vec4 stars = vec4(0.0);
+    for (float starsize = STAR_SIZE_MAX; starsize > 0.0; starsize -= STAR_STEP) {
+        float cellsize = starsize * 100.0;
+        float ratio = starsize / cellsize;
+        float c1 = random(vec2(starsize)) * 500.0;
+        float c2 = 50.0 * starsize;
+        vec2 coord = zoomed_frag + vec2(c1, c1) + (scrollPos * vec2(c2, c2) * parallaxIntensity) / scale;
+        vec2 luv = mod(coord, cellsize) / cellsize;
+        vec2 cell = floor(coord / cellsize);
+        float r1 = random(cell + vec2(1.0));
+        float r2 = random(cell);
+        vec2 col = luv - clamp(vec2(r1, r2), ratio, 1.0 - ratio);
+        col /= ratio * 0.7;
+        float lensq = dot(col, col);
+        float core = exp(-lensq);
+        float glow2 = 1.0 / (1.0 + lensq);
+        float intensity = core + 0.3 * glow2;
+        stars += vec4(STAR_TINT * intensity, 1.0);
+    }
+    fragColor += stars;
+
+    // --- 6. 整体亮度微调 ---
+    fragColor.rgb *= BRIGHTNESS;
+
+    // 使用 time，避免 uniform 被 GLSL 优化移除而破坏渲染
+    fragColor.rgb *= 1.0 + 0.0001 * sin(time);
+}

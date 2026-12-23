@@ -1,0 +1,21 @@
+
+[SMP]
+	#Allow Nuke Shot and Stab Shot to destroy blocks. Damage and visuals remain when disabled.
+	orbitalTntBlockDestruction = true
+	#Allow blue wither skulls, including summoned withers, to destroy blocks.
+	blueSkullBlockDestruction = true
+	#Wolves, wardens and withers vanish after summonLifetimeSeconds. OFF keeps them until death when ISS Summon Logic is OFF.
+	#ISS Summon Logic ON always uses native timed summon groups and recast control.
+	summonsFadeAway = true
+	#Range: 10 ~ 86400
+	summonLifetimeSeconds = 180
+	#Combined loaded SMP wolves, wardens and withers per owner, across dimensions. New casts retire oldest orbital summons at this limit.
+	#Range: 1 ~ 1024
+	maxSummonsPerPlayer = 128
+	#Maximum simultaneous SMP cannon projectiles per dimension. Cast fails rather than silently truncating a shot.
+	#Range: 661 ~ 16384
+	maxActiveOrdnance = 2048
+	#Explosion budget for falling TNT/skulls per dimension per tick. Excess impacts wait briefly rather than spiking one tick. Stab Shot remains instantaneous.
+	#Range: 1 ~ 512
+	maxImpactExplosionsPerTick = 48
+

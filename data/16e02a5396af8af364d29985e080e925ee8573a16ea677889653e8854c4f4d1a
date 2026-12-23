@@ -1,0 +1,97 @@
+
+#| Gels | 凝胶 |
+[gel]
+	#| Buff duration in ticks | 增益持续时间（tick） |
+	#Range: 1 ~ 72000
+	duration_ticks = 1200
+
+	#| Crimson | 赤红 |
+	[gel.red]
+		#| Max attack stacks | 攻击叠层上限 |
+		#Range: 1 ~ 50
+		stack_max = 5
+		#| Attack bonus per stack | 每层攻击加成 |
+		#Range: 0.0 ~ 10.0
+		stack_bonus = 0.2
+		#| Stack duration in ticks | 叠层持续时间（tick） |
+		#Range: 1 ~ 72000
+		stack_ticks = 300
+
+	#| Verdant | 翠绿 |
+	[gel.green]
+		#| Max health cap | 生命上限 |
+		#Range: 0 ~ 10000
+		bonus_cap = 237
+		#| Heal interval in ticks | 回血间隔（tick） |
+		#Range: 1 ~ 1200
+		regen_ticks = 40
+		#| Health restored per interval | 每次恢复生命 |
+		#Range: 0.0 ~ 100.0
+		heal = 1.0
+
+	#| Abyssal | 暗渊 |
+	[gel.black]
+		#| Light level threshold | 光照阈值 |
+		#Range: 0 ~ 15
+		dark_level = 5
+		#| Damage multiplier in the dark | 黑暗中的伤害倍率 |
+		#Range: 1.0 ~ 10.0
+		dark_multiplier = 2.0
+		#| Shield layers | 护盾层数上限 |
+		#Range: 1 ~ 20
+		shield_max = 3
+		#| Armor stripped per hit | 每次剥离护甲比例 |
+		#Range: 0.0 ~ 1.0
+		armor_strip = 0.1
+
+	#| Sakura | 绯樱 |
+	[gel.pink]
+		#| Dodge chance | 闪避概率 |
+		#Range: 0.0 ~ 1.0
+		dodge_chance = 0.4
+		#| Invisibility after the totem | 图腾触发后隐身时长 |
+		#Range: 1 ~ 72000
+		invisible_ticks = 100
+		#| Minimum remaining duration after the totem | 图腾触发后最短剩余时间 |
+		#Range: 0 ~ 72000
+		min_ticks = 200
+
+	#| Azure | 蔚蓝 |
+	[gel.blue]
+		#| Field radius | 力场半径 |
+		#Range: 1.0 ~ 32.0
+		radius = 5.0
+		#| Freeze chance | 冻结概率 |
+		#Range: 0.0 ~ 1.0
+		freeze_chance = 0.3
+		#| Lightning cooldown in ticks | 落雷冷却（tick） |
+		#Range: 1 ~ 2400
+		lightning_cooldown = 20
+
+	#| Void | 虚空 |
+	[gel.purple]
+		#| Extra attack range | 攻击距离加成 |
+		#Range: 0.0 ~ 10.0
+		reach = 3.0
+		#| Fall/drown/void damage reduction | 摔落/窒息/虚空伤害减免 |
+		#Range: 0.0 ~ 1.0
+		reduction = 0.4
+		#| Damage bonus against endermen | 对末影人伤害加成 |
+		#Range: 0.0 ~ 10.0
+		enderman_bonus = 0.3
+
+	#| Cerulean | 苍青 |
+	[gel.cyan]
+		#| Attack speed bonus | 攻速加成 |
+		#Range: 0.0 ~ 10.0
+		attack_speed = 0.5
+		#| Speed gained per 5 blocks | 每 5 格移速加成 |
+		#Range: 0.0 ~ 1.0
+		speed_step = 0.02
+		#| Speed cap | 移速上限 |
+		#Range: 0.0 ~ 10.0
+		speed_cap = 1.0
+		#| Out of combat reset in ticks | 脱战重置时间（tick） |
+		#Range: 1 ~ 24000
+		reset_ticks = 600
+

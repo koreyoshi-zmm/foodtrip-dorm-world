@@ -1,0 +1,20 @@
+{
+    "type": "farmers_spell:alchemist_cooking",
+    "ingredients": [
+        {
+            "item": "dragonloot:dragon_scale"
+        },
+        {
+            "item": "dragonloot:dragon_scale"
+        },
+        {
+            "tag": "forge:storage_blocks/onion"
+        }
+    ],
+    "result": {
+        "item": "farmers_spell:dragonskin_aspic",
+        "count": 1
+    },
+    "experience": 1.0,
+    "cookingtime": 200
+}

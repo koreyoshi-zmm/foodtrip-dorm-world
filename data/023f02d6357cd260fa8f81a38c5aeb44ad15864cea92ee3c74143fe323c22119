@@ -1,0 +1,574 @@
+// 结构分布总控（Structure Layout Guard）
+// 解决：1) 部分结构集间距过大导致稀疏；2) 不同模组结构集互相重叠；3) 同集结构扎堆。
+// 原则：spacing 控制密度（每 spacing×spacing 区块一次尝试），separation 只约束同一结构集内的最小间距，
+//       因此提高 separation 不会减少结构数量，只会让分布更均匀、更接近格子状。
+// 跨模组重叠用 cataclysm:cataclysm_random_spread 的 super_exclusion_zone + 结构集标签处理。
+// 关键：1.20.1 原版 exclusion_zone.other_set 是单个 Holder<StructureSet>（RegistryFileCodec），
+// 写 "#标签" 会让整个结构集解析失败并被丢弃（等于没改）；只有 cataclysm 的
+// super_exclusion_zone 是 HolderSet，原生支持 "#标签"。排斥关系必须是有向无环图，
+// 且任何结构集都不能避让自己所在的标签（否则会把自己排除掉，永不生成）。
+// 注意：只影响新生成区块；已有存档中的已生成结构不会回溯修改。
+
+ServerEvents.highPriorityData(event => {
+  // ---- 结构集分组标签（供 exclusion_zone 引用） ----
+  event.add('structure_layout:tags/worldgen/structure_set/cataclysm_big.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:acropolis", "cataclysm:sunken_city", "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/da_and_cataclysm.json', JSON.stringify({
+    replace: false,
+    values: ["dungeons_arise:major_structures", "cataclysm:acropolis", "cataclysm:sunken_city", "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  }))
+  // Cataclysm 五座 Boss 结构：原版 exclusion 检查没有递归保护，avoid 关系必须严格有向无环。
+  // 按总序单向排列：acropolis > sunken_city > ancient_factory > cursed_pyramid > frosted_prison，
+  // 每座只避开排名更低的（与 mod 自带 avoid 标签取并集后依然无环）。
+  event.add('cataclysm:tags/worldgen/structure_set/acropolis_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:sunken_city", "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  }))
+  event.add('cataclysm:tags/worldgen/structure_set/sunken_city_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  }))
+  event.add('cataclysm:tags/worldgen/structure_set/cursed_pyramid_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:frosted_prison"]
+  }))
+  event.add('cataclysm:tags/worldgen/structure_set/frosted_prison_avoid.json', JSON.stringify({
+    replace: false,
+    values: []
+  }))
+  // ancient_factory 使用原版 random_spread，只能引用 exclusion_zone；只避开排名更低的两座。
+  event.add('structure_layout:tags/worldgen/structure_set/ancient_factory_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  }))
+  // Cataclysm 小型废墟不要挤进 Boss 结构或其它大型结构。
+  event.add('cataclysm:tags/worldgen/structure_set/abandoned_structures_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["#structure_layout:da_and_cataclysm"]
+  }))
+  event.add('cataclysm:tags/worldgen/structure_set/desert_structures_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["#structure_layout:da_and_cataclysm"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/dungeons_arise.json', JSON.stringify({
+    replace: false,
+    values: ["dungeons_arise:major_structures"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/ghost_ships_tier1.json', JSON.stringify({
+    replace: false,
+    values: ["more_critters:ghost_ship_small"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/ghost_ships_tier2.json', JSON.stringify({
+    replace: false,
+    values: ["more_critters:ghost_ship_small", "more_critters:ghost_ship_medium"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/ghost_ships_tier3.json', JSON.stringify({
+    replace: false,
+    values: ["more_critters:ghost_ship_small", "more_critters:ghost_ship_medium", "more_critters:ghost_ship_large"]
+  }))
+  event.add('structure_layout:tags/worldgen/structure_set/irons_big.json', JSON.stringify({
+    replace: false,
+    values: ["irons_spellbooks:evoker_fort", "irons_spellbooks:catacombs", "irons_spellbooks:pyromancer_tower", "irons_spellbooks:ice_spider_den", "irons_spellbooks:impaled_icebreaker"]
+  }))
+  // 万法皆通全部主世界结构（含 mountain_tower / mangrove_hut），供 SMC 等小型结构集整体避让。
+  // 另含 darkermagic:old_mage_house：该结构体积大，曾与 smc:creeper_statue 等同格重叠，让 SMC 一并避让。
+  event.add('structure_layout:tags/worldgen/structure_set/irons_overworld.json', JSON.stringify({
+    replace: false,
+    values: ["irons_spellbooks:evoker_fort", "irons_spellbooks:catacombs", "irons_spellbooks:pyromancer_tower", "irons_spellbooks:ice_spider_den", "irons_spellbooks:impaled_icebreaker", "irons_spellbooks:mountain_tower", "irons_spellbooks:mangrove_hut", "darkermagic:old_mage_house"]
+  }))
+  // 大型地标集合（mega）：Cataclysm 五座 Boss、地牢升格 major、万法皆通大件。
+  // 只能由“非 mega 成员”整体避让，否则标签里的成员会把自己排除掉、永不生成。
+  const megaIds = ["dungeons_arise:major_structures", "irons_spellbooks:evoker_fort", "irons_spellbooks:catacombs", "irons_spellbooks:ice_spider_den", "irons_spellbooks:impaled_icebreaker", "irons_spellbooks:pyromancer_tower", "cataclysm:acropolis", "cataclysm:sunken_city", "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison"]
+  event.add('structure_layout:tags/worldgen/structure_set/mega.json', JSON.stringify({replace: false, values: megaIds}))
+  // Meadow 结构（meadow 群系专属）同时避开大型地标与 Dungeons Arise 中型结构集：
+  // bathhouse / coliseum / wishing_well / illager_campsite 等也在 minecraft:meadow 生成，
+  // 但 mega 只含 major_structures、不含 minor_structures，此前无排斥关系导致重叠。
+  // 不能把 minor_structures 并进 mega（minor 自身避让 mega，会自排除永不生成），故单独建标签。
+  event.add('structure_layout:tags/worldgen/structure_set/meadow_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["#structure_layout:mega", "dungeons_arise:minor_structures"]
+  }))
+  // Terramity 结构需要与村庄、地标、legendary_monsters 主世界结构错开。
+  // 标签内不能含 terramity 自身（否则自排除）；terramity 之间的间距靠 spacing/separation 控制。
+  event.add('structure_layout:tags/worldgen/structure_set/terramity_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["minecraft:villages", "minecraft:pillager_outposts", "dungeons_arise:major_structures", "dungeons_arise:minor_structures", "cataclysm:acropolis", "cataclysm:sunken_city", "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:abandoned_structures", "cataclysm:desert_structures", "irons_spellbooks:catacombs", "irons_spellbooks:evoker_fort", "irons_spellbooks:ice_spider_den", "irons_spellbooks:impaled_icebreaker", "irons_spellbooks:pyromancer_tower", "irons_spellbooks:citadel", "legendary_monsters:mossy_temple", "legendary_monsters:frostbitten_temple", "legendary_monsters:ancient_stronghold", "legendary_monsters:ruined_pyramid", "legendary_monsters:cloudy_temple", "legendary_monsters:collapsed_kingdom"]
+  }))
+  // spawn 群岛：既要避开大型地标，也要避开沉船/海底遗迹/海灵物语/幽灵船/试炼尖塔等海洋结构。
+  // 用嵌套标签合并，避免结构集之间产生自排除或环。
+  event.add('structure_layout:tags/worldgen/structure_set/island_avoid_all.json', JSON.stringify({
+    replace: false,
+    values: ["#structure_layout:mega", "#spawn:island_avoid"]
+  }))
+  // 下界巨化石需要同时避开 sanctum 与原版下界要塞/堡垒，用结构集标签合并两个排除目标
+  event.add('structure_layout:tags/worldgen/structure_set/nether_fossil_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["netherexp:sanctum", "minecraft:nether_complexes"]
+  }))
+  // 下界 Cataclysm 两座大结构（burning_arena / soul_black_smith）体积大、网格独立；
+  // Legendary Monsters 的下界结构（lava_eater_spawn / soul_fortress_remains /
+  // skeletosaurus_nest / warped_fungussus_nest）需要避开它们。单向排斥，无环。
+  event.add('structure_layout:tags/worldgen/structure_set/nether_big_avoid.json', JSON.stringify({
+    replace: false,
+    values: ["cataclysm:burning_arena", "cataclysm:soul_black_smith"]
+  }))
+
+  // ---- 万法皆通：星落之庭固定生成在出生点 7~10 区块 ----
+  // 原版数值 min=200 / max=500（约 12~31 区块），这里改为 112~160 格（7~10 区块）。
+  // 该结构自带“全存档只生成一次”的闸门，所以 spacing=1/separation=0 只是把每个区块都
+  // 作为候选，让首个进入 112~160 环带的区块必定生成（区块由近及远加载）。
+  event.add('touhou_little_maid_spell:worldgen/structure/starfall_garden.json', JSON.stringify({
+    type: 'touhou_little_maid_spell:starfall_garden',
+    start_pool: 'touhou_little_maid_spell:starfall_garden_start_pool',
+    max_distance_from_center: 256,
+    size: 10,
+    min_spawn_distance: 112,
+    max_spawn_distance: 160,
+    height_offset: 72,
+    retrofit_on_load: true,
+    retrofit_place_in_explored: true,
+    biomes: '#touhou_little_maid_spell:has_structure/starfall_garden',
+    spawn_overrides: {},
+    step: 'surface_structures',
+    terrain_adaptation: 'none'
+  }))
+  event.add('touhou_little_maid_spell:worldgen/structure_set/starfall_garden_set.json', JSON.stringify({
+    structures: [{ structure: 'touhou_little_maid_spell:starfall_garden', weight: 1 }],
+    placement: { type: 'minecraft:random_spread', spacing: 1, separation: 0, salt: 20130426 }
+  }))
+
+  // ---- 冷岛/潮池：岛屿区块群系必须与宿主群系完全一致 ----
+  // spawn 的 BiomeSetterProcessor 会把每块结构 piece 覆盖的整区块列群系强制写成 island_biome。
+  // 这两个结构只在 minecraft:deep_cold_ocean 生成（WWOO 该群系 temperature=0.5，
+  // 且带 freeze_top_layer），而原值 island_biome 是 temperature=0.8 的
+  // spawn:cold_island / spawn:tide_pool；一旦写入的群系温度与宿主不同，
+  // 冰面/海面上就会出现一格格不结冰、不积雪的方块，即“田字格”。
+  // 把 island_biome 改成与宿主相同的 deep_cold_ocean 后，写群系不产生任何差异。
+  event.add('spawn:worldgen/structure/cold_island.json', JSON.stringify({
+    type: 'spawn:cold_island',
+    island_biome: 'minecraft:deep_cold_ocean',
+    biomes: 'minecraft:deep_cold_ocean',
+    step: 'surface_structures',
+    dimension: 'minecraft:overworld',
+    spawn_overrides: {},
+    terrain_adaptation: 'none'
+  }))
+  event.add('spawn:worldgen/structure/tide_pool.json', JSON.stringify({
+    type: 'spawn:tide_pool',
+    island_biome: 'minecraft:deep_cold_ocean',
+    biomes: 'minecraft:deep_cold_ocean',
+    step: 'surface_structures',
+    dimension: 'minecraft:overworld',
+    spawn_overrides: {},
+    terrain_adaptation: 'none'
+  }))
+
+  // ---- 大群系点缀：大型陆地群系内补充少量可见小结构（trek 小岩石/平原点缀，spacing 32） ----
+  event.add('structure_layout:tags/worldgen/biome/backstop_surface.json', JSON.stringify({
+    replace: false,
+    values: ["ars_nouveau:archwood_forest", "atmospheric:aspen_parkland", "atmospheric:dunes", "atmospheric:flourishing_dunes", "atmospheric:grimwoods", "atmospheric:kousa_jungle", "atmospheric:laurel_forest", "atmospheric:petrified_dunes", "atmospheric:rainforest", "atmospheric:rainforest_basin", "atmospheric:rocky_dunes", "atmospheric:scrubland", "atmospheric:snowy_scrubland", "atmospheric:sparse_rainforest", "atmospheric:sparse_rainforest_basin", "atmospheric:spiny_thicket", "autumnity:maple_forest", "autumnity:pumpkin_fields", "biomeswevegone:allium_shrubland", "biomeswevegone:amaranth_grassland", "biomeswevegone:araucaria_savanna", "biomeswevegone:aspen_boreal", "biomeswevegone:atacama_outback", "biomeswevegone:baobab_savanna", "biomeswevegone:basalt_barrera", "biomeswevegone:bayou", "biomeswevegone:black_forest", "biomeswevegone:canadian_shield", "biomeswevegone:cika_woods", "biomeswevegone:coconino_meadow", "biomeswevegone:coniferous_forest", "biomeswevegone:crag_gardens", "biomeswevegone:crimson_tundra", "biomeswevegone:cypress_swamplands", "biomeswevegone:cypress_wetlands", "biomeswevegone:dacite_ridges", "biomeswevegone:dacite_shore", "biomeswevegone:ebony_woods", "biomeswevegone:enchanted_tangle", "biomeswevegone:eroded_borealis", "biomeswevegone:firecracker_chaparral", "biomeswevegone:forgotten_forest", "biomeswevegone:fragment_jungle", "biomeswevegone:frosted_coniferous_forest", "biomeswevegone:frosted_taiga", "biomeswevegone:howling_peaks", "biomeswevegone:ironwood_gour", "biomeswevegone:jacaranda_jungle", "biomeswevegone:maple_taiga", "biomeswevegone:mojave_desert", "biomeswevegone:orchard", "biomeswevegone:overgrowth_woodlands", "biomeswevegone:prairie", "biomeswevegone:pumpkin_valley", "biomeswevegone:rainbow_beach", "biomeswevegone:red_rock_peaks", "biomeswevegone:red_rock_valley", "biomeswevegone:redwood_thicket", "biomeswevegone:rose_fields", "biomeswevegone:rugged_badlands", "biomeswevegone:sakura_grove", "biomeswevegone:shattered_glacier", "biomeswevegone:sierra_badlands", "biomeswevegone:skyris_vale", "biomeswevegone:temperate_grove", "biomeswevegone:tropical_rainforest", "biomeswevegone:weeping_witch_forest", "biomeswevegone:white_mangrove_marshes", "biomeswevegone:windswept_desert", "biomeswevegone:zelkova_forest", "minecraft:badlands", "minecraft:bamboo_jungle", "minecraft:beach", "minecraft:birch_forest", "minecraft:cherry_grove", "minecraft:dark_forest", "minecraft:desert", "minecraft:eroded_badlands", "minecraft:flower_forest", "minecraft:forest", "minecraft:frozen_peaks", "minecraft:grove", "minecraft:ice_spikes", "minecraft:jagged_peaks", "minecraft:jungle", "minecraft:mangrove_swamp", "minecraft:meadow", "minecraft:mushroom_fields", "minecraft:old_growth_birch_forest", "minecraft:old_growth_pine_taiga", "minecraft:old_growth_spruce_taiga", "minecraft:plains", "minecraft:river", "minecraft:savanna", "minecraft:savanna_plateau", "minecraft:snowy_beach", "minecraft:snowy_plains", "minecraft:snowy_slopes", "minecraft:snowy_taiga", "minecraft:sparse_jungle", "minecraft:stony_peaks", "minecraft:stony_shore", "minecraft:sunflower_plains", "minecraft:swamp", "minecraft:taiga", "minecraft:windswept_forest", "minecraft:windswept_gravelly_hills", "minecraft:windswept_hills", "minecraft:windswept_savanna", "minecraft:wooded_badlands", "natures_spirit:alpine_clearings", "natures_spirit:alpine_highlands", "natures_spirit:arid_highlands", "natures_spirit:arid_savanna", "natures_spirit:aspen_forest", "natures_spirit:bamboo_wetlands", "natures_spirit:blooming_dunes", "natures_spirit:blooming_highlands", "natures_spirit:blooming_sugi_forest", "natures_spirit:boreal_taiga", "natures_spirit:carnation_fields", "natures_spirit:cedar_thicket", "natures_spirit:chaparral", "natures_spirit:coniferous_covert", "natures_spirit:cypress_fields", "natures_spirit:drylands", "natures_spirit:dusty_slopes", "natures_spirit:fir_forest", "natures_spirit:floral_ridges", "natures_spirit:flowering_shrubland", "natures_spirit:golden_wilds", "natures_spirit:heather_fields", "natures_spirit:lavender_fields", "natures_spirit:lively_dunes", "natures_spirit:maple_woodlands", "natures_spirit:marigold_meadows", "natures_spirit:marsh", "natures_spirit:oak_savanna", "natures_spirit:prairie", "natures_spirit:red_peaks", "natures_spirit:redwood_forest", "natures_spirit:scorched_dunes", "natures_spirit:shrubby_highlands", "natures_spirit:shrubland", "natures_spirit:sleeted_slopes", "natures_spirit:snowcapped_red_peaks", "natures_spirit:snowy_fir_forest", "natures_spirit:sparse_tropical_woods", "natures_spirit:stratified_desert", "natures_spirit:sugi_forest", "natures_spirit:tropical_basin", "natures_spirit:tropical_shores", "natures_spirit:tropical_woods", "natures_spirit:tundra", "natures_spirit:white_cliffs", "natures_spirit:windswept_sugi_forest", "natures_spirit:wisteria_forest", "natures_spirit:wooded_drylands", "natures_spirit:woody_highlands", "natures_spirit:xeric_plains", "neapolitan:strawberry_fields", "regions_unexplored:alpha_grove", "regions_unexplored:arid_mountains", "regions_unexplored:ashen_woodland", "regions_unexplored:autumnal_maple_forest", "regions_unexplored:bamboo_forest", "regions_unexplored:baobab_savanna", "regions_unexplored:barley_fields", "regions_unexplored:bayou", "regions_unexplored:blackwood_taiga", "regions_unexplored:boreal_taiga", "regions_unexplored:chalk_cliffs", "regions_unexplored:clover_plains", "regions_unexplored:cold_boreal_taiga", "regions_unexplored:cold_deciduous_forest", "regions_unexplored:cold_river", "regions_unexplored:deciduous_forest", "regions_unexplored:dry_bushland", "regions_unexplored:eucalyptus_forest", "regions_unexplored:fen", "regions_unexplored:flower_fields", "regions_unexplored:frozen_pine_taiga", "regions_unexplored:frozen_tundra", "regions_unexplored:fungal_fen", "regions_unexplored:golden_boreal_taiga", "regions_unexplored:grassland", "regions_unexplored:grassy_beach", "regions_unexplored:gravel_beach", "regions_unexplored:highland_fields", "regions_unexplored:icy_heights", "regions_unexplored:joshua_desert", "regions_unexplored:magnolia_woodland", "regions_unexplored:maple_forest", "regions_unexplored:marsh", "regions_unexplored:mauve_hills", "regions_unexplored:mountains", "regions_unexplored:muddy_river", "regions_unexplored:old_growth_bayou", "regions_unexplored:orchard", "regions_unexplored:outback", "regions_unexplored:pine_slopes", "regions_unexplored:pine_taiga", "regions_unexplored:poppy_fields", "regions_unexplored:prairie", "regions_unexplored:pumpkin_fields", "regions_unexplored:rainforest", "regions_unexplored:redwoods", "regions_unexplored:rocky_meadow", "regions_unexplored:saguaro_desert", "regions_unexplored:shrubland", "regions_unexplored:silver_birch_forest", "regions_unexplored:sparse_rainforest", "regions_unexplored:sparse_redwoods", "regions_unexplored:spires", "regions_unexplored:steppe", "regions_unexplored:temperate_grove", "regions_unexplored:towering_cliffs", "regions_unexplored:tropical_river", "regions_unexplored:tropics", "regions_unexplored:willow_forest", "spawn:ant_gardens", "spawn:dodo_island", "spawn:sandy_island", "spawn:tropical_island", "spawn:volcanic_island", "jellyfishing:ghostly_graveyard", "natures_spirit:snowy_redwood_forest", "youkaisfeasts:animal_path", "youkaisfeasts:sakura_birch_forest", "youkaisfeasts:sakura_forest", "youkaisfeasts:sakura_taiga"]
+  }))
+  event.add('trek:worldgen/structure/overworld/very_common/rocks.json', JSON.stringify({"type":"minecraft:jigsaw","biomes":"#structure_layout:backstop_surface","project_start_to_heightmap":"WORLD_SURFACE_WG","max_distance_from_center":64,"size":1,"spawn_overrides":{},"start_height":{"absolute":0},"start_pool":"trek:overworld/very_common/rocks","step":"surface_structures","terrain_adaptation":"none","use_expansion_hack":false}))
+  event.add('trek:worldgen/structure/overworld/very_common/plains.json', JSON.stringify({"type":"minecraft:jigsaw","biomes":"#structure_layout:backstop_surface","project_start_to_heightmap":"WORLD_SURFACE_WG","max_distance_from_center":64,"size":1,"spawn_overrides":{},"start_height":{"absolute":0},"start_pool":"trek:overworld/very_common/plains","step":"surface_structures","terrain_adaptation":"none","use_expansion_hack":false}))
+  // ---- structure_layout 自身的保底结构已按要求全部禁用 ----
+  // 不再定义 backstop / backstop_bwg 系列结构与结构集（原先的 well/ruins/stone 点缀）。
+  // backstop_surface 标签与下方 trek very_common 的群系覆盖仍保留，供 TREK 自身结构使用。
+
+
+  // ---- 结构集间距 / 排斥区覆盖 ----
+  const sets = {
+    'dungeons_arise:worldgen/structure_set/major_structures.json': {"structures":[{"structure":"dungeons_arise:aviary","weight":1},{"structure":"dungeons_arise:bandit_towers","weight":1},{"structure":"dungeons_arise:foundry","weight":1},{"structure":"dungeons_arise:heavenly_challenger","weight":1},{"structure":"dungeons_arise:thornborn_towers","weight":1},{"structure":"dungeons_arise:infested_temple","weight":1},{"structure":"dungeons_arise:mining_system","weight":1},{"structure":"dungeons_arise:plague_asylum","weight":1},{"structure":"dungeons_arise:shiraz_palace","weight":1},{"structure":"dungeons_arise:keep_kayra","weight":1},{"structure":"dungeons_arise:mechanical_nest","weight":1}],"placement":{"type":"minecraft:random_spread","salt":843844220,"spacing":83,"separation":58,"exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:cataclysm_big"}}},
+    'dungeons_arise:worldgen/structure_set/minor_structures.json': {"structures":[{"structure":"dungeons_arise:abandoned_temple","weight":2},{"structure":"dungeons_arise:bandit_village","weight":1},{"structure":"dungeons_arise:bathhouse","weight":3},{"structure":"dungeons_arise:ceryneian_hind","weight":1},{"structure":"dungeons_arise:coliseum","weight":1},{"structure":"dungeons_arise:fishing_hut","weight":2},{"structure":"dungeons_arise:giant_mushroom","weight":2},{"structure":"dungeons_arise:greenwood_pub","weight":2},{"structure":"dungeons_arise:heavenly_conqueror","weight":1},{"structure":"dungeons_arise:heavenly_rider","weight":1},{"structure":"dungeons_arise:illager_campsite","weight":3},{"structure":"dungeons_arise:illager_corsair","weight":2},{"structure":"dungeons_arise:illager_fort","weight":1},{"structure":"dungeons_arise:illager_galley","weight":2},{"structure":"dungeons_arise:illager_windmill","weight":1},{"structure":"dungeons_arise:jungle_tree_house","weight":1},{"structure":"dungeons_arise:lighthouse","weight":2},{"structure":"dungeons_arise:merchant_campsite","weight":3},{"structure":"dungeons_arise:monastery","weight":1},{"structure":"dungeons_arise:mushroom_house","weight":2},{"structure":"dungeons_arise:mushroom_mines","weight":1},{"structure":"dungeons_arise:mushroom_village","weight":1},{"structure":"dungeons_arise:scorched_mines","weight":1},{"structure":"dungeons_arise:small_blimp","weight":3},{"structure":"dungeons_arise:small_prairie_house","weight":2},{"structure":"dungeons_arise:typhon","weight":1},{"structure":"dungeons_arise:undead_pirate_ship","weight":1},{"structure":"dungeons_arise:wishing_well","weight":3}],"placement":{"type":"minecraft:random_spread","salt":1128904696,"spacing":55,"separation":38,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'dungeons_arise_seven_seas:worldgen/structure_set/minor_structures.json': {"structures":[{"structure":"dungeons_arise_seven_seas:unicorn_galleon","weight":1},{"structure":"dungeons_arise_seven_seas:pirate_junk","weight":1},{"structure":"dungeons_arise_seven_seas:small_yacht","weight":1},{"structure":"dungeons_arise_seven_seas:victory_frigate","weight":1},{"structure":"dungeons_arise_seven_seas:corsair_corvette","weight":1}],"placement":{"salt":1706300073,"spacing":66,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'irons_spellbooks:worldgen/structure_set/mangrove_hut.json': {"structures":[{"structure":"irons_spellbooks:mangrove_hut","weight":1}],"placement":{"salt":15334921,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'irons_spellbooks:worldgen/structure_set/mountain_tower.json': {"structures":[{"structure":"irons_spellbooks:mountain_tower","weight":1}],"placement":{"salt":1989212261,"spacing":61,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'irons_spellbooks:worldgen/structure_set/ancient_battleground.json': {"structures":[{"structure":"irons_spellbooks:ancient_battleground","weight":1}],"placement":{"salt":1477207782,"spacing":77,"separation":52,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'irons_spellbooks:worldgen/structure_set/catacombs.json': {"structures":[{"structure":"irons_spellbooks:catacombs","weight":1}],"placement":{"salt":1097691321,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:da_and_cataclysm"}}},
+    'irons_spellbooks:worldgen/structure_set/evoker_fort.json': {"structures":[{"structure":"irons_spellbooks:evoker_fort","weight":1}],"placement":{"salt":33472446,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:da_and_cataclysm"}}},
+    'irons_spellbooks:worldgen/structure_set/ice_spider_den.json': {"structures":[{"structure":"irons_spellbooks:ice_spider_den","weight":1}],"placement":{"salt":1616459837,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:da_and_cataclysm"}}},
+    'irons_spellbooks:worldgen/structure_set/impaled_icebreaker.json': {"structures":[{"structure":"irons_spellbooks:impaled_icebreaker","weight":1}],"placement":{"salt":1173449600,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:da_and_cataclysm"}}},
+    'irons_spellbooks:worldgen/structure_set/pyromancer_tower.json': {"structures":[{"structure":"irons_spellbooks:pyromancer_tower","weight":1}],"placement":{"salt":104842194,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":7,"other_set":"#structure_layout:da_and_cataclysm"}}},
+    'irons_spellbooks:worldgen/structure_set/citadel.json': {"structures":[{"structure":"irons_spellbooks:citadel","weight":1}],"placement":{"salt":908559060,"spacing":132,"separation":93,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'cataclysm:worldgen/structure_set/acropolis.json': {"structures":[{"structure":"cataclysm:acropolis","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":365567613,"spacing":110,"separation":81,"super_exclusion_zone":{"chunk_count":16,"other_set":"#cataclysm:acropolis_avoid"}}},
+    'cataclysm:worldgen/structure_set/sunken_city.json': {"structures":[{"structure":"cataclysm:sunken_city","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":651010525,"spacing":132,"separation":93,"spread_type":"linear","super_exclusion_zone":{"chunk_count":16,"other_set":"#cataclysm:sunken_city_avoid"}}},
+    'cataclysm:worldgen/structure_set/ancient_factory.json': {"structures":[{"structure":"cataclysm:ancient_factory","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":1089906748,"spacing":122,"separation":87,"super_exclusion_zone":{"chunk_count":16,"other_set":"#structure_layout:ancient_factory_avoid"}}},
+    'cataclysm:worldgen/structure_set/cursed_pyramid.json': {"structures":[{"structure":"cataclysm:cursed_pyramid","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":102458972,"spacing":110,"separation":81,"super_exclusion_zone":{"chunk_count":16,"other_set":"#cataclysm:cursed_pyramid_avoid"}}},
+    'cataclysm:worldgen/structure_set/frosted_prison.json': {"structures":[{"structure":"cataclysm:frosted_prison","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":1574865506,"spacing":110,"separation":81,"super_exclusion_zone":{"chunk_count":16,"other_set":"#cataclysm:frosted_prison_avoid"}}},
+    'cataclysm:worldgen/structure_set/burning_arena.json': {"structures":[{"structure":"cataclysm:burning_arena","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":1000889070,"spacing":110,"separation":81,"super_exclusion_zone":{"chunk_count":10,"other_set":"#cataclysm:burning_arena_avoid"},"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'cataclysm:worldgen/structure_set/soul_black_smith.json': {"structures":[{"structure":"cataclysm:soul_black_smith","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":1391838098,"spacing":88,"separation":64,"super_exclusion_zone":{"chunk_count":10,"other_set":"#cataclysm:soul_black_smith_avoid"},"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'cataclysm:worldgen/structure_set/abandoned_structures.json': {"structures":[{"structure":"cataclysm:abandoned_spire","weight":1},{"structure":"cataclysm:abandoned_temple","weight":1},{"structure":"cataclysm:abandoned_village","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":1584152554,"spacing":55,"separation":41,"super_exclusion_zone":{"chunk_count":8,"other_set":"#cataclysm:abandoned_structures_avoid"}}},
+    'cataclysm:worldgen/structure_set/desert_structures.json': {"structures":[{"structure":"cataclysm:desert_site","weight":1},{"structure":"cataclysm:desert_occupied_village","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":310267987,"spacing":55,"separation":41,"super_exclusion_zone":{"chunk_count":8,"other_set":"#cataclysm:desert_structures_avoid"}}},
+    'cataclysm:worldgen/structure_set/amethyst_nest.json': {"structures":[{"structure":"cataclysm:amethyst_nest","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1102292309,"separation":29,"spacing":40,"exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:mega"}}},
+    'terramity:worldgen/structure_set/fairy_fountain.json': {"structures":[{"structure":"terramity:fairy_fountain","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1159354785,"spacing":44,"separation":29,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/sword_shrine.json': {"structures":[{"structure":"terramity:sword_shrine","weight":1}],"placement":{"type":"minecraft:random_spread","spread_type":"linear","salt":218120536,"spacing":44,"separation":29,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/infested_laboratory.json': {"structures":[{"structure":"terramity:infested_laboratory","weight":1}],"placement":{"type":"minecraft:random_spread","salt":250638015,"spacing":55,"separation":41,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/mudhut.json': {"structures":[{"structure":"terramity:mudhut","weight":1}],"placement":{"type":"minecraft:random_spread","spread_type":"linear","salt":1552918798,"spacing":55,"separation":41,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/mausoleum.json': {"structures":[{"structure":"terramity:mausoleum","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1755547217,"spacing":55,"separation":41,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/prismatic_pond.json': {"structures":[{"structure":"terramity:prismatic_pond","weight":1}],"placement":{"type":"minecraft:random_spread","salt":333647317,"spacing":55,"separation":41,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/ancient_outcrop.json': {"structures":[{"structure":"terramity:ancient_outcrop","weight":1}],"placement":{"type":"minecraft:random_spread","salt":738281480,"spacing":66,"separation":46,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/court_of_gnomes.json': {"structures":[{"structure":"terramity:court_of_gnomes","weight":1}],"placement":{"type":"minecraft:random_spread","spread_type":"linear","salt":529065746,"spacing":66,"separation":46,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/snow_fort.json': {"structures":[{"structure":"terramity:snow_fort","weight":1}],"placement":{"type":"minecraft:random_spread","salt":150852340,"spacing":66,"separation":46,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/suspicious_shrine.json': {"structures":[{"structure":"terramity:suspicious_shrine","weight":1}],"placement":{"type":"minecraft:random_spread","salt":721169374,"spacing":66,"separation":46,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/fire_lookout_tower.json': {"structures":[{"structure":"terramity:fire_lookout_tower","weight":1}],"placement":{"type":"minecraft:random_spread","salt":958974903,"spacing":66,"separation":46,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/trial_spire.json': {"structures":[{"structure":"terramity:trial_spire","weight":1}],"placement":{"type":"minecraft:random_spread","spread_type":"linear","salt":486262443,"spacing":88,"separation":64,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'terramity:worldgen/structure_set/overgrown_facility.json': {"structures":[{"structure":"terramity:overgrown_facility","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1177676438,"spacing":122,"separation":87,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'legendary_monsters:worldgen/structure_set/mossy_temple.json': {"structures":[{"structure":"legendary_monsters:mossy_temple","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":999181386,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'legendary_monsters:worldgen/structure_set/frostbitten_temple.json': {"structures":[{"structure":"legendary_monsters:frostbitten_temple","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":852820935,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'legendary_monsters:worldgen/structure_set/ancient_stronghold.json': {"structures":[{"structure":"legendary_monsters:ancient_stronghold","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":1963234170,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'legendary_monsters:worldgen/structure_set/ruined_pyramid.json': {"structures":[{"structure":"legendary_monsters:ruined_pyramid","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":82717131,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'legendary_monsters:worldgen/structure_set/cloudy_temple.json': {"structures":[{"structure":"legendary_monsters:cloudy_temple","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":99,"separation":70,"salt":813594351,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'legendary_monsters:worldgen/structure_set/collapsed_kingdom.json': {"structures":[{"structure":"legendary_monsters:collapsed_kingdom","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1344741562,"separation":87,"spacing":122,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'eeeabsmobs:worldgen/structure_set/coreforge_ruins.json': {"structures":[{"structure":"eeeabsmobs:coreforge_ruins","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1329817806,"spacing":122,"separation":87,"exclusion_zone":{"chunk_count":5,"other_set":"minecraft:ancient_cities"}}},
+    'mischief_illagers:worldgen/structure_set/illager_fortress_house.json': {"structures":[{"structure":"mischief_illagers:illager_fortress_house","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":88,"separation":70,"salt":180767352,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'mischief_illagers:worldgen/structure_set/imprecator_hut.json': {"structures":[{"structure":"mischief_illagers:imprecator_hut","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":1358007942,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'mischief_illagers:worldgen/structure_set/partyger_cabin.json': {"structures":[{"structure":"mischief_illagers:partyger_cabin","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":61993772,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'mischief_illagers:worldgen/structure_set/withermancer_shack.json': {"structures":[{"structure":"mischief_illagers:withermancer_shack","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":949525402,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'bosses_of_mass_destruction:worldgen/structure_set/lich_tower.json': {"structures":[{"structure":"bosses_of_mass_destruction:lich_tower","weight":1}],"placement":{"salt":555022715,"spacing":122,"separation":87,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'bosses_of_mass_destruction:worldgen/structure_set/void_blossom.json': {"structures":[{"structure":"bosses_of_mass_destruction:void_blossom","weight":1}],"placement":{"salt":1255290933,"spacing":88,"separation":64,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'bosses_of_mass_destruction:worldgen/structure_set/gauntlet_arena.json': {"structures":[{"structure":"bosses_of_mass_destruction:gauntlet_arena","weight":1}],"placement":{"salt":1325056463,"spacing":55,"separation":41,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'simply_houses:worldgen/structure_set/taiga_structures.json': {"structures":[{"structure":"simply_houses:taiga_house","weight":1},{"structure":"simply_houses:taiga_forge","weight":1},{"structure":"simply_houses:taiga_inn","weight":2},{"structure":"simply_houses:taiga_woodcutter","weight":2}],"placement":{"salt":1825757625,"spacing":59,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'simply_houses:worldgen/structure_set/plains_structures.json': {"structures":[{"structure":"simply_houses:plains_mansion","weight":1},{"structure":"simply_houses:plains_house","weight":1}],"placement":{"salt":78601928,"spacing":59,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'simply_houses:worldgen/structure_set/forest_structures.json': {"structures":[{"structure":"simply_houses:forest_chapel","weight":1},{"structure":"simply_houses:forest_house","weight":2},{"structure":"simply_houses:forest_stonemason","weight":2},{"structure":"simply_houses:forest_fort","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":536981908,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'smc:worldgen/structure_set/common_structures.json': {"structures":[{"structure":"smc:frog_statue","weight":1},{"structure":"smc:fox_statue","weight":1},{"structure":"smc:daves_home","weight":1},{"structure":"smc:hobbit_house","weight":1}],"placement":{"type":"minecraft:random_spread","salt":387816857,"spacing":44,"separation":29,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:irons_overworld"}}},
+    'smc:worldgen/structure_set/survivors_camp.json': {"structures":[{"structure":"smc:survivors_camp","weight":3},{"structure":"smc:pillagers_camp","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1125404834,"spacing":44,"separation":29,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:irons_overworld"}}},
+    'smc:worldgen/structure_set/uncommon_structures.json': {"structures":[{"structure":"smc:broccoli_farm","weight":1},{"structure":"smc:meow_bakery","weight":1},{"structure":"smc:frost_smith","weight":1},{"structure":"smc:train_camp","weight":1},{"structure":"smc:pillager_train_camp","weight":1},{"structure":"smc:creeper_statue","weight":1},{"structure":"smc:dirt_castle","weight":1}],"placement":{"type":"minecraft:random_spread","salt":117166686,"spacing":55,"separation":38,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:irons_overworld"}}},
+    'smc:worldgen/structure_set/rare_structures.json': {"structures":[{"structure":"smc:calibur_basement","weight":1},{"structure":"smc:forest_inn","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1972567640,"spacing":99,"separation":70,"exclusion_zone":{"chunk_count":10,"other_set":"#structure_layout:irons_overworld"}}},
+    'smc:worldgen/structure_set/cloudy_garden.json': {"structures":[{"structure":"smc:cloudy_garden","weight":1}],"placement":{"type":"minecraft:random_spread","salt":530762901,"spacing":122,"separation":87,"exclusion_zone":{"chunk_count":10,"other_set":"#structure_layout:irons_overworld"}}},
+    'friendsandfoes:worldgen/structure_set/beekeeper_hut.json': {"structures":[{"structure":"friendsandfoes:beekeeper_hut","weight":1}],"placement":{"salt":1167995295,"spacing":61,"separation":41,"type":"minecraft:random_spread","exclusion_zone":{"other_set":"minecraft:pillager_outposts","chunk_count":4}}},
+    'friendsandfoes:worldgen/structure_set/iceologer_cabin.json': {"structures":[{"structure":"friendsandfoes:iceologer_cabin","weight":1}],"placement":{"salt":1145598114,"spacing":66,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"other_set":"minecraft:villages","chunk_count":4}}},
+    'friendsandfoes:worldgen/structure_set/illusioner_shack.json': {"structures":[{"structure":"friendsandfoes:illusioner_shack","weight":1}],"placement":{"salt":1921563298,"spacing":66,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"other_set":"minecraft:villages","chunk_count":4}}},
+    'friendsandfoes:worldgen/structure_set/illusioner_training_grounds.json': {"structures":[{"structure":"friendsandfoes:illusioner_training_grounds","weight":1}],"placement":{"salt":1902163871,"spacing":66,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"other_set":"minecraft:villages","chunk_count":4}}},
+    'friendsandfoes:worldgen/structure_set/citadel.json': {"structures":[{"structure":"friendsandfoes:citadel","weight":1}],"placement":{"salt":903702643,"spacing":44,"separation":29,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'bielgg_spells:worldgen/structure_set/research_point.json': {"structures":[{"structure":"bielgg_spells:research_point","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1058738740,"spacing":40,"separation":29,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'bielgg_spells:worldgen/structure_set/research_point_mae.json': {"structures":[{"structure":"bielgg_spells:research_point_mae","weight":1}],"placement":{"type":"minecraft:random_spread","salt":211309730,"spacing":99,"separation":70,"exclusion_zone":{"other_set":"bielgg_spells:research_point","chunk_count":4}}},
+    'totw_modded:worldgen/structure_set/overworld.json': {"structures":[{"structure":"totw_modded:regular","weight":1},{"structure":"totw_modded:desert","weight":1},{"structure":"totw_modded:ice","weight":1},{"structure":"totw_modded:derelict","weight":1},{"structure":"totw_modded:derelict_grass","weight":1},{"structure":"totw_modded:jungle","weight":1},{"structure":"totw_modded:badlands","weight":1},{"structure":"totw_modded:ocean_warm","weight":1},{"structure":"totw_modded:ocean","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":59,"separation":46,"salt":1283565376,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/aspen_manors.json': {"structures":[{"structure":"biomeswevegone:aspen_manor_1","weight":1},{"structure":"biomeswevegone:aspen_manor_2","weight":1}],"placement":{"type":"minecraft:random_spread","salt":483589079,"separation":55,"spacing":69,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/prairie_houses.json': {"structures":[{"structure":"biomeswevegone:prairie_house","weight":5},{"structure":"biomeswevegone:abandoned_prairie_house","weight":4}],"placement":{"type":"minecraft:random_spread","salt":1922284425,"separation":29,"spacing":40,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/villages.json': {"structures":[{"structure":"biomeswevegone:village/forgotten","weight":1},{"structure":"biomeswevegone:village/skyris","weight":1},{"structure":"biomeswevegone:village/salem","weight":1},{"structure":"biomeswevegone:village/red_rock","weight":1},{"structure":"biomeswevegone:village/pumpkin_patch","weight":1},{"structure":"biomeswevegone:village/swamp","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1139041358,"separation":29,"spacing":47,"exclusion_zone":{"chunk_count":4,"other_set":"minecraft:villages"}}},
+    'trek:worldgen/structure_set/overworld/very_common.json': {"structures":[{"structure":"trek:overworld/very_common/rocks","weight":8},{"structure":"trek:overworld/very_common/plains","weight":5}],"placement":{"type":"minecraft:random_spread","spacing":9,"separation":6,"spread_type":"linear","salt":951805649,"frequency_reduction_method":"default","frequency":1,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'trek:worldgen/structure_set/overworld/common.json': {"structures":[{"structure":"trek:overworld/common/cooking_pork","weight":1},{"structure":"trek:overworld/common/elven_pillars","weight":1},{"structure":"trek:overworld/common/frozen_remains","weight":1},{"structure":"trek:overworld/common/mushroom_house","weight":1},{"structure":"trek:overworld/common/ruins","weight":1},{"structure":"trek:overworld/common/small_desert_ruins","weight":1},{"structure":"trek:overworld/common/small_swamp_ruins","weight":1},{"structure":"trek:overworld/common/smoldering_altar","weight":1},{"structure":"trek:overworld/common/strange_stone","weight":1},{"structure":"trek:overworld/common/termite_hill","weight":1},{"structure":"trek:overworld/common/two_woods","weight":1},{"structure":"trek:overworld/common/well_pillager_small","weight":1},{"structure":"trek:overworld/common/well","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":33,"separation":22,"spread_type":"linear","salt":966561378,"frequency_reduction_method":"default","frequency":1,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"}}},
+    'trek:worldgen/structure_set/overworld/medium.json': {"structures":[{"structure":"trek:overworld/medium/all_abandoned","weight":1},{"structure":"trek:overworld/medium/base_1","weight":1},{"structure":"trek:overworld/medium/base_2","weight":1},{"structure":"trek:overworld/medium/base_pillager","weight":1},{"structure":"trek:overworld/medium/beehive_house","weight":1},{"structure":"trek:overworld/medium/birch_fort","weight":1},{"structure":"trek:overworld/medium/bone_dragon","weight":1},{"structure":"trek:overworld/medium/buried_village","weight":1},{"structure":"trek:overworld/medium/camp_1","weight":1},{"structure":"trek:overworld/medium/camp_2","weight":1},{"structure":"trek:overworld/medium/camp_3","weight":1},{"structure":"trek:overworld/medium/camp_4","weight":1},{"structure":"trek:overworld/medium/church","weight":1},{"structure":"trek:overworld/medium/claw_pillager","weight":1},{"structure":"trek:overworld/medium/claw_spike","weight":1},{"structure":"trek:overworld/medium/cold_hideout","weight":1},{"structure":"trek:overworld/medium/cold_red_trade","weight":1},{"structure":"trek:overworld/medium/dark_oak_trade","weight":1},{"structure":"trek:overworld/medium/desert_ranch","weight":1},{"structure":"trek:overworld/medium/destroyed_house","weight":1},{"structure":"trek:overworld/medium/dirt_hut","weight":1},{"structure":"trek:overworld/medium/enchanter","weight":1},{"structure":"trek:overworld/medium/explorer_cabin","weight":1},{"structure":"trek:overworld/medium/farm_pillager","weight":1},{"structure":"trek:overworld/medium/farm","weight":1},{"structure":"trek:overworld/medium/fort","weight":1},{"structure":"trek:overworld/medium/frozen_tree","weight":1},{"structure":"trek:overworld/medium/graveyard","weight":1},{"structure":"trek:overworld/medium/haunted_house","weight":1},{"structure":"trek:overworld/medium/hobbit_hole","weight":1},{"structure":"trek:overworld/medium/ice_fort","weight":1},{"structure":"trek:overworld/medium/igloo_village","weight":1},{"structure":"trek:overworld/medium/jungle_trade","weight":1},{"structure":"trek:overworld/medium/jungle_treehouse","weight":1},{"structure":"trek:overworld/medium/lush_ice","weight":1},{"structure":"trek:overworld/medium/maison","weight":1},{"structure":"trek:overworld/medium/mangrove_watchtower","weight":1},{"structure":"trek:overworld/medium/oasis","weight":1},{"structure":"trek:overworld/medium/offshore_platform_pillager","weight":1},{"structure":"trek:overworld/medium/orbital","weight":1},{"structure":"trek:overworld/medium/pillager_old_camp","weight":1},{"structure":"trek:overworld/medium/pillager_weapons","weight":1},{"structure":"trek:overworld/medium/plains_cottage","weight":1},{"structure":"trek:overworld/medium/railroad","weight":1},{"structure":"trek:overworld/medium/ritual","weight":1},{"structure":"trek:overworld/medium/ruine_bateaux","weight":1},{"structure":"trek:overworld/medium/ruine_cabane","weight":1},{"structure":"trek:overworld/medium/ruine_tour","weight":1},{"structure":"trek:overworld/medium/ship_pillager","weight":1},{"structure":"trek:overworld/medium/small_pyramide","weight":1},{"structure":"trek:overworld/medium/small_red_trade","weight":1},{"structure":"trek:overworld/medium/snow_cottage","weight":1},{"structure":"trek:overworld/medium/snowman","weight":1},{"structure":"trek:overworld/medium/sorcerers_house","weight":1},{"structure":"trek:overworld/medium/spruce_camp","weight":1},{"structure":"trek:overworld/medium/spruce_cottage","weight":1},{"structure":"trek:overworld/medium/square_tower","weight":1},{"structure":"trek:overworld/medium/star_spike","weight":1},{"structure":"trek:overworld/medium/stelzen","weight":1},{"structure":"trek:overworld/medium/stonehedge","weight":1},{"structure":"trek:overworld/medium/strange_house","weight":1},{"structure":"trek:overworld/medium/street_vendor_pillager","weight":1},{"structure":"trek:overworld/medium/street_vendor_stall","weight":1},{"structure":"trek:overworld/medium/three_finger_ice","weight":1},{"structure":"trek:overworld/medium/tour","weight":1},{"structure":"trek:overworld/medium/tour_desert","weight":1},{"structure":"trek:overworld/medium/tower_of_ice","weight":1},{"structure":"trek:overworld/medium/tower","weight":1},{"structure":"trek:overworld/medium/underwater_sword","weight":1},{"structure":"trek:overworld/medium/wandering_trader_dark_oak","weight":1},{"structure":"trek:overworld/medium/wandering_trader_oak","weight":1},{"structure":"trek:overworld/medium/wandering_trader_spruce","weight":1},{"structure":"trek:overworld/medium/water_reservoir_pillager","weight":1},{"structure":"trek:overworld/medium/well_pillager_medium","weight":1},{"structure":"trek:overworld/medium/wild_stone","weight":1},{"structure":"trek:overworld/medium/witch_tower","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":42,"separation":28,"spread_type":"linear","salt":1454667400,"frequency_reduction_method":"default","frequency":1,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"}}},
+    'trek:worldgen/structure_set/overworld/rare.json': {"structures":[{"structure":"trek:overworld/rare/abandoned_castle_pillager","weight":1},{"structure":"trek:overworld/rare/castle","weight":1},{"structure":"trek:overworld/rare/elven_tree","weight":1},{"structure":"trek:overworld/rare/island_village_1","weight":1},{"structure":"trek:overworld/rare/maya","weight":1},{"structure":"trek:overworld/rare/mushroom_island","weight":1},{"structure":"trek:overworld/rare/pillager_mansion","weight":1},{"structure":"trek:overworld/rare/portal_sword","weight":1},{"structure":"trek:overworld/rare/pyramide_of_anubis","weight":1},{"structure":"trek:overworld/rare/sleepy_island","weight":1},{"structure":"trek:overworld/rare/sunken_city","weight":1},{"structure":"trek:overworld/rare/tower_island","weight":1},{"structure":"trek:overworld/rare/villager_castle","weight":1},{"structure":"trek:overworld/rare/villager_fortress","weight":1},{"structure":"trek:overworld/rare/villager_island","weight":1},{"structure":"trek:overworld/rare/wooden_manor","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":66,"separation":44,"spread_type":"linear","salt":883857593,"frequency_reduction_method":"default","frequency":1,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"}}},
+    'trek:worldgen/structure_set/overworld/very_rare.json': {"structures":[{"structure":"trek:overworld/very_rare/coves","weight":1},{"structure":"trek:overworld/very_rare/farm_island","weight":1},{"structure":"trek:overworld/very_rare/floating_farm_large","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":121,"separation":87,"spread_type":"linear","salt":831274634,"frequency_reduction_method":"default","frequency":1,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'aquamirae:worldgen/structure_set/surface.json': {"structures":[{"structure":"aquamirae:surface/arch","weight":66},{"structure":"aquamirae:surface/spiral","weight":33}],"placement":{"type":"minecraft:random_spread","salt":1917193777,"spacing":20,"separation":14,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'aquamirae:worldgen/structure_set/shipwreck.json': {"structures":[{"structure":"aquamirae:shipwreck","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1886474660,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'aquamirae:worldgen/structure_set/pirate_outpost.json': {"structures":[{"structure":"aquamirae:pirate_outpost","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1295936574,"spacing":51,"separation":38,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'aquamirae:worldgen/structure_set/pirate_ship.json': {"structures":[{"structure":"aquamirae:pirate_ship","weight":1}],"placement":{"type":"minecraft:random_spread","salt":221153068,"spacing":51,"separation":38,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'aquamirae:worldgen/structure_set/pirate_shelter.json': {"structures":[{"structure":"aquamirae:pirate_shelter","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1040937063,"spacing":51,"separation":38,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/mangrove_pond.json': {"structures":[{"structure":"letsdoaddon-structures:mangrove_pond","weight":1}],"placement":{"salt":1617859057,"spacing":30,"separation":23,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/mangrove_hut.json': {"structures":[{"structure":"letsdoaddon-structures:mangrove_hut","weight":1}],"placement":{"salt":1972736169,"spacing":40,"separation":29,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/bear_den_tree.json': {"structures":[{"structure":"letsdoaddon-structures:bear_den_tree","weight":1}],"placement":{"salt":1423602997,"spacing":40,"separation":29,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/swamp_well.json': {"structures":[{"structure":"letsdoaddon-structures:swamp_well","weight":1}],"placement":{"salt":1207093225,"spacing":40,"separation":29,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/illager_camp.json': {"structures":[{"structure":"letsdoaddon-structures:illager_camp","weight":1}],"placement":{"salt":1941783958,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/illager_mine.json': {"structures":[{"structure":"letsdoaddon-structures:illager_mine","weight":1}],"placement":{"salt":524409140,"spacing":49,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/mangrove_outpost.json': {"structures":[{"structure":"letsdoaddon-structures:mangrove_outpost","weight":1}],"placement":{"salt":1030992664,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/meadow_pillager_outpost.json': {"structures":[{"structure":"letsdoaddon-structures:meadow_pillager_outpost","weight":1}],"placement":{"salt":1525031685,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/barn.json': {"structures":[{"structure":"letsdoaddon-structures:barn","weight":1}],"placement":{"salt":615523565,"spacing":61,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'letsdoaddon-structures:worldgen/structure_set/vinery.json': {"structures":[{"structure":"letsdoaddon-structures:vinery","weight":1}],"placement":{"salt":1844898109,"spacing":61,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'makit_better:worldgen/structure_set/dead_tree.json': {"structures":[{"structure":"makit_better:dead_tree","weight":1}],"placement":{"salt":759785914,"spacing":30,"separation":23,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'makit_better:worldgen/structure_set/prismarine_altar.json': {"structures":[{"structure":"makit_better:prismarine_altar","weight":1}],"placement":{"salt":124162726,"spacing":59,"separation":46,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'makit_better:worldgen/structure_set/meteorite_crater.json': {"structures":[{"structure":"makit_better:meteorite_crater","weight":1}],"placement":{"salt":226880677,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'meadow:worldgen/structure_set/monument.json': {"structures":[{"structure":"meadow:monument","weight":1}],"placement":{"salt":743548712,"spacing":30,"separation":23,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'meadow:worldgen/structure_set/logging_camp.json': {"structures":[{"structure":"meadow:logging_camp","weight":1}],"placement":{"salt":123142902,"spacing":40,"separation":32,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'meadow:worldgen/structure_set/observation_post.json': {"structures":[{"structure":"meadow:observation_post","weight":1}],"placement":{"salt":661697832,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'meadow:worldgen/structure_set/bench.json': {"structures":[{"structure":"meadow:bench","weight":1}],"placement":{"salt":1410621421,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'meadow:worldgen/structure_set/chalet.json': {"structures":[{"structure":"meadow:chalet","weight":1}],"placement":{"salt":50623626,"spacing":69,"separation":52,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'meadow:worldgen/structure_set/chapel.json': {"structures":[{"structure":"meadow:chapel","weight":1}],"placement":{"salt":912230870,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":6,"other_set":"minecraft:villages"},"super_exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:meadow_avoid"}}},
+    'darkerdepths:worldgen/structure_set/catacombs_set.json': {"structures":[{"structure":"darkerdepths:catacombs","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1536580031,"separation":29,"spacing":44,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'darkerdepths:worldgen/structure_set/rope_mine_forest.json': {"structures":[{"structure":"darkerdepths:rope_mine_forest","weight":1}],"placement":{"type":"minecraft:random_spread","salt":582971417,"separation":29,"spacing":40,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'darkerdepths:worldgen/structure_set/rope_mine_desert.json': {"structures":[{"structure":"darkerdepths:rope_mine_desert","weight":1}],"placement":{"type":"minecraft:random_spread","salt":14171525,"separation":29,"spacing":40,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'darkermagic:worldgen/structure_set/forgotten_portal.json': {"structures":[{"structure":"darkermagic:forgotten_portal","weight":1}],"placement":{"salt":694285,"spacing":30,"separation":23,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'darkermagic:worldgen/structure_set/old_mage_house.json': {"structures":[{"structure":"darkermagic:old_mage_house","weight":1}],"placement":{"salt":549474991,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'atmospheric:worldgen/structure_set/arid_gardens.json': {"structures":[{"structure":"atmospheric:arid_garden","weight":1}],"placement":{"salt":279482324,"spacing":40,"separation":29,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'atmospheric:worldgen/structure_set/kousa_sanctums.json': {"structures":[{"structure":"atmospheric:kousa_sanctum","weight":1}],"placement":{"salt":993565811,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'autumnity:worldgen/structure_set/maple_huts.json': {"structures":[{"structure":"autumnity:maple_hut","weight":1}],"placement":{"salt":79537442,"spacing":51,"separation":38,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'ars_nouveau:worldgen/structure_set/wilden_den_set.json': {"structures":[{"structure":"ars_nouveau:hunter_wilden_den","weight":1},{"structure":"ars_nouveau:guardian_wilden_den","weight":25},{"structure":"ars_nouveau:stalker_wilden_den","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1351894270,"spacing":55,"separation":38,"exclusion_zone":{"chunk_count":10,"other_set":"minecraft:villages"}}},
+    'beautify:worldgen/structure_set/botanist_house_desert.json': {"structures":[{"structure":"beautify:botanist_house_desert","weight":1}],"placement":{"type":"minecraft:random_spread","salt":886618946,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beautify:worldgen/structure_set/botanist_house_plains.json': {"structures":[{"structure":"beautify:botanist_house_plains","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1674230870,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beautify:worldgen/structure_set/botanist_house_savanna.json': {"structures":[{"structure":"beautify:botanist_house_savanna","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1387094041,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beautify:worldgen/structure_set/botanist_house_snowy.json': {"structures":[{"structure":"beautify:botanist_house_snowy","weight":1}],"placement":{"type":"minecraft:random_spread","salt":143608935,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beautify:worldgen/structure_set/botanist_house_taiga.json': {"structures":[{"structure":"beautify:botanist_house_taiga","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1252594355,"spacing":30,"separation":23,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beachparty:worldgen/structure_set/beach_hut.json': {"structures":[{"structure":"beachparty:beach_hut","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":30,"separation":23,"salt":928501664,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beachparty:worldgen/structure_set/excavated_treasure.json': {"structures":[{"structure":"beachparty:excavated_treasure","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":30,"separation":23,"salt":1633637186,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'beachparty:worldgen/structure_set/ritual_circle.json': {"structures":[{"structure":"beachparty:ritual_circle","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":30,"separation":23,"salt":915406407,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'immortalers_delight:worldgen/structure_set/immortalers_relic.json': {"structures":[{"structure":"immortalers_delight:immortalers_relic","weight":1}],"placement":{"type":"minecraft:random_spread","salt":864218256,"spacing":40,"separation":29,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'immortalers_delight:worldgen/structure_set/ruins_with_cherry_tree.json': {"structures":[{"structure":"immortalers_delight:ruins_with_cherry_tree","weight":1}],"placement":{"type":"minecraft:random_spread","salt":121579558,"spacing":51,"separation":38,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'habitat:worldgen/structure_set/fairy_ring.json': {"structures":[{"structure":"habitat:fairy_ring","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":40,"separation":29,"salt":1918443739,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'species:worldgen/structure_set/paleontology_dig_site.json': {"structures":[{"structure":"species:paleontology_dig_site","weight":1}],"placement":{"type":"minecraft:random_spread","salt":945178720,"separation":23,"spacing":30,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'species:worldgen/structure_set/wraptor_coops.json': {"structures":[{"structure":"species:wraptor_coop","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1032483180,"separation":29,"spacing":40,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'species:worldgen/structure_set/libra.json': {"structures":[{"structure":"species:libra","weight":1}],"placement":{"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":10,"other_set":"minecraft:villages"},"frequency":0.3,"frequency_reduction_method":"legacy_type_1","salt":19022630,"separation":58,"spacing":88}},
+    'species:worldgen/structure_set/spectralibur_chamber.json': {"structures":[{"structure":"species:spectralibur_chamber","weight":1}],"placement":{"salt":226670009,"spacing":110,"separation":72,"type":"random_spread","spread_type":"linear","project_start_to_heightmap":"world_surface_wg","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'galosphere:worldgen/structure_set/pink_salt_shrine.json': {"structures":[{"structure":"galosphere:pink_salt_shrine","weight":1}],"placement":{"type":"minecraft:random_spread","salt":49927125,"separation":14,"spacing":20,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'bakery:worldgen/structure_set/bakery.json': {"structures":[{"structure":"bakery:bakery","weight":1}],"placement":{"salt":1416070846,"spacing":99,"separation":70,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'brewery:worldgen/structure_set/brewfest_tent.json': {"structures":[{"structure":"brewery:brewfest_tent","weight":1}],"placement":{"salt":130974550,"spacing":78,"separation":64,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'jellyfishing:worldgen/structure_set/buried_treasure.json': {"structures":[{"structure":"jellyfishing:buried_treasure","weight":1}],"placement":{"salt":718251423,"spacing":35,"separation":26,"type":"minecraft:random_spread","exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/ghost_ship_small.json': {"structures":[{"structure":"more_critters:ghost_ship_small","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":127,"separation":72,"salt":1826416964,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/ghost_ship_medium.json': {"structures":[{"structure":"more_critters:ghost_ship_medium","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":276,"separation":145,"salt":425741588,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:ghost_ships_tier1"}}},
+    'more_critters:worldgen/structure_set/ghost_ship_large.json': {"structures":[{"structure":"more_critters:ghost_ship_large","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":413,"separation":218,"salt":403873836,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:ghost_ships_tier2"}}},
+    'more_critters:worldgen/structure_set/ghost_ship_mega.json': {"structures":[{"structure":"more_critters:ghost_ship_mega","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":551,"separation":290,"salt":1979367211,"exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:ghost_ships_tier3"}}},
+    'more_critters:worldgen/structure_set/mightshroom_burial.json': {"structures":[{"structure":"more_critters:mightshroom_burial","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":30,"separation":17,"salt":1314033945,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/evolutioner_tower.json': {"structures":[{"structure":"more_critters:evolutioner_tower","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":40,"separation":23,"salt":1479252116,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/witch_greenhouse.json': {"structures":[{"structure":"more_critters:witch_greenhouse","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":63,"separation":36,"salt":712819677,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/freshenge.json': {"structures":[{"structure":"more_critters:freshenge","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":63,"separation":36,"salt":1699963421,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/abandoned_mine.json': {"structures":[{"structure":"more_critters:abandoned_mine","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":63,"separation":36,"salt":1124719512,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_badlands.json': {"structures":[{"structure":"more_critters:collector_wagon_badlands","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1088841868,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_cave.json': {"structures":[{"structure":"more_critters:collector_wagon_cave","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":13991938,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_desert.json': {"structures":[{"structure":"more_critters:collector_wagon_desert","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1318164086,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_jungle.json': {"structures":[{"structure":"more_critters:collector_wagon_jungle","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1911379382,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_plains.json': {"structures":[{"structure":"more_critters:collector_wagon_plains","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1135633834,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_savanna.json': {"structures":[{"structure":"more_critters:collector_wagon_savanna","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1903401869,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_swamp.json': {"structures":[{"structure":"more_critters:collector_wagon_swamp","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":324276457,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_taiga.json': {"structures":[{"structure":"more_critters:collector_wagon_taiga","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1314579135,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_tundra.json': {"structures":[{"structure":"more_critters:collector_wagon_tundra","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":70,"separation":41,"salt":1775307533,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/collector_wagon_ocean.json': {"structures":[{"structure":"more_critters:collector_wagon_ocean","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":152,"separation":87,"salt":573421299,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/abandoned_bunbug_farm.json': {"structures":[{"structure":"more_critters:abandoned_bunbug_farm","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":138,"separation":72,"salt":171915079,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/hanging_garden_of_bouncelizards.json': {"structures":[{"structure":"more_critters:hanging_garden_of_bouncelizards","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":138,"separation":72,"salt":834359358,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'more_critters:worldgen/structure_set/buried_nauticrawl.json': {"structures":[{"structure":"more_critters:buried_nauticrawl","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":138,"separation":72,"salt":773331468,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/ironwood_gour_plateau.json': {"structures":[{"structure":"biomeswevegone:ironwood_gour_plateau","weight":1}],"placement":{"type":"minecraft:random_spread","salt":171767737,"separation":9,"spacing":15,"spread_type":"linear","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/dripstone_arches.json': {"structures":[{"structure":"biomeswevegone:dripstone_arch","weight":1}],"placement":{"type":"minecraft:random_spread","salt":974000106,"separation":12,"spacing":20,"spread_type":"linear","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/lush_arch.json': {"structures":[{"structure":"biomeswevegone:lush_arch","weight":1}],"placement":{"type":"minecraft:random_spread","salt":365924006,"separation":12,"spacing":20,"spread_type":"linear","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/rugged_fossils.json': {"structures":[{"structure":"biomeswevegone:rugged_fossil","weight":5}],"placement":{"type":"minecraft:random_spread","salt":818471765,"separation":12,"spacing":20,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/sharpened_rocks.json': {"structures":[{"structure":"biomeswevegone:sharpened_rock","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1498252232,"separation":14,"spacing":26,"spread_type":"linear","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'biomeswevegone:worldgen/structure_set/red_rock_arches.json': {"structures":[{"structure":"biomeswevegone:red_rock_arch","weight":1}],"placement":{"type":"minecraft:random_spread","salt":895393847,"separation":17,"spacing":30,"spread_type":"linear","exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'farmers_structures:worldgen/structure_set/cooks_moss_with_all.json': {"structures":[{"structure":"farmers_structures:cook_moss","weight":1}],"placement":{"type":"minecraft:random_spread","salt":147568750,"exclusion_zone":{"other_set":"minecraft:villages","chunk_count":8},"spacing":33,"separation":20}},
+    'dungeonsdelight:worldgen/structure_set/rotten_dungeons.json': {"structures":[{"structure":"dungeonsdelight:rotten_dungeon","weight":1}],"placement":{"type":"minecraft:random_spread","frequency":0.002,"frequency_reduction_method":"legacy_type_3","salt":409595032,"separation":0,"spacing":1,"exclusion_zone":{"chunk_count":6,"other_set":"#structure_layout:irons_big"}}},
+    'farmers_structures:worldgen/structure_set/quarks_moss_with_all.json': {"structures":[{"structure":"farmers_structures:quark_moss","weight":1}],"placement":{"type":"minecraft:random_spread","salt":542900,"exclusion_zone":{"other_set":"minecraft:villages","chunk_count":8},"spacing":52,"separation":32}},
+    'farmers_structures:worldgen/structure_set/quarks_slime_with_all.json': {"structures":[{"structure":"farmers_structures:quark_slime","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1414919406,"exclusion_zone":{"other_set":"minecraft:villages","chunk_count":8},"spacing":61,"separation":32}},
+    'luistercorp:worldgen/structure_set/old_portal.json': {"structures":[{"structure":"luistercorp:old_portal","weight":6}],"placement":{"type":"minecraft:random_spread","salt":977232726,"frequency":0.4,"spacing":43,"separation":41,"spread_type":"linear","frequency_reduction_method":"default","exclusion_zone":{"chunk_count":4,"other_set":"luistercorp:pink_wool_house"}}},
+    'luistercorp:worldgen/structure_set/pink_wool_house.json': {"structures":[{"structure":"luistercorp:pink_wool_house","weight":6}],"placement":{"type":"minecraft:random_spread","salt":1148019305,"frequency":0.4,"spacing":43,"separation":41,"spread_type":"linear","frequency_reduction_method":"default","exclusion_zone":{"chunk_count":4,"other_set":"luistercorp:lava_chicken"}}},
+    // ---- 下界结构：统一避开原版下界要塞/猪灵堡垒（minecraft:nether_complexes），并修正无意义的跨维度排除 ----
+    'terramity:worldgen/structure_set/chthonian_breach.json': {"structures":[{"structure":"terramity:chthonian_breach","weight":1}],"placement":{"type":"minecraft:random_spread","salt":13357833,"spacing":30,"separation":20,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'terramity:worldgen/structure_set/chthonic_cathedral.json': {"structures":[{"structure":"terramity:chthonic_cathedral","weight":1}],"placement":{"type":"minecraft:random_spread","salt":55579261,"spacing":58,"separation":36,"exclusion_zone":{"chunk_count":8,"other_set":"minecraft:nether_complexes"}}},
+    'terramity:worldgen/structure_set/chthonic_dungeon.json': {"structures":[{"structure":"terramity:chthonic_dungeon","weight":1}],"placement":{"type":"minecraft:random_spread","salt":57118533,"spacing":30,"separation":20,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'terramity:worldgen/structure_set/subterranean_shrine.json': {"structures":[{"structure":"terramity:subterranean_shrine","weight":1}],"placement":{"type":"minecraft:random_spread","salt":12557839,"spacing":20,"separation":10,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:terramity_avoid"}}},
+    'farmers_structures:worldgen/structure_set/cooks_nether_1_with_all.json': {"structures":[{"structure":"farmers_structures:cook_nether_1","weight":1}],"placement":{"type":"minecraft:random_spread","salt":593245336,"spacing":30,"separation":21,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'farmers_structures:worldgen/structure_set/cooks_nether_2_with_all.json': {"structures":[{"structure":"farmers_structures:cook_nether_2","weight":1}],"placement":{"type":"minecraft:random_spread","salt":433617316,"spacing":37,"separation":22,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'netherexp:worldgen/structure_set/bluffs.json': {"structures":[{"structure":"netherexp:devils_bluff","weight":1}],"placement":{"type":"minecraft:random_spread","salt":871259369,"spread_type":"triangular","spacing":30,"separation":8,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'netherexp:worldgen/structure_set/chapel.json': {"structures":[{"structure":"netherexp:chapel","weight":1}],"placement":{"type":"minecraft:random_spread","salt":571263421,"spread_type":"triangular","spacing":30,"separation":10,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'netherexp:worldgen/structure_set/mega_fossils.json': {"structures":[{"structure":"netherexp:mega_fossil","weight":6},{"structure":"netherexp:mega_fossil_campsite","weight":1}],"placement":{"type":"minecraft:random_spread","salt":464662789,"spacing":3,"separation":1,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:nether_fossil_avoid"}}},
+    'bygonenether:worldgen/structure_set/catacomb.json': {"structures":[{"structure":"bygonenether:catacomb","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1163018812,"spacing":22,"separation":10,"exclusion_zone":{"chunk_count":8,"other_set":"minecraft:nether_complexes"}}},
+    'bygonenether:worldgen/structure_set/citadel.json': {"structures":[{"structure":"bygonenether:citadel","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1621815507,"spacing":26,"separation":12,"exclusion_zone":{"chunk_count":4,"other_set":"minecraft:nether_complexes"}}},
+    'bygonenether:worldgen/structure_set/piglin_manor.json': {"structures":[{"structure":"bygonenether:piglin_manor","weight":1}],"placement":{"type":"minecraft:random_spread","salt":292421824,"spacing":22,"separation":10,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'legendary_monsters:worldgen/structure_set/warped_fungussus_nest.json': {"structures":[{"structure":"legendary_monsters:warped_fungussus_nest","weight":1}],"placement":{"type":"minecraft:random_spread","salt":5546645,"spacing":20,"separation":10,"exclusion_zone":{"chunk_count":5,"other_set":"minecraft:nether_complexes"},"super_exclusion_zone":{"chunk_count":8,"other_set":"#structure_layout:nether_big_avoid"}}},
+    'legionary:worldgen/structure_set/bastion_arena.json': {"structures":[{"structure":"legionary:bastion_arena","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1413749916,"spacing":320,"separation":128,"exclusion_zone":{"chunk_count":8,"other_set":"minecraft:nether_complexes"}}},
+    'letsdoaddon-structures:worldgen/structure_set/crimson_vinery.json': {"structures":[{"structure":"letsdoaddon-structures:crimson_vinery","weight":1}],"placement":{"type":"minecraft:random_spread","salt":902042,"spacing":26,"separation":16,"exclusion_zone":{"chunk_count":5,"other_set":"minecraft:nether_complexes"}}},
+    'letsdoaddon-structures:worldgen/structure_set/warped_vinery.json': {"structures":[{"structure":"letsdoaddon-structures:warped_vinery","weight":1}],"placement":{"type":"minecraft:random_spread","salt":789142,"spacing":26,"separation":16,"exclusion_zone":{"chunk_count":5,"other_set":"minecraft:nether_complexes"}}},
+    'netherdepthsupgrade:worldgen/structure_set/nether_fotress_piece.json': {"structures":[{"structure":"netherdepthsupgrade:nether_fortress_piece","weight":1}],"placement":{"type":"minecraft:random_spread","salt":754124125,"spacing":25,"separation":10,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'totw_modded:worldgen/structure_set/nether.json': {"structures":[{"structure":"totw_modded:nether","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1683778,"spacing":45,"separation":25,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:nether_complexes"}}},
+    'totw_modded:worldgen/structure_set/end.json': {"structures":[{"structure":"totw_modded:end","weight":1}],"placement":{"type":"minecraft:random_spread","salt":1685779,"spacing":45,"separation":25}},
+    'bielgg_spells:worldgen/structure_set/unstable_pyro_tower.json': {"structures":[{"structure":"bielgg_spells:unstable_pyro_tower","weight":1}],"placement":{"type":"minecraft:random_spread","salt":683712,"spacing":85,"separation":50,"exclusion_zone":{"chunk_count":4,"other_set":"#structure_layout:mega"}}},
+    'immortalers_delight:worldgen/structure_set/immortalers_relic.json': {"structures":[{"structure":"immortalers_delight:immortalers_relic","weight":1}],"placement":{"type":"minecraft:random_spread","salt":864218256,"spacing":24,"separation":18,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    'immortalers_delight:worldgen/structure_set/ruins_with_cherry_tree.json': {"structures":[{"structure":"immortalers_delight:ruins_with_cherry_tree","weight":1}],"placement":{"type":"minecraft:random_spread","salt":121579558,"spacing":34,"separation":18,"exclusion_zone":{"chunk_count":3,"other_set":"#structure_layout:mega"}}},
+    // spawn 群岛结构全部复用了末地城的 salt 10387313（同 salt+spacing → 生成网格完全对齐），逐一换成唯一 salt 去相关。
+    // 同时保留模组原本的两层排斥：海底神殿（单集 exclusion_zone）与 #spawn:island_avoid
+    // （沉船/海底遗迹/海灵物语/幽灵船/试炼尖塔等）；后者再并入 mega 地标，
+    // 防止岛屿压在 Boss 结构上。间距恢复为模组原始量级，不额外加密。
+    'spawn:worldgen/structure_set/cold_island.json': {"structures":[{"structure":"spawn:cold_island","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":977615001,"spacing":21,"separation":7,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:ocean_monuments"},"super_exclusion_zone":{"other_set":"#structure_layout:island_avoid_all","chunk_count":4}}},
+    'spawn:worldgen/structure_set/sandy_island.json': {"structures":[{"structure":"spawn:sandy_island","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":977615002,"spacing":21,"separation":7,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:ocean_monuments"},"super_exclusion_zone":{"other_set":"#structure_layout:island_avoid_all","chunk_count":4}}},
+    'spawn:worldgen/structure_set/tropical_island.json': {"structures":[{"structure":"spawn:tropical_island","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":977615003,"spacing":21,"separation":7,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:ocean_monuments"},"super_exclusion_zone":{"other_set":"#structure_layout:island_avoid_all","chunk_count":4}}},
+    'spawn:worldgen/structure_set/tide_pool.json': {"structures":[{"structure":"spawn:tide_pool","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":977615004,"spacing":28,"separation":14,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:ocean_monuments"},"super_exclusion_zone":{"other_set":"#structure_layout:island_avoid_all","chunk_count":4}}},
+    'spawn:worldgen/structure_set/volcanic_island.json': {"structures":[{"structure":"spawn:volcanic_island","weight":1}],"placement":{"type":"cataclysm:cataclysm_random_spread","salt":977615005,"spacing":28,"separation":14,"exclusion_zone":{"chunk_count":6,"other_set":"minecraft:ocean_monuments"},"super_exclusion_zone":{"other_set":"#structure_layout:island_avoid_all","chunk_count":4}}},
+    // ---- 补齐遗漏结构集：此前未纳入归一化，仍保留 separation≈spacing 的格子角点分布，导致局部扎堆与大片空洞 ----
+    'bielgg_spells:worldgen/structure_set/relicron_tower.json': {"structures":[{"structure":"bielgg_spells:relicron_tower","weight":1}],"placement":{"type":"minecraft:random_spread","spacing":20,"separation":12,"salt":93628147}},
+    'bielgg_spells:worldgen/structure_set/shada_home.json': { "structures": [{"structure": "bielgg_spells:shada_home", "weight": 1}], "placement": {"type": "minecraft:random_spread", "salt": 87314263, "spacing": 96, "separation": 40} },
+    'biomeswevegone:worldgen/structure_set/large_cold_lake.json': { "placement": { "type": "minecraft:random_spread", "salt": 546451665, "separation": 8, "spacing": 32, "spread_type": "triangular" }, "structures": [ { "structure": "biomeswevegone:large_cold_lake", "weight": 1 } ] },
+    'bosses_of_mass_destruction:worldgen/structure_set/obsidilith_arena.json': { "structures": [ { "structure": "bosses_of_mass_destruction:obsidilith_arena", "weight": 1 } ], "placement": { "salt": 499672, "spacing": 64, "separation": 32, "type": "minecraft:random_spread" } },
+    'cataclysm:worldgen/structure_set/ruined_citadel.json': { "structures": [ { "structure": "cataclysm:ruined_citadel", "weight": 1 } ], "placement": { "salt": 367895146, "spacing": 50, "separation": 25, "type": "minecraft:random_spread" }, "exclusion_zone": { "chunk_count": 10, "other_set": "minecraft:end_city" } },
+    'deeperdarker:worldgen/structure_set/ancient_temple.json': { "placement": { "type": "minecraft:random_spread", "salt": 40510257, "separation": 8, "spacing": 28 }, "structures": [ { "structure": "deeperdarker:ancient_temple", "weight": 1 } ] },
+    'delighto_flight:worldgen/structure_set/cloud_island.json': { "structures": [ { "structure": "delighto_flight:cloud_island", "weight": 1 } ], "placement": { "salt": 125927615, "spacing": 50, "separation": 45, "type": "minecraft:random_spread" } },
+    'eeeabsmobs:worldgen/structure_set/bloody_altar.json': { "structures": [ { "structure": "eeeabsmobs:bloody_altar", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1110006660, "spacing": 110, "separation": 60 } },
+    'endergetic:worldgen/structure_set/eetle_nests.json': { "placement": { "type": "minecraft:random_spread", "salt": 5193657, "separation": 9, "spacing": 18, "spread_type": "triangular" }, "structures": [ { "structure": "endergetic:eetle_nest", "weight": 1 } ] },
+    'endersdelight:worldgen/structure_set/end_house.json': { "structures": [ { "structure": "endersdelight:end_house", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 25, "separation": 15, "salt": 1708580401 } },
+    'exquisito:worldgen/structure_set/inverted_ruins.json': { "structures": [ { "structure": "exquisito:inverted_ruins", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1476512212, "spread_type": "linear", "spacing": 20, "separation": 11 } },
+    'farmers_structures:worldgen/structure_set/aethers_with_all.json': { "structures": [ { "structure": "farmers_structures:aether", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 214225994, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 45, "separation": 25 } },
+    'farmers_structures:worldgen/structure_set/aquacultures_beach_with_all.json': { "structures": [ { "structure": "farmers_structures:aquaculture_beach", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1935777680, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 95, "separation": 61 } },
+    'farmers_structures:worldgen/structure_set/aquacultures_carp_with_all.json': { "structures": [ { "structure": "farmers_structures:aquaculture_carp", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 126199459, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 98, "separation": 51 } },
+    'farmers_structures:worldgen/structure_set/aquacultures_common_with_all.json': { "structures": [ { "structure": "farmers_structures:aquaculture_common", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1837701544, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 98, "separation": 66 } },
+    'farmers_structures:worldgen/structure_set/cooks_with_all.json': { "structures": [ { "structure": "farmers_structures:cook", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 936240818, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 60, "separation": 32 } },
+    'farmers_structures:worldgen/structure_set/quarks_glimer_with_all.json': { "structures": [ { "structure": "farmers_structures:quark_glimer", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 886477885, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 35, "separation": 22 } },
+    'farmers_structures:worldgen/structure_set/quarks_jungle_with_all.json': { "structures": [ { "structure": "farmers_structures:quark_jungle", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 96301042, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 66, "separation": 33 } },
+    'farmers_structures:worldgen/structure_set/sushus_with_all.json': { "structures": [ { "structure": "farmers_structures:sushi", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1314228740, "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 8 }, "spacing": 35, "separation": 20 } },
+    'farmers_structures:worldgen/structure_set/undergardens_sea_with_all.json': { "structures": [ { "structure": "farmers_structures:undergarden_sea", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 664652465, "spacing": 155, "separation": 120 } },
+    'immortalers_delight:worldgen/structure_set/kitchen_and_garden_ruins.json': { "structures": [ { "structure": "immortalers_delight:kitchen_ruins", "weight": 1 }, { "structure": "immortalers_delight:garden_ruins", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 853614270, "spacing": 36, "separation": 16 } },
+    'immortalers_delight:worldgen/structure_set/xue1.json': { "structures": [ { "structure": "immortalers_delight:xue1", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 1906847729, "spacing": 32, "separation": 12 } },
+    'legendary_monsters:worldgen/structure_set/ancient_tower_remains.json': { "structures": [ { "structure": "legendary_monsters:ancient_tower_remains", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 65, "separation": 35, "salt": 12466453 } },
+    'legendary_monsters:worldgen/structure_set/lava_eater_spawn.json': { "structures": [ { "structure": "legendary_monsters:lava_eater_spawn", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 25, "separation": 13, "salt": 435246, "exclusion_zone": { "chunk_count": 6, "other_set": "minecraft:nether_complexes" }, "super_exclusion_zone": { "chunk_count": 8, "other_set": "#structure_layout:nether_big_avoid" } } },
+    'legendary_monsters:worldgen/structure_set/shulker_tower.json': { "structures": [ { "structure": "legendary_monsters:shulker_tower", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 65, "separation": 35, "salt": 7539258 } },
+    'legendary_monsters:worldgen/structure_set/skeletosaurus_nest.json': { "structures": [ { "structure": "legendary_monsters:skeletosaurus_nest", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 25, "separation": 14, "salt": 93781234, "exclusion_zone": { "chunk_count": 6, "other_set": "minecraft:nether_complexes" }, "super_exclusion_zone": { "chunk_count": 8, "other_set": "#structure_layout:nether_big_avoid" } } },
+    'legendary_monsters:worldgen/structure_set/soul_fortress_remains.json': { "structures": [ { "structure": "legendary_monsters:soul_fortress_remains", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 27, "separation": 18, "salt": 5478396, "exclusion_zone": { "chunk_count": 6, "other_set": "minecraft:nether_complexes" }, "super_exclusion_zone": { "chunk_count": 8, "other_set": "#structure_layout:nether_big_avoid" } } },
+    'legendary_monsters:worldgen/structure_set/space_station.json': { "structures": [ { "structure": "legendary_monsters:space_station", "weight": 1 } ], "placement": { "frequency": 0.75, "frequency_reduction_method": "legacy_type_1", "type": "minecraft:random_spread", "spacing": 110, "separation": 75, "salt": 8570437 }, "exclusion_zone": { "chunk_count": 6, "other_set": "minecraft:end_city" } },
+    'luistercorp:worldgen/structure_set/lava_chicken.json': { "structures": [ { "structure": "luistercorp:lava_chicken", "weight": 6 } ], "placement": { "type": "minecraft:random_spread", "salt": 895500, "frequency": 0.61, "spacing": 38, "separation": 36, "spread_type": "triangular", "frequency_reduction_method": "default" } },
+    'luistercorp:worldgen/structure_set/mushroom_house.json': { "structures": [ { "structure": "luistercorp:mushroom_house", "weight": 6 } ], "placement": { "type": "minecraft:random_spread", "salt": 175800, "frequency": 0.53, "spacing": 36, "separation": 33, "spread_type": "triangular", "frequency_reduction_method": "default", "exclusion_zone": { "chunk_count": 5, "other_set": "minecraft:woodland_mansions" } } },
+    'sniffer:worldgen/structure_set/f.json': { "structures": [ { "structure": "sniffer:f", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 44, "separation": 23, "salt": 1550888663 } },
+    'spawn:worldgen/structure_set/ant_mount.json': { "placement": { "type": "minecraft:random_spread", "salt": 10387312, "separation": 8, "spacing": 16 }, "structures": [ { "structure": "spawn:ant_mount", "weight": 1 } ] },
+    'spawn:worldgen/structure_set/octopolis.json': { "structures": [ { "structure": "spawn:octopolis", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 123456789, "spacing": 24, "separation": 8 } },
+    'undergarden:worldgen/structure_set/catacombs.json': { "placement": { "type": "minecraft:random_spread", "salt": 276320045, "separation": 12, "spacing": 24 }, "structures": [ { "structure": "undergarden:catacombs", "weight": 1 } ] },
+    'unusualend:worldgen/structure_set/ancient_end_tower.json': { "structures": [ { "structure": "unusualend:ancient_end_tower", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 34, "separation": 33, "salt": 2117595778 } },
+    'unusualend:worldgen/structure_set/end_house.json': { "structures": [ { "structure": "unusualend:end_house", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 30, "separation": 29, "salt": 472685547 } },
+    'unusualend:worldgen/structure_set/flying_end_ship.json': { "structures": [ { "structure": "unusualend:flying_end_ship", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "exclusion_zone": { "other_set": "unusualend:wanderer_island", "chunk_count": 9 }, "spacing": 40, "separation": 35, "salt": 794052436 } },
+    'unusualend:worldgen/structure_set/wanderer_island.json': { "structures": [ { "structure": "unusualend:wanderer_island", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "salt": 925991537, "spacing": 40, "separation": 35 } },
+    // 万法皆通（车万女仆：万法皆通）末地结构，此前未纳入归一化
+    'touhou_little_maid_spell:worldgen/structure_set/starwatch_tower_set.json': { "structures": [ { "structure": "touhou_little_maid_spell:starwatch_tower", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 23, "separation": 12, "spread_type": "triangular", "salt": 1472905386 } },
+    'touhou_little_maid_spell:worldgen/structure_set/stellar_endshore_set.json': { "structures": [ { "structure": "touhou_little_maid_spell:stellar_endshore", "weight": 1 } ], "placement": { "type": "minecraft:random_spread", "spacing": 512, "separation": 448, "salt": 826719453 } },
+  }
+
+  // ---- 反成簇 / 反空洞归一化（写入前统一处理，避免逐条手改 180+ 结构集） ----
+  // 1.20.1 原版 random_spread 的 exclusion_zone.other_set 是单个 Holder<StructureSet>，
+  // 写 "#标签" 会让整个结构集解析失败并被丢弃（等于没改）。所以统一升级为
+  // cataclysm:cataclysm_random_spread：
+  //   · super_exclusion_zone 是 HolderSet，支持 "#标签"，跨模组避让才真正生效；
+  //   · min_distance_from_world_origin 把结构推离出生点，避免所有网格在 (0,0) 角点重合。
+  // 另外原版格内偏移 = spacing - separation：separation 越接近 spacing，点位越贴格子角点；
+  // 而所有网格角点都锚定在 0 的倍数上，出生点正好是公共角点，这才是“出生点附近成簇”的
+  // 直接原因。这里把 separation 压到 spacing 的 35% 以内，让点位在格内均匀铺开。
+  var exclusionCap = {
+    '#structure_layout:mega': 4,
+    '#structure_layout:terramity_avoid': 3,
+    '#structure_layout:irons_overworld': 6,
+    '#structure_layout:ghost_ships_tier1': 4,
+    '#structure_layout:ghost_ships_tier2': 4,
+    '#structure_layout:ghost_ships_tier3': 4,
+    '#structure_layout:cataclysm_big': 8,
+    '#structure_layout:da_and_cataclysm': 8,
+    '#structure_layout:irons_big': 6,
+    '#structure_layout:nether_fossil_avoid': 3
+  }
+  var usedSalt = {}
+  for (var setPath in sets) {
+    if (!sets.hasOwnProperty(setPath)) continue
+    var placement = sets[setPath].placement
+    if (!placement) continue
+    var setId = setPath.replace(':worldgen/structure_set/', ':').replace(/\.json$/, '')
+    var zone = placement.exclusion_zone
+    var isNether = !!(zone && (zone.other_set === 'minecraft:nether_complexes' || zone.other_set === '#structure_layout:nether_fossil_avoid'))
+    if (placement.type === 'minecraft:random_spread' || placement.type === 'random_spread') {
+      placement.type = 'cataclysm:cataclysm_random_spread'
+    }
+    // triangular 会把点位向格子中心聚集（中心密、边缘空），统一改回 linear 均匀分布
+    if (placement.spread_type === 'triangular') placement.spread_type = 'linear'
+    if (zone) {
+      if (exclusionCap[zone.other_set] !== undefined && zone.chunk_count > exclusionCap[zone.other_set]) {
+        zone.chunk_count = exclusionCap[zone.other_set]
+      }
+      if (zone.chunk_count > 6) zone.chunk_count = 6
+      // 原版字段只接受单个结构集 ID；标签排除迁移到 super_exclusion_zone（支持 HolderSet）
+      if (typeof zone.other_set === 'string' && zone.other_set.charAt(0) === '#') {
+        placement.super_exclusion_zone = { other_set: zone.other_set, chunk_count: zone.chunk_count }
+        delete placement.exclusion_zone
+      }
+    }
+    if (placement.super_exclusion_zone) {
+      var superZone = placement.super_exclusion_zone
+      if (exclusionCap[superZone.other_set] !== undefined && superZone.chunk_count > exclusionCap[superZone.other_set]) {
+        superZone.chunk_count = exclusionCap[superZone.other_set]
+      }
+      if (superZone.chunk_count > 8) superZone.chunk_count = 8
+    } else if (!isNether && megaIds.indexOf(setId) === -1) {
+      // 非地标结构整体避让大型地标（mega 标签不含自身，不会自排除）
+      placement.super_exclusion_zone = { other_set: '#structure_layout:mega', chunk_count: 4 }
+    }
+    // 出生点净空：地标 24 区块、其余 16 区块；下界结构保持原样
+    if (!isNether && placement.min_distance_from_world_origin === undefined) {
+      placement.min_distance_from_world_origin = megaIds.indexOf(setId) === -1 ? 256 : 384
+    }
+    // 同集最小间距压到 spacing 的 35%：把点位从格子角点解放出来，均匀铺满整格
+    var maxSeparation = Math.floor(placement.spacing * 0.35)
+    if (placement.separation > maxSeparation) placement.separation = maxSeparation
+    if (placement.salt !== undefined) {
+      if (usedSalt[placement.salt] === undefined) {
+        usedSalt[placement.salt] = setPath
+      } else {
+        var hash = 0
+        for (var ci = 0; ci < setPath.length; ci++) hash = (hash * 31 + setPath.charCodeAt(ci)) | 0
+        var freshSalt = (Math.abs(hash) % 2000000000) + 1
+        while (usedSalt[freshSalt] !== undefined) freshSalt = (freshSalt % 2000000000) + 1
+        placement.salt = freshSalt
+        usedSalt[freshSalt] = setPath
+      }
+    }
+  }
+
+  // ---- 反成簇：中型/大型结构的总序单向避让链 ----
+  // 不同结构集各自独立网格，即使每集 spacing 44~122 区块，terramity / legendary_monsters /
+  // 铁魔法 / 地牢仍可能在同一小区域各放一个，形成多点聚集。这里按“地标 → legendary →
+  // 铁魔法中型 → terramity”的总序建链：排名靠后的结构集避让前面全部结构集（±5 区块），
+  // 地标自身保留原有排斥规则、不参与本链。链严格单向（无环），不会让 cataclysm 的
+  // super_exclusion_zone 递归爆栈；同区域内最多只保留相邻两个结构。
+  var clusterTail = [
+    'legendary_monsters:collapsed_kingdom', 'legendary_monsters:cloudy_temple',
+    'legendary_monsters:mossy_temple', 'legendary_monsters:frostbitten_temple',
+    'legendary_monsters:ancient_stronghold', 'legendary_monsters:ruined_pyramid',
+    'irons_spellbooks:mountain_tower', 'irons_spellbooks:mangrove_hut',
+    'terramity:overgrown_facility', 'terramity:trial_spire',
+    'terramity:ancient_outcrop', 'terramity:court_of_gnomes', 'terramity:snow_fort',
+    'terramity:suspicious_shrine', 'terramity:fire_lookout_tower',
+    'terramity:infested_laboratory', 'terramity:mudhut', 'terramity:mausoleum',
+    'terramity:prismatic_pond', 'terramity:fairy_fountain', 'terramity:sword_shrine'
+  ]
+  for (var chainIndex = 0; chainIndex < clusterTail.length; chainIndex++) {
+    var chainId = clusterTail[chainIndex]
+    var chainNs = chainId.slice(0, chainId.indexOf(':'))
+    var chainName = chainId.slice(chainId.indexOf(':') + 1)
+    var chainSet = sets[chainNs + ':worldgen/structure_set/' + chainName + '.json']
+    if (!chainSet || !chainSet.placement) continue
+    var chainValues = megaIds.concat(clusterTail.slice(0, chainIndex))
+    // terramity 额外避开村庄/前哨站等原 terramity_avoid 中的跨模组结构
+    if (chainNs === 'terramity') chainValues.push('#structure_layout:terramity_avoid')
+    event.add('structure_layout:tags/worldgen/structure_set/cluster_' + chainIndex + '.json', JSON.stringify({
+      replace: false,
+      values: chainValues
+    }))
+    chainSet.placement.super_exclusion_zone = {
+      other_set: '#structure_layout:cluster_' + chainIndex,
+      chunk_count: 5
+    }
+  }
+
+  // ---- 末地结构总序单向避让链 ----
+  // Cataclysm(ruined_citadel) / Legendary Monsters(space_station、ancient_tower_remains、shulker_tower) /
+  // Unusual End(ancient_end_tower、end_house、wanderer_island、flying_end_ship) /
+  // 万法皆通(starwatch_tower_set、stellar_endshore_set) 的末地结构各自独立网格，
+  // 此前除地牢浮现之时 major_structures（在 mega 内）外彼此无排斥 → 末地互相重叠。
+  // 这里按“大型→小型”总序建链：排名靠后的避让前面全部，并同时避让 mega（含地牢浮现之时
+  // major_structures）与地牢浮现之时 minor_structures（含 heavenly_conqueror / heavenly_rider）。
+  // 链严格单向、无环，且 endChain 内不含 mega / minor_structures 成员，不会自排除。
+  var endChain = [
+    'cataclysm:ruined_citadel',
+    'legendary_monsters:space_station',
+    'touhou_little_maid_spell:stellar_endshore_set',
+    'legendary_monsters:ancient_tower_remains',
+    'legendary_monsters:shulker_tower',
+    'unusualend:ancient_end_tower',
+    'unusualend:end_house',
+    'unusualend:wanderer_island',
+    'unusualend:flying_end_ship',
+    'touhou_little_maid_spell:starwatch_tower_set',
+    'bosses_of_mass_destruction:obsidilith_arena',
+    'exquisito:inverted_ruins',
+    'totw_modded:end',
+    'endersdelight:end_house',
+    'endergetic:eetle_nests'
+  ]
+  for (var endIndex = 0; endIndex < endChain.length; endIndex++) {
+    var endId = endChain[endIndex]
+    var endNs = endId.slice(0, endId.indexOf(':'))
+    var endName = endId.slice(endId.indexOf(':') + 1)
+    var endSet = sets[endNs + ':worldgen/structure_set/' + endName + '.json']
+    if (!endSet || !endSet.placement) continue
+    var endValues = ['#structure_layout:mega', 'dungeons_arise:minor_structures'].concat(endChain.slice(0, endIndex))
+    event.add('structure_layout:tags/worldgen/structure_set/end_chain_' + endIndex + '.json', JSON.stringify({
+      replace: false,
+      values: endValues
+    }))
+    endSet.placement.super_exclusion_zone = {
+      other_set: '#structure_layout:end_chain_' + endIndex,
+      chunk_count: 6
+    }
+  }
+
+  for (var path in sets) {
+    if (sets.hasOwnProperty(path)) event.add(path, JSON.stringify(sets[path]))
+  }
+})

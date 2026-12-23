@@ -1,0 +1,52 @@
+// ============================================================
+// 出售箱（selling_bin）货币统一为 vefc:coin_fish
+// ------------------------------------------------------------
+// selling_bin 的货币数据表（selling_bin_currencies）是全局的：
+// selling_bin 与 starcatcher 的内置兼容数据包都会写入
+// minecraft:emerald / minecraft:emerald_block，导致售价较高的
+// 捕星者鱼按绿宝石结算，tooltip 也显示绿宝石图标。
+//
+// 数据表重载完成后，仅保留 vefc:coin_fish 一项货币。
+// 服务端修改会在 OnDatapackSync 时同步给客户端，
+// 因此售价 tooltip 的图标与结算物品都会变成渔币。
+// ============================================================
+
+ForgeEvents.onEvent('net.nikdo53.neobackports.event.DataMapsUpdatedEvent', event => {
+    try {
+        // 只处理服务端数据表重载；客户端同步到的 map 是不可变副本
+        if (String(event.getCause()) !== 'SERVER_RELOAD') return
+        if (String(event.getRegistryKey().location()) !== 'minecraft:item') return
+
+        var SBDataMaps = Java.loadClass('com.wdiscute.sellingbin.registry.SBDataMaps')
+        var map = event.getRegistry().getDataMap(SBDataMaps.SELLING_BIN_CURRENCIES)
+        if (map == null) return
+
+        var removed = []
+        // Java 17 下使用公开的 ArrayList 快照，避免 Rhino 访问非公开的 KeyIterator。
+        var KeyList = Java.loadClass('java.util.ArrayList')
+        var keys = new KeyList(map.keySet())
+        for (var i = 0; i < keys.size(); i++) {
+            var key = keys.get(i)
+            var id = String(key.location())
+            if (id !== 'vefc:coin_fish') {
+                removed.push(id)
+                map.remove(key)
+            }
+        }
+        if (removed.length > 0) {
+            console.info('[selling_bin] 已从出售箱货币中移除: ' + removed.join(', '))
+        }
+
+        // 兜底：若数据包未提供渔币条目，则手动补上（与 kubejs 数据表一致）
+        if (map.isEmpty()) {
+            var ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
+            var ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+            var Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+            var coinKey = ResourceKey.create(Registries.ITEM, new ResourceLocation('vefc', 'coin_fish'))
+            map.put(coinKey, 50)
+            console.info('[selling_bin] 货币数据表为空，已补回 vefc:coin_fish=50')
+        }
+    } catch (e) {
+        console.error('[selling_bin] 过滤出售箱货币失败: ' + e)
+    }
+})

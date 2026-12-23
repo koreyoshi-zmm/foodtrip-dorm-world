@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "2": {
+      "item": "terramity:void_alloy"
+    }
+  },
+  "pattern": [
+    "1 1",
+    "121",
+    "111"
+  ],
+  "result": {
+    "item": "smc:template_shroud"
+  },
+  "show_notification": true
+}

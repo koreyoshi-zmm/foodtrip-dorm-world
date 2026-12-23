@@ -1,0 +1,17 @@
+{
+	id: "ed98619c-c828-4690-9cdb-f9fa625bf796"
+	type: "player"
+	player_name: "CZYEEE"
+	ranks: {
+		ed98619c-c828-4690-9cdb-f9fa625bf796: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "CZYEEE"
+		"ftbteams:description": ""
+		"ftbteams:color": "#5991FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

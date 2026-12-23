@@ -1,0 +1,93 @@
+{
+  "base_chance": 5,
+  "catch_info": {
+    "entity": "upgrade_aquatic:lionfish",
+    "fish_bucket": {
+      "identifier": "upgrade_aquatic:lionfish_bucket"
+    },
+    "item": {
+      "identifier": "upgrade_aquatic:lionfish"
+    }
+  },
+  "difficulty": {
+    "decay": 0,
+    "hp": 100,
+    "missPenalty": 20,
+    "modifiers": [],
+    "speed": 9,
+    "sweetspots": [
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 22,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 15,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
+        "vanishing_rate": 0.1,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 22,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 15,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
+        "vanishing_rate": 0.1,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 22,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 15,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
+        "vanishing_rate": 0.1,
+        "sweetspot_type": "starcatcher:normal"
+      },
+      {
+        "color_as_int": 65280,
+        "hitbox_size_in_pixels": 22,
+        "is_flip": false,
+        "moving_rate": 0,
+        "reward": 15,
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
+        "vanishing_rate": 0.1,
+        "sweetspot_type": "starcatcher:normal"
+      }
+    ]
+  },
+  "has_guide_entry": true,
+  "rarity": "uncommon",
+  "restrictions": [
+    {
+      "type": "starcatcher:dimension",
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [
+        "#upgrade_aquatic:has_spawn/lionfish"
+      ],
+      "blacklist": []
+    }
+  ],
+  "size_and_weight": {
+    "average_size_cm": 27,
+    "average_weight_grams": 500,
+    "deviation_size_cm": 11,
+    "deviation_weight_grams": 352,
+    "golden_chance": 0.02
+  },
+  "skips_minigame": false,
+  "textures": {
+    "buttons": "starcatcher:textures/gui/minigame/buttons.png",
+    "handle": "starcatcher:textures/gui/minigame/handle.png",
+    "rod": "starcatcher:textures/gui/minigame/rod.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "treasure": "starcatcher:textures/gui/minigame/treasure.png",
+    "wheels": "starcatcher:textures/gui/minigame/wheels.png"
+  }
+}

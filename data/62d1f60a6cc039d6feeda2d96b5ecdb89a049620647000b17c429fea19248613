@@ -1,0 +1,94 @@
+
+#| Curios | 饰品 |
+[curios]
+
+	#| Fallen Crown | 勉励堕冠 |
+	[curios.fallen_crown]
+		#| Abyssal shelter frames (normal) | 渊庇无敌帧（普通） |
+		#Range: 1 ~ 24000
+		immutable_frames = 200
+		#| Abyssal shelter frames (boosted) | 渊庇无敌帧（深渊加成） |
+		#Range: 1 ~ 24000
+		immutable_frames_boosted = 500
+		#| Cooldown in seconds (normal) | 冷却秒数（普通） |
+		#Range: 1 ~ 3600
+		cooldown_seconds = 120
+		#| Cooldown in seconds (boosted) | 冷却秒数（深渊加成） |
+		#Range: 1 ~ 3600
+		cooldown_seconds_boosted = 60
+		#| Damage threshold (fraction of max health) | 伤害阈值（占最大生命比例） |
+		#Range: 0.0 ~ 1.0
+		damage_threshold = 0.1
+		#| Immunity window after a hit in ticks | 连续受伤免疫窗口（tick） |
+		#Range: 0 ~ 200
+		immunity_window_ticks = 20
+
+	#| Starlight Gazer | 星光凝视者 |
+	[curios.starlight_gazer]
+		#| Active cooldown in ticks | 主动冷却（tick） |
+		#Range: 1 ~ 24000
+		active_cooldown = 300
+		#| Target search range | 索敌距离 |
+		#Range: 1.0 ~ 128.0
+		search_range = 32.0
+		#| Fading duration in ticks | 失色时长（tick） |
+		#Range: 1 ~ 1200
+		fading_ticks = 100
+		#| Damage buff duration in ticks | 攻击增益时长（tick） |
+		#Range: 1 ~ 2400
+		buff_ticks = 200
+		#| Damage buff multiplier | 攻击增益倍率 |
+		#Range: 1.0 ~ 20.0
+		buff_multiplier = 4.0
+		#| Magic damage dealt multiplier | 造成魔法伤害倍率 |
+		#Range: 0.0 ~ 10.0
+		magic_dealt = 1.5
+		#| Magic damage taken multiplier | 受到魔法伤害倍率 |
+		#Range: 0.0 ~ 1.0
+		magic_taken = 0.5
+		#| Lethal escape cooldown in ticks | 致命规避冷却（tick） |
+		#Range: 1 ~ 24000
+		escape_cooldown = 500
+
+	#| Medal of Holy Flame | 圣焰之勋 |
+	[curios.zjl]
+		#| Cat blessing interval in ticks | 强化间隔（tick） |
+		#Range: 1 ~ 2400
+		bless_interval = 100
+		#| Cat blessing radius | 强化半径 |
+		#Range: 1.0 ~ 32.0
+		bless_radius = 8.0
+		#| Speed II chance | 迅捷触发概率 |
+		#Range: 0.0 ~ 1.0
+		speed_chance = 0.5
+		#| Holy Flame Summon chance | 圣火召集令触发概率 |
+		#Range: 0.0 ~ 1.0
+		summon_chance = 0.25
+		#| Holy Flame Summon duration in ticks | 圣火召集令时长（tick） |
+		#Range: 1 ~ 24000
+		summon_ticks = 760
+		#| Duration added when already active | 已有 buff 时的延长（tick） |
+		#Range: 0 ~ 24000
+		summon_extend_ticks = 300
+
+	#| Knight Medal | 平凡的骑士勋章 |
+	[curios.qsxz]
+		#| Physical damage bonus | 物理伤害加成 |
+		#Range: 0.0 ~ 10.0
+		physical_bonus = 0.05
+		#| Days required to awaken | 觉醒所需天数 |
+		#Range: 1 ~ 10000
+		awaken_days = 100
+		#| Pet detection radius | 宠物检测半径 |
+		#Range: 1.0 ~ 64.0
+		pet_range = 12.0
+
+	#| Unlost Engine | 不失落的引擎 |
+	[curios.unlost_engine]
+		#| Cooldown reduction | 冷却缩减比例 |
+		#Range: 0.0 ~ 0.9
+		cooldown_reduction = 0.25
+		#| Critical hit bonus | 暴击伤害加成 |
+		#Range: 0.0 ~ 10.0
+		crit_bonus = 0.35
+

@@ -1,0 +1,27 @@
+JEIEvents.addItems(e => {
+
+    e.add("dailyshop:daily_shop")
+
+})
+
+
+
+JEIEvents.information(e => {
+
+    e.addItem(
+
+        "dailyshop:daily_shop",
+
+        [
+
+
+            "§6§l每日集市",
+
+
+            "§7§o使用出售箱售卖鱼类获取渔币！"
+
+        ]
+
+    )
+
+})

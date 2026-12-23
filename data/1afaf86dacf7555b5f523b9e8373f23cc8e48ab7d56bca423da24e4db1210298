@@ -1,0 +1,56 @@
+{
+  "creativetab.ydtwo.ydtwo_tab": "Yazz 的地牢 II",
+  "item.ydtwo.dungeon_shard": "地牢碎片",
+  "block.ydtwo.dungeon_stone": "地牢石",
+  "block.ydtwo.soul_vomit": "灵魂呕液",
+  "entity.ydtwo.twisted_warden": "扭曲监守者",
+  "entity.ydtwo.wraithlight_soul": "魂灵",
+  "block.ydtwo.twisted_shrieker": "扭曲尖啸体",
+  "entity.ydtwo.excavator": "掘地者",
+  "entity.ydtwo.flame_construct": "烈焰构造体",
+  "item.ydtwo.flame_construct_spawn_egg": "烈焰构造体刷怪蛋",
+  "item.ydtwo.excavator_spawn_egg": "掘地者刷怪蛋",
+  "message.ydtwo.twisted_shrieker.warden_active": "它的扭曲监守者仍然存在。",
+  "message.ydtwo.twisted_shrieker.ready": "扭曲尖啸体已就绪。",
+  "message.ydtwo.twisted_shrieker.lantern_empty": "魂光灯中没有可用的灵魂。",
+  "message.ydtwo.twisted_shrieker.charged": "扭曲尖啸体灵魂：%s/%s",
+  "block.ydtwo.wraithlight_lantern": "魂光灯",
+  "tooltip.ydtwo.wraithlight_lantern.souls": "灵魂：%s/%s",
+  "message.ydtwo.wraithlight_lantern.full": "魂光灯已装满。",
+  "message.ydtwo.wraithlight_lantern.captured": "已捕获灵魂：%s/%s",
+  "death.attack.soul_vomit": "%1$s 被灵魂之火吞噬了",
+  "death.attack.soul_vomit.player": "%1$s 被 %2$s 的灵魂之火吞噬了",
+  "death.attack.twisted_warden_attack": "%1$s 被扭曲监守者杀死了",
+  "death.attack.twisted_warden_attack.player": "%1$s 被 %2$s 杀死了",
+  "subtitles.ydtwo.twisted_warden.soul_wind": "灵魂之风呼啸",
+  "subtitles.ydtwo.twisted_warden.soul_whispers": "灵魂低语",
+  "subtitles.ydtwo.twisted_warden.soul_echoes": "灵魂回响",
+  "subtitles.ydtwo.twisted_warden.mouth_open": "扭曲监守者张开巨口",
+  "subtitles.ydtwo.twisted_warden.coming_up": "扭曲监守者破土而出",
+  "subtitles.ydtwo.twisted_warden.spin": "扭曲监守者旋转",
+  "item.ydtwo.twisted_warden_spawn_egg": "扭曲监守者刷怪蛋",
+
+  "block.ydtwo.deepslate_brazier": "深板岩火盆",
+  "block.ydtwo.soul_deepslate_brazier": "灵魂深板岩火盆",
+
+  "advancements.ydtwo.root.title": "Yazz 的地牢 II",
+  "advancements.ydtwo.root.description": "直面潜藏在地表之下的存在。",
+
+  "advancements.ydtwo.peek_a_boom.title": "探头即爆！",
+  "advancements.ydtwo.peek_a_boom.description": "被破土而出的监守者波及。",
+
+  "advancements.ydtwo.shut_down.title": "强行停机",
+  "advancements.ydtwo.shut_down.description": "打断监守者的音波冲击并使其眩晕。",
+
+  "advancements.ydtwo.a_cruel_warden.title": "无视一切警告",
+  "advancements.ydtwo.a_cruel_warden.description": "击败监守者。",
+
+  "advancements.ydtwo.soul_searcher.title": "灵魂搜寻者",
+  "advancements.ydtwo.soul_searcher.description": "收集一个游荡的灵魂。",
+
+  "advancements.ydtwo.uh_oh.title": "糟糕……",
+  "advancements.ydtwo.uh_oh.description": "触发扭曲尖啸体。",
+
+  "advancements.ydtwo.the_twist_ends_here.title": "扭曲到此为止",
+  "advancements.ydtwo.the_twist_ends_here.description": "击败扭曲监守者。"
+}

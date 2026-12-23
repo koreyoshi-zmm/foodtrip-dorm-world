@@ -1,0 +1,164 @@
+
+#| Mechanics | 系统 |
+[mechanics]
+
+	#| Dragon Heart gate | 龙心门槛 |
+	[mechanics.dragon_heart]
+		#| Curse progress threshold | 七咒进度阈值 |
+		#Range: 0.0 ~ 1.0
+		threshold = 0.995
+		#| Backlash fraction of max health | 反噬（占最大生命比例） |
+		#Range: 0.0 ~ 10.0
+		backlash = 0.5
+
+	#| Fake blood | 假血 |
+	[mechanics.fake_blood]
+		#| Multiplier per level | 每级假血倍率 |
+		#Range: 1.0 ~ 10.0
+		growth = 1.5
+		#| Internal cooldown in ticks | 内置冷却（tick） |
+		#Range: 1 ~ 2400
+		internal_cooldown = 80
+		#| Fraction removed on totem | 图腾触发时扣除比例 |
+		#Range: 0.0 ~ 1.0
+		totem_remove_percent = 0.5
+		#| Minimum removed on totem | 图腾单次最低扣除 |
+		#Range: 0.0 ~ 1000.0
+		totem_min_remove = 10.0
+
+	#| Holy Aspect enchantment | 超度附魔 |
+	[mechanics.holy_aspect]
+		#| Base holy damage fraction | 基础神圣伤害比例 |
+		#Range: 0.0 ~ 10.0
+		base = 0.05
+		#| Holy damage fraction per level | 每级增加比例 |
+		#Range: 0.0 ~ 10.0
+		per_level = 0.05
+
+	#| Tu Sheng enchantment | 图生附魔 |
+	[mechanics.tu_sheng]
+		#| Damage bonus per level against non-undead | 每级对非亡灵生物的伤害加成 |
+		#Range: 0.0 ~ 10.0
+		per_level = 0.05
+
+	#| Holy Flame Disciples | 圣火子弟 |
+	[mechanics.disciples]
+		#| Lifetime in ticks | 寿命（tick） |
+		#Range: 1 ~ 24000
+		lifetime = 600
+		#| Bite damage | 咬击伤害 |
+		#Range: 0.0 ~ 1024.0
+		bite_damage = 6.0
+		#| Ocelot skin chance | 豹猫外观概率 |
+		#Range: 0.0 ~ 1.0
+		ocelot_chance = 0.35
+
+	#| Gaia summon | 盖亚召唤 |
+	[mechanics.gaia_summon]
+		#| Summon count | 召唤数量 |
+		#Range: 1 ~ 16
+		count = 3
+		#| Attack bonus | 攻击力加成 |
+		#Range: 0.0 ~ 1024.0
+		attack_bonus = 6.0
+
+	#| Spear rendering | 长枪渲染 |
+	[mechanics.spear_render]
+		#| Spear tilt during attacks | 攻击时枪身倾角 |
+		#Range: -180.0 ~ 180.0
+		attack_tilt = 90.0
+		#| Spear yaw during attacks | 攻击时枪身左右偏转 |
+		#Range: -180.0 ~ 180.0
+		attack_yaw = 45.0
+		#| Spear spin during entry animation | 入场自转角度 |
+		#Range: 0.0 ~ 3600.0
+		entry_spin = 720.0
+		#| Spear lift during entry animation | 入场时抬高偏移 |
+		#Range: 0.0 ~ 2.0
+		entry_lift = 0.25
+
+	#| Abyss debt | 深渊命贷 |
+	[mechanics.gaia_debt]
+		#| Seconds granted per health point | 每点生命值换取的时间（秒） |
+		#Range: 1 ~ 600
+		seconds_per_health_point = 30
+		#| Kills required per health point | 每点生命值需要的击杀数 |
+		#Range: 0.01 ~ 100.0
+		kills_per_health_point = 1.0
+		#| Cooldown between offers in ticks | 两次契约提示的间隔（tick） |
+		#Range: 0 ~ 24000
+		offer_cooldown_ticks = 200
+
+	#| Engine cooldowns | 引擎冷却缩减 |
+	[mechanics.cooldowns]
+		#| Item cooldown multiplier | 物品冷却倍率 |
+		#Range: 0.05 ~ 1.0
+		item_multiplier = 0.7
+		#| Unlost Engine cooldown multiplier | 引擎冷却倍率 |
+		#Range: 0.05 ~ 1.0
+		unlost_multiplier = 0.75
+
+	#| Default curios slots | 默认饰品栏位 |
+	[mechanics.slots]
+		#| Grant one head and one body curio slot when no other mod provides them | 当没有其他模组提供头饰/胸饰栏位时，自动补一个 |
+		grant_default_slots = true
+
+	#| Gaia passive | 盖亚被动 |
+	[mechanics.gaia]
+		#| Which mobs ignore the wearer: off / otherworldly / vanilla / all. vanilla means vanilla hostile mobs except bosses | 哪些生物不再敌对佩戴者：off 关闭 / otherworldly 仅异界 / vanilla 原版普通敌对（排除BOSS）/ all 全部 |
+		peaceful_scope = "vanilla"
+		#| Enable all Gaia passives | 是否启用盖亚 |
+		enabled = true
+
+		#| Earth (below Y=0) | 大地（Y<0） |
+		[mechanics.gaia.earth]
+			#| Enable the earth passive | 是否启用大地 |
+			enabled = true
+			#| Buff grant interval in ticks | 赐福间隔（tick） |
+			#Range: 1 ~ 24000
+			interval_ticks = 300
+			#| Gaia Protection duration in ticks | 盖亚加护时长（tick） |
+			#Range: 1 ~ 24000
+			protection_ticks = 660
+			#| Random buff duration in ticks | 随机 buff 时长（tick） |
+			#Range: 1 ~ 24000
+			random_buff_ticks = 440
+
+		#| Nature (biome bonuses) | 自然（群系加成） |
+		[mechanics.gaia.nature]
+			#| Enable the nature passive | 是否启用自然 |
+			enabled = true
+			#| Forest max health bonus | 森林：最大生命加成 |
+			#Range: 0.0 ~ 10.0
+			forest_health = 0.1
+			#| Plains movement speed bonus | 平原：移速加成 |
+			#Range: 0.0 ~ 10.0
+			plains_speed = 0.2
+			#| Plains block reach bonus | 平原：挖掘距离加成 |
+			#Range: 0.0 ~ 10.0
+			plains_mining = 0.2
+			#| Plains attack speed bonus | 平原：攻速加成 |
+			#Range: 0.0 ~ 10.0
+			plains_attack_speed = 0.2
+			#| Rock armor bonus | 山地：护甲加成 |
+			#Range: 0.0 ~ 1000.0
+			rock_armor = 20.0
+			#| Rock armor toughness bonus | 山地：护甲韧性加成 |
+			#Range: 0.0 ~ 1000.0
+			rock_toughness = 5.0
+			#| Ocean swim speed bonus | 海洋：游泳速度加成 |
+			#Range: 0.0 ~ 10.0
+			ocean_swim = 0.25
+			#| Air supply while in water | 水中氧气值 |
+			#Range: 0 ~ 3000
+			water_air_supply = 300
+
+	#| Compatibility patches | 兼容补强 |
+	[mechanics.compat]
+		#| Eject the Cursed Ring when equipped in a non-ring slot | 七咒之戒装入非戒指栏位时自动脱落回背包 |
+		cursed_ring_slot_restrict = true
+		#| Apply Infinitum / Twist bonus damage to all bosses and mobs above 200 max health | 无止之言与倒转对所有 boss 及最大生命值高于 200 的生物生效 |
+		infinitum_and_twist_patch = true
+		#| Enhance the Revelation Tome bonus behaviour | 启示之证补强（对最初指导书的增强） |
+		acknowledgment_patch = true
+

@@ -1,0 +1,33 @@
+// Only self-teleport forms used by the bundled Xaero map, waypoints and player list.
+function dormSafeTP(raw) {
+    if (raw.length > 240 || !/^[a-zA-Z0-9_@ :~.\/-]+$/.test(raw)) return false
+    var parts = raw.split(' ')
+    if (parts[0] === 'execute') {
+        if (parts[1] !== 'as' || parts[2] !== '@s' || parts[3] !== 'in' ||
+            !/^[a-z0-9_.-]+:[a-z0-9_./-]+$/.test(parts[4]) || parts[5] !== 'run') return false
+        parts = parts.slice(6)
+    }
+    if (parts[0] !== 'tp' && parts[0] !== 'teleport') return false
+    var pos = parts[1] === '@s' ? 2 : 1
+    var n = parts.length - pos
+    if (n === 1) return /^[A-Za-z0-9_]{1,16}$/.test(parts[pos])
+    if (n !== 3 && n !== 5) return false
+    for (var i = pos; i < parts.length; i++) {
+        if (!/^(~|~?-?[0-9]{1,8}(\.[0-9]{1,10})?)$/.test(parts[i])) return false
+    }
+    return true
+}
+function dormParseTP(dispatcher, source, raw) {
+    if (!dormSafeTP(raw)) return null
+    return dispatcher.parse(raw, source.withPermission(2))
+}
+global.dormHandleCommand = event => {
+    var result = event.getParseResults()
+    var raw = String(result.getReader().getString())
+    if (!/^(tp |teleport |execute as @s in )/.test(raw)) return
+    var source = result.getContext().getSource()
+    if (source.hasPermission(2) || source.getPlayer() == null || !dormSafeTP(raw)) return
+    var dispatcher = source.getServer().getCommands().getDispatcher()
+    var parsed = dormParseTP(dispatcher,source,raw)
+    if (parsed && !parsed.getReader().canRead()) event.setParseResults(parsed)
+}

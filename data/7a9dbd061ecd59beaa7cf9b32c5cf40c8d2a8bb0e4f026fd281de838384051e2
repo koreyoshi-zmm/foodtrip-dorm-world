@@ -1,0 +1,342 @@
+ServerEvents.recipes(event =>{
+        event.shaped('vefc:soulspores', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'crabbersdelight:seashells',
+            '=':'collectorsreap:lunar_pearl'
+        });
+        event.shaped('kaleidoscope_cavescookery:hullbreaker_ikizukuri_conveyor_sushi', [
+            ' - ',
+            '-=-',
+            ' # '
+        ], {
+            '-':'kaleidoscope_cavescookery:hullbreaker_chop',
+            '#':'kaleidoscope_cavescookery:deluxe_deep_sea_sushi_platter',
+            '=':'kaleidoscope_cavescookery:submarine_conveyor_sushi_table'
+        });
+        event.shaped('alexs_caves_spellbooks:dinosaurium', [
+            '3=-',
+            '1-=',
+            '2=-'
+        ], {
+            '1':'alexscaves:tough_hide',
+            '2':'alexscaves:pewen_sap',
+            '3':'alexscaves:tree_star',
+            '-':'alexscaves:ancient_leaves',
+            '=':'minecraft:paper'
+        });
+        event.shaped('cataclysm_spellbooks:mechanical_weapon_parts', [
+            '  -',
+            ' = ',
+            '#  '
+        ], {
+            '-':'lethality:nihilite',
+            '#':'minecraft:netherite_ingot',
+            '=':'cataclysm_spellbooks:mechanical_scrap'
+        });
+        event.shaped('irons_spellbooks:rotten_spell_book', [
+            '#-#',
+            '#=#',
+            '###'
+        ], {
+            '-':'irons_spellbooks:mithril_weave',
+            '#':'minecraft:bone',
+            '=':'irons_spellbooks:iron_spell_book'
+        });
+        event.shaped('irons_spellbooks:evoker_spell_book', [
+            '#-#',
+            '+=+',
+            '#+#'
+        ], {
+            '-':'minecraft:totem_of_undying',
+            '#':'legionary:golden_chain',
+            '+':'minecraft:emerald',
+            '=':'irons_spellbooks:iron_spell_book'
+        });
+        event.shaped('irons_spellbooks:blaze_spell_book', [
+            '#-#',
+            '#=#',
+            '###'
+        ], {
+            '-':'minecraft:blaze_rod',
+            '#':'minecraft:bone',
+            '=':'irons_spellbooks:iron_spell_book'
+        });
+        event.shaped('vefc:soulspores', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'netherexp:lightspores',
+            '=':'eeeabsmobs:guardian_cube'
+        }).keepIngredient({item:"eeeabsmobs:guardian_cube"});
+        event.shaped('vefc:soulspores', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'netherexp:nightspores',
+            '=':'eeeabsmobs:guardian_cube'
+        }).keepIngredient({item:"eeeabsmobs:guardian_cube"});
+        event.shaped('2x makit_better:rose_core', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'additionaladditions:rose_gold_alloy',
+            '=':'bountifulfares:grass_seeds'
+        });
+        event.shaped('cosmopolitan:bagel', [
+            '# #',
+            ' = ',
+            '# #'
+        ], {
+            '#':'minecraft:wheat',
+            '=':'minecraft:sugar'
+        });
+        event.shaped('braziliandelight:heavy_cream_bucket', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'minecraft:sugar',
+            '=':'minecraft:milk_bucket'
+        });
+        event.shaped(Item.of('kaleidoscope_cookery:oil_pot', '{oil_count:64}'), [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'#forge:seeds',
+            '=':Item.of('kaleidoscope_cookery:oil_pot', '{oil_count:0}')
+        });
+        event.shaped('terramity:archangel_halo', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'minecraft:gold_ingot',
+            '=':'terramity:angel_feather'
+        });
+        event.shaped('minecraft:chest', [
+            '###',
+            '# #',
+            '###'
+        ], {
+            '#': '#minecraft:planks'
+        });
+        event.shaped('2x bosses_of_mass_destruction:ancient_anima', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'bosses_of_mass_destruction:soul_star',
+            '=':'bosses_of_mass_destruction:ancient_anima'
+        });
+        event.shaped('2x alexsmobs:void_worm_mandible', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'minecraft:amethyst_shard',
+            '=':'alexsmobs:void_worm_mandible'
+        });
+        event.shaped('2x cataclysm:abyssal_egg', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'minecraft:amethyst_shard',
+            '=':'cataclysm:abyssal_egg'
+        });
+        event.shaped('alexsmobs:skreecher_soul', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'deeperdarker:reinforced_echo_shard',
+            '=':'terramity:spiteful_soul'
+        });
+        event.shaped('2x minecraft:nether_star', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'bosses_delight:ancient_roll',
+            '=':'minecraft:nether_star'
+        });
+        event.shaped('2x legendary_monsters:warped_mushroom_cap_part', [
+            ' # ',
+            '#=#',
+            ' # '
+        ], {
+            '#':'minecraft:nether_star',
+            '=':'legendary_monsters:warped_mushroom_cap_part'
+        });
+        event.shaped('2x bosses_of_mass_destruction:obsidian_heart', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'composite_material:obsidian_steel_nugget',
+            '=':'bosses_of_mass_destruction:obsidian_heart'
+        });
+        event.shaped('2x bosses_of_mass_destruction:blazing_eye', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'bosses_delight:ancient_roll',
+            '=':'bosses_of_mass_destruction:blazing_eye'
+        });
+        event.shaped('rusticdelight:golden_coffee_beans', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'minecraft:gold_nugget',
+            '=':'herbalbrews:coffee_beans'
+        });
+        event.shaped('minecraft:gold_nugget', [
+            '###',
+            '###',
+            '###'
+        ], {
+            '#': 'midashunger:golden_beetroot_seeds'
+        });
+        event.shaped('eeeabsmobs:nameless_guardian_egg', [
+            '###',
+            '###',
+            '###'
+        ], {
+            '#': 'vefc:soulspores'
+        });
+        event.shaped('8x minecraft:crying_obsidian', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#': 'minecraft:obsidian',
+            '=':'farmersdelight:onion'
+        });
+        event.shaped('kaleidoscope_cookery:straw_block', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#': 'farmersdelight:rice_panicle',
+            '=':'farmersdelight:rope'
+        });
+        event.shaped('obscure_api:astral_dust', [
+            '#=#',
+            '# #',
+            '+-+'
+        ], {
+            '#': 'enigmaticlegacy:astral_dust',
+            '+': 'enigmaticdelicacy:astral_leaf',
+            '-': 'neapolitan:vanilla_pods',
+            '=':'enigmaticlegacy:ender_rod'
+        });
+        event.shaped('makit_better:blood_gold_ingot', [
+            '###',
+            '#=#',
+            '###'
+        ], {
+            '#':'minecraft:gold_ingot',
+            '=':'atmospheric:blood_orange'
+        });
+        event.shaped('alex_caves_dimensions:magnetic_caves_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'atmospheric:currant',
+            '-':'minecraft:netherite_scrap',
+            '=':'mischief_illagers:magnetizing_magnet_item'
+        });
+        event.shaped('alex_caves_dimensions:primordial_caves_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'minecraft:raw_iron',
+            '-':'minecraft:netherite_scrap',
+            '=':'minecraft:raw_copper'
+        });
+        event.shaped('alex_caves_dimensions:toxic_caves_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'minecraft:emerald',
+            '-':'minecraft:netherite_scrap',
+            '=':'savage_and_ravage:creeper_spores'
+        });
+        event.shaped('alex_caves_dimensions:abyssal_chasm_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'minecraft:dried_kelp',
+            '-':'minecraft:netherite_scrap',
+            '=':'minecraft:obsidian'
+        });
+        event.shaped('alex_caves_dimensions:forlorn_hollows_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'minecraft:dirt',
+            '-':'minecraft:netherite_scrap',
+            '=':'minecraft:cookie'
+        });
+        event.shaped('alex_caves_dimensions:candy_cavity_key', [
+            '-#-',
+            '#=#',
+            '-#-'
+        ], {
+            '#':'immortalers_delight:himekaido',
+            '-':'minecraft:netherite_scrap',
+            '=':'supplementaries:candy'
+        });
+        event.shaped('cyberspace:terminal', [
+            ' - ',
+            '#=#',
+            ' - '
+        ], {
+            '#':'terramity:circuit_board',
+            '-':'minecraft:echo_shard',
+            '=':'refinedcooking:kitchen_station'
+        });
+        event.shaped('cyberspace:mobile_terminal', [
+            ' - ',
+            '#=#',
+            ' - '
+        ], {
+            '#':'terramity:conductite',
+            '-':'deeperdarker:reinforced_echo_shard',
+            '=':'deeperdarker:soul_crystal'
+        });
+        event.shaped('crabbers_delight_expand:fish_catcher', [
+            'aba',
+            'cda',
+            'aea'
+        ], {
+            'a':'minecraft:iron_ingot',
+            'b':'starcatcher:trophy_iron',
+            'c':'minecraft:iron_bars',
+            'd':'crabbersdelight:crab_trap',
+            'e':'minecraft:redstone'
+        }).keepIngredient('starcatcher:trophy_iron');
+        event.shaped('bielgg_spells:white_cloak', [
+            'FFF',
+            'MCM',
+            'FFF'
+        ], {
+            'F':'irons_spellbooks:frozen_bone',
+            'M':'irons_spellbooks:magic_cloth',
+            'C':'composite_material:evolutium'
+        });
+})

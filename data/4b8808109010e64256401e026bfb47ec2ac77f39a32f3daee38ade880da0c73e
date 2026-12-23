@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+until /usr/sbin/ip -o -4 addr show dev sb0 2>/dev/null | grep -q 'inet 100\.64\.0\.1/'; do sleep 5; done
+grep -qx 'server-ip=100.64.0.1' server.properties
+grep -qx 'online-mode=true' server.properties
+umask 077
+[[ -p /run/mc-foodtrip/console ]] || mkfifo -m 600 /run/mc-foodtrip/console
+exec /usr/lib/jvm/java-17-openjdk-amd64/bin/java @user_jvm_args.txt @libraries/net/minecraftforge/forge/1.20.1-47.4.22/unix_args.txt nogui 0<>/run/mc-foodtrip/console

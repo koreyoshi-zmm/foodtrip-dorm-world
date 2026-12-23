@@ -1,0 +1,267 @@
+
+{
+	"content": {
+
+		"farmer_rew_bread": {
+			"type": "item",
+			"content": "farm_and_charm:sausage_with_oat_patty",
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 1650
+		},
+
+		"farmer_rew_pumpkin_pie": {
+			"type": "item",
+			"content": "culturaldelights:elote",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 250
+		},
+
+		"farmer_rew_apple": {
+			"type": "item",
+			"content": "minecraft:honey_bottle",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 250
+		},
+        "farmer_rew_everlasting_beef": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "artifacts:everlasting_beef",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 10000,
+			"nbt": "{Damage:0}"
+		},
+		"farmer_rew_eternal_cooked_seagull": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "alexsmobsdelight:eternal_cooked_seagull",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000,
+			"nbt": "{Damage:0}"
+		},
+
+		"farmer_rew_cookie": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "vintagedelight:golden_egg",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 4000
+		},
+
+
+		"farmer_rew_sus_stew": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "mynethersdelight:enchanted_golden_egg",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 2000.0
+		},
+
+		"farmer_rew_cake": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "minecraft:enchanted_golden_apple",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 2000.0
+		},
+
+		"farmer_rew_gold_carrot": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "midashunger:enchanted_golden_carrot",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 2000.0
+		},
+
+		"farmer_rew_melon_slice": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "dream_relics:icarus_wings",
+			"amount": {
+				"min": 3,
+				"max": 6
+			},
+			"unitWorth": 700.0
+		},
+
+		"farmer_rew_gold_apple": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "immortalers_delight:enchanted_golden_himekaido",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 7000.0
+		},
+		"farmer_rew_ube": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "ubesdelight:ube",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 200
+		},
+		"farmer_rew_cassava_root": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "braziliandelight:cassava_root",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 400
+		},
+		"farmer_rew_lucuma": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "collectorsreap:lucuma",
+			"amount": {
+				"min": 1,
+				"max": 6
+			},
+			"unitWorth": 500
+		},
+		"farmer_rew_royal_jelly_bottle": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "the_bumblezone:royal_jelly_bottle",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000
+		},
+		"farmer_rew_farmers_latiao": {
+			"type": "item",
+			
+			"content": "ltc2:farmers_latiao",
+			"amount": {
+				"min": 1,
+				"max": 8
+			},
+			"unitWorth": 500
+		},
+		"farmer_rew_dragon_roots": {
+			"type": "item",
+			
+			"content": "atmospheric:dragon_roots",
+			"amount": {
+				"min": 1,
+				"max": 64
+			},
+			"unitWorth": 100.0
+		},
+		"farmer_rew_desert_turnip_crate": {
+			"type": "item",
+			
+			"content": "natures_delight:desert_turnip_crate",
+			"amount": {
+				"min": 1,
+				"max": 64
+			},
+			"unitWorth": 300.0
+		},
+		"farmer_rew_spawn_egg_mantis_shrimp": {
+			"type": "item",
+			
+			"content": "alexsmobs:spawn_egg_mantis_shrimp",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 600.0
+		},
+		"farmer_rew_sourceberry_sack": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "ars_nouveau:sourceberry_sack",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 800
+		},
+		"farmer_rew_onion_ring": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "artifacts:onion_ring",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 800
+		},
+		"farmer_rew_cornucopia": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "cornucopia:cornucopia",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000
+		},
+		"farmer_rew_super_bone_broth": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "vefc:super_bone_broth",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000
+		},
+		"farmer_rew_red_mushroom": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:red_mushroom",
+			"amount": {
+				"min": 16,
+				"max": 64
+			},
+			"unitWorth": 100
+		},
+		"farmer_rew_brown_mushroom'": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:brown_mushroom",
+			"amount": {
+				"min": 16,
+				"max": 64
+			},
+			"unitWorth": 100
+		}
+
+
+	}
+
+}

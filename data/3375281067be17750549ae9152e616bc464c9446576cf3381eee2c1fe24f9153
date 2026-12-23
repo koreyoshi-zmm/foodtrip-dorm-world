@@ -1,0 +1,122 @@
+// 末地结构去重叠（End Structure Guard）
+// 问题：end_highlands / end_midlands 同时被末地城和大量模组结构占用，
+// 且部分结构间距过小、exclusion_zone 写错位置或指向了不存在的结构集，
+// 导致末地城、废墟城堡、末地小屋、哨塔等互相穿插。
+// 处理：统一加大间距/间隔，并让所有附加结构避开 minecraft:end_cities。
+// 注意：只影响新生成的区块，已生成的重叠结构不会回溯修复。
+
+const END_CITY_TAG = '#end_structure_guard:end_city'
+
+function endStructureSet(structure, salt, spacing, separation, exclusionChunks) {
+  const placement = {
+    type: 'minecraft:random_spread',
+    salt: salt,
+    spacing: spacing,
+    separation: separation
+  }
+  if (exclusionChunks > 0) {
+    placement.exclusion_zone = {
+      chunk_count: exclusionChunks,
+      other_set: END_CITY_TAG
+    }
+  }
+  return JSON.stringify({
+    structures: [{ structure: structure, weight: 1 }],
+    placement: placement
+  })
+}
+
+ServerEvents.highPriorityData(event => {
+  // 末地城的结构集 id 是 minecraft:end_cities；
+  // 猫猫（Cataclysm）和传说怪物写在结构集顶层的 exclusion_zone 不会生效，
+  // 这里用一个标签统一指向真正的末地城结构集，供各结构排除使用。
+  event.add('end_structure_guard:tags/worldgen/structure_set/end_city.json', JSON.stringify({
+    replace: false,
+    values: ['minecraft:end_cities']
+  }))
+
+  // 末地小屋（末影乐事）：25/15 -> 60/40
+  event.add('endersdelight:worldgen/structure_set/end_house.json',
+    endStructureSet('endersdelight:end_house', 1708580401, 60, 40, 8))
+
+  // 倒置遗迹（Exquisito）：20/11 -> 60/40
+  event.add('exquisito:worldgen/structure_set/inverted_ruins.json',
+    endStructureSet('exquisito:inverted_ruins', 1476512212, 60, 40, 8))
+
+  // 异域末地小屋：30/29 -> 60/40
+  event.add('unusualend:worldgen/structure_set/end_house.json',
+    endStructureSet('unusualend:end_house', 472685547, 60, 40, 8))
+
+  // 远古末地塔：34/33 -> 70/45
+  event.add('unusualend:worldgen/structure_set/ancient_end_tower.json',
+    endStructureSet('unusualend:ancient_end_tower', 2117595778, 70, 45, 10))
+
+  // 紫颂甘蔗：7/5 -> 24/14（原本比末地城还密）
+  event.add('unusualend:worldgen/structure_set/chorus_cane.json',
+    endStructureSet('unusualend:chorus_cane', 1065491985, 24, 14, 6))
+
+  // 萤火虫巢：15/5 -> 24/14
+  event.add('unusualend:worldgen/structure_set/firefly_nest.json',
+    endStructureSet('unusualend:firefly_nest', 441920537, 24, 14, 6))
+
+  // 末地塔（Towers of the Wild）：45/25 -> 70/45
+  event.add('totw_modded:worldgen/structure_set/end.json',
+    endStructureSet('totw_modded:end', 1685779, 70, 45, 10))
+
+  // 废墟城堡（灾变）：50/25 -> 80/50，并把排除区放进 placement
+  event.add('cataclysm:worldgen/structure_set/ruined_citadel.json',
+    endStructureSet('cataclysm:ruined_citadel', 367895146, 80, 50, 12))
+
+  // 湮灭空间站（传说怪物）：保持 110/75，修正排除区位置
+  event.add('legendary_monsters:worldgen/structure_set/space_station.json',
+    endStructureSet('legendary_monsters:space_station', 8570437, 110, 75, 12))
+
+  // 潜影塔：65/35 -> 80/50
+  event.add('legendary_monsters:worldgen/structure_set/shulker_tower.json',
+    endStructureSet('legendary_monsters:shulker_tower', 7539258, 80, 50, 10))
+
+  // 远古塔遗迹：65/35 -> 80/50
+  event.add('legendary_monsters:worldgen/structure_set/ancient_tower_remains.json',
+    endStructureSet('legendary_monsters:ancient_tower_remains', 12466453, 80, 50, 10))
+
+  // 黑曜石竞技场（BOMD）：64/32 -> 80/50
+  event.add('bosses_of_mass_destruction:worldgen/structure_set/obsidilith_arena.json',
+    endStructureSet('bosses_of_mass_destruction:obsidilith_arena', 499672, 80, 50, 12))
+
+  // 荧光史莱姆巢（unusualend）：5/4 -> 15/8（原密度过高）
+  event.add('unusualend:worldgen/structure_set/gloopy_nest.json',
+    endStructureSet('unusualend:gloopy_nest', 1146405504, 15, 8, 0))
+
+  // 小型荧光史莱姆遗迹：3/2 -> 15/8，保留对 gloopy_nest 的避让
+  event.add('unusualend:worldgen/structure_set/small_gloopy_ruins.json', JSON.stringify({
+    structures: [{ structure: 'unusualend:small_gloopy_ruins', weight: 1 }],
+    placement: {
+      type: 'minecraft:random_spread',
+      salt: 398137028,
+      spacing: 15,
+      separation: 8,
+      exclusion_zone: { other_set: 'unusualend:gloopy_nest', chunk_count: 1 }
+    }
+  }))
+
+  // 飞行末地船：40/35 保留；修正原 JSON 中 other_set 前多余的空白符
+  // （" unusualend:wanderer_island" -> "unusualend:wanderer_island"，否则排除区不生效）
+  event.add('unusualend:worldgen/structure_set/flying_end_ship.json', JSON.stringify({
+    structures: [{ structure: 'unusualend:flying_end_ship', weight: 1 }],
+    placement: {
+      type: 'minecraft:random_spread',
+      salt: 794052436,
+      spacing: 40,
+      separation: 35,
+      exclusion_zone: { other_set: 'unusualend:wanderer_island', chunk_count: 9 }
+    }
+  }))
+
+  // 曲异飞行末地船：11/10 -> 24/14
+  event.add('unusualend:worldgen/structure_set/warped_flying_end_ship.json',
+    endStructureSet('unusualend:warped_flying_end_ship', 1131576388, 24, 14, 0))
+
+  // 曲异车站：7/4 -> 24/14
+  event.add('unusualend:worldgen/structure_set/warped_station.json',
+    endStructureSet('unusualend:warped_station', 296789767, 24, 14, 0))
+})

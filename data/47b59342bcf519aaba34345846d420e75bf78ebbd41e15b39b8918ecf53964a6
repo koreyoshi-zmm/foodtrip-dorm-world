@@ -1,0 +1,34 @@
+{
+  "type": "cnb:add_costed_spawns",
+  "entityType": "cnb:lizard",
+  "spawns": [
+    {
+      "biomes": "#forge:is_badlands",
+      "category": "creature",
+      "weight": 3,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "biomes": "#forge:is_desert",
+      "category": "creature",
+      "weight": 4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "biomes": "#forge:is_jungle",
+      "category": "creature",
+      "weight": 12,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "biomes": "#forge:is_mushroom",
+      "category": "creature",
+      "weight": 3,
+      "min": 1,
+      "max": 2
+    }
+  ]
+}

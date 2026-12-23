@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "farmersdelight:flint_knife"
+    },
+    {
+      "item": "farmersdelight:iron_knife"
+    },
+    {
+      "item": "farmersdelight:golden_knife"
+    },
+    {
+      "item": "farmersdelight:diamond_knife"
+    },
+    {
+      "item": "farmersdelight:netherite_knife"
+    },
+    {
+      "item": "ends_delight:dragon_tooth_knife"
+    },
+    {
+      "item": "enigmaticdelicacy:etherium_machete"
+    },
+    {
+      "item": "vefc:immortal_crystal"
+    },
+    {
+      "item": "lethality:annihilation_alloy"
+    }
+  ],
+  "result": {
+    "item": "smc:devour_knife"
+  }
+}

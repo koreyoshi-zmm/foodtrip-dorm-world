@@ -1,0 +1,2241 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5472762001D8F295"
+	group: "62F43E3FAF2D030C"
+	icon: {
+		Count: 1
+		id: "simplyswords:awakened_lichblade"
+		tag: {
+			BielGGSwordSpellSlot: 1b
+			Damage: 0
+			"irons_spellbooks:spell_container": {
+				data: [ ]
+				maxSpells: 1
+				mustEquip: 0b
+				spellWheel: 1b
+			}
+			nether_power: "no_socket"
+			runic_power: "socket_empty"
+		}
+	}
+	id: "5472762001D8F295"
+	images: [
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 1.5d
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/right"
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			height: 15.0d
+			image: "ftb:textures/nebula2.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			height: 16.0d
+			image: "alexsmobs:block/rainbow_glass_all"
+			rotation: 0.0d
+			width: 25.0d
+			x: 2.0d
+			y: -1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [{
+		id: "254F99FB1E09DAA6"
+		linked_quest: "747BBEFBA7B7C6ED"
+		shape: "netheritetier"
+		size: 1.5d
+		x: 1.5d
+		y: -9.0d
+	}]
+	quests: [
+		{
+			dependencies: [
+				"0A195F84E8D4081F"
+				"25A80D5B77398D03"
+				"685EF72B7994086B"
+				"400131067DFFB0D7"
+				"65200996A472CC97"
+			]
+			description: ["  点击左上角箭头&l←&r即可查看前置"]
+			hide_dependency_lines: true
+			id: "0399934300B5D2AB"
+			rewards: [
+				{
+					id: "1E13A77EBCDB53EF"
+					item: {
+						Count: 1
+						id: "smc:divine_wing"
+						tag: {
+							SMCWingAbility: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "34120E040D271207"
+					item: "vefc:the_ash"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>制作全部特殊神器"
+			tasks: [{
+				id: "67F792E7DBCB3F47"
+				type: "checkmark"
+			}]
+			title: "<bounce a=0.25 f=1>半步厨神"
+			x: 4.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1114C4D01C47A253"]
+			id: "2207A4914EA7DF29"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19808A68D70BEB2A"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "605CFE6888AF757A"
+				item: {
+					Count: 1
+					id: "simplyswords:dormant_relic"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2207A4914EA7DF29"]
+			id: "21E012D86C69E065"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "278AD2305CF64A9E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4929FA2F27C7E9F1"
+				item: {
+					Count: 1
+					id: "simplyswords:righteous_relic"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2207A4914EA7DF29"]
+			id: "6973DA91DFDEACCC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D22B66E442FCB6E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "51B7F08A8BEC2C8D"
+				item: {
+					Count: 1
+					id: "simplyswords:tainted_relic"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6973DA91DFDEACCC"]
+			id: "685EF72B7994086B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09ED2A1BC1EFC5D5"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>特殊神器"
+			tasks: [{
+				id: "2C9D2A218DF63C67"
+				item: {
+					Count: 1
+					id: "simplyswords:harbinger"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["21E012D86C69E065"]
+			id: "0A195F84E8D4081F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04A8C27A9628056F"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>特殊神器"
+			tasks: [{
+				id: "5813439088428CF2"
+				item: {
+					Count: 1
+					id: "simplyswords:sunfire"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["677F02933A53E87B"]
+			id: "4B30CF2CDFDC20DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "108783B20F9170C2"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "122CD1FD20BA201B"
+				item: {
+					Count: 1
+					id: "simplyswords:soulrender"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1B30DC8BE14F2FBE"]
+			id: "635FC34EC1501390"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "702024E42C93DF1D"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4985ED0CA3F07691"
+				item: {
+					Count: 1
+					id: "simplyswords:soulpyre"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["347846B605F5EBCA"]
+			id: "424C56E7FA80F536"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27DE5C7A4674FB01"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "71420ADCB3883679"
+				item: {
+					Count: 1
+					id: "simplyswords:livyatan"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4317509688F31696"]
+			id: "1296F57842B9D124"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E49EDC8C8DFFCCE"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4D2667DD41F32C7E"
+				item: {
+					Count: 1
+					id: "simplyswords:arcanethyst"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4B49BA65D6DBC133"]
+			id: "12FE752901317AFE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45C0ECA88C4A06B1"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "0426933103621196"
+				item: {
+					Count: 1
+					id: "simplyswords:molten_edge"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["292AFEBF9107ED0F"]
+			id: "33CD18EF44AA776C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63A1981A69E93964"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "6778818CC1108D45"
+				item: {
+					Count: 1
+					id: "simplyswords:thunderbrand"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["64DDFB419189A494"]
+			id: "100E3DDF8564C38F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D30298318626862"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "6A8D1049A43752FA"
+				item: {
+					Count: 1
+					id: "simplyswords:frostfall"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["58FF8E459C4CF314"]
+			id: "42092C998EF2FD94"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59A91FB538DFE230"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "5600BB9B802CF341"
+				item: {
+					Count: 1
+					id: "simplyswords:mjolnir"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3359B8519A5453F3"]
+			id: "5D0C763CBAF7BD2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6ADADC061CDC5D22"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "255E1A6775FC290A"
+				item: {
+					Count: 1
+					id: "simplyswords:slumbering_lichblade"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5D0C763CBAF7BD2E"]
+			id: "52B49E2B124211E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BE02C2971622BB7"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "257AF83AF3C7E44C"
+				item: {
+					Count: 1
+					id: "simplyswords:waking_lichblade"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["52B49E2B124211E3"]
+			id: "25A80D5B77398D03"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B9ED27FF8082980"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>特殊神器"
+			tasks: [{
+				id: "1EDBD29AC17A2A35"
+				item: {
+					Count: 1
+					id: "simplyswords:awakened_lichblade"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["08A8B1D5BC193BD5"]
+			id: "205EBCF6E377C0EB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05CAEBE4BEBFEF5D"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "320A884F60BDA6AC"
+				item: {
+					Count: 1
+					id: "simplyswords:shadowsting"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["21D6E397930EDCAC"]
+			id: "7AC63DCB89802864"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01E2B8E2B6FFDFF9"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1BB596D9ABB46AB9"
+				item: {
+					Count: 1
+					id: "simplyswords:whisperwind"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["10297A0F6DF2FBBB"]
+			id: "1BABCDCB50D66637"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F501826AF501CED"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1EA10C437F1074C0"
+				item: {
+					Count: 1
+					id: "simplyswords:emberlash"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3D19D676040EBAD7"]
+			id: "51FDB1DDB975E099"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44B87185C959C37B"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2704044EAB90FF28"
+				item: {
+					Count: 1
+					id: "simplyswords:waxweaver"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["52CDBD0719EC108B"]
+			id: "547F4DEC1884A72A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A4BD0B323AD65F7"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "57A7F133F15EBE80"
+				item: {
+					Count: 1
+					id: "simplyswords:hiveheart"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["615BB6423538647E"]
+			id: "60596C088D6E0C1E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3837355C5C02D010"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "0ADDBE518EDD1A51"
+				item: {
+					Count: 1
+					id: "simplyswords:stars_edge"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4D3A5EA859501968"]
+			id: "687F10D9A89C9D90"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B7D453346B60956"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "16F5A2A880E695F5"
+				item: {
+					Count: 1
+					id: "simplyswords:wickpiercer"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FAB95DFDBBFA135"]
+			id: "21082FF1F0306640"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3355C07D23B7B3C7"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2AD676ECECA66B4E"
+				item: {
+					Count: 1
+					id: "simplyswords:tempest"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["22874B0434F7F761"]
+			id: "08DD81196A77725E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41E648B36C7B22FF"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1663A5E3879A80BB"
+				item: {
+					Count: 1
+					id: "simplyswords:flamewind"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75486A96BD3B2707"]
+			id: "6CD43B3D53A00298"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "661B69504FFBDCDD"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "0628F6DF010E8A0E"
+				item: {
+					Count: 1
+					id: "simplyswords:decaying_relic"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CD43B3D53A00298"]
+			id: "09010CB4F0178EC4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B57C7E4F7357783"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			tasks: [{
+				id: "2A2504F210B98405"
+				item: {
+					Count: 1
+					id: "simplyswords:magiscythe"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CD43B3D53A00298"]
+			id: "1C3DF6F979067574"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2115940014459775"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			tasks: [{
+				id: "289FF2E57DA82E66"
+				item: {
+					Count: 1
+					id: "simplyswords:magispear"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6CD43B3D53A00298"]
+			id: "0556B4268B3415FC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6375D5E36E4E37E8"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			tasks: [{
+				id: "1C610556BDC6A567"
+				item: {
+					Count: 1
+					id: "simplyswords:magiblade"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["374B8C40CEA602E0"]
+			id: "188BFA919F745534"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B8F2DCFEAA85027"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "34EFAA250285808E"
+				item: {
+					Count: 1
+					id: "simplyswords:ribboncleaver"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["306AE26473FAAB24"]
+			id: "72841E58EB38D26E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38F1391C8B8EA7FB"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "62790739A34809B0"
+				item: {
+					Count: 1
+					id: "simplyswords:enigma"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["49CF8B33F38F9E39"]
+			id: "400131067DFFB0D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44C03AEB900F662B"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>特殊神器"
+			tasks: [{
+				id: "644F51840B851A96"
+				item: {
+					Count: 1
+					id: "simplyswords:caelestis"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			disable_toast: true
+			id: "22874B0434F7F761"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F0A0B4FDCA5D838"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "18F0A0B99D02B574"
+				item: {
+					Count: 1
+					id: "terramity:fireball_sceptre"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			disable_toast: true
+			id: "3D19D676040EBAD7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74A4EEACD7E0F258"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "5E3E156A58908104"
+				item: {
+					Count: 1
+					id: "makit_better:sweet_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"    使用油团合成。"
+				"    抓水母时有概率掉落，初始概率为0，在水母网附魔抢夺后会逐级增加掉落概率"
+			]
+			disable_toast: true
+			id: "4D3A5EA859501968"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "517BB118EC7AA10F"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "2FD5BEC5060D4E13"
+				item: {
+					Count: 1
+					id: "jellyfishing:golden_spatula"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["33557DFC0167C2FF"]
+			id: "40DB238A8F1247C2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AB5DC1C4AAD7B9C"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "63F0B6A0E0A29920"
+				item: {
+					Count: 1
+					id: "simplyswords:watching_warglaive"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2F9218E82BC81C32"]
+			id: "793AE584860D8343"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "587AEDD30E26944F"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "32E86A6599430FF4"
+				item: {
+					Count: 1
+					id: "simplyswords:soulstealer"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D53D7BF49A16942"]
+			id: "5906386FABAF1E80"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16B5E73C313EBE65"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "00F05E838042CAA7"
+				item: {
+					Count: 1
+					id: "simplyswords:hearthflame"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0CBE7D0ED68CB553"]
+			id: "596247424D60E4FA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02407F6596044BD2"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "35A68B11272CA3F2"
+				item: {
+					Count: 1
+					id: "simplyswords:soulkeeper"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			disable_toast: true
+			id: "615BB6423538647E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "724DE4CF017A1D67"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "55CCF832056D5873"
+				item: {
+					Count: 1
+					id: "simplyswords:sword_on_a_stick"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["23CE73CD35AE7A21"]
+			id: "21EA0DB8B23E4447"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3747261401AB495D"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "2990DF88BDE645AE"
+				item: {
+					Count: 1
+					id: "simplyswords:icewhisper"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E2B5462688217B2"]
+			id: "7746BCA74FCAF02D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45093FE8498AA731"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1F8E6C25431BC1CF"
+				item: {
+					Count: 1
+					id: "simplyswords:twisted_blade"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"    炽铁锭：炽热的血液或炽热之泪与铁锭合成获得。"
+				"    击杀暮色恶魂/九头蛇以获取炽热之泪/炽热的血液。"
+			]
+			disable_toast: true
+			id: "3DA11C4D919A784E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73E330AA495A9671"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "36B134ABCD49E4E0"
+				item: {
+					Count: 1
+					id: "twilightforest:fiery_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DA11C4D919A784E"]
+			id: "6FFA8487064B32A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BEDA46BF8AE2CF6"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "7A64AE5AF20F2816"
+				item: {
+					Count: 1
+					id: "simplyswords:brimstone_claymore"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["48AADC25584AFB3E"]
+			id: "09CFBA6C1DB54975"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E1F01E62799EBFA"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4A8D8D4A81C145E6"
+				item: {
+					Count: 1
+					id: "simplyswords:emberblade"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["651B8297853F6848"]
+			id: "3CFC97FEAB53EB96"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0167A6615683FCBA"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "334A898348D27D02"
+				item: {
+					Count: 1
+					id: "simplyswords:bramblethorn"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7B3A162845B778AF"]
+			id: "723A2B2CEE45A593"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75D01944F71616F7"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "266236538660C776"
+				item: {
+					Count: 1
+					id: "simplyswords:toxic_longsword"
+					tag: {
+						Damage: 0
+						nether_power: "no_socket"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["01C6E8FE374775E6"]
+			id: "58E32DA630F6966D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02D50E75D30674AB"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "069FCEB7C79478A7"
+				item: {
+					Count: 1
+					id: "simplyswords:watcher_claymore"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["161A386BDF33112D"]
+			id: "5F72F4632EAF764E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C9A7AA337652AE0"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "193D0FF57F51E1B3"
+				item: {
+					Count: 1
+					id: "simplyswords:stormbringer"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "no_socket"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4D4913C974D00A74"]
+			id: "4ED0E182FEB0F8F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27CCE9DAB5F515AC"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "4C07EC2B426BA095"
+				item: {
+					Count: 1
+					id: "simplyswords:storms_edge"
+					tag: {
+						Damage: 0
+						nether_power: "socket_empty"
+						runic_power: "socket_empty"
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["32F194AF2EB1B9C0"]
+			id: "75486A96BD3B2707"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43F6FA8157DDBB2B"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "38F09DE238BBDA04"
+				item: {
+					Count: 1
+					id: "farmersdelight:toast_baguette"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"    炽铁锭：炽热的血液或炽热之泪与铁锭合成获得。"
+				"    击杀暮色恶魂/九头蛇以获取炽热之泪/炽热的血液。"
+			]
+			disable_toast: true
+			id: "10297A0F6DF2FBBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B4E06E047DC152A"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			subtitle: "基底武器"
+			tasks: [{
+				id: "6EDE883E7EEAC340"
+				item: {
+					Count: 1
+					id: "twilightdelight:fiery_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			id: "3FAB95DFDBBFA135"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F597309B724F549"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			subtitle: "基底物品"
+			tasks: [{
+				id: "78E04575915BA9A3"
+				item: "terramity:empty_ring"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			id: "52CDBD0719EC108B"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "1D3DE8497C88B0F0"
+				item: "terra_curio:honey_comb"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			description: ["    材料来源于Boss【薄暮之锋，罗莎琳】"]
+			id: "01C6E8FE374775E6"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "6636B219315C0896"
+				item: {
+					Count: 1
+					id: "meetyourfight:twilights_thorn"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			id: "48AADC25584AFB3E"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "78BAFF374AEAEBB9"
+				item: {
+					Count: 1
+					id: "makit_better:auriferometeorite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			id: "5E2B5462688217B2"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "396E9AF48AF1B593"
+				item: {
+					Count: 1
+					id: "makit_better:titanium_alloy_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			id: "33557DFC0167C2FF"
+			subtitle: "基底物品"
+			tasks: [{
+				id: "0C203E75ACEC8319"
+				item: "makit_better:bloody_tear_kernel"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			description: ["    材料来源于Boss【沼泽巨颌怪】"]
+			id: "2D53D7BF49A16942"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "762AF0225E17C869"
+				item: {
+					Count: 1
+					id: "meetyourfight:depth_star"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			id: "292AFEBF9107ED0F"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "6682EFE92753C8F4"
+				item: {
+					Count: 1
+					id: "makit_better:coral_pick_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			id: "1114C4D01C47A253"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "7B8D57164C978AE8"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			id: "08A8B1D5BC193BD5"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "21CF5D29922A5A0F"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:amethyst_rapier"
+					tag: {
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:echoing_strikes"
+								index: 0
+								level: 5
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			description: ["    材料来源于Boss【憎恶凋灵】"]
+			id: "677F02933A53E87B"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "321B262B5EE0F96D"
+				item: {
+					Count: 1
+					id: "legendary_monsters:withered_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			id: "4317509688F31696"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "37FBED38A7BDCDBF"
+				item: {
+					Count: 1
+					id: "composite_material:amethyst_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			id: "4D4913C974D00A74"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "404572355D44AD0C"
+				item: {
+					Count: 1
+					id: "composite_material:obsidian_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			id: "4B49BA65D6DBC133"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "010B76BD5CFA7F26"
+				item: {
+					Count: 1
+					id: "additionaladditions:gilded_netherite_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			description: ["    末影龙被击杀后掉落。"]
+			id: "21D6E397930EDCAC"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "31F7087720E77ABD"
+				item: {
+					Count: 1
+					id: "smc:katana"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			id: "651B8297853F6848"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "7AF71817607406CB"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			id: "3359B8519A5453F3"
+			subtitle: "基底物品"
+			tasks: [{
+				id: "72C94DCF26E76A89"
+				item: "bosses_of_mass_destruction:ancient_anima"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			description: ["    金属残骸：前往覆灭王朝击杀无头骑士和复生骑士获得。 "]
+			id: "374B8C40CEA602E0"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "6521FBFF33D1186F"
+				item: {
+					Count: 1
+					id: "legendary_monsters:shattered_greatsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			description: ["    终末金属宝石：需前往【末地】维度，在湮灭空间站击杀湮灭猎影、流焰重炮、淬焰守卫、淬焰战士获得。"]
+			id: "2F9218E82BC81C32"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "2776130E6473F411"
+				item: {
+					Count: 1
+					id: "legendary_monsters:enderitium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			id: "32F194AF2EB1B9C0"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "544AE599D64666A9"
+				item: {
+					Count: 1
+					id: "farmersdelight:baguette"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65325C650AC253A4"]
+			id: "49CF8B33F38F9E39"
+			shape: "goldtier"
+			tasks: [{
+				id: "49996DDC8557A89A"
+				item: {
+					Count: 1
+					id: "kaleidoscope_end:dragon_tooth_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			id: "65325C650AC253A4"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "7E3796657200C156"
+				item: {
+					Count: 1
+					id: "kaleidoscope_cookery:netherite_kitchen_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0103E9ED6D505D07"]
+			description: [
+				"&b物理路线&r是本整合包定制的一条以&d&l近战&r&r与&d&l装备&r&r成长为核心的线路，与你手中的&c厨具&r、&c武器&r深度绑定——正所谓&e做菜修身，铸器御敌&e。"
+				""
+				"&b【核心机制】&r"
+				"&a灌注合成（厨神献祭）&r：借助&b灌注室&r、&b奥术基座&r与&b魔源&r，把料理的精华献祭给厨神，换取强力装备与神器。这种&d合成方式&r贯穿整条主线，许多关键阶段的物品都离不开它。"
+				""
+				"&b【基底武器获取】&r"
+				"锻造神器前，需要先备好&d基底武器&r，主要两条路："
+				"1.&d挖矿合成&r：下矿挖取矿物→熔炼成锭→在&b工作台&r合成各系基础武器（如&b黑曜石剑&r、&b紫晶刺剑&r等）。"
+				"2.&d击杀前期Boss&r：击败各维度前期Boss获取专属材料，具体配方在JEI中查询（R/U 键），基底武器完整清单见「物理篇」章节。"
+				"3.一些未展示在此页的&d非基底武器&r也拥有不俗的属性，通过JEI查询你新获得的材料，把它们制作成趁手的兵器吧！"
+				""
+				"&b【神器锻造（灌注）】&r"
+				"把&d基底武器&r放入灌注，每把&d神器&r都需要：特定&b基底武器&r + &b碗装龙蛋羹&r（提供能量） + &b珀金&r（商店购买） + 一道&b特定菜肴&r，灌注合成（除基底武器外均不消耗）。基底武器一路可锻造至&b觉醒的巫妖剑&r、&b日炎&r、&b先驱&r等特殊神器。"
+				""
+				"&b【装备与战力成长】&r"
+				"&a主线任务&r：推动&b挖掘等级&r递进（钻石 → 下界合金 → 炽炎/以太 → 铱 → 最终），逐步解锁&b冥河夜神骑士&r、&b异维术士&r、&b尊神圣堂武士&r、&b以太合金&r、&b幻灭&r等成套装备，直至&d无限战力&r。"
+				"&a阶段顺序&r：随作物与材料的阶段推进，逐步解锁&b项链/护符/戒指&r等饰品栏位，扩大装备位。"
+				""
+				"&b【分流指引】&r"
+				"{ \"text\": \"点击跳转  主线任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"463DCA530EF2B439\" } }"
+				"{ \"text\": \"点击跳转  物理篇（神器锻造）\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5472762001D8F295\" } }"
+				"{ \"text\": \"点击跳转  阶段顺序（作物与材料）\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"15626D1B98616EA1\" } }"
+				"{ \"text\": \"点击跳转  灌注合成（厨神献祭）\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"747BBEFBA7B7C6ED\" } }"
+			]
+			icon: {
+				Count: 1
+				id: "smc:excalibur"
+				tag: {
+					BielGGSwordSpellSlot: 1b
+					Damage: 0
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+			}
+			id: "5D039C9EE3FCF8B3"
+			rewards: [{
+				id: "60B0B1DB3F76D687"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			size: 1.5d
+			subtitle: "<rainb f=0.5>成为传奇战士！"
+			tasks: [{
+				id: "14E11CA0EC030C00"
+				type: "checkmark"
+			}]
+			title: "<fade a=0.6 f=1.5><grad>砥石成锋"
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			id: "306AE26473FAAB24"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "3C7FC7528B62547E"
+				item: {
+					Count: 1
+					id: "smc:grand_sword"
+					tag: {
+						BielGGSwordSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			id: "1B30DC8BE14F2FBE"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "33C5D2F039C0A0FF"
+				item: {
+					Count: 1
+					id: "smc:perfrostite_axe"
+					tag: {
+						BielGGAxeSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "23CE73CD35AE7A21"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "0565536E409FD4D3"
+				item: {
+					Count: 1
+					id: "smc:frostium_axe"
+					tag: {
+						BielGGAxeSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			id: "347846B605F5EBCA"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "348067A72EEEDA18"
+				item: {
+					Count: 1
+					id: "smc:tomahawk_steak"
+					tag: {
+						BielGGAxeSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"    使用钢叶合成。"
+				"    钢叶需前往【暮色森林】维度，在空心矿山、牛头人迷宫、黑暗高塔与地精骑士要塞中的箱子获得。"
+			]
+			id: "7B3A162845B778AF"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "7B4D1BC52D4EFA6D"
+				item: {
+					Count: 1
+					id: "twilight_spellbooks:steeleaf_katana"
+					tag: {
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:firefly_swarm"
+								index: 0
+								level: 10
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			description: ["    材料来源于Boss【云傀】"]
+			id: "0CBE7D0ED68CB553"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "34D426AD9DF278EF"
+				item: {
+					Count: 1
+					id: "legendary_monsters:wand_of_clouds"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			id: "58FF8E459C4CF314"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "3E987C9804BE6F49"
+				item: {
+					Count: 1
+					id: "smc:zinc_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			description: ["    材料来源于Boss【冰冻魔像】"]
+			id: "64DDFB419189A494"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "77A0EE6F389C8EFE"
+				item: {
+					Count: 1
+					id: "legendary_monsters:the_great_frost"
+					tag: {
+						BielGGSwordSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			id: "161A386BDF33112D"
+			subtitle: "基底武器"
+			tasks: [{
+				id: "36BE79FF70CD9FDF"
+				item: {
+					Count: 1
+					id: "terramity:conductite_sword"
+					tag: {
+						BielGGSwordSpellSlot: 1b
+						Damage: 0
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["21AD7409A9B0CC30"]
+			id: "65200996A472CC97"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01EDA8613C1CB595"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "netheritetier"
+			subtitle: "<rainb f=0.5>特殊神器"
+			tasks: [{
+				id: "45D1B22F2CD3BE82"
+				item: {
+					Count: 1
+					id: "toward_deeper_abyss:zhu_hong_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["33F427E68345BA0C"]
+			id: "21AD7409A9B0CC30"
+			shape: "goldtier"
+			tasks: [{
+				id: "45992F592A834F1C"
+				item: {
+					Count: 1
+					id: "smc:rainbow_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			description: ["    可利用清理掉落物后的【垃圾桶】获得。"]
+			id: "33F427E68345BA0C"
+			subtitle: "基底物品"
+			tasks: [{
+				id: "3F017122F6E548F8"
+				item: "smc:rainbow_chip"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+	]
+	subtitle: [
+		"每把神器需要特定的基底武器进行灌注"
+		"    灌注材料共需如下三种："
+		"·需要&d碗装龙蛋羹&r来为武器的制作提供必要的能量；"
+		"·需要&6珀金&r（可以在商店购买）作为材料之一；"
+		"·每把神器都对应需要一道&d特定菜肴"
+		"（除基底武器外均不消耗）"
+	]
+	title: "物理篇"
+}

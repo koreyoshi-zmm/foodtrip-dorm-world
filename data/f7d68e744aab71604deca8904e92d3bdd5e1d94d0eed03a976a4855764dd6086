@@ -1,0 +1,29 @@
+// ============================================================
+// spell_core.js —— 魔咒核心（四级饰品注册）
+// ------------------------------------------------------------
+// 注册四个等级的魔咒核心饰品。
+// · 饰品槽位「魔咒核心」由 config/curios-common.toml 注册
+//   （slots 追加 "id=spell_core;size=1"），自动分配给玩家。
+// · 道具匹配由物品标签 #curios:spell_core 完成
+//   （data/curios/tags/items/spell_core.json）。
+// · 属性乘算（佩戴后总法强整体 ×2/×3/×5/×8）见
+//   issattribute.js 中的 SPELL_CORE_LEVELS / CurioAttributeModifierEvent。
+//
+// 依赖：Iron's Spellbooks + Curios + KubeJS 6
+// 注意：startup 脚本改动需完全重启游戏（/kubejs reload 不生效）。
+// ============================================================
+
+var SPELL_CORE_ITEMS = [
+    { id: 'kubejs:spell_core_i',   tip: ['§d佩戴后，法术输出倍率乘1.5', '§7置于「法术核心」饰品栏生效'] },
+    { id: 'kubejs:spell_core_ii',  tip: ['§d佩戴后，法术输出倍率乘2', '§7置于「法术核心」饰品栏生效'] },
+    { id: 'kubejs:spell_core_iii', tip: ['§d佩戴后，法术输出倍率乘4', '§7置于「法术核心」饰品栏生效'] },
+    { id: 'kubejs:spell_core_iv',  tip: ['§d佩戴后，法术输出倍率乘5', '§7置于「法术核心」饰品栏生效'] },
+    { id: 'kubejs:spell_core_v',   tip: ['§d佩戴后，法术输出倍率乘10', '§7置于「法术核心」饰品栏生效'] }
+]
+
+StartupEvents.registry('item', event => {
+    SPELL_CORE_ITEMS.forEach(it => {
+        var b = event.create(it.id, 'basic')
+        it.tip.forEach(line => b.tooltip(line))
+    })
+})

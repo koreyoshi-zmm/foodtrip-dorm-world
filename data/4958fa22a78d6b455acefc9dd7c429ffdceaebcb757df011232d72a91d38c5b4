@@ -1,0 +1,7 @@
+gamestage remove @a damage_1_0
+gamestage remove @a damage_1_5
+gamestage remove @a damage_2_0
+gamestage remove @a damage_2_5
+gamestage remove @a damage_3_0
+gamestage add @a damage_15_0
+tellraw @a {"text":"§a§l【怪物伤害】已更改为15倍！"}

@@ -1,0 +1,74 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "delightful:enabled",
+          "value": "blueberry_pie_slice"
+        },
+        {
+          "type": "forge:item_exists",
+          "item": "biomeswevegone:blueberry_pie"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "key": {
+          "#": {
+            "tag": "forge:grain/wheat"
+          },
+          "O": {
+            "item": "farmersdelight:pie_crust"
+          },
+          "a": {
+            "tag": "forge:fruits/blueberry"
+          },
+          "x": {
+            "tag": "forge:sugar"
+          }
+        },
+        "pattern": [
+          "###",
+          "aaa",
+          "xOx"
+        ],
+        "result": {
+          "item": "biomeswevegone:blueberry_pie"
+        }
+      }
+    },
+    {
+      "conditions": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "delightful:enabled",
+            "value": "blueberry_pie_slice"
+          }
+        },
+        {
+          "type": "forge:item_exists",
+          "item": "biomeswevegone:blueberry_pie"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "tag": "forge:fruits/blueberry"
+          },
+          {
+            "tag": "forge:sugar"
+          },
+          {
+            "tag": "forge:eggs"
+          }
+        ],
+        "result": {
+          "item": "biomeswevegone:blueberry_pie"
+        }
+      }
+    }
+  ]
+}

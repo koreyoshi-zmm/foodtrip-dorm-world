@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "#structure_layout:taiga",
+    "#structure_layout:extra_taiga"
+  ]
+}

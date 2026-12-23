@@ -1,0 +1,44 @@
+// ============================================================
+// default_stages.js —— 新玩家默认难度阶段
+// ------------------------------------------------------------
+// 玩家创建世界/首次登录后，默认拥有基础（1.0 档）难度阶段：
+//   damage_1_0 / bosshealth_1_0 / health_1_0
+// 系列内互斥：若玩家已切到该系列更高档（如 damage_3_0），
+//   则跳过授予，避免登录时被降级覆盖。
+// 阶段数据由 GameStages 持久化，登录时 hasStage 幂等跳过。
+// ============================================================
+
+var GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+
+// 每个难度系列：default 为默认档，stages 为该系列全部档位
+var DIFFICULTY_SERIES = [
+    { default: 'damage_1_0', stages: ['damage_1_0', 'damage_1_5', 'damage_2_0', 'damage_2_5', 'damage_3_0', 'damage_15_0'] },
+    { default: 'bosshealth_1_0', stages: ['bosshealth_1_0', 'bosshealth_2_0', 'bosshealth_3_0', 'bosshealth_4_0', 'bosshealth_5_0', 'bosshealth_10_0', 'bosshealth_50_0'] },
+    { default: 'health_1_0', stages: ['health_1_0', 'health_1_5', 'health_2_0', 'health_2_5', 'health_3_0', 'health_5_0', 'health_30_0'] }
+]
+
+function hasAnyStage(player, stages) {
+    for (var i = 0; i < stages.length; i++) {
+        try {
+            if (GameStageHelper.hasStage(player, stages[i])) return true
+        } catch (e) {}
+    }
+    return false
+}
+
+PlayerEvents.loggedIn(event => {
+    var player = event.player
+    if (!player) return
+    for (var i = 0; i < DIFFICULTY_SERIES.length; i++) {
+        var series = DIFFICULTY_SERIES[i]
+        if (hasAnyStage(player, series.stages)) continue
+        try {
+            GameStageHelper.addStage(player, series.default)
+            try {
+                console.info('[default-stages] 已授予默认阶段 ' + series.default + ' → ' + player.getGameProfile().getName())
+            } catch (e) {}
+        } catch (e) {
+            console.error('[default-stages] 授予 ' + series.default + ' 失败: ' + e)
+        }
+    }
+})

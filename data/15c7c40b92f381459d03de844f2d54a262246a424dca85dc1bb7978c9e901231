@@ -1,0 +1,7 @@
+
+[items]
+	#Does the Ice Cream's description contains its goofy lore? (default is false)
+	lore_boolean = false
+	#Is the effect given by the Ice Cream displayed in its description? (default is true)
+	effect_display = true
+

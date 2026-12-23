@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01FE872220869C13"
+	group: "7A5FD5EA889A4DC5"
+	id: "01FE872220869C13"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -2.0d
+		y: -2.5d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"生长在深暗之园的矿洞或贫瘠深渊的地表，右键或直接破坏即可采集"
+				"&a种植方式：种植在任意泥土/耕地类方块上"
+			]
+			disable_toast: true
+			id: "0FF0F70BF47380F8"
+			rewards: [{
+				id: "3D4D281098EE9345"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "火热且闪耀，小心烫到嘴！"
+			tasks: [{
+				id: "7400F2AD65EFB59B"
+				item: "undergarden:ditchbulb"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"黑黑的豆子，在深暗之园中并不起眼，很容易跟杂草混在一起。有一般豆子没有的甘甜，是多数深园生物的口粮，烤着吃很香"
+				"&a种植方式：种植在任意泥土/耕地类方块上"
+			]
+			disable_toast: true
+			id: "45024EC2466BBB16"
+			rewards: [{
+				id: "49C3808C05552296"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "“深渊也在凝视你”"
+			tasks: [{
+				id: "2A395B2C11EB4432"
+				item: "undergarden:underbeans"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"将生长于深暗之园的黯瓜切开，就能获得这紫色的瓜片。比南瓜更甜，有种紫薯的味道"
+				"&a种植方式：做成黯瓜种子种植在邃土耕地上"
+			]
+			disable_toast: true
+			id: "7BE9F9D2473C17ED"
+			rewards: [{
+				id: "4735E4309B34DEDD"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "“没有黑暗，我们永远都看不见星星”"
+			tasks: [{
+				id: "58DDC194E28DE768"
+				item: "undergardendelight:gloomgourd_slice"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"正如其名，垂挂于深暗之园的天花板上，吃下后发光"
+				"&a种植方式：种植在方块下方"
+			]
+			disable_toast: true
+			id: "575692EB4DB90814"
+			rewards: [{
+				id: "6EF93EDFE99F73BA"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "发光浆果的姊妹"
+			tasks: [{
+				id: "3088D22C2645CCE7"
+				item: "undergarden:droopvine_item"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.5d
+		}
+		{
+			description: [
+				"烟雾尖顶的特产，甘甜多汁，很容易腐烂。收取疱莓丛时概率掉落腐坏的疱莓。"
+				"&a种植方式：种植于任意泥土/耕地类方块上"
+			]
+			disable_toast: true
+			id: "327942135A5D4DD4"
+			rewards: [{
+				id: "4FCF4A3A0D1DB520"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "十分美味，就是小心别吃到坏的了..."
+			tasks: [{
+				id: "3DCB9242F567F332"
+				item: "undergarden:blisterberry"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.5d
+		}
+		{
+			description: [
+				"长在青豕（位于遗忆之地）身上的苔藓，摸起来顺滑而柔软。嚼起来并不难吃，清脆，柔韧，汁水有草的清香，让人想到羊村的青草蛋糕"
+				"&a种植方式：用剪刀清理青豕获得，会像羊身上的羊毛一样再生"
+			]
+			disable_toast: true
+			id: "15BB7C6467B8CDC4"
+			rewards: [{
+				id: "5E5B31406906ABA2"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "深园之风吹又生"
+			tasks: [{
+				id: "5020EAE759986044"
+				item: "undergarden:mogmoss"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"生长在深暗之园的湖中，散发着微弱的荧光，如同发光的丝带，比普通海带更有韧性"
+				"&a种植方式：种在水中，可用骨粉催熟"
+			]
+			disable_toast: true
+			id: "47CB746B7C7103A4"
+			rewards: [{
+				id: "140F4FAAB32908F8"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "光影摇曳，水波荡漾"
+			tasks: [{
+				id: "45666B902AE26F36"
+				item: "undergarden:glitterkelp"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"结在邃草上的球果，晶莹剔透，如真正的珍珠般闪烁。"
+				"&a种植方式：在邃草方块上撒骨粉，用剪刀采集煜光野草，再用小刀在砧板上切割"
+			]
+			disable_toast: true
+			id: "1B3363B663F35600"
+			rewards: [{
+				id: "201D3F5F80748877"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "深园的稀有佳肴"
+			tasks: [{
+				id: "55ED96EE82F4333A"
+				item: "undergardendelight:shimmerpearl"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			description: [
+				"深暗之园维度特产蘑菇，在各处随机生成，对应的巨型蘑菇会在对应的XX蘑菇塘沼群系生成"
+				"&a种植方式：用骨粉催熟得到巨型蘑菇，挖掉得到蘑菇"
+			]
+			disable_toast: true
+			id: "771ED21A7796C9CA"
+			rewards: [{
+				id: "7493745CF9263B19"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "看着丑吃着香！"
+			tasks: [
+				{
+					id: "06C460555B535CCD"
+					item: "undergarden:indigo_mushroom"
+					type: "item"
+				}
+				{
+					id: "3443C67AC5E3D5AF"
+					item: "undergarden:veil_mushroom"
+					type: "item"
+				}
+				{
+					id: "182E2AAF1286F90F"
+					item: "undergarden:ink_mushroom"
+					type: "item"
+				}
+				{
+					id: "51B5149F7795FEF9"
+					item: "undergarden:blood_mushroom"
+					type: "item"
+				}
+			]
+			title: "靛蓝/纱障/墨黑/浆血蘑菇"
+			x: 1.5d
+			y: -4.5d
+		}
+	]
+	subtitle: ["注意：种子商店中的深园作物种子需要完成任务：&5深暗之园-抵达深暗之园&r以解锁！"]
+	title: "深暗之园作物"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "unprocessed_latiao_block",
+  "key": {
+    "f": {
+      "item": "farm_and_charm:flour_bag"
+    },
+    "#": {
+      "tag": "forge:storage_blocks/rotten_flesh_block"
+    }
+  },
+  "pattern": [
+    "fff",
+    "###",
+    "fff"
+  ],
+  "result": {
+    "item": "ltc2:unprocessed_latiao_block",
+    "count": 3
+  }
+}

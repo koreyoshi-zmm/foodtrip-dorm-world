@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "darkerdepths:molten_cavern",
+  "spawners": [
+    {
+      "type": "darkerdepths:scorcher",
+      "weight": 30,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+#!/usr/bin/python3
+from pathlib import Path as P
+import json,re,os,subprocess,time,sys,shutil,datetime
+s=P('/srv/mc-foodtrip/server')
+def execute(line):
+ fd=os.open('/run/mc-foodtrip/console',os.O_WRONLY|os.O_NONBLOCK|os.O_NOFOLLOW)
+ try:os.write(fd,(line+'\n').encode())
+ finally:os.close(fd)
+def logmatch(line,pattern,t=18):
+ with (s/'logs/latest.log').open(errors='replace') as f:
+  f.seek(0,2);execute(line);data='';limit=time.monotonic()+t
+  while time.monotonic()<limit:
+   data+=f.read()
+   m=re.search(pattern,data)
+   if m:return m
+   time.sleep(.35)
+ raise RuntimeError('no confirmation for '+line)
+def online():return int(logmatch('list',r'There are (\d+) of a max')[1])
+def say(msg):execute('tellraw @a '+json.dumps({'text':'✦ 食旅纪行  '+msg,'color':'gold'},ensure_ascii=False))
+def restart():
+ if shutil.disk_usage(s).free<8*1024**3:raise RuntimeError('low disk')
+ if online():say('10 分钟后例行检查，届时有人在线就跳过本次重启。')
+ for wait,minutes in [(300,5),(240,1)]:
+  time.sleep(wait)
+  if online():say(str(minutes)+' 分钟后例行检查，有人在线则取消重启。')
+ time.sleep(60)
+ if online():say('有玩家在线，本次自动重启已取消。');return
+ logmatch('save-all flush',r'Saved the game',100)
+ if not online():subprocess.run(['systemctl','restart','mc-foodtrip.service'],check=True)
+def check():
+ free=shutil.disk_usage(s).free/2**30
+ stamp=P('/var/backups/foodtrip/uploaded')
+ alerts=[]
+ if free<12:alerts.append('存档盘剩余 %.1f GiB，请联系服主查看。'%free)
+ if not stamp.exists() or time.time()-stamp.stat().st_mtime>26*3600:alerts.append('异地备份超过 26 小时没有成功，请联系服主。')
+ if alerts:
+  print(alerts,flush=True)
+  if (s/'logs/latest.log').exists() and (P('/run/mc-foodtrip/console')).exists():
+   for msg in alerts:say(msg)
+ if free<8:
+  execute('chunky pause')
+ if datetime.datetime.now().hour==3:
+  subprocess.run(['runuser','-u','mcfood','--','find',str(s/'world/dorm'),'-maxdepth','1','-name','history-????-??-??.log','-type','f','-mtime','+30','-delete'],check=True)
+def pregen(radius):
+ marker=P('/var/backups/foodtrip')/('generated-'+str(radius))
+ start=int(subprocess.check_output(['systemctl','show','mc-foodtrip','-p','ActiveEnterTimestampMonotonic','--value']).strip())/1000000
+ if not start or time.monotonic()-start<600 or time.time()-(s/'user_jvm_args.txt').stat().st_mtime<time.monotonic()-start or '-Dchunky.maxWorkingCount=3' not in (s/'user_jvm_args.txt').read_text():return
+ if marker.exists() or shutil.disk_usage(s).free<24*1024**3 or online():return
+ if subprocess.run(['systemctl','is-active','--quiet','foodtrip-daily.service']).returncode==0:return
+ active=list((s/'config/chunky/tasks').rglob('*.properties'))
+ if active:
+  if len(active)>1:return
+  task=dict(x.split('=',1) for x in active[0].read_text().splitlines() if '=' in x)
+  if task.get('world')!='minecraft:overworld' or task.get('shape')!='circle':return
+  if float(task.get('radius',0))!=radius:
+   if float(task.get('radius',0))==160 and P('/var/backups/foodtrip/generated-160').exists():active=[]
+   else:return
+ with (s/'logs/latest.log').open(errors='replace') as f:
+  f.seek(0,2)
+  if active:execute('chunky continue minecraft:overworld')
+  else:
+   for x in ['world minecraft:overworld','spawn','shape circle','radius '+str(radius),'start']:execute('chunky '+x)
+  end=time.monotonic()+2400;started=False
+  try:
+   while time.monotonic()<end:
+    time.sleep(2);data=f.read()
+    for line in data.splitlines():
+     if '[Chunky]' in line:
+      if 'Task finished for' in line:
+       print(line);marker.write_text(line+'\n');return
+      if 'Task started in' in line or 'Task continuing' in line or 'Task running' in line:
+       if not started:print(line,flush=True)
+       started=True
+      if 'Task stopped' in line or 'Task paused' in line:return
+    if int(P('/sys/fs/cgroup/system.slice/mc-foodtrip.service/memory.current').read_text())>13*1024**3:break
+    if 'joined the game' in data or 'logged in with entity' in data or 'Health ' in data and 'WARN' in data or shutil.disk_usage(s).free<22*1024**3:break
+    if not started and time.monotonic()>end-2370:raise RuntimeError('missing pregeneration acknowledgement')
+  finally:
+   if not marker.exists():execute('chunky pause minecraft:overworld')
+
+if sys.argv[1]=='restart':restart()
+elif sys.argv[1]=='pregen':pregen(1000)
+elif sys.argv[1]=='trial':pregen(160)
+else:check()

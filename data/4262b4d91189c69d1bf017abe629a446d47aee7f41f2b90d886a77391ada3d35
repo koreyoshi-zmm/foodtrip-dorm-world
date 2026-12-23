@@ -1,0 +1,62 @@
+// 机核哨站、地下墓穴：低概率饰品；地牢浮现之时、trek：墨水；观星塔：移除下界之星
+LootJS.modifiers(event => {
+    // caster_curios_bonus 全部 12 件饰品（低概率）
+    const trinkets = [
+        'caster_curios_bonus:all_by_movement',
+        'caster_curios_bonus:calamity_resonator',
+        'caster_curios_bonus:crimson_pledge',
+        'caster_curios_bonus:eureka',
+        'caster_curios_bonus:giant_killer',
+        'caster_curios_bonus:mana_overflow',
+        'caster_curios_bonus:mind_to_matter',
+        'caster_curios_bonus:night_hunter',
+        'caster_curios_bonus:reckless_utterance',
+        'caster_curios_bonus:venomous_assault',
+        'caster_curios_bonus:voidsnare',
+        'caster_curios_bonus:zephyr_boon',
+    ]
+
+    // 饰品目标：机核哨站(eeeabsmobs) + 地下墓穴(irons_spellbooks)
+    const trinketTargets = [
+        /^eeeabsmobs:chests\/coreforge_ruins/,   // 机核哨站
+        /^irons_spellbooks:chests\/catacombs/,   // 地下墓穴
+    ]
+
+    trinketTargets.forEach(pattern => {
+        let m = event.addLootTableModifier(pattern)
+        trinkets.forEach(item => {
+            m.addLoot([
+                LootEntry.of(item).when(c => c.randomChance(0.03))
+            ])
+        })
+    })
+
+    // 墨水目标：地牢浮现之时(dungeons_arise) + trek 全部箱子
+    let ink = event.addLootTableModifier(/^dungeons_arise:chests/, /^trek:overworld/)
+    ;[
+        ['irons_spellbooks:common_ink', 0.35], // 常见
+        ['irons_spellbooks:epic_ink', 0.08],   // 低概率
+    ].forEach(([item, chance]) => {
+        ink.addLoot([
+            LootEntry.of(item).when(c => c.randomChance(chance))
+        ])
+    })
+
+    // 星辰木叶片：星坠花园/观星塔/陨落圣所/圣物礼拜堂(车万女仆：万法皆通) + 魔法要塞典籍(iron's)
+    let astralLeaf = event.addLootTableModifier(
+        /^touhou_little_maid_spell:chests\/starfall_garden/,    // 星坠花园
+        /^touhou_little_maid_spell:chests\/starwatch_tower/,    // 观星塔
+        /^touhou_little_maid_spell:chests\/fallen_sanctum/,     // 陨落圣所
+        /^touhou_little_maid_spell:chests\/holy_relic_chapel/,  // 圣物礼拜堂
+        /^irons_spellbooks:chests\/citadel\/citadel_(bookshelf|tomes|vault)/, // 魔法要塞典籍
+    )
+    astralLeaf.addLoot([
+        LootEntry.of('enigmaticdelicacy:astral_leaf').when(c => c.randomChance(0.12))
+    ])
+})
+
+// 观星塔(车万女仆：万法皆通)：移除下界之星
+LootJS.modifiers(event => {
+    event.addLootTableModifier(/^touhou_little_maid_spell:chests\/starwatch_tower/)
+        .removeLoot('minecraft:nether_star')
+})

@@ -1,0 +1,7 @@
+[Unit]
+Description=FoodTrip health Beijing
+[Timer]
+OnCalendar=*-*-* *:10:00 Asia/Shanghai
+AccuracySec=1s
+[Install]
+WantedBy=timers.target

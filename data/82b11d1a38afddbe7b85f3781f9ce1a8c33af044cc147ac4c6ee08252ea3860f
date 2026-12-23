@@ -1,0 +1,12 @@
+
+[performance]
+	#女仆搜索范围（方块）
+	#Range: 4 ~ 48
+	searchRange = 16
+	#收盘子和洗碗的扫描范围（以打单机为中心，方块，默认24，最大48）
+	#Range: 4 ~ 48
+	dishScanRange = 24
+	#性能调试日志开关（默认关闭）。
+	#开启后定期在日志输出扫描/同步/缓存命中统计，排查性能时使用，正常游玩请保持false。
+	debugPerformance = true
+

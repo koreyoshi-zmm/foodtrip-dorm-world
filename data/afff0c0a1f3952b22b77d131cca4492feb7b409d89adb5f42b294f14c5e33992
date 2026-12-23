@@ -1,0 +1,25 @@
+{
+    "biomes": [
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:mangrove_swamp"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:tropical_basin"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:rainforest"
+            }
+        ]
+    ]
+}

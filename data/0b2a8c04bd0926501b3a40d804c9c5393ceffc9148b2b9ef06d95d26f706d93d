@@ -1,0 +1,10 @@
+
+[coloring]
+	#Allow direct dyeing of dyeable blocks (sofa, couch, chair cushion, lamp) with a dye item in creative mode.
+	#Default: true
+	allowCreativeDirectDye = true
+	#Allow direct dyeing of dyeable blocks with a dye item in survival mode.
+	#When false, survival players must use the Paint Brush instead (right-click a dyeable block with dye in the other hand).
+	#Default: false
+	allowSurvivalDirectDye = false
+

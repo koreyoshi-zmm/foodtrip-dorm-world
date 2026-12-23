@@ -1,0 +1,205 @@
+
+{
+	"content": {
+
+        
+
+        "librarian_rew_lantern": {
+            "type": "item",
+            "content": "minecraft:lantern",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 650
+        },
+
+
+        "librarian_rew_glass": {
+            "type": "item",
+			
+            "content": "minecraft:glass",
+            "amount": {
+                "min": 1,
+                "max": 12
+            },
+            "unitWorth": 250
+        },
+
+        "librarian_rew_tinted_glass": {
+            "type": "item",
+            
+            "content": "minecraft:tinted_glass",
+            "amount": {
+                "min": 1,
+                "max": 12
+            },
+            "unitWorth": 350
+        },
+        "librarian_rew_soul_mirror": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "dream_relics:soul_mirror",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500
+        },
+
+
+        "librarian_rew_name_tag": {
+            "type": "item",
+			"rarity": "RARE",
+            "content": "minecraft:name_tag",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4500
+        },
+
+        "librarian_rew_name_tag_bargain": {
+            "type": "item",
+			"rarity": "EPIC",
+            "content": "minecraft:name_tag",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 2500
+        },
+        "librarian_rew_piglin_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:piglin_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_skull_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:skull_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_creeper_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:creeper_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_flower_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:flower_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_honeycomb_banner_pattern": {
+  "type": "item",
+  "content": "buzzier_bees:honeycomb_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_swirl_banner_pattern": {
+  "type": "item",
+  "content": "autumnity:swirl_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_dragon_banner_pattern": {
+  "type": "item",
+  "content": "supplementaries:dragon_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_cochineal_banner_pattern": {
+  "type": "item",
+  "content": "atmospheric:cochineal_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_mojang_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:mojang_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_globe_banner_pattern": {
+  "type": "item",
+  "content": "minecraft:globe_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_chimpanzee_banner_pattern": {
+  "type": "item",
+  "content": "neapolitan:chimpanzee_banner_pattern",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 1600
+},
+"librarian_rew_dream_balance": {
+  "type": "item",
+  "rarity": "EPIC",
+  "content": "dream_relics:dream_balance",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 6000
+},
+    "librarian_rew_reinforced_book": {
+            "type": "item",
+			"rarity": "EPIC",
+            "content": "composite_material:reinforced_book",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 6000
+        },
+        "librarian_rew_duplichanted_book": {
+            "type": "item",
+			      "rarity": "RARE",
+            "content": "composite_material:duplichanted_book",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4000
+        }
+
+
+	}
+
+}

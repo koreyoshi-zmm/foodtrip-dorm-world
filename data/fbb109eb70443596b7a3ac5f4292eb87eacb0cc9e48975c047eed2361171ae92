@@ -1,0 +1,257 @@
+// ============================================================
+// incontrol_health_scaling.js —— 难度倍率（血量 / BOSS 血量 / 敌怪伤害）
+// ------------------------------------------------------------
+// 背景（为什么不再用 InControl 的 healthmultiply / damagemultiply）：
+//   ① InControl 的规则是「首条命中即返回」；
+//      原 spawn.json 里 health_* 规则没有 mob 过滤，会匹配所有生物，
+//      于是后面的 damage_* 规则永远走不到 —— 伤害倍率实际一直是 1.0。
+//   ② healthmultiply / damagemultiply 是
+//      setBaseValue(getValue() * mult)，实体每次区块重载都会再乘一次，
+//      数值会滚雪球。
+//   现方案：spawn.json 里 27 条 health_*/bosshealth_*/damage_* 规则已全部删除，
+//   三类倍率统一在本脚本里用「固定 UUID 的永久 AttributeModifier」实现：
+//      - 每次实体加入世界先删同 UUID 再重加，结果恒等于设定倍率（幂等）；
+//      - 永久修饰符随 NBT 存档，重进游戏不会叠加；
+//      - 不写属性基础值，不与其它 mod 对基础值的修改互相覆盖。
+// 阶段读取：直接读 IStageData，不走 GameStageHelper.hasStage 的事件链。
+// 注意：旧逻辑已经写坏「基础值」的存档实体无法还原，
+//   死亡后重新生成即恢复正常。
+// ============================================================
+
+// ---------- 首领清单 A：bosshealth_* 高档倍率 ----------
+var BOSS_A = {
+    'terramity:gundalf': true,
+    'terramity:sorceress_circe': true,
+    'terramity:enchanter_merlin': true,
+    'terramity:gob': true,
+    'terramity:super_sniffer': true,
+    'terramity:trial_guardian': true,
+    'terramity:virtue': true,
+    'bielgg_spells:broken_script': true,
+    'irons_spellbooks:dead_king': true,
+    'irons_spellbooks:fire_boss': true,
+    'cataclysm:scylla': true,
+    'cataclysm:maledictus': true,
+    'cataclysm:ignis': true,
+    'cataclysm:ender_guardian': true,
+    'cataclysm:the_harbinger': true,
+    'cataclysm:the_leviathan': true,
+    'cataclysm:ancient_remnant': true,
+    'aquamirae:captain_cornelia': true,
+    'alexsmobs:void_worm': true,
+    'minecraft:ender_dragon': true,
+    'alexscaves:forsaken': true,
+    'cataclysm:coral_golem': true,
+    'cataclysm:coralssus': true,
+    'cataclysm:amethyst_crab': true,
+    'cataclysm:kobolediator': true,
+    'cataclysm:wadjet': true,
+    'cataclysm:ender_golem': true,
+    'cataclysm:the_watcher': true,
+    'cataclysm:the_prowler': true,
+    'cataclysm:aptrgangr': true,
+    'cataclysm:ignited_revenant': true,
+    'aquamirae:eel': true,
+    'terramity:ultra_sniffer': true,
+    'eeeabsmobs:immortal': true,
+    'eeeabsmobs:realm_warden': true,
+    'eeeabsmobs:nameless_guardian': true,
+    'bosses_of_mass_destruction:obsidilith': true,
+    'dog:devourer_head': true
+}
+
+// ---------- 首领清单 B：bosshealth_* 低档倍率 ----------
+var BOSS_B = {
+    'legendary_monsters:lava_eater': true,
+    'legendary_monsters:withered_abomination': true,
+    'legendary_monsters:shulker_mimic': true,
+    'legendary_monsters:overgrown_colossus': true,
+    'legendary_monsters:annihilation_pursuer': true,
+    'legendary_monsters:cloud_golem': true,
+    'legendary_monsters:posessed_paladin': true,
+    'legendary_monsters:the_obliterator': true,
+    'legendary_monsters:skeletosaurus': true,
+    'legendary_monsters:frostbitten_golem': true,
+    'legendary_monsters:ancient_guardian': true,
+    'legendary_monsters:dune_sentinel': true,
+    'legendary_monsters:endersent': true,
+    'meetyourfight:bellringer': true,
+    'meetyourfight:dame_fortuna': true,
+    'meetyourfight:swampjaw': true,
+    'meetyourfight:rosalyne': true,
+    'cataclysm:netherite_monstrosity': true,
+    'alexscaves:hullbreaker': true,
+    'alexscaves:luxtructosaurus': true,
+    'cataclysm:ignited_berserker': true,
+    'aquamirae:maze_mother': true,
+    'ars_nouveau:wilden_boss': true,
+    'touhou_little_maid_spell:stellar_witch': true
+}
+
+// 首领档：a = 清单 A 倍率，b = 清单 B 倍率
+var BOSS_TIERS = [
+    { stage: 'bosshealth_1_0', a: 3.0, b: 2.0 },
+    { stage: 'bosshealth_2_0', a: 6.0, b: 4.0 },
+    { stage: 'bosshealth_3_0', a: 9.0, b: 6.0 },
+    { stage: 'bosshealth_4_0', a: 12.0, b: 8.0 },
+    { stage: 'bosshealth_5_0', a: 15.0, b: 10.0 },
+    { stage: 'bosshealth_10_0', a: 30.0, b: 20.0 },
+    { stage: 'bosshealth_50_0', a: 150.0, b: 100.0 }
+]
+
+// 全局血量档：所有未列入首领清单的生物
+var HEALTH_TIERS = [
+    { stage: 'health_1_0', mult: 1.0 },
+    { stage: 'health_1_5', mult: 1.5 },
+    { stage: 'health_2_0', mult: 2.0 },
+    { stage: 'health_2_5', mult: 2.5 },
+    { stage: 'health_3_0', mult: 3.0 },
+    { stage: 'health_5_0', mult: 5.0 },
+    { stage: 'health_30_0', mult: 30.0 }
+]
+
+// 敌怪伤害档：所有生物（含首领）
+var DAMAGE_TIERS = [
+    { stage: 'damage_1_0', mult: 1.0 },
+    { stage: 'damage_1_5', mult: 1.5 },
+    { stage: 'damage_2_0', mult: 2.0 },
+    { stage: 'damage_2_5', mult: 2.5 },
+    { stage: 'damage_3_0', mult: 3.0 },
+    { stage: 'damage_15_0', mult: 15.0 }
+]
+
+// 与 InControl 的 perPlayerRadius 同量级：找不到附近玩家则不改动
+var PLAYER_RADIUS = 128.0
+// <= 认为不需要倍率（避免写入无意义的 0 修饰符）
+var EPSILON = 0.0001
+
+// 固定 UUID：保证「同一实体每个属性只保留一条难度修饰符」
+var HEALTH_MODIFIER_UUID = Java.loadClass('java.util.UUID')
+    .fromString('6f2c1a94-0d3b-4c8e-9a51-2b7f4c0d9e31')
+var DAMAGE_MODIFIER_UUID = Java.loadClass('java.util.UUID')
+    .fromString('9b7e4d20-3a61-4f52-b8c7-1d0e5a6f2c93')
+var HEALTH_MODIFIER_NAME = 'kjs_difficulty_health'
+var DAMAGE_MODIFIER_NAME = 'kjs_difficulty_damage'
+
+var Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+var AttributeModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+var Operation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+var LivingEntityClass = Java.loadClass('net.minecraft.world.entity.LivingEntity')
+var PlayerClass = Java.loadClass('net.minecraft.world.entity.player.Player')
+var GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
+
+/** 直接读阶段数据，避免 hasStage 事件链被其它监听者改写 */
+function stageData(player) {
+    try {
+        return GameStageHelper.getPlayerData(player)
+    } catch (e) {
+        return null
+    }
+}
+
+function mobHasStage(data, stage) {
+    if (!data) return false
+    try {
+        return data.hasStage(stage)
+    } catch (e) {
+        return false
+    }
+}
+
+function nearestPlayer(entity) {
+    try {
+        return entity.level.getNearestPlayer(entity, PLAYER_RADIUS)
+    } catch (e) {
+        console.error('[mob-health] 查找最近玩家失败: ' + e)
+        return null
+    }
+}
+
+/** 首领血量倍率；非首领返回 1.0 */
+// 注意：从高档往低档遍历。即使玩家因为历史原因同时持有多个档位
+// （例如默认档没有被清掉），也以最高档为准，不会被 1.0 档覆盖。
+function bossMultiplier(id, data) {
+    for (var i = BOSS_TIERS.length - 1; i >= 0; i--) {
+        var tier = BOSS_TIERS[i]
+        if (!mobHasStage(data, tier.stage)) continue
+        if (BOSS_A[id] === true) return tier.a
+        if (BOSS_B[id] === true) return tier.b
+    }
+    return 1.0
+}
+
+function healthMultiplier(data) {
+    for (var i = HEALTH_TIERS.length - 1; i >= 0; i--) {
+        if (mobHasStage(data, HEALTH_TIERS[i].stage)) return HEALTH_TIERS[i].mult
+    }
+    return 1.0
+}
+
+function damageMultiplier(data) {
+    for (var i = DAMAGE_TIERS.length - 1; i >= 0; i--) {
+        if (mobHasStage(data, DAMAGE_TIERS[i].stage)) return DAMAGE_TIERS[i].mult
+    }
+    return 1.0
+}
+
+/**
+ * 把某个属性倍率设为 mult：先删同 UUID 修饰符再重加，任意次调用结果相同。
+ * keepHealthRatio 仅用于最大生命值，保持受伤后的血量比例。
+ */
+function applyMultiplier(entity, attribute, uuid, name, mult, keepHealthRatio) {
+    var instance = entity.getAttribute(attribute)
+    if (instance == null) return false
+
+    var amount = mult - 1.0
+    var existing = instance.getModifier(uuid)
+    if (existing != null) {
+        if (Math.abs(existing.getAmount() - amount) < EPSILON) return false
+        instance.removeModifier(uuid)
+    } else if (amount <= EPSILON) {
+        return false
+    }
+
+    var oldMax = 0
+    var oldHealth = 0
+    if (keepHealthRatio) {
+        oldMax = entity.getMaxHealth()
+        oldHealth = entity.getHealth()
+    }
+
+    if (amount > EPSILON) {
+        instance.addPermanentModifier(
+            new AttributeModifier(uuid, name, amount, Operation.MULTIPLY_BASE)
+        )
+    }
+
+    if (keepHealthRatio) {
+        var newMax = entity.getMaxHealth()
+        if (newMax > 0 && Math.abs(newMax - oldMax) > EPSILON) {
+            var ratio = oldMax > 0 ? oldHealth / oldMax : 1.0
+            entity.setHealth(Math.min(newMax, ratio * newMax))
+        }
+    }
+    return true
+}
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null || !(entity instanceof LivingEntityClass)) return
+    if (entity instanceof PlayerClass) return
+
+    try {
+        var player = nearestPlayer(entity)
+        if (player == null) return
+        var data = stageData(player)
+        if (data == null) return
+
+        var id = String(entity.type)
+        var bossMult = bossMultiplier(id, data)
+        var healthMult = bossMult > 1.0 ? bossMult : healthMultiplier(data)
+
+        applyMultiplier(entity, Attributes.MAX_HEALTH, HEALTH_MODIFIER_UUID, HEALTH_MODIFIER_NAME, healthMult, true)
+        applyMultiplier(entity, Attributes.ATTACK_DAMAGE, DAMAGE_MODIFIER_UUID, DAMAGE_MODIFIER_NAME, damageMultiplier(data), false)
+    } catch (e) {
+        console.error('[mob-health] 处理难度倍率异常: ' + e)
+    }
+})

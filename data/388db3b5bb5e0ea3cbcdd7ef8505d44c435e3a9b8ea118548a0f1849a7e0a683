@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGE",
+    "HAB",
+    "FRD"
+  ],
+  "key": {
+    "A": {
+      "item": "touhou_little_maid_spell:star_glow_flower_cluster"
+    },
+    "B": {
+      "item": "minecraft:sponge"
+    },
+    "C": {
+      "item": "minecraft:fire_coral"
+    },
+    "D": {
+      "item": "minecraft:pitcher_pod"
+    },
+    "E": {
+      "item": "minecraft:glow_lichen"
+    },
+    "F": {
+      "item": "minecraft:white_tulip"
+    },
+    "G": {
+      "item": "minecraft:cactus"
+    },
+    "H": {
+      "item": "minecraft:cherry_leaves"
+    },
+    "R": {
+      "item": "minecraft:mycelium"
+    }
+  },
+  "result": {
+    "item": "toward_deeper_abyss:bai_hua"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enigmaticaddons"
+    }
+  ]
+}

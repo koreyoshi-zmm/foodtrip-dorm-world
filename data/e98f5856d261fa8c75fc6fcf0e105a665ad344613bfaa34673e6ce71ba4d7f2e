@@ -1,0 +1,18 @@
+[
+    {
+        "dimension": "alex_caves_dimensions:abyssal_chasm",
+        "looks_like": "abyssal_chasm"
+    },
+    {
+        "dimension": "alex_caves_dimensions:toxic_caves",
+        "looks_like": "toxic_caves"
+    },
+    {
+        "dimension": "alex_caves_dimensions:candy_cavity",
+        "looks_like": "candy_cavity"
+    },
+    {
+        "dimension": "alex_caves_dimensions:primordial_caves",
+        "looks_like": "primordial_caves"
+    }
+]

@@ -1,0 +1,14 @@
+
+#| Supernova Burn | 超新星燃烧 |
+[supernova]
+	#| Destroy blocks | 是否破坏方块 |
+	destroy_blocks = true
+	#| Blocks removed per batch | 每批移除方块数 |
+	#Range: 1 ~ 65536
+	blocks_per_batch = 1024
+	#| Ticks between batches | 批次间隔（tick） |
+	#Range: 1 ~ 200
+	batch_interval_ticks = 3
+	#| Spawn lava | 是否生成岩浆 |
+	lava = false
+

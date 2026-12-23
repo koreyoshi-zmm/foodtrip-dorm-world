@@ -1,0 +1,10 @@
+{
+  "bootstrapThreads": 2,
+  "mainThreads": 16,
+  "gamePriority": 8,
+  "integratedServerPriority": 8,
+  "bootstrapPriority": 8,
+  "mainPriority": 8,
+  "ioPriority": 8,
+  "modLoadingPriority": 8
+}

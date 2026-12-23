@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "spawn:ant_gardens",
+  "features": [
+    "spawn:small_anthill"
+  ],
+  "step": "vegetal_decoration"
+}

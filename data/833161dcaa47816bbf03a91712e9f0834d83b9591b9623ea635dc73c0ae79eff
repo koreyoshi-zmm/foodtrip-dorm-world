@@ -1,0 +1,10 @@
+
+#| Spear weapon type | 长枪类型 |
+[spear]
+	#| Enable the spear weapon type | 是否启用长枪类型 |
+	enabled = true
+	#| Use custom spear animations | 是否启用长枪自定义动画 |
+	custom_animation = true
+	#| Allow spears to be thrown | 是否允许长枪投掷 |
+	allow_throw = true
+

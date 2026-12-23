@@ -1,0 +1,997 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "seafood"
+	group: "5D0E5C1B9C47EF62"
+	icon: "minecraft:cooked_cod"
+	id: "21C89F4DA43F078E"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&f海鲜食材树·鳕鱼"
+				"&7获取：钓鱼或击杀鳕鱼（海洋/河流）。"
+			]
+			id: "6A805D2CF92C6E7D"
+			rewards: [{
+				id: "25A8ECA7BE926DBD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鳕鱼"
+			tasks: [{
+				id: "30FF776668E9A546"
+				item: "minecraft:cod"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A805D2CF92C6E7D"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切生鳕鱼，1条得2片鳕鱼片+骨粉。"]
+			id: "619C78B6C057D929"
+			rewards: [{
+				id: "3C35B72A2064CEA1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "09D16C063965CA23"
+				item: "farmersdelight:cod_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			description: ["&f烹饪方式：&b熔炉/熏炉&r烤制。"]
+			id: "1DC041153DD0B55E"
+			rewards: [{
+				id: "657CD4EB7CE94926"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "17BC75A149951774"
+				item: "farmersdelight:cooked_cod_slice"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "35CAFEC3663DAD40"
+			rewards: [
+				{
+					id: "3B521330EBFD2857"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1DC0602F85F21579"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "寿司"
+			tasks: [{
+				id: "6B43C1E586A6F1DF"
+				item: "farmersdelight:cod_roll"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "0F4758D81670938B"
+			rewards: [
+				{
+					id: "6114AE7FE68F6CF7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "73DF8C5A6C4FCB42"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "寿司拼盘"
+			tasks: [{
+				id: "754FDF3F85DC6FFB"
+				item: "farmersdelight:rice_roll_medley_block"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A805D2CF92C6E7D"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)。"]
+			id: "4D26C7A5FA4F918F"
+			rewards: [
+				{
+					id: "352EA0AA7D5057DA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "75C5D68B2A94C5EA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·意面"
+			tasks: [{
+				id: "69CEF4C624D1FD8C"
+				item: "farmersdelight:squid_ink_pasta"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1DC041153DD0B55E"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "41EFC97B4F3BB4AF"
+			rewards: [
+				{
+					id: "5402BF42963896C5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2C63E35BAAC68AEE"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "油炸·小吃"
+			tasks: [{
+				id: "28BAD60E541F758A"
+				item: "crabbersdelight:fish_stick"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·三文鱼"
+				"&7获取：钓鱼或击杀三文鱼（海洋/河流，较鳕鱼稀有）。"
+			]
+			id: "637EBA5F6B9BC404"
+			rewards: [{
+				id: "7460B18CC7E91545"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·三文鱼"
+			tasks: [{
+				id: "1191B22228B8EFB6"
+				item: "minecraft:salmon"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["&7获取：&f砧板&7+&f小刀&7切生三文鱼，1条得2片三文鱼片+骨粉。"]
+			id: "7365BE78AA86A9B6"
+			rewards: [{
+				id: "02F1483524E26FDD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "64679F03EB3920B9"
+				item: "farmersdelight:salmon_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["&f烹饪方式：&b熔炉/熏炉&r烤制。"]
+			id: "285AB563406C359C"
+			rewards: [{
+				id: "428AF1BEC6F54A24"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "39A571D15BEC0BF5"
+				item: "farmersdelight:cooked_salmon_slice"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b工作台&r合成。"
+				"&8烤三文鱼(熟三文鱼+甜莓+卷心菜+洋葱)做法见蔬菜章卷心菜树。"
+			]
+			id: "4E883891BA7B690A"
+			rewards: [
+				{
+					id: "15F354AF936ED6A5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "69A060FC43FD1468"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "寿司"
+			tasks: [{
+				id: "78A1925F49E7B4A8"
+				item: "farmersdelight:salmon_roll"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·鱿鱼"
+				"&7获取：击杀鱿鱼掉落鱿鱼须（海洋/河流常见）。"
+			]
+			id: "382B8FAEB201E672"
+			rewards: [{
+				id: "0C7A38D76E4441A4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·鱿鱼"
+			tasks: [{
+				id: "635064529D748CDA"
+				item: "oceanic_delight:squid_tentacles"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			description: ["&f烹饪方式：&b熔炉/熏炉/营火&r烤制。"]
+			id: "2EFA7848797F852B"
+			rewards: [{
+				id: "06E49EEB47160531"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "025735A67C17945E"
+				item: "oceanic_delight:grilled_squid_tentacles"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"
+				"&eKJS改：&f本配方为 KubeJS 新增。"
+			]
+			id: "2C7D5981E2018C3B"
+			rewards: [
+				{
+					id: "6937537BC8DDC610"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1243E6B6A38149DA"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎制·小吃"
+			tasks: [{
+				id: "20D184C686740DDD"
+				item: "miners_delight:takoyaki"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "00F57FD0ECD2B663"
+			rewards: [
+				{
+					id: "41B919824157F217"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3A627F1A4753600A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌"
+			tasks: [{
+				id: "5D286D1F1CB10AA0"
+				item: "oceanic_delight:squid_and_pickles"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "1E3A6293F9E60A23"
+			rewards: [
+				{
+					id: "30C7B281E12DC19D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "503238824F9DFBE7"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·沙拉"
+			tasks: [{
+				id: "1BFA6C7BC1A54CE1"
+				item: "oceanic_delight:squid_salad"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "000F600A893C8B12"
+			rewards: [
+				{
+					id: "2A3539F2C3C1B227"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6C3160618586F148"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤串"
+			tasks: [{
+				id: "0A2581A71E324FF5"
+				item: "oceanic_delight:seafood_skewer"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·蟹"
+				"&7获取：放置蟹笼并投入诱饵捕捞螃蟹。"
+			]
+			id: "7B3CE3739AEF1B24"
+			rewards: [{
+				id: "65A8DCB3456BCBAF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蟹"
+			tasks: [{
+				id: "42D449CD2FCD3A56"
+				item: "crabbersdelight:crab"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B3CE3739AEF1B24"]
+			description: [
+				"&7获取：&f砧板&7+&f小刀&7切螃蟹，得蟹钳+蟹壳+蟹腿，有50%额外掉蟹黄。"
+				"&eKJS改：&f切割产物由 KubeJS 重写。"
+			]
+			id: "423E5E8D9605009E"
+			rewards: [{
+				id: "56BEDEF343E0F146"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6F65D6B1C09EE2FE"
+				item: {
+					Count: 1
+					id: "crabbersdelight:crab_claw"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B3CE3739AEF1B24"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)煮制。"]
+			id: "717CF68DF2DAE5AA"
+			rewards: [{
+				id: "759FAB23D51B6741"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "煮制"
+			tasks: [{
+				id: "77004E52081F02CD"
+				item: "crabbersdelight:cooked_crab"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B3CE3739AEF1B24"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)煎制。"]
+			id: "7D0897DBF3EA4D78"
+			rewards: [
+				{
+					id: "36FC2A018BAE8EE0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0F4209B5E8AD1415"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "煎制"
+			tasks: [{
+				id: "4C3F1381A9ED4209"
+				item: "crabbersdelight:crab_cakes"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["717CF68DF2DAE5AA"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"]
+			id: "5FCAAE1148FEE962"
+			rewards: [
+				{
+					id: "0D2500E57887EE09"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1919F96D27480CC4"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·浓汤"
+			tasks: [{
+				id: "1669C828380C4071"
+				item: "crabbersdelight:bisque"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.0d
+		}
+		{
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"]
+			id: "69BDF5C88250ADCE"
+			rewards: [
+				{
+					id: "51DC482329DA0136"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "14A4825A7F146814"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·杂烩"
+			tasks: [{
+				id: "0A6FF34C6CC55156"
+				item: "crabbersdelight:seafood_gumbo"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["717CF68DF2DAE5AA"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "51236A258E671993"
+			rewards: [
+				{
+					id: "5D03D875A3D3A773"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "337629467170DDBC"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "大餐"
+			tasks: [{
+				id: "28F7128DAD92DFA0"
+				item: "crabbersdelight:surf_and_turf"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7B3CE3739AEF1B24"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"]
+			id: "733E231C89BC168D"
+			rewards: [
+				{
+					id: "70028F11AAC4F187"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "66999DAF62F87CB3"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炒饭"
+			tasks: [{
+				id: "4CBCF88722487CC6"
+				item: "crabbersdelight:shrimp_fried_rice"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·海带"
+				"&7获取：海洋底部采集海带，可种植。"
+			]
+			id: "036ACE3A61B5099D"
+			rewards: [{
+				id: "0767A5DF55AD83A7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·海带"
+			tasks: [{
+				id: "68736165806DC279"
+				item: "minecraft:kelp"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["036ACE3A61B5099D"]
+			description: ["&f烹饪方式：&b熔炉&r烤制。"]
+			id: "49B6DFBF2D69A59B"
+			rewards: [{
+				id: "408082E78401E205"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "烤制"
+			tasks: [{
+				id: "1BB312EEBF1A8BDD"
+				item: "minecraft:dried_kelp"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["036ACE3A61B5099D"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "676C14B7F2F63369"
+			rewards: [
+				{
+					id: "5FF8DFBF52EFD976"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "17493BBDFFC9562E"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "饮品"
+			tasks: [{
+				id: "3985C5FE64501745"
+				item: "crabbersdelight:kelp_shake"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "45501B8E7310CE29"
+			rewards: [
+				{
+					id: "4EC302A7E9C1279F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7E875DE80AE83E28"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "凉拌·小吃"
+			tasks: [{
+				id: "2BC3B141BE27E7BF"
+				item: "aquaculturedelight:crispy_nori_kelp"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·虾"
+				"&7获取：在河流/海边放置虾笼并投入诱饵捕捞；或钓鱼获取虾。"
+			]
+			id: "5B1F000000000001"
+			rewards: [{
+				id: "5B2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·虾"
+			tasks: [{
+				id: "5B4F000000000001"
+				item: "crabbersdelight:shrimp"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5B1F000000000001"]
+			description: ["&7获取：&f熔炉/营火/熏炉&r烹煮虾。"]
+			id: "5B1F000000000002"
+			rewards: [{
+				id: "5B2F000000000002"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "煮制"
+			tasks: [{
+				id: "5B4F000000000002"
+				item: "crabbersdelight:cooked_shrimp"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5B1F000000000001"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "5B1F000000000003"
+			rewards: [
+				{
+					id: "5B2F000000000003"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5B3F000000000003"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "烧烤串"
+			tasks: [{
+				id: "5B4F000000000003"
+				item: "crabbersdelight:shrimp_skewer"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·龙虾"
+				"&7获取：沉船/水下废墟宝箱战利品，或放置捕蟹笼投入龙虾诱饵捕捞。"
+			]
+			id: "6A1F000000000001"
+			rewards: [{
+				id: "6A2F000000000001"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·龙虾"
+			tasks: [{
+				id: "6A4F000000000001"
+				item: "crabbersdelight:clawster"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A1F000000000001"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)煮制。"]
+			id: "6A1F000000000002"
+			rewards: [{
+				id: "6A2F000000000002"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "煮制"
+			tasks: [{
+				id: "6A4F000000000002"
+				item: "crabbersdelight:cooked_clawster"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"&f海鲜食材树·蛤蜊"
+				"&7获取：放置捕蟹笼并投入蛤蜊诱饵捕捞。"
+			]
+			id: "6A1F000000000003"
+			rewards: [{
+				id: "6A2F000000000003"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "初等食材·蛤蜊"
+			tasks: [{
+				id: "6A4F000000000003"
+				item: "crabbersdelight:clam"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A1F000000000003"]
+			description: ["&7获取：&f砧板&7+&f小刀&7切蛤蜊，得生蛤蜊肉（有概率掉珍珠）。"]
+			id: "6A1F000000000004"
+			rewards: [{
+				id: "6A2F000000000004"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6A4F000000000004"
+				item: "crabbersdelight:raw_clam_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6A1F000000000004"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)烹煮。"]
+			id: "6A1F000000000005"
+			rewards: [{
+				id: "6A2F000000000005"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "烹煮"
+			tasks: [{
+				id: "6A4F000000000005"
+				item: "crabbersdelight:cooked_clam_meat"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6A1F000000000005"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源，碗盛装)。"]
+			id: "6A1F000000000006"
+			rewards: [
+				{
+					id: "6A2F000000000006"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A3F000000000006"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·浓汤"
+			tasks: [{
+				id: "6A4F000000000006"
+				item: "crabbersdelight:clam_chowder"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6A1F000000000005"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6A1F000000000007"
+			rewards: [
+				{
+					id: "6A2F000000000007"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A3F000000000007"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "炖煮·杂烩"
+			tasks: [{
+				id: "6A4F000000000007"
+				item: "crabbersdelight:clam_bake"
+				type: "item"
+			}]
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"&f蟹黄堡食材·肉饼"
+				"&7获取：蟹肉加工成蟹黄堡肉饼，详见 JEI。"
+			]
+			id: "6A1F000000000008"
+			rewards: [{
+				id: "6A2F000000000008"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "加工食材"
+			tasks: [{
+				id: "6A4F000000000008"
+				item: "jellyfishingdelight:raw_krabby_patty_patty"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6A1F000000000008"]
+			description: ["&f烹饪方式：&b烹饪锅&r(需热源)煎制。"]
+			id: "6A1F000000000009"
+			rewards: [{
+				id: "6A2F000000000009"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "woodtier"
+			subtitle: "煎制"
+			tasks: [{
+				id: "6A4F000000000009"
+				item: "jellyfishingdelight:krabby_patty_patty"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["6A1F000000000009"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6A1F00000000000A"
+			rewards: [
+				{
+					id: "6A2F00000000000A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A3F00000000000A"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "汉堡"
+			tasks: [{
+				id: "6A4F00000000000A"
+				item: "jellyfishingdelight:mini_krabby_patty"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6A1F000000000009"]
+			description: ["&f烹饪方式：&b工作台&r合成。"]
+			id: "6A1F00000000000B"
+			rewards: [
+				{
+					id: "6A2F00000000000B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A3F00000000000B"
+					item: "enlightened_end:iridescent_bismuth_gleam"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "汉堡"
+			tasks: [{
+				id: "6A4F00000000000B"
+				item: "jellyfishingdelight:jelly_krabby_patty"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 16.0d
+		}
+	]
+	title: "海鲜"
+}

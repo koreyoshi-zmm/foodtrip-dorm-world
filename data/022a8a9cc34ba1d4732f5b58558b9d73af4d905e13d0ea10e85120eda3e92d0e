@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "darkerdepths:glowshroom_forest",
+  "spawners": [
+    {
+      "type": "darkerdepths:glowshroom_monster",
+      "weight": 180,
+      "minCount": 1,
+      "maxCount": 3
+    }
+  ]
+}

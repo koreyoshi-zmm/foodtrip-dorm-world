@@ -1,0 +1,182 @@
+
+{
+	"content": {
+
+        "cleric_obj_rotflesh": {
+            "type": "item",
+            "content": "minecraft:rotten_flesh",
+            "amount": {
+                "min": 12,
+                "max": 48
+            },
+            "unitWorth": 80
+        },
+
+        "cleric_obj_gold_ingot": {
+            "type": "item",
+            "content": "minecraft:gunpowder",
+            "amount": {
+                "min": 8,
+                "max": 32
+            },
+            "unitWorth": 80
+        },
+
+        "cleric_obj_magma_cream": {
+            "type": "item",
+            "content": "minecraft:magma_cream",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 450
+        },
+
+        "cleric_obj_blaze_powder": {
+            "type": "item",
+            "content": "minecraft:blaze_powder",
+            "amount": {
+                "min": 2,
+                "max": 4
+            },
+            "unitWorth": 400
+        },
+
+        "cleric_obj_blaze_rod": {
+            "type": "item",
+            "content": "minecraft:blaze_rod",
+            "amount": {
+                "min": 2,
+                "max": 4
+            },
+            "unitWorth": 800
+        },
+
+        "cleric_obj_potion_water": {
+            "type": "item",
+            "content": "minecraft:potion",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 100,
+            "nbt": "{Potion:\"minecraft:water\"}"
+        },
+
+
+        "cleric_obj_rabbit_foot": {
+            "type": "item",
+			
+            "content": "minecraft:rabbit_foot",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 2500
+        },
+
+        "cleric_obj_cauldron": {
+            "type": "item",
+            
+            "content": "species:kinetic_core",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 4200
+        },
+
+        "cleric_obj_glass_bottle": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "additionaladditions:trident_shard",
+            "amount": {
+                "min": 4,
+                "max": 16
+            },
+            "unitWorth": 400
+        },
+
+        "cleric_obj_ghast_tear": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "minecraft:ghast_tear",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+
+        "cleric_obj_werefang": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "species:werefang",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1500
+        },
+
+        "cleric_obj_wicked_wax": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "species:wicked_wax",
+            "amount": {
+                "min": 1,
+                "max": 8
+            },
+            "unitWorth": 2000
+        },
+
+        "cleric_obj_scute": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "minecraft:scute",
+            "amount": {
+                "min": 2,
+                "max": 6
+            },
+            "unitWorth": 250
+        },
+
+        "cleric_obj_nether_wart": {
+            "type": "item",
+            "content": "minecraft:bone",
+            "amount": {
+                "min": 10,
+                "max": 40
+            },
+            "unitWorth": 85
+        },
+
+        "cleric_obj_brew_swiftness": {
+            "type": "criteria",
+            "content": "minecraft:brewed_potion",
+            "conditions": {
+                "potion": "minecraft:swiftness"
+            },
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 350
+        },
+
+        "cleric_obj_cure_zombie_villager": {
+            "type": "criteria",
+            "rarity": "RARE",
+            "content": "minecraft:cured_zombie_villager",
+            "conditions": {},
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000,
+            "timeMult": 40
+        }
+
+	}
+
+}

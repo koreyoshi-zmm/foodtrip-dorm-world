@@ -1,0 +1,68 @@
+// ============================================================
+// foundry_hoglin_fix.js —— Dungeons Arise 铸造厂「Hoglin + Forge Sentry」闪退规避
+// ------------------------------------------------------------
+// 现象：主世界铸造厂附近连续闪退，重进世界仍在同一位置崩。
+// 崩溃：java.lang.NullPointerException: Ticking entity
+//   entity: minecraft:hoglin（主世界）
+//   乘客:   WitherSkeleton['Forge Sentry'/...]
+// 栈：StartAttacking -> MemoryAccessor.m_257512_（写入 brain 记忆）
+//
+// 来源：Dungeons Arise 2.1.58 铸造厂结构
+//   data/dungeons_arise/structures/foundry/foundry_wither_skeleton_1.nbt
+// 刷怪笼生成 Hoglin，并挂载名为 "Forge Sentry" 的凋灵骷髅乘客；
+// 该组合会让 Hoglin 的 brain 在写 ATTACK_TARGET 时写入 null。
+//
+// 处理：只移除乘客，保留 Hoglin 本体。
+//   · Hoglin 进入世界（EntityJoinLevelEvent，含从存档加载）时，
+//     移除身上名字含 "Forge Sentry" 的凋灵骷髅乘客；
+//   · Forge Sentry 自己进入世界时，若正骑在 Hoglin 上则移除自己，
+//     兜底加载顺序不同导致的漏网。
+// ============================================================
+
+var FORGE_SENTRY_NAME = 'Forge Sentry'
+
+function isForgeSentry(entity) {
+    try {
+        if (entity == null) return false
+        if (String(entity.type) !== 'minecraft:wither_skeleton') return false
+        var name = entity.getName()
+        if (name == null) return false
+        return String(name.getString()).indexOf(FORGE_SENTRY_NAME) >= 0
+    } catch (e) {
+        return false
+    }
+}
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+
+    try {
+        var type = String(entity.type)
+
+        // Hoglin：拆掉身上的 Forge Sentry 乘客
+        if (type === 'minecraft:hoglin') {
+            var passengers = entity.getPassengers()
+            if (passengers == null || passengers.isEmpty()) return
+            for (var i = passengers.size() - 1; i >= 0; i--) {
+                var passenger = passengers.get(i)
+                if (isForgeSentry(passenger)) {
+                    console.info('[foundry-fix] 移除 Hoglin 上的 Forge Sentry 乘客')
+                    passenger.discard()
+                }
+            }
+            return
+        }
+
+        // 兜底：Forge Sentry 自己进世界时检查载具
+        if (isForgeSentry(entity)) {
+            var vehicle = entity.getVehicle()
+            if (vehicle != null && String(vehicle.type) === 'minecraft:hoglin') {
+                console.info('[foundry-fix] Forge Sentry 正骑 Hoglin，移除该乘客')
+                entity.discard()
+            }
+        }
+    } catch (e) {
+        console.error('[foundry-fix] 处理实体异常: ' + e)
+    }
+})

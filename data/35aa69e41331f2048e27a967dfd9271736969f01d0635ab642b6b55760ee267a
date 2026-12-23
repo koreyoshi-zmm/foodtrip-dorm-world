@@ -1,0 +1,474 @@
+{
+    "render_type":  "minecraft:cutout",
+    "ambientocclusion":  false,
+    "textures":  {
+                     "tray_top":  "legendary_delicacies:block/soul_skillet_tray_top",
+                     "tray_side":  "legendary_delicacies:block/soul_skillet_tray_side",
+                     "particle":  "legendary_delicacies:block/soul_skillet_side"
+                 },
+    "elements":  [
+                     {
+                         "name":  "grate",
+                         "from":  [
+                                      0,
+                                      -1,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    0,
+                                    16
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                1
+                                                            ],
+                                                     "texture":  "#tray_top"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               1
+                                                           ],
+                                                    "texture":  "#tray_top"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                1
+                                                            ],
+                                                     "texture":  "#tray_top"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               1
+                                                           ],
+                                                    "texture":  "#tray_top"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             16,
+                                                             16
+                                                         ],
+                                                  "texture":  "#tray_top"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_top"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "leg SE",
+                         "from":  [
+                                      15,
+                                      -16,
+                                      15
+                                  ],
+                         "to":  [
+                                    16,
+                                    -1,
+                                    16
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                1,
+                                                                1,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               1,
+                                                               1,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                15,
+                                                                1,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               15,
+                                                               1,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0.5,
+                                                             0.5
+                                                         ],
+                                                  "texture":  "#tray_side"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0.5,
+                                                               0.5
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "leg SW",
+                         "from":  [
+                                      0,
+                                      -16,
+                                      15
+                                  ],
+                         "to":  [
+                                    1,
+                                    -1,
+                                    16
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                15,
+                                                                1,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               1,
+                                                               1,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                1,
+                                                                1,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               15,
+                                                               1,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0.5,
+                                                             0.5
+                                                         ],
+                                                  "texture":  "#tray_side"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0.5,
+                                                               0.5
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "leg NE",
+                         "from":  [
+                                      15,
+                                      -16,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    -1,
+                                    1
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                1,
+                                                                1,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               15,
+                                                               1,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                15,
+                                                                1,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               1,
+                                                               1,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0.5,
+                                                             0.5
+                                                         ],
+                                                  "texture":  "#tray_side"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0.5,
+                                                               0.5
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "leg NW",
+                         "from":  [
+                                      0,
+                                      -16,
+                                      0
+                                  ],
+                         "to":  [
+                                    1,
+                                    -1,
+                                    1
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                15,
+                                                                1,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               15,
+                                                               1,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                1,
+                                                                1,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               1,
+                                                               1,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0.5,
+                                                             0.5
+                                                         ],
+                                                  "texture":  "#tray_side"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0.5,
+                                                               0.5
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      1,
+                                      -16,
+                                      1
+                                  ],
+                         "to":  [
+                                    15,
+                                    -1,
+                                    15
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         1,
+                                                         -3,
+                                                         1
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                15,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               15,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                15,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               15,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      15,
+                                      -16,
+                                      1
+                                  ],
+                         "to":  [
+                                    1,
+                                    -1,
+                                    15
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         15,
+                                                         -3,
+                                                         1
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                15,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               15,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                15,
+                                                                16
+                                                            ],
+                                                     "texture":  "#tray_side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               15,
+                                                               16
+                                                           ],
+                                                    "texture":  "#tray_side"
+                                                }
+                                   }
+                     }
+                 ]
+}

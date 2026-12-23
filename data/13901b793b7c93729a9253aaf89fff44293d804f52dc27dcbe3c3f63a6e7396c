@@ -1,0 +1,709 @@
+[
+    {
+        "mob": [
+            "spawn:clam"
+        ],
+        "random": 0.95,
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:minds",
+            "creaturefeature:machination",
+            "creaturefeature:sinister",
+            "creaturefeature:detritus",
+            "creaturefeature:beauty",
+            "creaturefeature:fiend",
+            "creaturefeature:fend",
+            "creaturefeature:friend",
+            "creaturefeature:blitz",
+            "creaturefeature:eeper",
+            "creaturefeature:nothing",
+            "creaturefeature:canary",
+            "creaturefeature:vertigo",
+            "creaturefeature:coat_of_arms",
+            "creaturefeature:minedflayer",
+            "creaturefeature:mockingbird",
+            "creaturefeature:pathogen",
+            "creaturefeature:blossom",
+            "creaturefeature:saint_solis",
+            "creaturefeature:stained_glass",
+            "creaturefeature:dreamweaver",
+            "creaturefeature:cannonball_crab",
+            "creaturefeature:fisheye",
+            "creaturefeature:trichael",
+            "creaturefeature:wraith"
+        ],
+        "gamestage": "cf_dormant",
+        "spawner": false,
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:pathogen"
+        ],
+        "when": "onjoin",
+        "gamestage": "cf_dormant",
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:pathogen"
+        ],
+        "when": "onjoin",
+        "dimension": [
+            "minecraft:the_nether",
+            "minecraft:the_end"
+        ],
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:fend",
+            "creaturefeature:mockingbird",
+            "creaturefeature:blossom",
+            "creaturefeature:cannonball_crab"
+        ],
+        "dimension": [
+            "minecraft:overworld"
+        ],
+        "mintime": 13000,
+        "maxtime": 23000,
+        "spawner": false,
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "creaturefeature:stained_glass"
+        ],
+        "dimension": [
+            "minecraft:overworld"
+        ],
+        "biome": [
+            "biomeswevegone:mojave_desert",
+            "biomeswevegone:windswept_desert",
+            "biomeswevegone:red_rock_valley",
+            "regions_unexplored:joshua_desert",
+            "regions_unexplored:saguaro_desert",
+            "natures_spirit:stratified_desert",
+            "natures_spirit:blooming_dunes",
+            "natures_spirit:lively_dunes",
+            "natures_spirit:scorched_dunes"
+        ],
+        "mintime": 13000,
+        "maxtime": 23000,
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "creaturefeature:minds",
+            "creaturefeature:sinister",
+            "creaturefeature:detritus",
+            "creaturefeature:vertigo",
+            "creaturefeature:coat_of_arms",
+            "creaturefeature:trichael",
+            "creaturefeature:wraith"
+        ],
+        "dimension": [
+            "minecraft:overworld"
+        ],
+        "mintime": 0,
+        "maxtime": 12000,
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mod": [
+            "aquaculture"
+        ],
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "atmospheric:tetra"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "cnb:end_whale"
+        ],
+        "dimension": "minecraft:the_end",
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "cnb:end_whale"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "enlightened_end:stalker"
+        ],
+        "dimension": "minecraft:the_end",
+        "biome": [
+            "minecraft:end_highlands",
+            "minecraft:end_midlands"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "enlightened_end:stalker"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "ars_nouveau:whirlisprig",
+            "ars_nouveau:starbuncle",
+            "ars_nouveau:drygmy"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:plains",
+            "natures_spirit:carnation_fields",
+            "natures_spirit:shrubby_highlands",
+            "natures_spirit:flowering_shrubland",
+            "natures_spirit:golden_wilds",
+            "natures_spirit:marigold_meadows",
+            "natures_spirit:blooming_highlands",
+            "regions_unexplored:clover_plains",
+            "regions_unexplored:flower_fields",
+            "biomeswevegone:amaranth_grassland",
+            "biomeswevegone:coconino_meadow",
+            "biomeswevegone:firecracker_chaparral"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "ars_nouveau:whirlisprig",
+            "ars_nouveau:starbuncle",
+            "ars_nouveau:drygmy"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "crockpot:volt_goat"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:desert",
+            "minecraft:badlands",
+            "natures_spirit:xeric_plains",
+            "natures_spirit:blooming_dunes",
+            "natures_spirit:lively_dunes",
+            "natures_spirit:stratified_desert",
+            "natures_spirit:chaparral",
+            "natures_spirit:wooded_drylands",
+            "natures_spirit:drylands",
+            "natures_spirit:scorched_dunes",
+            "natures_spirit:oak_savanna",
+            "natures_spirit:woody_highlands",
+            "natures_spirit:blooming_highlands",
+            "regions_unexplored:arid_mountains",
+            "regions_unexplored:joshua_desert",
+            "regions_unexplored:saguaro_desert",
+            "biomeswevegone:ironwood_gour",
+            "biomeswevegone:windswept_desert",
+            "biomeswevegone:red_rock_valley",
+            "biomeswevegone:rugged_badlands",
+            "biomeswevegone:sierra_badlands",
+            "biomeswevegone:atacama_outback",
+            "biomeswevegone:baobab_savanna"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "crockpot:volt_goat"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bunbug"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:desert",
+            "natures_spirit:blooming_dunes",
+            "natures_spirit:lively_dunes",
+            "natures_spirit:stratified_desert",
+            "natures_spirit:scorched_dunes",
+            "regions_unexplored:joshua_desert",
+            "regions_unexplored:saguaro_desert",
+            "biomeswevegone:windswept_desert"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bunbug"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:quake",
+            "species:ghoul",
+            "species:droul",
+            "more_critters:balloon_rat",
+            "more_critters:creeblossom"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:badlands",
+            "minecraft:eroded_badlands",
+            "minecraft:wooded_badlands",
+            "natures_spirit:wooded_drylands",
+            "biomeswevegone:rugged_badlands",
+            "biomeswevegone:sierra_badlands"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:quake",
+            "species:ghoul",
+            "species:droul",
+            "more_critters:balloon_rat",
+            "more_critters:creeblossom"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:flaminco"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "biomeswevegone:rainbow_beach",
+            "minecraft:mangrove_swamp"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:flaminco"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bouncelizard"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:jungle",
+            "minecraft:sparse_jungle",
+            "natures_spirit:tropical_woods",
+            "regions_unexplored:bamboo_forest",
+            "regions_unexplored:eucalyptus_forest",
+            "regions_unexplored:rainforest",
+            "biomeswevegone:jacaranda_jungle",
+            "biomeswevegone:fragment_jungle",
+            "biomeswevegone:tropical_rainforest"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bouncelizard"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:wicked"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "ars_nouveau:archwood_forest",
+            "biomeswevegone:weeping_witch_forest",
+            "minecraft:dark_forest"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:wicked"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:stincarp"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:river",
+            "minecraft:swamp",
+            "minecraft:mangrove_swamp",
+            "regions_unexplored:muddy_river",
+            "regions_unexplored:fungal_fen",
+            "biomeswevegone:cypress_swamplands"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:stincarp"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:iropod"
+        ],
+        "dimension": "deeperdarker:otherside",
+        "biome": [
+            "deeperdarker:blooming_caverns",
+            "deeperdarker:deeplands"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:iropod"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:shriekbat"
+        ],
+        "dimension": "deeperdarker:otherside",
+        "biome": [
+            "deeperdarker:echoing_forest"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:shriekbat"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bomb_jelly",
+            "more_critters:ramchu",
+            "more_critters:avoider",
+            "more_critters:blubberfish",
+            "more_critters:kelpire",
+            "more_critters:nauticrawl"
+        ],
+        "dimension": "undergarden:undergarden",
+        "biome": [
+            "undergarden:ancient_sea",
+            "undergarden:dead_sea",
+            "undergarden:icy_sea"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:bomb_jelly",
+            "more_critters:ramchu",
+            "more_critters:avoider",
+            "more_critters:blubberfish",
+            "more_critters:kelpire",
+            "more_critters:nauticrawl"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "collectorsreap:tiger_prawn"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "regions_unexplored:muddy_river",
+            "biomeswevegone:cypress_swamplands",
+            "minecraft:river"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "collectorsreap:tiger_prawn"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "youkaisfeasts:lamprey"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "regions_unexplored:muddy_river"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "youkaisfeasts:lamprey"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "youkaisfeasts:boar",
+            "youkaisfeasts:deer"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "youkaisfeasts:sakura_forest",
+            "youkaisfeasts:sakura_taiga",
+            "youkaisfeasts:sakura_birch_forest",
+            "youkaisfeasts:animal_path"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "youkaisfeasts:boar",
+            "youkaisfeasts:deer"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "friendsandfoes:glare"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:lush_caves"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "friendsandfoes:glare"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:springling",
+            "species:goober"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "biomeswevegone:crag_gardens",
+            "natures_spirit:carnation_fields",
+            "natures_spirit:shrubby_highlands",
+            "natures_spirit:flowering_shrubland",
+            "natures_spirit:golden_wilds",
+            "natures_spirit:marigold_meadows",
+            "natures_spirit:blooming_highlands",
+            "regions_unexplored:clover_plains",
+            "regions_unexplored:flower_fields",
+            "biomeswevegone:amaranth_grassland",
+            "biomeswevegone:coconino_meadow",
+            "biomeswevegone:firecracker_chaparral"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "species:springling",
+            "species:goober"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "cnb:minipad",
+            "cnb:lilytad"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "natures_spirit:bamboo_wetlands",
+            "natures_spirit:wisteria_forest",
+            "natures_spirit:tropical_basin",
+            "biomeswevegone:bayou",
+            "natures_spirit:marsh",
+            "regions_unexplored:bayou",
+            "regions_unexplored:fungal_fen",
+            "biomeswevegone:white_mangrove_marshes"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "cnb:minipad",
+            "cnb:lilytad"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:snowflake_spider"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:snowy_plains",
+            "minecraft:snowy_taiga",
+            "minecraft:snowy_slopes",
+            "minecraft:ice_spikes",
+            "minecraft:grove",
+            "biomeswevegone:crimson_tundra",
+            "biomeswevegone:frosted_taiga",
+            "biomeswevegone:shattered_glacier",
+            "natures_spirit:tundra",
+            "natures_spirit:snowcapped_red_peaks",
+            "natures_spirit:sleeted_slopes"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "more_critters:snowflake_spider"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "muffins_thaidelight:flower_crab"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "natures_spirit:bamboo_wetlands",
+            "natures_spirit:wisteria_forest",
+            "natures_spirit:tropical_basin",
+            "biomeswevegone:bayou",
+            "natures_spirit:marsh",
+            "regions_unexplored:bayou",
+            "regions_unexplored:fungal_fen",
+            "biomeswevegone:white_mangrove_marshes"
+        ],
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "muffins_thaidelight:flower_crab"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "irons_spellbooks:necromancer"
+        ],
+        "dimension": "minecraft:overworld",
+        "result": "allow",
+        "canspawnhere": true,
+        "spawner": false
+    },
+    {
+        "mob": [
+            "irons_spellbooks:necromancer"
+        ],
+        "result": "deny",
+        "spawner": false
+    },
+    {
+        "mob": [
+            "aquamirae:maw",
+            "aquamirae:anglerfish",
+            "aquamirae:scuttler",
+            "aquamirae:spinefish",
+            "aquamirae:abyssal_scyphoid"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "minecraft:ocean",
+            "minecraft:cold_ocean",
+            "minecraft:frozen_ocean",
+            "minecraft:lukewarm_ocean",
+            "minecraft:warm_ocean",
+            "jellyfishing:jellyfish_fields",
+            "biomeswevegone:dead_sea",
+            "biomeswevegone:lush_stacks",
+            "regions_unexplored:rocky_reef",
+            "spawn:seagrass_meadow"
+        ],
+        "result": "deny"
+    },
+    {
+        "mob": [
+            "spawn:clam"
+        ],
+        "dimension": "minecraft:overworld",
+        "biome": [
+            "spawn:tide_pool"
+        ],
+        "when": "onjoin",
+        "result": "deny",
+        "random": 0.85
+    }
+]

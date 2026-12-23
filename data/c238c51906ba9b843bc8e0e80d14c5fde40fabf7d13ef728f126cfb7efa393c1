@@ -1,0 +1,22 @@
+set -eu
+S=/srv/mc-foodtrip/server
+CP=mapped.jar:$(find "$S"/libraries -name '*.jar' |grep -v 'minecraft/server/\|/forge/1.20'|paste -sd:)
+mkdir -p built/META-INF
+find built -type f -name '*.class' -delete
+java -m jdk.compiler/com.sun.tools.javac.Main -proc:none -encoding UTF-8 -cp "$CP" -d built Dorm.java
+cat >built/META-INF/mods.toml <<'EOF'
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private"
+[[mods]]
+modId="dormfood"
+version="1.1.0"
+displayName="Food Trip Utilities"
+displayTest="IGNORE_ALL_VERSION"
+EOF
+echo '{"dormsweep":"dormsweep.js"}' >built/META-INF/coremods.json
+echo '{"pack":{"pack_format":15,"description":"Food Trip server utilities"}}' >built/pack.mcmeta
+cp dormsweep.js built/
+java -m jdk.jartool/sun.tools.jar.Main cf dev.jar -C built .
+java -Xmx1G -jar $S/libraries/net/minecraftforge/ForgeAuto*/*/*jar --input dev.jar --lib mapped.jar --map maps.tsrg --output DormFood.jar --threads 3 > build.log
+unzip -t DormFood.jar |tail -1

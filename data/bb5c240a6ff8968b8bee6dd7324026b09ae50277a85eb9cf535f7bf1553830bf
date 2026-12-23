@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "disabled_by_modpack": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

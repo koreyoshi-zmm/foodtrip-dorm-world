@@ -1,0 +1,32 @@
+{
+	id: "0CDBF432940BD9CB"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ item: "minecraft:egg" }
+		{ item: "minecraft:turtle_egg" }
+		{ item: "nethers_exoticism:moloch_egg" }
+		{ item: "autumnity:turkey_egg" }
+		{ item: "species:birt_egg" }
+		{ item: "species:wraptor_egg" }
+		{ item: "species:petrified_egg" }
+		{ item: "species:springling_egg" }
+		{ item: "species:cruncher_egg" }
+		{ item: "etcetera:eggple" }
+		{ item: "alexscaves:subterranodon_egg" }
+		{ item: "alexscaves:vallumraptor_egg" }
+		{ item: "alexscaves:grottoceratops_egg" }
+		{ item: "alexscaves:tremorsaurus_egg" }
+		{ item: "alexscaves:relicheirus_egg" }
+		{ item: "alexscaves:atlatitan_egg" }
+		{ item: "alexsmobs:emu_egg" }
+		{ item: "mynethersdelight:strider_rock" }
+		{ item: "alexsmobs:crocodile_egg" }
+		{ item: "alexsmobs:caiman_egg" }
+		{ item: "alexsmobs:terrapin_egg" }
+		{ item: "unusualend:ender_firefly_egg" }
+		{ item: "etcetera:golden_eggple" }
+		{ item: "alexsmobs:platypus_egg" }
+	]
+	title: "egg"
+}

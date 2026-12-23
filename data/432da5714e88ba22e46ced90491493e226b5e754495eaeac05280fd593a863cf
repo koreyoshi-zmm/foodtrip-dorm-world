@@ -1,0 +1,137 @@
+{
+    "biomes": [
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:flower_forest"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:sunflower_plains"
+            }
+        ],
+        [
+            {
+                "type": "BIOME_TAG",
+                "negate": false,
+                "value": "minecraft:is_jungle"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:meadow"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:flower_fields"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "biomeswevegone:allium_shrubland"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:lavender_fields"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:mauve_hills"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:blooming_sugi_forest"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "youkaisfeasts:sakura_forest"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "youkaisfeasts:sakura_birch_forest"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "biomeswevegone:sakura_grove"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:tropical_woods"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:rainforest"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "biomeswevegone:jacaranda_jungle"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:blooming_highlands"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "natures_spirit:floral_ridges"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "regions_unexplored:clover_plains"
+            }
+        ],
+        [
+            {
+                "type": "REGISTRY_NAME",
+                "negate": false,
+                "value": "minecraft:cherry_grove"
+            }
+        ]
+    ]
+}

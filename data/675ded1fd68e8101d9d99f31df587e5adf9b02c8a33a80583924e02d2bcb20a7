@@ -1,0 +1,64 @@
+// ============================================================
+// cf_biome_modifiers.js —— 由 global.CF_SPAWN 生成群系刷怪数据包
+// ------------------------------------------------------------
+// 数据来自 startup_scripts/src/creaturefeature/cf_spawn_data.js。
+// 用 highPriorityData 覆盖 creaturefeature 自带的 biome_modifier，
+// 不依赖 Paxi，也不手写 20 多份 JSON。
+//
+// 关于重写版（Creature Feature Port / 1.3.0-rewrite.1）：
+// 模组自带 JSON 用的是 creaturefeature:add_configured_spawns，权重取自
+// creaturefeature-common.toml 的 [spawns]；这里统一改写成 Forge 原生的
+// forge:add_spawns，把权重和每组数量直接钉死在本表里，不受配置倍率影响。
+// 配置里的对应权重已同步压到 1，作为覆盖失败时的兜底。
+//
+// 注意：fend_sunflower / vertigo_dark 是模组额外的高权重文件，
+// 这里改成 remove_spawns 中和，否则旧配置会叠加回原版群系。
+// ============================================================
+
+ServerEvents.highPriorityData(event => {
+    var table = global.CF_SPAWN
+    if (!table) {
+        console.error('[cf-spawn] global.CF_SPAWN 缺失，请检查 cf_spawn_data.js 是否加载')
+        return
+    }
+
+    table.forEach(function (entry) {
+        if (entry.spawn === false) return
+        // Forge 的 biomes 字段：整体是一个标签时必须是字符串 "#tag"，
+        // 不能写成 ["#tag"]（数组元素会被当作 Holder 对象解析而报错）
+        var biomes = entry.anyTimeBiomes ? entry.biomes.concat(entry.anyTimeBiomes) : entry.biomes
+        if (biomes.length === 1 && typeof biomes[0] === 'string' && biomes[0].charAt(0) === '#') {
+            biomes = biomes[0]
+        }
+        event.add('creaturefeature:forge/biome_modifier/' + entry.file + '.json', JSON.stringify({
+            type: 'forge:add_spawns',
+            biomes: biomes,
+            spawners: [
+                {
+                    type: entry.id,
+                    weight: entry.weight,
+                    minCount: entry.min,
+                    maxCount: entry.max
+                }
+            ]
+        }))
+    })
+
+    // 中和模组额外的高权重刷怪文件
+    event.add('creaturefeature:forge/biome_modifier/fend_sunflower.json', JSON.stringify({
+        type: 'forge:remove_spawns',
+        biomes: ['minecraft:sunflower_plains'],
+        entity_types: 'creaturefeature:fend'
+    }))
+    event.add('creaturefeature:forge/biome_modifier/vertigo_dark.json', JSON.stringify({
+        type: 'forge:remove_spawns',
+        biomes: ['minecraft:dark_forest'],
+        entity_types: 'creaturefeature:vertigo'
+    }))
+    // 1.3.0 新增：幽魂在平原的额外刷怪文件，统一由 wraith.json 控制
+    event.add('creaturefeature:forge/biome_modifier/wraith_more.json', JSON.stringify({
+        type: 'forge:remove_spawns',
+        biomes: '#forge:is_plains',
+        entity_types: 'creaturefeature:wraith'
+    }))
+})

@@ -1,0 +1,80 @@
+
+#RenderPulse Client Configuration (100% Visual-Only, Zero TPS/Machine Speed Impact)
+[general]
+	masterEnabled = true
+	#Allowed Values: BALANCED, ULTRA, OFF
+	activePreset = "BALANCED"
+	showProfilerHud = false
+
+[block_entity_culling]
+	enableBerLodCulling = true
+	#Range: 4.0 ~ 128.0
+	nearFullDetailDistance = 24.0
+	#Range: 4.0 ~ 48.0
+	pipeBerMaxDistance = 14.0
+	#Range: 8.0 ~ 128.0
+	detailBerMaxDistance = 32.0
+	#Range: 12.0 ~ 160.0
+	defaultBerMaxDistance = 48.0
+	#Range: 24.0 ~ 256.0
+	globalBerMaxDistance = 96.0
+	#Range: 0.0 ~ 64.0
+	minScreenSizePixels = 6.0
+	enableGlobalBerFrustumCulling = true
+	enableBerMeshCache = true
+	enableGpuInstancing = true
+	enableGpuHudCache = true
+	#Range: 10 ~ 60
+	hudCacheRefreshHz = 30
+	enableGpuParticles = true
+	enableGpuHiZOcclusion = true
+	enableChunkHiZOcclusion = true
+	enableLightColorCache = true
+	enableShadowPassCulling = true
+	enableShadowBerMeshCache = true
+	detailBerPrefixes = ["minecraft:chest", "minecraft:trapped_chest", "minecraft:ender_chest", "minecraft:sign", "minecraft:hanging_sign", "minecraft:mob_spawner", "minecraft:campfire", "minecraft:bed", "minecraft:skull", "minecraft:enchanting_table", "lootr:", "expatternprovider:ex_inscriber", "ae2:cable_bus", "ae2:sky_stone_chest", "mekanism:elite_logistical_transporter", "mekanism:ultimate_logistical_transporter", "mekanism:basic_logistical_transporter", "mekanism:advanced_logistical_transporter", "mekanism:basic_universal_cable", "mekanism:advanced_universal_cable", "mekanism:elite_universal_cable", "mekanism:ultimate_universal_cable", "mekanism:basic_pressurized_tube", "mekanism:advanced_pressurized_tube", "mekanism:elite_pressurized_tube", "mekanism:ultimate_pressurized_tube", "mekanism:basic_mechanical_pipe", "mekanism:advanced_mechanical_pipe", "mekanism:elite_mechanical_pipe", "mekanism:ultimate_mechanical_pipe", "mekanism:basic_thermodynamic_conductor", "mekanism:advanced_thermodynamic_conductor", "mekanism:elite_thermodynamic_conductor", "mekanism:ultimate_thermodynamic_conductor", "pipez:", "laserio:", "enderio:", "xnet:", "modularrouters:", "integrateddynamics:", "thermal:", "refinedstorage:", "sophisticatedstorage:", "sophisticatedbackpacks:", "ironchest:", "immersiveengineering:", "industrialforegoing:", "pneumaticcraft:", "powah:", "gtceu:", "botania:", "ars_nouveau:", "mysticalagriculture:", "exdeorum:", "exnihilosequentia:", "fluxnetworks:", "xycraft:", "draconicevolution:io_crystal", "create:mechanical_crafter", "create:belt", "create:funnel", "create:chute", "functionalstorage:", "storagedrawers:"]
+	neverCullIds = ["minecraft:beacon", "create:contraption"]
+	keepNoModelBers = true
+	#Allowed Values: OFF, TEXTURED, FLAT
+	proxyLodMode = "OFF"
+	proxyBoxPrefixes = ["minecraft:chest", "minecraft:trapped_chest", "minecraft:ender_chest", "minecraft:shulker_box", "minecraft:bed", "minecraft:skull", "minecraft:banner", "minecraft:bell", "minecraft:conduit", "minecraft:decorated_pot", "minecraft:mob_spawner", "lootr:", "ironchest:", "sophisticatedstorage:", "draconicevolution:io_crystal"]
+
+[chunk_coalescing]
+	enableChunkRebuildCoalescing = true
+	#Range: 0 ~ 500
+	chunkCoalesceWindowMs = 80
+	enableChunkUploadPacing = true
+	#Range: 2 ~ 64
+	maxChunkUploadsPerFrame = 16
+	#Range: 256 ~ 8192
+	maxChunkUploadKBPerFrame = 1536
+
+[particle_thinning]
+	enableParticleThinning = true
+	#Range: 4.0 ~ 96.0
+	particleFullDistance = 20.0
+	#Range: 16.0 ~ 160.0
+	particleMaxDistance = 56.0
+	#Range: 1 ~ 32
+	particleMaxPerCell = 4
+
+[entity_culling]
+	enableEntityLodCulling = true
+	enableDenseEntityOptimization = true
+	#Range: 1 ~ 16
+	maxDropsPerCell = 3
+	#Range: 2 ~ 64
+	maxMobsPerCell = 10
+	#Range: 4.0 ~ 96.0
+	entityNearFullDistance = 20.0
+	#Range: 8.0 ~ 96.0
+	itemEntityMaxDistance = 28.0
+	#Range: 16.0 ~ 160.0
+	defaultEntityMaxDistance = 64.0
+
+[upscaler]
+	#Allowed Values: OFF, QUALITY_85, BALANCED_75, PERFORMANCE_67
+	upscaleMode = "OFF"
+	#Range: 0.0 ~ 1.0
+	upscaleSharpness = 0.5
+

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "terramity:reverium"
+    },
+    {
+      "item": "terramity:exodium_superalloy"
+    },
+    {
+      "item": "terramity:nyxium"
+    },
+    {
+      "item": "lethality:nihilite"
+    },
+    {
+      "item": "composite_material:evolutium"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "composite_material:vanitatium_crystal"
+  }
+}

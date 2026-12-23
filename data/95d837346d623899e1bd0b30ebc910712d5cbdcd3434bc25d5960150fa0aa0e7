@@ -1,0 +1,112 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:memory_necklace",
+          "weight": 3,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "memory_necklace"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "memory_necklace"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:past_ring",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "past_ring"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "past_ring"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:echo_earring",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "echo_earring"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "echo_earring"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:moment_stone",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "moment_stone"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "moment_stone"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:nightmare_book",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "nightmare_book"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "nightmare_book"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:dream_totem",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "dream_totem"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "dream_totem"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

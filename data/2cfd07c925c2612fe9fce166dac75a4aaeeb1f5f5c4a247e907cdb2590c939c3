@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:ocean_current_blessing",
+          "weight": 3,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "ocean_current_blessing"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "ocean_current_blessing"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:mist_veil_ring",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "mist_veil_ring"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "mist_veil_ring"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:echo_earring",
+          "weight": 2,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "echo_earring"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "echo_earring"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dream_relics:rare_gold_bracelet",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "dream_relics:config_value_chance",
+              "config": "rare_gold_bracelet"
+            }
+          ],
+          "functions": [
+            {
+              "function": "dream_relics:set_count_from_config",
+              "config": "rare_gold_bracelet"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

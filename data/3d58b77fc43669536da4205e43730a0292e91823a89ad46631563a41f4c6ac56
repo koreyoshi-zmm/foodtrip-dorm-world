@@ -1,0 +1,136 @@
+
+{
+	"content": {
+
+        "metal_obj_midori_roll": {
+    "type": "item",
+    "content": "culturaldelights:midori_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_chicken_roll": {
+    "type": "item",
+    "content": "culturaldelights:chicken_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_kelp_roll": {
+    "type": "item",
+    "content": "farmersdelight:kelp_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_warped_kelp_roll": {
+    "type": "item",
+    "content": "netherdepthsupgrade:warped_kelp_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_sea_pickle_roll": {
+    "type": "item",
+    "content": "oceanic_delight:sea_pickle_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_fish_egg_roll": {
+    "type": "item",
+    "content": "oceanic_delight:fish_egg_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_sea_pig_roll": {
+    "type": "item",
+    "content": "caves_delight:sea_pig_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "metal_obj_banana_roll": {
+    "type": "item",
+    "content": "alexsmobsdelight:banana_roll",
+    
+    "amount": {
+      "min": 1,
+      "max": 2
+    },
+    "unitWorth": 3000
+  },
+  "fisherman_obj_fish": {
+			"type": "item_tag",
+			"content": "minecraft:fishes",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"weightMult": 0.4,
+            "unitWorth": 450
+		},
+    "fisherman_rew_platypus_foodstuffs": {
+            "type": "item_tag",
+            "content": "alexsmobs:platypus_foodstuffs",
+            "amount": {
+                "min": 4,
+                "max": 32
+            },
+            "unitWorth": 500,
+            "weightMult": 1
+        },
+
+        "fisherman_obj_any_boat": {
+            "type": "item_tag",
+            "content": "minecraft:boats",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 200
+        },
+
+        "fisherman_obj_catch_ench_book": {
+            "type": "criteria",
+            "content": "minecraft:fishing_rod_hooked",
+            "conditions": {
+                "item": {
+                    "items": [
+                        "minecraft:enchanted_book"
+                    ]
+                }
+            },
+            "amount": {
+                "min": 1,
+                "max": 3
+            },
+            "unitWorth": 350,
+            "timeMult": 2
+        }
+
+	}
+
+}

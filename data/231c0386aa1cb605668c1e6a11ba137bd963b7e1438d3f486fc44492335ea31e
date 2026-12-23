@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "31C3F188F3C2ACBF"
+	group: "7A5FD5EA889A4DC5"
+	id: "31C3F188F3C2ACBF"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -2.5d
+		y: 1.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"垂挂在繁花洞穴中，如同繁花一般"
+				"&a种植方式：种植在方块下面"
+			]
+			id: "3E695EA89F7F89E1"
+			rewards: [{
+				id: "0976F0FF8D21C8C2"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "“生如夏花之灿烂”"
+			tasks: [{
+				id: "61270E6891A57E32"
+				item: "deeperdarker:bloom_berries"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"幽匿生物身上类似植物的触须，幽匿味辣条的专属调味料"
+				"&a种植方式：击杀幽匿啃噬兽/潜行者/尖啸匿蠕/坚守者可获得"
+			]
+			id: "45D92589A92A6B88"
+			rewards: [{
+				id: "39AB2E9FC3B3ECA6"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "是寄生还是共生，这是一个问题......"
+			tasks: [{
+				id: "54F94C5987AEE956"
+				item: "ltc2:sculk_mint"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"在繁花洞穴的水洼中生长（注：此作物预览效果仅供参考，实际上不能种植在冰块上）"
+				"&a种植方式：种植在水上，只能在繁花洞穴中寻找以获取更多"
+			]
+			id: "3CAA996587B3E1A2"
+			rewards: [{
+				id: "71CF2E945AA86B29"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "冰山美人"
+			tasks: [{
+				id: "7A60FDC76AEBBDAC"
+				item: "deeperdarker:ice_lily"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"生长在阴郁柱林，茎上有条状的光点，如同午夜下静寂的黄色路灯"
+				"&a种植方式：种植在幽暗幽匿块上，使用狂野生长精华催熟"
+			]
+			id: "2956B9355B8E08F5"
+			rewards: [{
+				id: "34B5534B56EB2CDE"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "微光总好过黑暗"
+			tasks: [{
+				id: "3627C03BB3AC2A3D"
+				item: "deeperdarker:gloomy_cactus"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"使用燃烧箭与幽匿感测体合成获得"
+				"&a种植方式:让幽匿催发体感染方块有概率产生幽匿感测器"
+			]
+			id: "140263053046AAC6"
+			rewards: [{
+				id: "10F8114344A3695E"
+				item: "enlightened_end:iridescent_bismuth_gleam"
+				type: "item"
+			}]
+			subtitle: "“它还在动”"
+			tasks: [{
+				id: "4BF3E526CBD87C7E"
+				item: "silentsdelight:sculk_sensor_tendril"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+	]
+	subtitle: ["注意：种子商店中的幽邃作物种子需要完成任务：&5幽邃深暗-抵达幽邃深暗&r以解锁！"]
+	title: "幽邃黑暗作物"
+}

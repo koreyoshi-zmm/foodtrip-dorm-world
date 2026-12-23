@@ -1,0 +1,851 @@
+{
+	autofocus_id: "026720ED561CACA9"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "10B081BBA281CE8B"
+	group: "130A53A3296FF5C0"
+	icon: "twilightforest:twilight_portal_miniature_structure"
+	id: "10B081BBA281CE8B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    当暮色的帷幕缓缓降临，暮色森林被一层神秘的薄纱轻轻笼罩。森林中，高大的暮色橡树和苍穹树在微弱的光线下投下长长的影子，仿佛守护着这片古老的土地。地面生长着各类花草、蘑菇，以及暮色特有的鬼臼果，在暮色中散发着淡淡的荧光。"
+				"    在这片神秘的森林中，谜题羊在林间穿梭，留下一串串神秘的谜题，等待着勇敢的冒险者去解开。而魔豆在潮湿的泥土中悄然生长，它们散发着微弱的荧光，为这片森林增添了一抹奇幻的色彩。偶尔，萤火虫在树梢间飞舞，发出柔和的光亮，为这片幽暗的森林带来一丝温暖。"
+				"    远处，幽魂森林的轮廓在暮色中若隐若现，这里生长着独特的树叶堆，空气中弥漫着神秘的气息。而在森林的深处，神秘的存在守护着各自的领地，等待着冒险者的挑战。这片光怪陆离的森林，既有宁静的自然之美，又充满了未知的挑战和神秘的传说。"
+			]
+			id: "7596C82F8B7A7C3F"
+			rewards: [
+				{
+					count: 16
+					id: "4A3C0D0F610997CA"
+					item: "twilightforest:firefly"
+					type: "item"
+				}
+				{
+					id: "05DDACB74D852439"
+					item: "culturaldelights:hearty_salad"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "“静谧的幻影之地”"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				icon: "twilightforest:twilight_portal_miniature_structure"
+				id: "11318B6D4B5E7FCA"
+				type: "dimension"
+			}]
+			title: "到访暮色森林"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7596C82F8B7A7C3F"]
+			description: ["    昏暗的光线和阴翳的树林让你迷失方向，需要使用魔法地图以定位。"]
+			id: "1EFF11BB015429DF"
+			optional: true
+			rewards: [
+				{
+					id: "3B3A94BE15F87EE6"
+					item: "terra_curio:trifold_map"
+					type: "item"
+				}
+				{
+					id: "3060E71AAE54A149"
+					item: "twilightdelight:twilight_cake"
+					type: "item"
+				}
+				{
+					command: "/gamerule tfEnforcedProgression false"
+					elevate_perms: true
+					id: "25A787D503C5A61B"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "woodtier"
+			tasks: [
+				{
+					advancement: "twilightforest:magic_map_focus"
+					criterion: ""
+					id: "38016F7B3CEFE751"
+					type: "advancement"
+				}
+				{
+					id: "6B63405D6B2088C5"
+					item: "twilightforest:magic_map"
+					type: "item"
+				}
+			]
+			title: "暮色指南针"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1EFF11BB015429DF"]
+			description: ["    你在暮色森林遇到的第一位强敌。其不顾一切的猛冲会对来犯的冒险者造成毁灭性的打击，除非你有着高举盾牌，一夫当关的勇气。杀死娜迦可以剥取它的鳞片，铸成抵御燃烧的坚甲，而那悬挂的战利品头颅，正是通往幻影骑士领域的血腥钥匙。"]
+			icon: "twilightforest:naga_trophy"
+			id: "68340FE81CCE5653"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "610FBA8471B57115"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "450DEA5BB7513E80"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+				{
+					id: "6BB8831D74E6D8B6"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:nagas_grimoire"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [
+				{
+					id: "4981486908CAEF0B"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+				{
+					id: "2176CFDED12B10D9"
+					item: "twilightdelight:saucy_grilled_naga_block"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_naga"
+					criterion: ""
+					id: "762E54F9A0F71DC7"
+					type: "advancement"
+				}
+			]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68340FE81CCE5653"]
+			description: [
+				"    大法师巫妖管理着暮色沼泽、黑暗森林和积雪森林的结界领域——即使他们的身躯早已化为了白骨。击败它以击碎强大的结界。"
+				""
+				"反弹巫妖的一种飞弹（形似末影珍珠）或使用瞬间治疗药水可破开巫妖的盾。"
+			]
+			icon: "twilightforest:lich_trophy"
+			id: "3EC652B102E9420C"
+			rewards: [
+				{
+					id: "27D55BB5BFC1E4D1"
+					item: {
+						Count: 1
+						id: "twilightforest:cherry_feather_fan"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FFD18807BA5C11C"
+					item: "friendsandfoes:totem_of_illusion"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "630241993CB78237"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+				{
+					id: "333EE975E8DD01C6"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:lichs_secret"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [
+				{
+					id: "76357C823FAB8780"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+				{
+					id: "2D9A59343BF7960D"
+					item: "twilightdelight:chaos_stew_block"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_lich"
+					criterion: ""
+					id: "1D8BCFEE7F44F25A"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3EC652B102E9420C"]
+			description: ["    雪怪原始的洞穴社会中总会有那么一只强大的存在成为首领。雪怪们总是会为了这个毫无意义的位子疯狂地进行着毫无意义的斗争。在一座雪怪巢穴中只会生成一只雪怪首领，洞窟内的地形和视野都造成了很大的攻略问题，此外还有随时随地生成的雪怪进行干扰，总之速战速决吧。"]
+			icon: "twilightforest:alpha_yeti_trophy"
+			id: "6FA200A516B7B565"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4D369157A0DA8E74"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "30EABF194B291966"
+					item: "twilightforest:alpha_yeti_trophy"
+					type: "item"
+				}
+				{
+					id: "71C0DCB6EF2877AC"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:yetis_scream"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "02FD933CBF34F229"
+					item: "twilightforest:alpha_yeti_trophy"
+					type: "item"
+				}
+				{
+					id: "7ADD10E5A2058267"
+					item: "twilightdelight:glacier_cake"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_yeti"
+					criterion: ""
+					id: "31A79427C28A495E"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3EC652B102E9420C"]
+			description: [
+				"    和一般的米诺陶不一样，米诺菇拥有着奇异的半哞菇半米诺陶外观。它们是一种凶猛的野兽，对任何事物都有着疯狂的攻击欲望；这类猛兽总是被关押在迷宫要塞的深处，用来作为保护迷宫宝物的最后一道防线。"
+				""
+				"获取并&c吃下&r一份牛头人沙拉酱肉，以得到进入火焰沼泽的权限。"
+			]
+			icon: "twilightforest:minoshroom_trophy"
+			id: "026720ED561CACA9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6BFE24F21219A720"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "1C91A569D5EDE8D2"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_labyrinth"
+					criterion: ""
+					id: "48967B7427E4034F"
+					type: "advancement"
+				}
+				{
+					count: 8
+					id: "2A3264445708325D"
+					item: "twilightforest:minoshroom_trophy"
+					type: "item"
+				}
+				{
+					id: "3E476BFCDAD90C59"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:minoshroom_fury"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "5D00CD24E2528CCB"
+					item: "twilightforest:minoshroom_trophy"
+					type: "item"
+				}
+				{
+					id: "23FE40BF49FF9937"
+					item: "twilightdelight:meef_wellington_block"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_labyrinth"
+					criterion: ""
+					id: "01E85D688E21B971"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3EC652B102E9420C"]
+			description: [
+				"    古老强大的骑士文明，曾是暮色森林中最辉煌的那一支，但如今他们已经衰落。现在骑士们不安的亡灵游荡在黑暗森林中的骑士要塞，在空荡荡的墓室中等待着入侵者的到来。当你在探索要塞时发现由黑曜石和铁栏杆构成的屏障，那么你就找对地方了。"
+				"    巨型荷花可在可以在暮色森林的沼泽中找到。"
+				""
+				"需要把任一暮色BOSS奖杯放在骑士要塞地面入口的奖杯基座上，才可正常进入骑士要塞"
+				"&c不要通过传送跳关进入要塞内，否则会触发全黑暗森林范围内的行动禁制&r"
+			]
+			icon: "twilightforest:knight_phantom_trophy"
+			id: "7405533FE0F432BD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "37636DF83CDAA429"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "297A9AEBFC19CA16"
+					item: "twilightforest:knight_phantom_trophy"
+					type: "item"
+				}
+				{
+					id: "0711F8387ED59F14"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:knights_memories"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					id: "4013173B03BCA996"
+					item: "twilightforest:knight_phantom_trophy"
+					type: "item"
+				}
+				{
+					id: "65BE7A41C6755534"
+					item: "vefc:swordfood"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_trophy_pedestal"
+					criterion: ""
+					id: "249F6A65B336D39C"
+					type: "advancement"
+				}
+				{
+					advancement: "twilightforest:progress_knights"
+					criterion: ""
+					id: "4AB5B21ABDB11F65"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["026720ED561CACA9"]
+			description: [
+				"    沼泽深处蛰伏的炼狱霸主，唯有穿梭于火雨与毒瘴的间隙，以寒铁刺穿它共生的心脏，方能终结这场多头噩梦。此战之后，龙血浸润的土壤将永不枯萎。"
+				""
+				"需要吃下一份牛头人沙拉酱肉，才可以正常进入火焰沼泽"
+			]
+			icon: "twilightforest:hydra_trophy"
+			id: "31C5350C53D075A4"
+			rewards: [
+				{
+					count: 8
+					id: "4C72728F7EA41469"
+					item: "enigmaticlegacy:evil_essence"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3B5F61772A2087F2"
+					item: "twilightforest:hydra_trophy"
+					type: "item"
+				}
+				{
+					id: "4F4F8E365430BD34"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:hydra_codex"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "6BDA244007CEAD80"
+					item: "twilightforest:hydra_trophy"
+					type: "item"
+				}
+				{
+					id: "4A217C26845A9F52"
+					item: "twilightdelight:fiery_snakes_block"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_hydra"
+					criterion: ""
+					id: "2973DC74E9119AA3"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7405533FE0F432BD"]
+			description: ["   没人知道在过去发生了什么，这片森林只是伴随着一场灾难永远地成为了文明的遗迹。如今被称作暮初恶魂的生物盘踞在黑暗高塔顶部，终日徘徊在破碎不堪的塔楼遗址上空，并毫不珍惜昔日曾属于自己的高塔。"]
+			icon: "twilightforest:ur_ghast_trophy"
+			id: "3B00A9224DBFA1B4"
+			rewards: [
+				{
+					count: 8
+					id: "71E8706CF1A9756A"
+					item: "enigmaticlegacy:etherium_ore"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "375FED4BC80EDAE7"
+					item: "twilightforest:ur_ghast_trophy"
+					type: "item"
+				}
+				{
+					id: "1CE72ED483B34016"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:urghast_chronicle"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "20295651196143AC"
+					item: "twilightforest:ur_ghast_trophy"
+					type: "item"
+				}
+				{
+					id: "3592D942C0C9AE33"
+					item: "twilightdelight:grilled_ghast"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_ur_ghast"
+					criterion: ""
+					id: "2BFAECE74CE42668"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6FA200A516B7B565"]
+			description: ["    野心勃勃的冰雪女王是这片森林中最危险的独裁者。她将自己封藏在冰川之上，于极光宫殿的最顶层的禁室中，妄图以此隔绝一切外来的威胁。当你在极光宫殿中看见满是冰做成的螺旋楼梯时，那么上面就一定是冰雪女王的藏身之地了。"]
+			icon: "twilightforest:snow_queen_trophy"
+			id: "44CBEBB8A4CEAB18"
+			rewards: [
+				{
+					count: 16
+					id: "45DE3FB7FBDBC2FC"
+					item: "twilightforest:snow_queen_trophy"
+					type: "item"
+				}
+				{
+					id: "0D6896CD3F733922"
+					item: {
+						Count: 1
+						id: "twilight_spellbooks:queens_diary"
+						tag: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 15
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [
+				{
+					id: "31B063A23CBF8586"
+					item: "twilightforest:snow_queen_trophy"
+					type: "item"
+				}
+				{
+					id: "43A251E9FEF7D146"
+					item: "twilightdelight:aurora_cake"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_glacier"
+					criterion: ""
+					id: "38EEEF62710AAF82"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			id: "7E30A72E94876E8E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6985BDF0BAEFAD0C"
+				table_id: 2107285713759116670L
+				type: "random"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "227808EB6B765C21"
+				item: "twilightforest:quest_ram_trophy"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "63CECB434AF8A7F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "502D2CF4738E360E"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "irontier"
+			subtitle: "暮色风味"
+			tasks: [
+				{
+					id: "05911B0C603C9E8E"
+					item: "twilightdelight:fiery_cooking_pot"
+					type: "item"
+				}
+				{
+					id: "1DCB071F8EF032A5"
+					item: "twilightdelight:maze_stove"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"31C5350C53D075A4"
+				"44CBEBB8A4CEAB18"
+				"3B00A9224DBFA1B4"
+			]
+			description: [
+				"在荆棘高地的地下存在着巨魔洞窟，其中存在由普通的黑曜石包裹的箱子，内部必定有魔豆"
+				"击杀巨魔也有低概率获取到魔豆"
+				""
+				"把魔豆种植在巨人空岛下方地面的肥沃泥土上即可长出直插巨人空岛的豆藤"
+			]
+			id: "33CA193CADE42804"
+			rewards: [
+				{
+					id: "5FA62D5A66DE6475"
+					item: {
+						Count: 1
+						id: "twilightforest:cherry_feather_fan"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "08C148B3347EC5B2"
+					item: "dream_relics:liminal_key"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "直冲云霄"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_merge"
+					criterion: ""
+					id: "68A7DA406D74FB74"
+					type: "advancement"
+				}
+				{
+					id: "32EF0CDA1931D338"
+					item: "twilightforest:magic_beans"
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:beanstalk"
+					criterion: ""
+					id: "4D3F5C3FE9A85A1B"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["026720ED561CACA9"]
+			hide_dependency_lines: true
+			id: "44F0278959D39646"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5305F6E36DDF6B9C"
+				table_id: 3855324611480190364L
+				type: "random"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "602323DD14EDD3F2"
+				item: {
+					Count: 1
+					id: "twilightforest:mazebreaker_pickaxe"
+					tag: {
+						Damage: 0
+						Enchantments: [
+							{
+								id: "minecraft:efficiency"
+								lvl: 4s
+							}
+							{
+								id: "minecraft:unbreaking"
+								lvl: 3s
+							}
+							{
+								id: "minecraft:fortune"
+								lvl: 2s
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["33CA193CADE42804"]
+			description: ["击杀巨人矿工掉落"]
+			id: "1030985D8127F3A9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "112DFA03B09490C8"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "3322656AA4B34287"
+					item: "enigmaticlegacy:void_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5AB48E445B27D21E"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "势大力沉"
+			tasks: [
+				{
+					id: "7AE4293DC7069D86"
+					item: {
+						Count: 1
+						id: "twilightforest:giant_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:giants"
+					criterion: ""
+					id: "6F5CD1B59C20E756"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1030985D8127F3A9"]
+			description: ["用巨人镐挖开巨魔洞窟中的巨大黑曜石，开箱获取"]
+			id: "35BCE06A957B86C0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "34B6A9074E0EFE54"
+					table_id: 3855324611480190364L
+					type: "random"
+				}
+				{
+					id: "6F3E204E4B0FE596"
+					item: {
+						Count: 1
+						id: "twilightforest:curse_of_cinders"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FD1116CC20ED463"
+					item: "enigmaticlegacy:abyssal_heart"
+					type: "item"
+				}
+				{
+					id: "15B9952286C707A7"
+					item: "twilight_spellbooks:ring_of_thorns"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "没有结局的童话"
+			tasks: [
+				{
+					id: "6488CDB02DBC72E8"
+					item: {
+						Count: 1
+						id: "twilightforest:lamp_of_cinders"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "twilightforest:progress_troll"
+					criterion: ""
+					id: "623DE9D97A7A5A64"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["35BCE06A957B86C0"]
+			description: [
+				"    在荆棘丛中的白色城堡，它看起来曾经很辉煌，而现在已经被荆棘环绕。"
+				"    使用巨人镐去挖掘巨魔洞窟的巨型黑曜石来取走箱子里面的余烬之灯，从而燃烧通往城堡的荆棘。"
+			]
+			hide_until_deps_complete: true
+			id: "5118C5B766C43120"
+			rewards: [{
+				id: "616F4DF4914BEAD9"
+				item: "terramity:exodium_block"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "未竟之志"
+			tasks: [{
+				icon: "twilightforest:castle_brick"
+				id: "17837829C6A32A5A"
+				structure: "twilightforest:final_castle"
+				title: "前往 终焉高原城堡"
+				type: "structure"
+			}]
+			title: "暮色旅程的尾声"
+			x: 12.5d
+			y: 0.5d
+		}
+	]
+	title: "暮色森林"
+}

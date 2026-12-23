@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergardendelight:glitterkelp_roll"
+    }
+  ],
+  "result": [
+    {
+      "count": 3,
+      "item": "undergardendelight:glitterkelp_roll_slice"
+    }
+  ],
+  "tool": 
+    {
+      "tag": "forge:tools/knives"
+    }
+  
+}

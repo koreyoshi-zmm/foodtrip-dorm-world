@@ -1,0 +1,27 @@
+{
+    "type": "farmers_spell:alchemist_cooking",
+    "ingredients": [
+        {
+            "item": "farmers_spell:foodgeist_cheese"
+        },
+        {
+            "item": "bielgg_spells:script_fragment"
+        },
+        {
+            "item": "bielgg_spells:script_fragment"
+        },
+        {
+            "tag": "forge:dough"
+        }
+    ],
+    "result": {
+        "item": "vefc:missing_food",
+        "count": 1
+    },
+    "container": {
+        "item": "farmersdelight:cooking_pot"
+    },
+    "experience": 1.0,
+    "required_school": "bielgg_spells:unstable",
+    "cookingtime": 200
+}

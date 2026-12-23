@@ -1,0 +1,999 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3782B23CBF8D17EB"
+	group: "054631A7BED36AC6"
+	icon: "more_critters:critter_atlas"
+	id: "3782B23CBF8D17EB"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    从除特别标注外，各种异兽的&b生成方式/相关互动&r均可参考此书。"
+				"    任务书此页特别标注了的，请以任务书为准。"
+				"    你可以在&l流浪收藏者虫车（结构）&r发现&a流浪收藏家&r和他的&b载运虫&r，使用本模组物品（各种异兽的掉落物）与他交易获得绿宝石，交易一定次数，达成成就【心事重虫】后即可骑乘载运虫。"
+				"    不同群系的流浪收藏者虫车各不相同，奖励箱中的物资也不同。"
+			]
+			icon: "more_critters:critter_atlas"
+			id: "37867E60BC47E51C"
+			rewards: [{
+				id: "4CC5DE0F63FA19B1"
+				item: "more_critters:critter_atlas"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 3.0d
+			subtitle: "这本手记包含了此模组生物的所有信息"
+			tasks: [{
+				id: "6F6C16C866DB52C2"
+				type: "checkmark"
+			}]
+			title: "异兽图鉴"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			description: ["在沙漠或恶地流浪收藏家虫车可开箱获取圆面包虫卵。无法通过圆面包虫获取"]
+			id: "7AEF380127D5F1CE"
+			rewards: [{
+				id: "07F7A1A63DBEA865"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "盛产于沙漠村庄"
+			tasks: [
+				{
+					icon: "more_critters:bunbug_eggs"
+					id: "683F328E9AF4F35C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "more_critters:bunbug"
+					type: "observation"
+				}
+				{
+					id: "2C280FF5C138D561"
+					item: "more_critters:bunbug_eggs"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "圆面包虫"
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7AEF380127D5F1CE"]
+			id: "60452F15FB5CE32F"
+			rewards: [
+				{
+					id: "14019D3971684E60"
+					item: "more_critters:critter_fossil_1"
+					type: "item"
+				}
+				{
+					id: "1A51F695D836455F"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2F63D6DC16EE7C9F"
+				item: "more_critters:bunbug_burger"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "1014AC1962E754C5"
+			rewards: [{
+				id: "70EBF17F7520F453"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于雪原聚居"
+			tasks: [{
+				icon: "more_critters:freezing_string"
+				id: "6B1A6E5DAD08E75F"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:snowflake_spider"
+				type: "observation"
+			}]
+			title: "雪花蜘蛛"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1014AC1962E754C5"]
+			id: "7769B60F3F0C25DE"
+			rewards: [
+				{
+					id: "7D25AB389B2EEB0A"
+					item: "more_critters:critter_fossil_7"
+					type: "item"
+				}
+				{
+					id: "66C90CE1C328F19A"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "32A0AF032DB86017"
+				item: "more_critters:web_sack"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "1800607FE9F92822"
+			rewards: [{
+				id: "33EA7933151671AF"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于幽邃深暗维度的回声森林中发现"
+			tasks: [{
+				icon: "more_critters:shriekbat_wing"
+				id: "7F5D7D4C29A41907"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:shriekbat"
+				type: "observation"
+			}]
+			title: "尖啸蝙蝠"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1800607FE9F92822"]
+			id: "79341C6CBF5FF9AF"
+			rewards: [
+				{
+					id: "1F01138C22826F92"
+					item: "more_critters:critterling_fossil_1"
+					type: "item"
+				}
+				{
+					id: "0919E063358B268A"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D3F943853B8780E"
+				item: "more_critters:shriekbat_soup"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "43ED0593C89F504D"
+			rewards: [{
+				id: "4F44E7A366877C0B"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "生成于恶地类型群系"
+			tasks: [{
+				icon: "more_critters:blossombush_seed"
+				id: "041878FC79E1589C"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:creeblossom"
+				type: "observation"
+			}]
+			title: "绽花怕"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["43ED0593C89F504D"]
+			id: "2146A2E1BC83C3B6"
+			rewards: [
+				{
+					id: "51EDE6CA6C556739"
+					item: "more_critters:plant_fossil_1"
+					type: "item"
+				}
+				{
+					id: "3E4EB38A496694FA"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "32264B615162BBD3"
+				item: "more_critters:blossombush"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "5DB8A492B121FF1E"
+			rewards: [{
+				id: "40A3BDBC767B6CD8"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "生成于丛林类型群系"
+			tasks: [{
+				icon: "more_critters:bouncelizard_egg"
+				id: "193B314AA581435C"
+				observe_type: 5
+				timer: 0L
+				title: "观察：弹弹蜥蜴"
+				to_observe: "more_critters:bouncelizard"
+				type: "observation"
+			}]
+			title: "弹弹蜥蜴"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "718DDDF73B1EBC17"
+			rewards: [{
+				id: "0BD152736B8C260A"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "在主世界的泥泞河流中发现"
+			tasks: [{
+				icon: "more_critters:bottleo_electricity"
+				id: "50B096D26314B0AD"
+				observe_type: 5
+				timer: 0L
+				title: "观察：雷刺鱼"
+				to_observe: "more_critters:stincarp"
+				type: "observation"
+			}]
+			title: "雷刺鱼"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "6AB96A30FC1DCF20"
+			rewards: [{
+				id: "031699518359227D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "生成于恶地类型群系"
+			tasks: [{
+				icon: "more_critters:toxin_bladder_hallucinazium"
+				id: "1FAE6D74490C3226"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:balloon_rat"
+				type: "observation"
+			}]
+			title: "气球鼠"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "234E429E4FB8C011"
+			rewards: [{
+				id: "5BCE933A23A1091D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于下界发现"
+			tasks: [{
+				icon: "more_critters:sturdy_shells"
+				id: "4DACCE81D46C79A1"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:warptrap"
+				type: "observation"
+			}]
+			title: "诡异陷鳄"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "61457D0916E3BBF0"
+			rewards: [{
+				id: "2A6F01594CB3D73D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于末地发现"
+			tasks: [{
+				icon: "more_critters:end_dust"
+				id: "2BD876929AD7A437"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:shimmerwing"
+				type: "observation"
+			}]
+			title: "闪光飞蝶"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			description: ["更多玩法见异兽图鉴"]
+			id: "2C1BE3D6F08EC2F5"
+			rewards: [{
+				id: "7855F8BB12A17903"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "可在蘑菇岛唤醒"
+			tasks: [{
+				icon: "more_critters:vita_shroom"
+				id: "43732A4CE94856FD"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:mightshroom"
+				type: "observation"
+			}]
+			title: "猛菇"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "16E5F8ACDF508D66"
+			rewards: [{
+				id: "13A1A5D197B0413F"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于深暗之园维度的海洋中发现"
+			tasks: [{
+				icon: "more_critters:explosive_jelly"
+				id: "436D959B03BF4E2C"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:bomb_jelly_large"
+				type: "observation"
+			}]
+			title: "炸弹水母(大型)"
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "6F3EA4D31B74E387"
+			rewards: [{
+				id: "706B75C3A225B15D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于深暗之园维度的海洋中发现"
+			tasks: [{
+				icon: "more_critters:avoider_tail"
+				id: "1B46B714578C34E3"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:avoider"
+				type: "observation"
+			}]
+			title: "避鱼"
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "12FA719D5B346CED"
+			rewards: [{
+				id: "0B30874B5BF0448B"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于幽邃深暗维度的深层之地和繁花洞穴中发现"
+			tasks: [{
+				icon: "more_critters:molded_shell"
+				id: "78FE52C629881F30"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:iropod"
+				type: "observation"
+			}]
+			title: "铁足虫"
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "32A261EA5D7A2687"
+			rewards: [{
+				id: "3CF63D811518EA22"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于深暗之园维度的海洋中发现"
+			tasks: [{
+				icon: "more_critters:raw_blubberfish"
+				id: "7FB21D87CC2FCF55"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:blubberfish"
+				type: "observation"
+			}]
+			title: "饱脂鱼"
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			description: ["这是个会动的生物活体，不是物品"]
+			id: "53B5BA2A156CA1BD"
+			rewards: [{
+				id: "00B928E9599CCECE"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于深暗之园维度的海洋中发现"
+			tasks: [{
+				icon: "minecraft:kelp"
+				id: "57DEEF916D93C832"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:kelpire"
+				type: "observation"
+			}]
+			title: "害带"
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "5CDAA860275B39E4"
+			rewards: [{
+				id: "3FF64D71F96F6890"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "于深暗之园维度的海洋中发现"
+			tasks: [{
+				icon: "more_critters:nauticrawl_shell"
+				id: "5B4DEEE7DEAE895E"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:nauticrawl"
+				type: "observation"
+			}]
+			title: "航蠕"
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5DB8A492B121FF1E"]
+			id: "0959734DFA975718"
+			rewards: [
+				{
+					id: "6814A38E7D992DD0"
+					item: "more_critters:critterling_fossil_2"
+					type: "item"
+				}
+				{
+					id: "660765C17192B6DE"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2F4EF327394E62F4"
+				item: "more_critters:bounceberry_sandwich"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["718DDDF73B1EBC17"]
+			icon: {
+				Count: 1
+				id: "more_critters:tazegun"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3BBD2E7330D3B1A7"
+			rewards: [
+				{
+					id: "0C3CC19D2E0A7500"
+					item: "more_critters:plant_fossil_3"
+					type: "item"
+				}
+				{
+					id: "169ABDA8958EE160"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "700EF65A824E75B3"
+				item: {
+					Count: 1
+					id: "more_critters:tazegun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6AB96A30FC1DCF20"]
+			icon: "more_critters:cupcake_stagnation"
+			id: "184EA668E2CD5C36"
+			rewards: [
+				{
+					id: "02E15B60CCD86EF7"
+					item: "more_critters:critter_fossil_2"
+					type: "item"
+				}
+				{
+					id: "7B0EF7F223B3F34E"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			subtitle: "气球鼠会随机掉落一种毒囊，共五种，在酿造台上可把毒囊加入纸杯蛋糕以获取恶毒纸杯蛋糕"
+			tasks: [
+				{
+					icon: "more_critters:cupcake"
+					id: "2B7698FF7EFEFCB7"
+					item: "more_critters:cupcake_stagnation"
+					type: "item"
+				}
+				{
+					id: "71774DC542380093"
+					item: "more_critters:cupcake_muscle_ache"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4A85702FC55B37D8"
+					item: "more_critters:cupcake_brittleness"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3BEFC56CF896DE82"
+					item: "more_critters:cupcake_hallucinazium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "023CA397B72D2003"
+					item: "more_critters:cupcake_asphyxiation"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "402DDDC609454E50"
+					item: "more_critters:cupcake_stagnation"
+					type: "item"
+				}
+			]
+			title: "纸杯蛋糕与恶毒版"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["234E429E4FB8C011"]
+			id: "69AC1673689D50CD"
+			rewards: [
+				{
+					id: "08E5474B800DEDC3"
+					item: "more_critters:critter_fossil_5"
+					type: "item"
+				}
+				{
+					id: "604CD8D01FEB5F93"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B7C7DB46D56BF37"
+				item: {
+					Count: 1
+					id: "more_critters:biting_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["61457D0916E3BBF0"]
+			description: ["在末地进行孵化，闪光蛹必须附着在紫颂果植株上"]
+			id: "1805AC060B11D342"
+			rewards: [
+				{
+					id: "3C8F33F3A2E349E6"
+					item: "more_critters:plant_fossil_4"
+					type: "item"
+				}
+				{
+					id: "79B733E9A5D772BE"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			subtitle: "闪光蠕虫孵化出来后，空手右键即可抓起来"
+			tasks: [
+				{
+					id: "43F3B92A49D9ABF8"
+					item: "more_critters:shimmering_chrysalis"
+					type: "item"
+				}
+				{
+					id: "0DA519A1225EFC1E"
+					item: "more_critters:shimmerworm_item"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2C1BE3D6F08EC2F5"]
+			id: "4A039918BC111AB1"
+			rewards: [
+				{
+					id: "0814A88A4BE0EEF8"
+					item: "more_critters:critter_fossil_4"
+					type: "item"
+				}
+				{
+					id: "62DFB51022DB22C5"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "05DB583BB78B9393"
+				item: "more_critters:ancient_skeleton_exhibit_item"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["16E5F8ACDF508D66"]
+			id: "76E1D58487BB2ADC"
+			rewards: [
+				{
+					id: "6B8F8146D74FBF18"
+					item: "more_critters:critter_fossil_10"
+					type: "item"
+				}
+				{
+					id: "16D1BBEAD9B69104"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2BA374FE6942BF81"
+				item: "more_critters:jelly_torpedo_item"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6F3EA4D31B74E387"]
+			id: "49945A99850B821F"
+			rewards: [
+				{
+					id: "50918B647A073AE4"
+					item: "more_critters:critter_fossil_8"
+					type: "item"
+				}
+				{
+					id: "1BC81D836AB4B981"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3855B9ABEA1B0B2B"
+				item: {
+					Count: 1
+					id: "more_critters:booster_pump"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["12FA719D5B346CED"]
+			id: "716F0F1F1025CFB9"
+			rewards: [
+				{
+					id: "20BF8881636C3D88"
+					item: "more_critters:critter_fossil_9"
+					type: "item"
+				}
+				{
+					id: "60E64074A868C57B"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			subtitle: "击杀铁足虫掉落塑壳"
+			tasks: [{
+				id: "782CB8302DF1FBB9"
+				item: {
+					Count: 1
+					id: "more_critters:iropod_helmet_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32A261EA5D7A2687"]
+			id: "193D479B3CE7E9B4"
+			rewards: [
+				{
+					id: "0B389C33B2108321"
+					item: "more_critters:critterling_fossil_3"
+					type: "item"
+				}
+				{
+					id: "4BBFEA750F7ED48F"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "062808F4BF7CA8CB"
+				item: "more_critters:cooked_blubberfish"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53B5BA2A156CA1BD"]
+			id: "30FA0F851C1154A5"
+			rewards: [
+				{
+					id: "6DE8327C7B0167CA"
+					item: "more_critters:plant_fossil_2"
+					type: "item"
+				}
+				{
+					id: "445F2C2CF21D9A92"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "66838B8340E3FB68"
+				item: "more_critters:kelpire_roll_piece"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5CDAA860275B39E4"]
+			id: "6642B1B2AF0591B2"
+			rewards: [
+				{
+					id: "04DCB62A300FB71F"
+					item: "more_critters:fossil_display"
+					type: "item"
+				}
+				{
+					id: "02F04A91E43981D1"
+					item: "more_critters:closed_critterling_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "129C94FEEB587D68"
+				item: {
+					Count: 1
+					id: "more_critters:nautical_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "21D746638660B226"
+			rewards: [{
+				id: "490608547B675F0A"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "出现在白桦树林"
+			tasks: [{
+				icon: "more_critters:eerie_bark"
+				id: "49B6AB906482C9BD"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:treeplet"
+				type: "observation"
+			}]
+			title: "森胞胎"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "67813A64D53DCA2D"
+			rewards: [{
+				id: "0BFC88981502EA4E"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "击杀携带病毒的末影人"
+			tasks: [{
+				icon: "more_critters:nervoid_brain"
+				id: "54E46E1E8F584EF2"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:nervoid"
+				type: "observation"
+			}]
+			title: "虚空神经"
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21D746638660B226"]
+			id: "58EBAD6E0478F618"
+			rewards: [{
+				id: "7DCE199D7102FE47"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			tasks: [{
+				id: "377ED21393E15459"
+				item: "more_critters:eerie_dart"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["67813A64D53DCA2D"]
+			id: "29CDB780D854A50E"
+			rewards: [{
+				id: "53A9A0957A5C85F6"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D99798EA290CDF9"
+				item: "more_critters:popped_nerval_mixture"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C0CAC62355BBC2D"]
+			id: "77BCA1081200B10D"
+			rewards: [{
+				id: "175ABCFED72D855D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B2164911515AECD"
+				item: "more_critters:dripstone_wall_mask"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DE706A55E5E72CF"]
+			icon: {
+				Count: 1
+				id: "more_critters:grave_brush"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "69AFA1EE4EC32CFE"
+			rewards: [{
+				id: "1EB11FB73A52DC0D"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			tasks: [{
+				id: "272B5D67885ABFC0"
+				item: {
+					Count: 1
+					id: "more_critters:grave_brush"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "7C0CAC62355BBC2D"
+			rewards: [{
+				id: "35E5E28B65E84890"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "栖息在溶洞里"
+			tasks: [{
+				icon: "more_critters:dripper_remains"
+				id: "0EFE21DC42DC89CA"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:dripper"
+				type: "observation"
+			}]
+			title: "滴水石猴"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37867E60BC47E51C"]
+			id: "7DE706A55E5E72CF"
+			rewards: [{
+				id: "29367D48E9D78620"
+				item: "more_critters:closed_critterling_sack"
+				type: "item"
+			}]
+			subtitle: "栖息在洞穴中"
+			tasks: [{
+				icon: "more_critters:gravedigger_appendage"
+				id: "656BB52D3C827992"
+				observe_type: 5
+				timer: 0L
+				to_observe: "more_critters:gravedigger"
+				type: "observation"
+			}]
+			title: "掘墓兽"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "更多异兽"
+}

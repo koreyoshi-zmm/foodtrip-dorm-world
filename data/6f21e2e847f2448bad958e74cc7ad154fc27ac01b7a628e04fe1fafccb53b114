@@ -1,0 +1,91 @@
+// ============================================================
+// youkaisfeasts_spawn_tweaks.js —— 八目鳗（lamprey）数量削减
+// ------------------------------------------------------------
+// 模组原生：data/youkaisfeasts/forge/biome_modifier/lamprey.json
+//   weight 5 / minCount 3 / maxCount 5
+//   群系标签 #youkaisfeasts:spawns/lamprey（河流、冻河、所有海洋）
+//
+// 为什么 InControl 里改了效果不明显：
+//   spawn.json 只能 allow/deny（能不能刷），没有权重/数量/概率参数，
+//   所以它只把群系收窄到泥泞河流，刷出来的密度完全没变。
+//
+// 这里做两件事：
+//   1) highPriorityData 同名覆盖模组 JSON（优先级最高，直接替换）：
+//      权重 5→1，每组 3–5 → 1，群系收窄到泥泞河流，与 InControl 对齐；
+//   2) EntityJoinLevelEvent（EntityEvents.spawned）按概率 + 密度兜底：
+//      80% 直接取消，附近 32 格内已有 2 只再取消。
+//      用 getSpawnType 过滤，只影响自然/区块生成，
+//      刷怪蛋、桶、/summon 不受影响；且放在加入阶段，
+//      不会被 InControl 的 allow（PositionCheck 置 ALLOW）覆盖。
+// ============================================================
+
+var LAMPREY_ID = 'youkaisfeasts:lamprey'
+var LampreyBox = Java.loadClass('net.minecraft.world.phys.AABB')
+var lampreyLogged = false
+var lampreyCountBroken = false
+var lampreyTypeBroken = false
+
+ServerEvents.highPriorityData(event => {
+    event.add('youkaisfeasts:forge/biome_modifier/lamprey.json', JSON.stringify({
+        type: 'forge:add_spawns',
+        biomes: [
+            'regions_unexplored:muddy_river'
+        ],
+        spawners: [
+            {
+                type: LAMPREY_ID,
+                weight: 1,
+                minCount: 1,
+                maxCount: 1
+            }
+        ]
+    }))
+})
+
+function countNearbyLampreys(level, x, y, z) {
+    if (lampreyCountBroken) return -1
+    try {
+        var box = new LampreyBox(x - 32, y - 12, z - 32, x + 32, y + 12, z + 32)
+        var list = level.getEntitiesWithin(box)
+        var n = 0
+        for (var i = 0; i < list.size(); i++) {
+            if (String(list.get(i).type) === LAMPREY_ID) n++
+        }
+        return n
+    } catch (e) {
+        lampreyCountBroken = true
+        console.error('[lamprey] 附近数量统计失败，仅保留概率限制: ' + e)
+        return -1
+    }
+}
+
+EntityEvents.spawned(event => {
+    var entity = event.entity
+    if (entity == null) return
+    if (String(entity.type) !== LAMPREY_ID) return
+    var spawnType
+    try {
+        spawnType = String(entity.getSpawnType())
+    } catch (e) {
+        // 取不到生成类型就放弃拦截，避免误伤刷怪蛋 / 桶 / summon
+        if (!lampreyTypeBroken) {
+            lampreyTypeBroken = true
+            console.error('[lamprey] 无法读取生成类型，数量拦截停用: ' + e)
+        }
+        return
+    }
+    if (spawnType !== 'NATURAL' && spawnType !== 'CHUNK_GENERATION') return
+
+    if (!lampreyLogged) {
+        lampreyLogged = true
+        console.info('[lamprey] 自然生成数量限制已生效')
+    }
+
+    if (Math.random() < 0.8) {
+        event.cancel()
+        return
+    }
+    if (countNearbyLampreys(event.level, entity.x, entity.y, entity.z) >= 2) {
+        event.cancel()
+    }
+})

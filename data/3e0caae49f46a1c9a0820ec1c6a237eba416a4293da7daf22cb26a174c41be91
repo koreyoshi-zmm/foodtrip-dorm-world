@@ -1,0 +1,895 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4C38B1735A5F7432"
+	group: "7A5FD5EA889A4DC5"
+	id: "4C38B1735A5F7432"
+	images: [{
+		height: 14.0d
+		image: "alexsmobs:block/rainbow_glass_all"
+		rotation: 0.0d
+		width: 14.0d
+		x: -4.5d
+		y: -2.5d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"下界森林中随处可见的蘑菇"
+				"&a种植方式：在绯红/诡异菌岩上撒骨粉，或种植于复苏沃土上长成菌落"
+			]
+			id: "233021A19318EAAF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A686FAB158821DA"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "来自下界的第一份馈赠"
+			tasks: [
+				{
+					id: "160A0F38B2771028"
+					item: "minecraft:crimson_fungus"
+					type: "item"
+				}
+				{
+					id: "75E7BE8CFCB13A31"
+					item: "minecraft:warped_fungus"
+					type: "item"
+				}
+			]
+			title: "绯红/诡异菌"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"古代作物，由嗅探兽在绯红森林概率挖出；生长时体内的绯红菌会产生瓦斯，成熟时停止，收割时要小心"
+				"&a种植方式：种在耕地类方块上"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "482F9E65CF8F3287"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FB1E0041CD59F15"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "在富含有毒气体的环境中生长"
+			tasks: [{
+				id: "5C6E722B26068881"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "immortalers_delight:kwat_wheat"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"在下界岩浆湖底生长，与主世界正常海带海草一样"
+				"&a种植方式：种植于岩浆中，可用骨粉催熟"
+			]
+			id: "3A2654A7B9E71647"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "577DF4A378EFD89D"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "有时你不得不感叹生命的力量，即使在岩浆中，依然有植物生长"
+			tasks: [
+				{
+					id: "7342FF67AB923B4B"
+					item: "netherdepthsupgrade:crimson_kelp"
+					type: "item"
+				}
+				{
+					id: "769329046E2DCAE4"
+					item: "netherdepthsupgrade:warped_kelp"
+					type: "item"
+				}
+				{
+					id: "3C760FA8C2407E2A"
+					item: "netherdepthsupgrade:warped_seagrass"
+					type: "item"
+				}
+				{
+					id: "5B1E003F1C68A6C1"
+					item: "netherdepthsupgrade:crimson_seagrass"
+					type: "item"
+				}
+			]
+			title: "绯红/诡异海带/海草"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"在绯红森林生长"
+				"&a种植方式：在地狱火龙果茎顶端生长，或者将地狱火龙果树苗种在下界岩上"
+			]
+			id: "41317F74990B5963"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AD8AA6E5D6CC251"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "火龙果地狱版"
+			tasks: [{
+				id: "1D846FFD5C7CDA4A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "nethers_exoticism:pitaya"
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"在下界荒地中生长"
+				"&a种植方式：将红毛丹树苗种植于下界岩上，等待其自然生长"
+			]
+			id: "5BF5F04B75A274A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B627B9BBBD1CB83"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "十分适合治疗贫血"
+			tasks: [{
+				id: "08F1F720A86DF6EF"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "nethers_exoticism:ramboutan"
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"生长于灵魂沙峡谷，用其树枝合成它的树苗"
+				"&a种植方式：将佛手柑树苗种植于灵魂沙上，等待其自然生长"
+			]
+			id: "1CE19440FBE52C47"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E5317F09E2B59FF"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“不要与香蕉混淆”"
+			tasks: [{
+				id: "5757A965A445A844"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "nethers_exoticism:bouddha_s_hand"
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"果皮是很好的耐火材料，果肉有种独特的清香，原产于诡异森林，以灌木丛的形式生长"
+				"&a种植方式：将火参果树苗种植于下界岩上，等待其自然生长"
+			]
+			id: "1FF0FDA6066C4199"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BC4293823F2E032"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“浑身是宝”"
+			tasks: [{
+				id: "1873E699A3CE46FC"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "nethers_exoticism:kiwano"
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"产自玄武岩三角洲，果子上落满了灰尘，黑乎乎的"
+				"&a种植方式：将嘉宝果树苗种植于玄武岩上，等待其自然生长"
+			]
+			id: "123A7B0E6747ACCE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35058E48BDDBE1DE"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "果子上的灰尘其实是矿物盐，与果肉的味道十分般配"
+			tasks: [{
+				id: "06F21722EB529E20"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "nethers_exoticism:jaboticaba"
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"把菌光体/菌阴体打破，就会爆出这种发光的小球。对菌光体使用玻璃瓶可取得菌脂，枯竭的菌光体需要一定时间来恢复"
+				"&a种植方式：催熟绯红菌/诡异菌可获得菌光体/菌阴体，分解得到菌光/菌阴孢子"
+			]
+			id: "5D6E31F522BC288A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "600B143E88BD46D5"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "吃了身上会长蘑菇吗？"
+			tasks: [
+				{
+					id: "2D56B5447B20F4FF"
+					item: "netherexp:lightspores"
+					type: "item"
+				}
+				{
+					id: "15ECCA2A45EC41CB"
+					item: "netherexp:nightspores"
+					type: "item"
+				}
+			]
+			title: "菌光孢子/菌阴孢子"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"在诡异森林自然生成，吸收了下界的精华，饱满而富有光泽，里面的果粒像宝石一样。阴暗石榴是其稀有变种"
+				"&a种植方式：种子种植在原版耕地、下界岩、无尽沃土（无尽沃土耕地不行）方块上，在下界和主世界均可自然生长"
+				"&e只有种植在复生土上才有可能收获到阴暗石榴&r"
+			]
+			id: "240488960E37414B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31B5A03F8D97BB86"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "多汁且多籽"
+			tasks: [
+				{
+					id: "042529FA1BE70B05"
+					item: "collectorsreap:pomegranate"
+					type: "item"
+				}
+				{
+					id: "4FC0C8190AB6711C"
+					item: "collectorsreap:stygian_pomegranate"
+					type: "item"
+				}
+			]
+			title: "石榴、阴暗石榴"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"下界疣在下界要塞的一些楼梯侧可以找到"
+				"诡异疣位于圣所（详见下界探索任务章节）中央教堂的地下，在中央教堂一个大型雕像背后可以找到往下的楼梯，一路向下到达底部，抬头可见诡异疣"
+				"&a种植方式：下界疣种植在灵魂沙上侧、诡异疣种植在灵魂沙下侧&r"
+			]
+			id: "5FC2344E625E07E0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "774EEB7F2623E71E"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“反”了你了"
+			tasks: [
+				{
+					id: "5398ACF69B735F90"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+				{
+					id: "7F928736A9965A4D"
+					item: "netherexp:warped_wart"
+					type: "item"
+				}
+			]
+			title: "下界疣、诡异疣"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"在绯红森林自然生长的辣椒，一碰就炸，需要用小刀小心的采集。猪灵似乎很乐意用它换取你手中的金子。"
+				"&a种植方式：爆弹椒直接种植在地狱岩或复生沃土上；种植烟药竹也可产出爆弹椒"
+			]
+			id: "06C47E8AECE82E83"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B7BD0A55C641E31"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“好吃到爆”"
+			tasks: [
+				{
+					id: "0D2F60256BCC33F3"
+					item: "mynethersdelight:bullet_pepper"
+					type: "item"
+				}
+				{
+					id: "79A1567D6142741D"
+					item: "mynethersdelight:powder_cannon"
+					type: "item"
+				}
+			]
+			title: "爆弹椒、烟药竹"
+			x: -9.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"生长于下界，名字有点可怕，但并不危险"
+				"&a种植方式：种植在耕地上"
+			]
+			id: "60BC6B9BD4EA5735"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61897AEF4B9529A8"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“嘶~不辣”"
+			tasks: [{
+				id: "420BAAF8445AA0D9"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "vintagedelight:ghost_pepper"
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"生长在下界各处，如魔鬼般如影随形"
+				"&a种植方式：种植在灵魂沙/灵魂土上"
+			]
+			id: "645EDD066231DBD3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A34BB33E5113C78"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“这味道见了鬼了！”"
+			tasks: [{
+				id: "756DCAC9BD975E8E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "ltc2:pepper_jolokia"
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"生长于绯红森林，研磨时会冒出呛人的红烟，味道很狂野"
+				"&a种植方式：种植在灵魂沙/灵魂土/绯红菌岩上"
+			]
+			id: "090725DCCCDCC08E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "490815DC27F69000"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "别碰到它，要不你会知道什么叫“泼辣”"
+			tasks: [{
+				id: "34A1B724E23FA8CE"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "ltc2:pepper_bloody"
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"主要生长于诡异森林，吸收了下界的怨念，靠近时能看到灵魂从中溢出"
+				"&a种植方式：种植在灵魂沙/灵魂土/诡异菌岩上"
+			]
+			id: "0BBAB7AE2CD63E1A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22E7462CAB39725E"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“咀嚼那些冤魂”"
+			tasks: [{
+				id: "77158BEF29C446EE"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "ltc2:pepper_complained"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"倒挂在黑石盆地的崖壁之上，数量庞大，生命力惊人，照亮了整个黑石盆地"
+				"&a种植方式：直接种植在方块下方"
+			]
+			id: "46D31E6C9EC6D994"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66AB50734842CFEF"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "在这个死气沉沉的地方张扬地散发生机"
+			tasks: [{
+				id: "6EA429CC60864DF5"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "regions_unexplored:hanging_earlight_fruit"
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"从炽足兽的尸体上掠夺得到，下界岩浆海的精华，可用于在调味台上调味风味类辣条"
+				"&a种植方式：杀死炽足兽掉落"
+			]
+			id: "6F4FB0749B9F7728"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05C4999211375ECE"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“不要杀炽足兽，你这个恶魔”"
+			tasks: [{
+				id: "766B8F6042A6D949"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "ltc2:volcanic_mustard"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"含有灵魂沙中的怨念的南瓜，难过的南瓜"
+				"&a种植方式：将南瓜种子种植于灵魂沙上，用剪刀收集，无法催熟"
+			]
+			id: "3142693CD2770C1D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4EC17F170EEFE254"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "窝太难了"
+			tasks: [{
+				id: "66F15D370283704A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "netherexp:sorrowsquash"
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"在下界的灵魂峡谷中自然生成，采集可获得野生迷魂果。使用后可缓解误食野生迷魂果带来的怨咒效果"
+				"&a种植方式：使用野生迷魂果制作种子，种植在灵魂土上"
+			]
+			id: "392F3AFC079C3F13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6503CE34AF0F6C99"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“我有迷魂，人间明暗”"
+			tasks: [{
+				id: "6DC2100F35C83072"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "makit_better:soul_berries"
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"生长在馀烬僵尸的躯壳之上，用于制作下界专属寿司"
+				"馀烬僵尸在下界荒地可见"
+				"&a种植方式：直接种植在地狱岩/菌岩上"
+			]
+			id: "4427B896F2457408"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A326A14D9B1966B"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“尽情寄生”"
+			tasks: [
+				{
+					id: "09C77474FC13FE2A"
+					item: "netherexp:red_scale_fungus"
+					type: "item"
+				}
+				{
+					id: "1DBBD95B78361A98"
+					item: "netherexp:blue_scale_fungus"
+					type: "item"
+				}
+			]
+			title: "红色/蓝色鳞状菌"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"汲取头颅的养分生长而成，看到后让你不禁头皮发麻。在下界荒地的废墟中生成，极其稀有"
+				"&a种植方式：种植在骷髅头上，如果在脑心菜作物成熟时继续使用骨粉催熟，脑心菜作物会长成一棵脑树"
+				"&c注意！请不要将此作物种植在无尽沃土上"
+			]
+			id: "26AA0E0D7E968044"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "735B06F8D974B477"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "\"你头上长草了\""
+			tasks: [{
+				id: "42226F93EF684474"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "netherexp:cerebrage"
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"在绯红/诡异森林中生长，与周围的环境融为一体，不仔细看很难发现，在下界传送门遗迹的宝箱中也可发现"
+				"&a种植方式：种植在葡萄藤杆上"
+			]
+			id: "178E2E9E7FC97704"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "545440DCBE88A856"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "在下界的环境下，真菌与葡萄共生，让这种葡萄略微发酵，带着葡萄酒的香气"
+			tasks: [
+				{
+					id: "1B9756584716BC0A"
+					item: "nethervinery:crimson_grape"
+					type: "item"
+				}
+				{
+					id: "57080146A3EC7105"
+					item: "nethervinery:warped_grape"
+					type: "item"
+				}
+			]
+			title: "红色葡萄/诡异葡萄"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"在野果集市购买，疖（读音同“接”）"
+				"&a种植方式：无法种植"
+			]
+			id: "0B1AF0346B6345C6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24263C76C2D01769"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "病态的甜蜜"
+			tasks: [
+				{
+					id: "63D167DF8E46C51A"
+					item: "cosmopolitan:boilberry"
+					type: "item"
+				}
+				{
+					id: "29C512A2B1EC334C"
+					item: "cosmopolitan:spinalberry"
+					type: "item"
+				}
+			]
+			title: "疖莓/髓莓"
+			x: -8.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"在商店购买地狱咖啡豆，产于玄武岩三角洲群系，在砧板上用刀切开地狱咖啡浆果得到，用于制作食物、冲泡茶饮以及种植地狱咖啡树。"
+				"&a种植方式：只能种植在玄武岩，磨制玄武岩，平滑玄武岩和岩浆块上；主世界种植时，以咖啡树为中心5×5×2范围内的农作物会被转变为凋零根须，每株作物能使咖啡树生长一个生长阶段。最高可生长到3格（需要4格空间），主干上会长出可结果的树枝。"
+			]
+			id: "76A0ED27CCC11A12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57FE1628E2CC6714"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "“向死而生”"
+			tasks: [{
+				id: "71D149B175D124E1"
+				item: "farmersrespite:coffee_beans"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"古代作物，古代冤魂凝结的产物，由嗅探兽在诡异森林挖掘获得，也可在商店购买种子"
+				"&a种植方式：种植在耕地/灵魂沙上；在灵魂沙上成熟时会把周围的水变成怨泉，可以进行特殊制作"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "1152BFDD0F4E0FD2"
+			rewards: [{
+				id: "13B13E016711B851"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamondtier"
+			subtitle: "散发无边的幽怨"
+			tasks: [{
+				id: "6E0981DCEA26F916"
+				item: "immortalers_delight:warped_laurel"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"绯红果和诡异果&c都是独立植株&r，分别在绯红森林和诡异森林可见"
+				"植株长得与垂泪藤和缠怨藤&c非常相似，但仅此而已&r"
+				"垂泪藤不可能长出绯红果，缠怨藤不可能长出诡异果"
+				"&a种植方式："
+				"&a&a绯红果种植在方块底部，会竖直向下生长"
+				"&r&a诡异果种植在方块顶部，会竖直向上生长&r&r"
+			]
+			id: "1C4EA20C4916D88B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22DA98B4E369C0DC"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "危险之地的一丝甜蜜"
+			tasks: [
+				{
+					id: "5D3D4B1B253A2353"
+					item: "kaleidoscope_nether:warped_fruit"
+					type: "item"
+				}
+				{
+					id: "6907ABBA69710A46"
+					item: "kaleidoscope_nether:crimson_fruit"
+					type: "item"
+				}
+			]
+			title: "诡异果/绯红果"
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"野生于灵魂沙上，其成熟植株具有剧毒"
+				"&a种植方式：直接种植在灵魂沙上"
+			]
+			id: "11219EF66C9529FF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AB15FCBBBB6799E"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "恶劣环境下生存的手段罢了"
+			tasks: [{
+				id: "030F857B2971046D"
+				item: "kaleidoscope_nether:poisonous_fruit"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"生长于灵魂岩浆块中，需要前往灵魂沙峡谷挖掘灵魂岩浆块，并使用刀处理，有20%概率获取灵魂椒"
+				"&a种植方式：无法种植"
+			]
+			id: "29FCBF4E4F42960D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14D227CB752A3A2C"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "猪灵和疣猪兽可享受不了这种东西"
+			tasks: [{
+				id: "671ADA660680B3BE"
+				item: "kaleidoscope_nether:soul_pepper"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"古代作物，由嗅探兽下界荒地概率挖出，可以在商店购买"
+				"&a种植方式：在下界岩上生长，长到最大阶段时放岩浆会变成烟杆原木"
+				"完成&d神兵宝鉴-绝酿四海一家鸡尾酒&r以解锁远古作物的购买"
+				"{ \"text\": \"点击跳转-阶段顺序-绝酿四海一家鸡尾酒\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C1A23CEE3A5A952\" } }"
+			]
+			id: "6A775E774E751EA8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41228B757A62AE51"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			shape: "diamondtier"
+			subtitle: "烟尘缭绕的苇杆作物"
+			tasks: [{
+				id: "4689F8B05020FCEF"
+				item: "immortalers_delight:a_bush"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: ["把火把花种子种在灵魂沙上，长出来的就是灵魂火把花"]
+			id: "79442016A5679007"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25435AD13FB4F04B"
+				table_id: 5347361494968061137L
+				type: "random"
+			}]
+			subtitle: "灵魂沙中的魂灵在“火”中哀嚎"
+			tasks: [{
+				id: "3E10A533524986D9"
+				item: "netherexp:soul_torchflower"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+	]
+	subtitle: ["注意：种子商店中的下界作物种子需要完成任务：&5下界探索-造访下界&r以解锁！"]
+	title: "下界作物"
+}

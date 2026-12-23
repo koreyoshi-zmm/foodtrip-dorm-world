@@ -1,0 +1,9 @@
+{
+  "type": "spawn:cold_island",
+  "island_biome": "minecraft:deep_cold_ocean",
+  "biomes": "minecraft:deep_cold_ocean",
+  "step": "surface_structures",
+  "dimension": "minecraft:overworld",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

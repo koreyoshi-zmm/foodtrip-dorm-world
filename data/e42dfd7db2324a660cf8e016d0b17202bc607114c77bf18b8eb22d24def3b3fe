@@ -1,0 +1,427 @@
+// 结构群系扩展（Structure Biome Widening）
+// 只扩展“结构专用”群系标签（has_structure/* 等），不会改动 minecraft:is_* 这类全局群系标签，
+// 因此不会影响生物生成、植被生成或其它模组对全局标签的使用。
+// 通过 Forge 分类标签（#forge:is_mountain / is_savanna / is_swamp ...）
+// 把模组群系一并纳入，让结构在原版群系之外也有机会生成。
+// 但 plains / desert 不再引用 #forge:is_plains / #forge:is_desert：
+// 它们分别含 snowy_plains / snowy_scrubland，会导致寒冷群系涌入平原、沙漠结构。
+// replace:false —— 保留模组/其它数据包原有的条目，只做追加。
+//
+// 注意：#forge:is_snowy 在 Forge 中包含 minecraft:taiga / snowy_taiga / grove 等针叶林群系，
+// #forge:is_coniferous 又包含 snowy 类群系，二者互相渗透，导致“冰原结构生成在针叶林”。
+// 因此本文件引入两个更细的精确标签，冰雪/针叶林结构不再引用这两个 Forge 标签：
+//   #structure_layout:icy   —— 真冰原（雪原/冰刺/雪坡/冻峰/苔原，不含任何针叶林、海洋、河流、海滩）
+//   #structure_layout:taiga —— 针叶林（泰加/雪针叶/北方森林/松林，不含雪原苔原）
+// 主题明确的冰雪/针叶林结构用 replace:true 完全覆盖 mod 原标签，实现“结构控制更严”。
+
+ServerEvents.highPriorityData(event => {
+  const tags = {
+    'cataclysm:tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'cataclysm:tags/worldgen/biome/has_structure/sunken_city_biomes.json': ["#minecraft:is_deep_ocean"],
+    'darkerdepths:tags/worldgen/biome/has_structure/rope_mine_desert.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'darkermagic:tags/worldgen/biome/has_structure/old_mage_house.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/abandoned_temple_biomes.json': ["#forge:is_mountain", "#structure_layout:extra_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:taiga"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/bandit_village_biomes.json': ["#structure_layout:extra_badlands"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/bathhouse_biomes.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna", "#structure_layout:icy", "#structure_layout:taiga"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/ceryneian_hind_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/coliseum_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/fishing_hut_biomes.json': ["#structure_layout:extra_beach"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/giant_mushroom_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/greenwood_pub_biomes.json': ["#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/heavenly_conqueror_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert", "#structure_layout:extra_forest", "#structure_layout:extra_jungle", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/heavenly_rider_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert", "#structure_layout:extra_forest", "#structure_layout:extra_jungle", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/illager_campsite_biomes.json': ["#forge:is_mountain", "#structure_layout:extra_mountain", "#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/illager_corsair_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/illager_galley_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/illager_windmill_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/jungle_tree_house_biomes.json': ["#structure_layout:extra_jungle"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/merchant_campsite_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/monastery_biomes.json': ["#forge:is_mountain", "#structure_layout:extra_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:taiga"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/scorched_mines_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/small_blimp_biomes.json': ["#structure_layout:desert", "#structure_layout:extra_desert", "#structure_layout:extra_forest", "#structure_layout:extra_jungle", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna", "#structure_layout:icy", "#structure_layout:taiga"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/small_prairie_house_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/typhon_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/undead_pirate_ship_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/wishing_well_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'dungeons_arise_seven_seas:tags/worldgen/biome/has_structure/corsair_corvette_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise_seven_seas:tags/worldgen/biome/has_structure/pirate_junk_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise_seven_seas:tags/worldgen/biome/has_structure/small_yacht_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise_seven_seas:tags/worldgen/biome/has_structure/unicorn_galleon_biomes.json': ["#structure_layout:extra_ocean"],
+    'dungeons_arise_seven_seas:tags/worldgen/biome/has_structure/victory_frigate_biomes.json': ["#structure_layout:extra_ocean"],
+    'farmers_structures:tags/worldgen/biome/is_aquaculture_beach_spawn.json': ["#structure_layout:extra_beach"],
+    'farmers_structures:tags/worldgen/biome/is_aquaculture_carp_spawn.json': ["#structure_layout:extra_forest", "#forge:is_mountain", "#structure_layout:extra_mountain", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'farmers_structures:tags/worldgen/biome/is_aquaculture_common_spawn.json': ["#structure_layout:extra_forest", "#forge:is_mountain", "#structure_layout:extra_mountain", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'farmers_structures:tags/worldgen/biome/is_cook_moss_spawn.json': ["#structure_layout:forest", "#structure_layout:extra_forest"],
+    'farmers_structures:tags/worldgen/biome/is_cook_spawn.json': ["#forge:is_mountain", "#structure_layout:extra_mountain", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'farmers_structures:tags/worldgen/biome/is_quark_slime_spawn.json': ["#structure_layout:extra_swamp"],
+    'friendsandfoes:tags/worldgen/biome/has_structure/beekeeper_hut.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains"],
+    'habitat:tags/worldgen/biome/has_structure/fairy_ring.json': ["#structure_layout:forest", "#structure_layout:extra_forest"],
+    'irons_spellbooks:tags/worldgen/biome/has_structure/mangrove_hut.json': ["#structure_layout:extra_swamp"],
+    'irons_spellbooks:tags/worldgen/biome/has_structure/mountain_tower.json': ["#forge:is_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:extra_mountain", "#structure_layout:icy"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/barn.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/bear_den.json': ["#structure_layout:forest", "#structure_layout:extra_forest"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/illager_camp.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/illager_mine.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/meadow_pillager_outpost.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'letsdoaddon-structures:tags/worldgen/biome/has_structure/vinery.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains"],
+    'meadow:tags/worldgen/biome/has_structure/bench.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'meadow:tags/worldgen/biome/has_structure/logging_camp.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'meadow:tags/worldgen/biome/has_structure/monument.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'meadow:tags/worldgen/biome/has_structure/observation_post.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    // CTOV 村庄：mod 自带标签只覆盖原版群系，模组群系里几乎不生成 CTOV 村庄。
+    // 把 vanilla 的村庄群系标签扩充到整合包对应的精确群系；每个标签对应 CTOV 的 3 种尺寸，CTOV 会明显增多。
+    'minecraft:tags/worldgen/biome/has_structure/village_plains.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'minecraft:tags/worldgen/biome/has_structure/village_desert.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'minecraft:tags/worldgen/biome/has_structure/village_savanna.json': ["#minecraft:is_savanna", "#structure_layout:extra_savanna"],
+    'minecraft:tags/worldgen/biome/has_structure/village_snowy.json': ["#structure_layout:icy", "#structure_layout:extra_snowy"],
+    'minecraft:tags/worldgen/biome/has_structure/village_taiga.json': ["#structure_layout:taiga", "#structure_layout:extra_taiga"],
+    'minecraft:tags/worldgen/biome/has_structure/ruined_portal_swamp.json': ["#forge:is_swamp", "#structure_layout:extra_swamp"],
+    'quark:tags/worldgen/biome/has_fallen_jungle.json': ["#structure_layout:jungle", "#structure_layout:extra_jungle"],
+    'ribbits:tags/worldgen/biome/has_structure/ribbit_village.json': ["#structure_layout:extra_swamp"],
+    'simply_houses:tags/worldgen/biome/has_structure/plains_house_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'simply_houses:tags/worldgen/biome/has_structure/plains_mansion_biomes.json': ["#structure_layout:plains", "#structure_layout:extra_plains"],
+    'spawn:tags/worldgen/biome/has_structure/octopolis.json': ["#structure_layout:extra_ocean"],
+    'terramity:tags/worldgen/biome/has_structure/court_of_gnomes_biomes.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#structure_layout:extra_swamp"],
+    'terramity:tags/worldgen/biome/has_structure/fire_lookout_tower_biomes.json': ["#structure_layout:extra_forest", "#forge:is_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:extra_mountain", "#structure_layout:taiga"],
+    'terramity:tags/worldgen/biome/has_structure/mudhut_biomes.json': ["#structure_layout:extra_forest", "#structure_layout:plains", "#structure_layout:extra_plains", "#forge:is_swamp", "#structure_layout:extra_swamp", "#structure_layout:taiga"],
+    'totw_modded:tags/worldgen/biome/has_structure/badlands_tower.json': ["#structure_layout:extra_badlands"],
+    'totw_modded:tags/worldgen/biome/has_structure/derelict_grass_tower.json': ["#structure_layout:forest", "#structure_layout:extra_forest", "#forge:is_mountain", "#structure_layout:extra_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna", "#forge:is_swamp", "#structure_layout:extra_swamp", "#structure_layout:taiga"],
+    'totw_modded:tags/worldgen/biome/has_structure/derelict_tower.json': ["#forge:is_mountain", "#structure_layout:extra_mountain", "#forge:is_peak", "#forge:is_slope"],
+    'totw_modded:tags/worldgen/biome/has_structure/desert_tower.json': ["#structure_layout:desert", "#structure_layout:extra_desert"],
+    'totw_modded:tags/worldgen/biome/has_structure/jungle_tower.json': ["#structure_layout:extra_jungle"],
+    'totw_modded:tags/worldgen/biome/has_structure/ocean_tower.json': ["#structure_layout:extra_ocean", "#minecraft:is_deep_ocean"],
+    'totw_modded:tags/worldgen/biome/has_structure/ocean_warm_tower.json': ["spawn:deep_warm_ocean"],
+    'totw_modded:tags/worldgen/biome/has_structure/regular_tower.json': ["#structure_layout:extra_forest", "#forge:is_mountain", "#structure_layout:extra_mountain", "#forge:is_peak", "#forge:is_slope", "#structure_layout:plains", "#structure_layout:extra_plains", "#minecraft:is_savanna", "#structure_layout:extra_savanna", "#forge:is_swamp", "#structure_layout:extra_swamp", "#structure_layout:taiga"],
+    'trek:tags/worldgen/biome/has_structure/village_swamp.json': ["#forge:is_swamp", "#structure_layout:extra_swamp"],
+  }
+
+  // ---- 主题明确的结构：完全覆盖 mod 原标签，只允许精确群系（结构控制更严）----
+  const tagsReplace = {
+    // 冰原主题结构：只生成在真冰原，不进针叶林/雪针叶林/山地
+    'cataclysm:tags/worldgen/biome/has_structure/frosted_prison_biomes.json': ["#structure_layout:icy"],
+    'friendsandfoes:tags/worldgen/biome/has_structure/iceologer_cabin.json': ["#structure_layout:icy"],
+    'legendary_monsters:tags/worldgen/biome/has_structure/frostbitten_temple_biomes.json': ["#structure_layout:icy"],
+    'terramity:tags/worldgen/biome/has_structure/snow_fort_biomes.json': ["#structure_layout:icy"],
+    'totw_modded:tags/worldgen/biome/has_structure/ice_tower.json': ["#structure_layout:icy"],
+    // 针叶林主题结构：只生成在针叶林，不进雪原/苔原
+    'friendsandfoes:tags/worldgen/biome/has_structure/illusioner_shack.json': ["#structure_layout:taiga"],
+    'friendsandfoes:tags/worldgen/biome/has_structure/illusioner_training_grounds.json': ["#structure_layout:taiga"],
+    'simply_houses:tags/worldgen/biome/has_structure/taiga_forge_biomes.json': ["#structure_layout:taiga"],
+    'simply_houses:tags/worldgen/biome/has_structure/taiga_house_biomes.json': ["#structure_layout:taiga"],
+    'simply_houses:tags/worldgen/biome/has_structure/taiga_inn_biomes.json': ["#structure_layout:taiga"],
+    'simply_houses:tags/worldgen/biome/has_structure/taiga_woodcutter_biomes.json': ["#structure_layout:taiga"],
+    'terramity:tags/worldgen/biome/has_structure/mausoleum_biomes.json': ["#structure_layout:taiga"],
+    // 古老遗迹：原标签含森林/黑森林，会生成在温带森林甚至冻洋岸边；改为只允许针叶林类群系。
+    'legendary_monsters:tags/worldgen/biome/has_structure/ancient_stronghold_biomes.json': ["#structure_layout:taiga", "#structure_layout:extra_taiga"],
+    // trek 冰霜结构（claw_spike / frozen_tree / star_spike / three_finger_ice / tower_of_ice）：
+    // 原 #trek:is_icy 含 #trek:ocean/is_frozen_ocean，会把这些结构放到冻洋冰面上；完全覆盖为纯陆地冰原。
+    'trek:tags/worldgen/biome/is_icy.json': ["minecraft:ice_spikes", "terralith:frozen_cliffs", "terralith:glacial_chasm", "regions_unexplored:spires"],
+    // 冰雪堡垒：mod 原标签含 snowy_taiga（雪针叶林），完全覆盖为真冰原
+    'dungeons_arise:tags/worldgen/biome/has_structure/illager_fort_biomes.json': ["#structure_layout:icy"],
+    // 灯塔：覆盖为海滩 + 保留 mod 原值中的平原
+    'dungeons_arise:tags/worldgen/biome/has_structure/lighthouse_biomes.json': ["#minecraft:is_beach", "minecraft:plains", "#structure_layout:extra_beach"],
+    // 森林矿绳：mod 原标签把丛林/红树林沼泽与森林混在一起，完全覆盖为纯森林
+    'darkerdepths:tags/worldgen/biome/has_structure/rope_mine_forest.json': ["#structure_layout:forest"],
+    // 森林主题结构：mod 原标签引用 minecraft:is_forest（被雨林等模组追加污染），完全覆盖为纯温带森林
+    'dungeons_arise:tags/worldgen/biome/has_structure/mushroom_house_biomes.json': ["#structure_layout:forest"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/mushroom_mines_biomes.json': ["#structure_layout:forest"],
+    'dungeons_arise:tags/worldgen/biome/has_structure/mushroom_village_biomes.json': ["#structure_layout:forest"],
+    'simply_houses:tags/worldgen/biome/has_structure/forest_chapel_biomes.json': ["#structure_layout:forest"],
+    'simply_houses:tags/worldgen/biome/has_structure/forest_fort_biomes.json': ["#structure_layout:forest"],
+    'simply_houses:tags/worldgen/biome/has_structure/forest_house_biomes.json': ["#structure_layout:forest"],
+    'simply_houses:tags/worldgen/biome/has_structure/forest_stonemason_biomes.json': ["#structure_layout:forest"],
+    // 以下结构原标签直接引用 #forge:is_plains / #forge:is_desert / #forge:is_coniferous / #minecraft:is_hill，
+    // 这些 Forge/原版标签分别含 snowy_plains、crimson_tundra、snowy_scrubland、icy_heights 等寒冷群系；
+    // replace:false 无法移除，故改为 replace:true 精确覆盖。
+    // 火焰法师塔：原 hill/forest/plains/swamp。is_hill 含 RU icy_heights（寒冷），改为精确风袭丘陵。
+    'irons_spellbooks:tags/worldgen/biome/has_structure/pyromancer_tower.json': [
+      'minecraft:windswept_hills', 'minecraft:windswept_forest', 'minecraft:windswept_gravelly_hills',
+      'regions_unexplored:towering_cliffs',
+      '#structure_layout:forest', '#structure_layout:extra_forest',
+      '#structure_layout:plains', '#structure_layout:extra_plains',
+      '#forge:is_swamp', '#structure_layout:extra_swamp'
+    ],
+    // 远古露头：原 desert/hot/overworld，is_desert 含 snowy_scrubland（雪原），改为精确沙漠。
+    'terramity:tags/worldgen/biome/has_structure/ancient_outcrop_biomes.json': [
+      '#structure_layout:desert', '#structure_layout:extra_desert',
+      '#forge:is_hot/overworld', 'terramity:scorched_caves'
+    ],
+    // 诡异神龛：原 forest/taiga/mountain/plains。原标签的 is_forest 含 BWG frosted_* 等寒冷森林、
+    // is_plains 含 snowy_plains/crimson_tundra，改为精确森林/针叶林/平原（山地保留原意）。
+    'terramity:tags/worldgen/biome/has_structure/suspicious_shrine_biomes.json': [
+      '#structure_layout:forest', '#structure_layout:extra_forest',
+      '#structure_layout:taiga', '#structure_layout:extra_taiga',
+      '#forge:is_mountain', '#structure_layout:extra_mountain',
+      '#structure_layout:plains', '#structure_layout:extra_plains'
+    ],
+    // 剑祠：原 plains/coniferous/forest/mountain。去除含 snow/crimson 的 is_plains 与含寒冷森林的 is_forest，
+    // 保留针叶林（coniferous 本就是针叶林语义）与山地。
+    'terramity:tags/worldgen/biome/has_structure/sword_shrine_biomes.json': [
+      '#structure_layout:plains', '#structure_layout:extra_plains',
+      '#forge:is_coniferous', '#structure_layout:extra_taiga',
+      '#structure_layout:forest', '#structure_layout:extra_forest',
+      '#forge:is_mountain', '#structure_layout:extra_mountain'
+    ],
+    // 樱花村：mod 原标签只有 minecraft:cherry_grove，此前被扩到全部温带森林（#structure_layout:forest），
+    // 导致 TREK 樱花村在普通森林大量生成。恢复为只允许樱花主题群系。
+    'trek:tags/worldgen/biome/has_structure/village_cherry.json': ["minecraft:cherry_grove", "biomeswevegone:sakura_grove"],
+  }
+
+  // ---- 结构 JSON 直接引用 Forge 群系标签的兜底覆盖 ----
+  // immortalers_relic 在 structure JSON 的 biomes 字段直接写 #forge:is_plains（含 snowy_plains / crimson_tundra），
+  // 没有中间标签可改，只能整体覆盖结构定义，把 biomes 换成精确平原标签。
+  event.add('immortalers_delight:worldgen/structure/immortalers_relic.json', JSON.stringify({
+    type: 'minecraft:jigsaw',
+    biomes: '#structure_layout:plains',
+    step: 'surface_structures',
+    spawn_overrides: {},
+    start_pool: 'immortalers_delight:immortalers_relic/immortalers_relic',
+    size: 6,
+    start_height: { absolute: 0 },
+    terrain_adaptation: 'beard_thin',
+    project_start_to_heightmap: 'WORLD_SURFACE',
+    max_distance_from_center: 80,
+    use_expansion_hack: false
+  }))
+
+  // ---- 冻洋：彻底消除冰面“田字格”积雪 ----
+  // 根因（已用存档真实方块实证）：温度恒 0.0，整片海面由 freeze_top_layer 均匀结冰；
+  // 而 wythers:terrain/local/snowy_ground 是 minecraft:disk（半径 3~8、每区块 30 次），
+  // 它绕过“雪层不能存活于冰面”的限制，在冰面上按圆盘撒雪，圆盘并集与空洞拼成块状/田字格。
+  // 冰面本身不能存活雪层，所以 freeze_top_layer 只结冰、不覆雪，雪全部来自 snowy_ground。
+  // 因此从 step10 移除 snowy_ground、只保留 freeze_top_layer，冰面回归均匀（冰山自带的雪块不受影响）。
+  // 同时保留此前对 temperature_modifier "frozen" 与 crack_ice 的移除。
+  event.add('minecraft:worldgen/biome/frozen_ocean.json', JSON.stringify({
+    carvers: { air: ['minecraft:cave', 'minecraft:cave_extra_underground', 'minecraft:canyon'] },
+    downfall: 0.5,
+    effects: {
+      ambient_sound: 'minecraft:ambient.soul_sand_valley.loop',
+      mood_sound: { block_search_extent: 8, offset: 2.0, sound: 'minecraft:ambient.cave', tick_delay: 6000 },
+      sky_color: 16777215,
+      fog_color: 13224393,
+      water_color: 5334160,
+      water_fog_color: 2171215
+    },
+    features: [
+      ['wythers:terrain/carver/ocean', 'wythers:terrain/extended/ocean_beach_gravel', 'wythers:terrain/local/ocean_rock'],
+      ['minecraft:lake_lava_underground', 'minecraft:lake_lava_surface'],
+      ['minecraft:iceberg_packed', 'minecraft:iceberg_blue', 'minecraft:amethyst_geode'],
+      ['minecraft:monster_room', 'minecraft:monster_room_deep'],
+      ['minecraft:blue_ice'],
+      [],
+      ['minecraft:ore_dirt', 'minecraft:ore_gravel', 'minecraft:ore_granite_upper', 'minecraft:ore_granite_lower', 'minecraft:ore_diorite_upper', 'minecraft:ore_diorite_lower', 'minecraft:ore_andesite_upper', 'minecraft:ore_andesite_lower', 'minecraft:ore_tuff', 'minecraft:ore_coal_upper', 'minecraft:ore_coal_lower', 'minecraft:ore_iron_upper', 'minecraft:ore_iron_middle', 'minecraft:ore_iron_small', 'minecraft:ore_gold', 'minecraft:ore_gold_lower', 'minecraft:ore_redstone', 'minecraft:ore_redstone_lower', 'minecraft:ore_diamond', 'minecraft:ore_diamond_large', 'minecraft:ore_diamond_buried', 'minecraft:ore_lapis', 'minecraft:ore_lapis_buried', 'minecraft:ore_copper', 'minecraft:underwater_magma', 'minecraft:disk_gravel'],
+      [],
+      ['minecraft:spring_water', 'minecraft:spring_lava'],
+      ['minecraft:glow_lichen', 'minecraft:trees_water', 'minecraft:flower_default', 'minecraft:patch_grass_badlands', 'minecraft:brown_mushroom_normal', 'minecraft:red_mushroom_normal', 'minecraft:patch_sugar_cane', 'minecraft:patch_pumpkin'],
+      ['minecraft:freeze_top_layer']
+    ],
+    has_precipitation: true,
+    spawn_costs: {},
+    spawners: {
+      ambient: [{ type: 'minecraft:bat', maxCount: 8, minCount: 8, weight: 10 }],
+      axolotls: [],
+      creature: [{ type: 'minecraft:polar_bear', maxCount: 2, minCount: 1, weight: 1 }],
+      misc: [],
+      monster: [
+        { type: 'minecraft:spider', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:zombie', maxCount: 4, minCount: 4, weight: 95 },
+        { type: 'minecraft:zombie_villager', maxCount: 1, minCount: 1, weight: 5 },
+        { type: 'minecraft:skeleton', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:creeper', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:slime', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:enderman', maxCount: 4, minCount: 1, weight: 10 },
+        { type: 'minecraft:witch', maxCount: 1, minCount: 1, weight: 5 },
+        { type: 'minecraft:drowned', maxCount: 1, minCount: 1, weight: 5 }
+      ],
+      underground_water_creature: [{ type: 'minecraft:glow_squid', maxCount: 6, minCount: 4, weight: 10 }],
+      water_ambient: [{ type: 'minecraft:salmon', maxCount: 5, minCount: 1, weight: 15 }],
+      water_creature: [{ type: 'minecraft:squid', maxCount: 4, minCount: 1, weight: 1 }]
+    },
+    temperature: 0.0
+  }))
+  event.add('minecraft:worldgen/biome/deep_frozen_ocean.json', JSON.stringify({
+    carvers: { air: ['minecraft:cave', 'minecraft:cave_extra_underground', 'minecraft:canyon'] },
+    downfall: 0.5,
+    effects: {
+      additions_sound: { sound: 'minecraft:ambient.soul_sand_valley.additions', tick_chance: 0.05 },
+      ambient_sound: 'minecraft:ambient.underwater.loop',
+      mood_sound: { block_search_extent: 8, offset: 2.0, sound: 'minecraft:ambient.cave', tick_delay: 6000 },
+      sky_color: 16777215,
+      fog_color: 13224393,
+      water_color: 5334160,
+      water_fog_color: 2171215
+    },
+    features: [
+      ['wythers:terrain/local/ocean_rock'],
+      ['minecraft:lake_lava_underground', 'minecraft:lake_lava_surface'],
+      ['minecraft:iceberg_packed', 'minecraft:iceberg_blue', 'minecraft:amethyst_geode'],
+      ['minecraft:monster_room', 'minecraft:monster_room_deep'],
+      ['minecraft:blue_ice'],
+      [],
+      ['minecraft:ore_dirt', 'minecraft:ore_gravel', 'minecraft:ore_granite_upper', 'minecraft:ore_granite_lower', 'minecraft:ore_diorite_upper', 'minecraft:ore_diorite_lower', 'minecraft:ore_andesite_upper', 'minecraft:ore_andesite_lower', 'minecraft:ore_tuff', 'minecraft:ore_coal_upper', 'minecraft:ore_coal_lower', 'minecraft:ore_iron_upper', 'minecraft:ore_iron_middle', 'minecraft:ore_iron_small', 'minecraft:ore_gold', 'minecraft:ore_gold_lower', 'minecraft:ore_redstone', 'minecraft:ore_redstone_lower', 'minecraft:ore_diamond', 'minecraft:ore_diamond_large', 'minecraft:ore_diamond_buried', 'minecraft:ore_lapis', 'minecraft:ore_lapis_buried', 'minecraft:ore_copper', 'minecraft:underwater_magma', 'minecraft:disk_gravel'],
+      [],
+      ['minecraft:spring_water', 'minecraft:spring_lava'],
+      ['minecraft:glow_lichen', 'minecraft:trees_water', 'minecraft:flower_default', 'minecraft:patch_grass_badlands', 'minecraft:brown_mushroom_normal', 'minecraft:red_mushroom_normal', 'minecraft:patch_sugar_cane', 'minecraft:patch_pumpkin'],
+      ['minecraft:freeze_top_layer']
+    ],
+    has_precipitation: true,
+    spawn_costs: {},
+    spawners: {
+      ambient: [{ type: 'minecraft:bat', maxCount: 8, minCount: 8, weight: 10 }],
+      axolotls: [],
+      creature: [{ type: 'minecraft:polar_bear', maxCount: 2, minCount: 1, weight: 1 }],
+      misc: [],
+      monster: [
+        { type: 'minecraft:spider', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:zombie', maxCount: 4, minCount: 4, weight: 95 },
+        { type: 'minecraft:zombie_villager', maxCount: 1, minCount: 1, weight: 5 },
+        { type: 'minecraft:skeleton', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:creeper', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:slime', maxCount: 4, minCount: 4, weight: 100 },
+        { type: 'minecraft:enderman', maxCount: 4, minCount: 1, weight: 10 },
+        { type: 'minecraft:witch', maxCount: 1, minCount: 1, weight: 5 },
+        { type: 'minecraft:drowned', maxCount: 1, minCount: 1, weight: 5 }
+      ],
+      underground_water_creature: [{ type: 'minecraft:glow_squid', maxCount: 6, minCount: 4, weight: 10 }],
+      water_ambient: [{ type: 'minecraft:salmon', maxCount: 5, minCount: 1, weight: 15 }],
+      water_creature: [{ type: 'minecraft:squid', maxCount: 4, minCount: 1, weight: 1 }]
+    },
+    temperature: 0.0
+  }))
+
+  // ---- 精确气候标签：冰原 / 针叶林 / 森林 / 丛林 严格分离 ----
+  const precise = {
+    // 真冰原：雪原、冰刺、雪坡、冻峰、苔原。不含针叶林、海洋、河流、海滩、grove（山坡雪针叶林）
+    // spawn:cold_island 虽然名字带 cold，但 temperature=0.8，是温暖海岛群系，不能算冰原。
+    'icy': [
+      'minecraft:ice_spikes', 'minecraft:snowy_plains', 'minecraft:snowy_slopes',
+      'minecraft:frozen_peaks', 'minecraft:jagged_peaks',
+      'atmospheric:snowy_scrubland',
+      'biomeswevegone:eroded_borealis',
+      'biomeswevegone:howling_peaks', 'biomeswevegone:shattered_glacier',
+      'natures_spirit:sleeted_slopes', 'natures_spirit:snowcapped_red_peaks', 'natures_spirit:tundra',
+      'regions_unexplored:frozen_tundra', 'regions_unexplored:icy_heights'
+    ],
+    // 针叶林：泰加、雪针叶、老树针叶、北方森林、松林。不含雪原/苔原
+    'taiga': [
+      'minecraft:grove', 'minecraft:old_growth_pine_taiga', 'minecraft:old_growth_spruce_taiga',
+      'minecraft:snowy_taiga', 'minecraft:taiga',
+      'biomeswevegone:aspen_boreal', 'biomeswevegone:cika_woods', 'biomeswevegone:coniferous_forest',
+      'biomeswevegone:crimson_tundra',
+      'biomeswevegone:frosted_coniferous_forest', 'biomeswevegone:frosted_taiga', 'biomeswevegone:maple_taiga',
+      'natures_spirit:boreal_taiga', 'natures_spirit:cedar_thicket', 'natures_spirit:coniferous_covert',
+      'natures_spirit:fir_forest', 'natures_spirit:snowy_fir_forest', 'natures_spirit:snowy_redwood_forest',
+      'regions_unexplored:blackwood_taiga', 'regions_unexplored:boreal_taiga', 'regions_unexplored:cold_boreal_taiga',
+      'regions_unexplored:frozen_pine_taiga', 'regions_unexplored:golden_boreal_taiga',
+      'regions_unexplored:pine_slopes', 'regions_unexplored:pine_taiga'
+    ],
+    // 温带森林：不含任何热带雨林/竹林/丛林（rainforest、bamboo_forest 等归 jungle）
+    'forest': [
+      'minecraft:birch_forest', 'minecraft:cherry_grove', 'minecraft:dark_forest',
+      'minecraft:flower_forest', 'minecraft:forest', 'minecraft:old_growth_birch_forest',
+      'minecraft:windswept_forest',
+      'ars_nouveau:archwood_forest',
+      'atmospheric:aspen_parkland', 'atmospheric:grimwoods', 'atmospheric:laurel_forest',
+      'autumnity:maple_forest',
+      'biomeswevegone:black_forest', 'biomeswevegone:canadian_shield', 'biomeswevegone:ebony_woods',
+      'biomeswevegone:enchanted_tangle', 'biomeswevegone:forgotten_forest', 'biomeswevegone:orchard',
+      'biomeswevegone:overgrowth_woodlands', 'biomeswevegone:redwood_thicket', 'biomeswevegone:sakura_grove',
+      'biomeswevegone:skyris_vale', 'biomeswevegone:temperate_grove', 'biomeswevegone:weeping_witch_forest',
+      'biomeswevegone:zelkova_forest',
+      'natures_spirit:aspen_forest', 'natures_spirit:blooming_sugi_forest', 'natures_spirit:maple_woodlands',
+      'natures_spirit:redwood_forest', 'natures_spirit:sugi_forest', 'natures_spirit:windswept_sugi_forest',
+      'natures_spirit:wisteria_forest', 'natures_spirit:wooded_drylands',
+      'regions_unexplored:alpha_grove', 'regions_unexplored:ashen_woodland', 'regions_unexplored:autumnal_maple_forest',
+      'regions_unexplored:deciduous_forest', 'regions_unexplored:magnolia_woodland', 'regions_unexplored:maple_forest',
+      'regions_unexplored:mauve_hills', 'regions_unexplored:orchard', 'regions_unexplored:silver_birch_forest',
+      'regions_unexplored:temperate_grove', 'regions_unexplored:willow_forest',
+      'youkaisfeasts:animal_path'
+    ],
+    // 丛林：热带雨林、竹林、桉树林。不含温带森林
+    'jungle': [
+      'minecraft:bamboo_jungle', 'minecraft:jungle', 'minecraft:sparse_jungle',
+      'atmospheric:kousa_jungle', 'atmospheric:rainforest', 'atmospheric:rainforest_basin',
+      'atmospheric:sparse_rainforest', 'atmospheric:sparse_rainforest_basin',
+      'biomeswevegone:crag_gardens', 'biomeswevegone:fragment_jungle', 'biomeswevegone:jacaranda_jungle',
+      'biomeswevegone:tropical_rainforest',
+      'natures_spirit:bamboo_wetlands', 'natures_spirit:sparse_tropical_woods',
+      'natures_spirit:tropical_basin', 'natures_spirit:tropical_woods',
+      'regions_unexplored:bamboo_forest', 'regions_unexplored:eucalyptus_forest',
+      'regions_unexplored:rainforest', 'regions_unexplored:sparse_rainforest'
+    ],
+    // 温带平原：#forge:is_plains 含 minecraft:snowy_plains，且 BWG 把 crimson_tundra 当平原，
+    // 会让平原主题结构大量涌入寒冷群系；这里改为精确列表（不含任何寒冷/冰雪群系）。
+    'plains': [
+      'minecraft:meadow', 'minecraft:plains', 'minecraft:sunflower_plains',
+      'biomeswevegone:allium_shrubland', 'biomeswevegone:amaranth_grassland',
+      'biomeswevegone:coconino_meadow', 'biomeswevegone:firecracker_chaparral',
+      'biomeswevegone:prairie', 'biomeswevegone:pumpkin_valley', 'biomeswevegone:rose_fields',
+      'biomeswevegone:temperate_grove',
+      'neapolitan:strawberry_fields',
+      'regions_unexplored:barley_fields', 'regions_unexplored:clover_plains',
+      'regions_unexplored:flower_fields', 'regions_unexplored:grassland',
+      'regions_unexplored:poppy_fields', 'regions_unexplored:prairie',
+      'regions_unexplored:pumpkin_fields', 'regions_unexplored:rocky_meadow',
+      'regions_unexplored:shrubland'
+    ],
+    // 沙漠：#forge:is_desert 被 Atmospheric 塞入 snowy_scrubland（雪原），
+    // 会让金字塔等沙漠结构生成在雪地；这里改为精确沙漠/沙丘列表。
+    'desert': [
+      'minecraft:desert',
+      'atmospheric:dunes', 'atmospheric:flourishing_dunes',
+      'atmospheric:petrified_dunes', 'atmospheric:rocky_dunes',
+      'atmospheric:scrubland', 'atmospheric:spiny_thicket',
+      'biomeswevegone:atacama_outback', 'biomeswevegone:mojave_desert',
+      'biomeswevegone:windswept_desert',
+      'regions_unexplored:joshua_desert', 'regions_unexplored:outback',
+      'regions_unexplored:saguaro_desert'
+    ]
+  }
+
+  // ---- 补充类别标签：覆盖未被 Forge / 原版类别标签收录的整合包群系 ----
+  // 结构标签在引用 #forge:is_xxx 的同时也引用 #structure_layout:extra_xxx，
+  // 从而让这些“孤儿群系”也能获得同类结构（密度与同类原版群系相当或略低）。
+  const extra = {
+    'extra_beach': ["minecraft:stony_shore", "spawn:ant_gardens", "spawn:cold_island", "spawn:dodo_island", "spawn:sandy_island", "spawn:tide_pool", "spawn:tropical_island", "spawn:volcanic_island"],
+    // 恶地类模组群系（bandit_village / badlands_tower 等恶地主题结构专用）
+    'extra_badlands': ["biomeswevegone:basalt_barrera", "biomeswevegone:red_rock_valley", "biomeswevegone:rugged_badlands", "biomeswevegone:sierra_badlands"],
+    'extra_cave': ["galosphere:pink_salt_caves", "terramity:scorched_caves"],
+    'extra_desert': ["natures_spirit:arid_highlands", "natures_spirit:blooming_dunes", "natures_spirit:drylands", "natures_spirit:lively_dunes", "natures_spirit:scorched_dunes", "natures_spirit:stratified_desert"],
+    'extra_dry': ["natures_spirit:arid_highlands", "natures_spirit:blooming_dunes", "natures_spirit:chaparral", "natures_spirit:drylands", "natures_spirit:dusty_slopes", "natures_spirit:flowering_shrubland", "natures_spirit:lively_dunes", "natures_spirit:oak_savanna", "natures_spirit:red_peaks", "natures_spirit:scorched_dunes", "natures_spirit:shrubby_highlands", "natures_spirit:shrubland", "natures_spirit:stratified_desert", "natures_spirit:wooded_drylands", "natures_spirit:woody_highlands", "natures_spirit:xeric_plains"],
+    // 森林类：不含稀树草原（oak_savanna 等已归 extra_savanna）
+    'extra_forest': ["minecraft:cherry_grove", "minecraft:windswept_forest", "atmospheric:aspen_parkland", "natures_spirit:wooded_drylands", "youkaisfeasts:animal_path"],
+    'extra_jungle': ["atmospheric:kousa_jungle", "natures_spirit:tropical_woods", "natures_spirit:tropical_basin", "natures_spirit:sparse_tropical_woods"],
+    // 山地类：不含石岸（已归 extra_beach）
+    'extra_mountain': ["minecraft:windswept_hills", "minecraft:windswept_forest", "natures_spirit:alpine_clearings", "natures_spirit:alpine_highlands", "natures_spirit:arid_highlands", "natures_spirit:dusty_slopes", "natures_spirit:red_peaks", "natures_spirit:shrubby_highlands", "natures_spirit:snowcapped_red_peaks", "natures_spirit:white_cliffs", "natures_spirit:woody_highlands", "regions_unexplored:chalk_cliffs", "regions_unexplored:highland_fields", "regions_unexplored:towering_cliffs", "atmospheric:hot_springs"],
+    'extra_ocean': ["jellyfishing:ghostly_graveyard"],
+    // 平原类：不含稀树草原/湿地/高山空地/温泉（各归其位）
+    'extra_plains': ["autumnity:pumpkin_fields", "natures_spirit:carnation_fields", "natures_spirit:golden_wilds", "natures_spirit:heather_fields", "natures_spirit:lavender_fields", "natures_spirit:marigold_meadows", "natures_spirit:prairie", "natures_spirit:flowering_shrubland", "natures_spirit:blooming_highlands", "natures_spirit:xeric_plains", "natures_spirit:shrubland", "youkaisfeasts:animal_path"],
+    'extra_savanna': ["natures_spirit:oak_savanna", "natures_spirit:chaparral", "natures_spirit:arid_savanna", "biomeswevegone:baobab_savanna", "biomeswevegone:araucaria_savanna"],
+    // 雪针叶林（snowy_fir_forest / snowy_redwood_forest）是针叶林，归 #structure_layout:taiga，不放在雪原类
+    'extra_snowy': ["natures_spirit:sleeted_slopes", "natures_spirit:snowcapped_red_peaks", "natures_spirit:tundra"],
+    'extra_swamp': ["natures_spirit:marsh", "natures_spirit:cypress_fields"],
+    'extra_taiga': ["natures_spirit:boreal_taiga", "natures_spirit:cedar_thicket", "natures_spirit:snowy_fir_forest", "natures_spirit:snowy_redwood_forest"],
+    'extra_underground': ["galosphere:pink_salt_caves", "terramity:scorched_caves"],
+    'extra_wet': ["natures_spirit:marsh", "natures_spirit:cypress_fields", "natures_spirit:tropical_basin", "atmospheric:kousa_jungle"],
+  }
+  function writeTag(path, values, replace) {
+    event.add(path, JSON.stringify({
+      replace: replace,
+      values: values.map(function (id) { return { id: id, required: false } })
+    }))
+  }
+  for (var name in precise) {
+    if (!precise.hasOwnProperty(name)) continue
+    writeTag('structure_layout:tags/worldgen/biome/' + name + '.json', precise[name], false)
+  }
+  for (var name in extra) {
+    if (!extra.hasOwnProperty(name)) continue
+    writeTag('structure_layout:tags/worldgen/biome/' + name + '.json', extra[name], false)
+  }
+  for (var path in tags) {
+    if (tags.hasOwnProperty(path)) writeTag(path, tags[path], false)
+  }
+  for (var path in tagsReplace) {
+    if (tagsReplace.hasOwnProperty(path)) writeTag(path, tagsReplace[path], true)
+  }
+})

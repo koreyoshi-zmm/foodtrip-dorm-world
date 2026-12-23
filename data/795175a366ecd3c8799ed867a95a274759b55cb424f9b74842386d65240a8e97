@@ -1,0 +1,33 @@
+{
+  "type": "touhou_little_maid:altar_crafting",
+  "output": {
+    "type": "minecraft:item",
+    "nbt": {
+      "Item": {
+        "id": "touhou_little_maid_spell:wound_rime_blade",
+        "Count": 1
+      }
+    }
+  },
+  "power": 0.45,
+  "ingredients": [
+    {
+      "item": "trailandtales_delight:crimson_crystal_knife"
+    },
+    {
+      "item": "terramity:chthonian_void"
+    },
+    {
+      "item": "minecraft:wither_rose"
+    },
+    {
+      "item": "makit_better:bloody_tear_kernel"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "item": "terramity:accursed_soul"
+    }
+  ]
+}

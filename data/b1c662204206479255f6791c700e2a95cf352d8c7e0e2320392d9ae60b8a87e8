@@ -1,0 +1,182 @@
+{
+	"content": {
+
+		"all_rew_primary_currency": {
+			"type": "item",
+			"content": "royalvariations:royal_bone_meal",
+			"amount": {
+				"min": 4,
+				"max": 32
+			},
+			"unitWorth": 1000,
+			"weightMult": 0.5
+		},
+
+		"all_rew_primary_currency_rare_bargain": {
+			"type": "item",
+			"content": "lightmanscurrency:coin_iron",
+			"amount": {
+				"min": 8,
+				"max": 32
+			},
+			"unitWorth": 60,
+			"weightMult": 0.3
+		},
+
+		"all_rew_decree": {
+			"type": "item",
+			
+			"content": "bountiful:decree",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 800,
+			"weightMult": 0.5
+		},
+
+		"all_rew_spyglass": {
+			"type": "item",
+			"content": "vefc:immortal_medal",
+			"rarity": "EPIC",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000.0
+		},
+
+		"all_rew_totem_undying": {
+			"type": "item",
+			"content": "minecraft:totem_of_undying",
+			"rarity": "UNCOMMON",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 2000
+		},
+
+		"all_rew_arrow": {
+			"type": "item",
+			"content": "lightmanscurrency:coin_gold",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 500
+		},
+
+		"all_rew_glow_ink": {
+			"type": "item",
+			"content": "lightmanscurrency:coin_emerald",
+			"rarity": "RARE",
+			"weightMult": 0.3,
+			"amount": {
+				"min": 1,
+				"max": 8
+			},
+			"unitWorth": 5000
+		},
+
+		"all_rew_prismarine_crystals": {
+			"type": "item",
+			"content": "whimsy_deco:gatcha_capsule",
+			"rarity": "RARE",
+			"weightMult": 0.2,
+			"amount": {
+				"min": 1,
+				"max": 6
+			},
+			"unitWorth": 2000
+		},
+
+		"all_rew_minecart": {
+			"type": "item",
+			"content": "minecraft:netherite_scrap",
+			"rarity": "RARE",
+			"weightMult": 0.15,
+			"amount": {
+				"min": 1,
+				"max": 64
+			},
+			"unitWorth": 1000
+		},
+
+		"all_rew_axolotl_bucket": {
+			"type": "item",
+			"content": "immortalers_delight:enchanted_golden_himekaido",
+			"rarity": "EPIC",
+			"weightMult": 0.15,
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 6000
+		},
+		"metal_obj_universal_attractor": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:universal_attractor",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_cloud_in_a_bottle": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "artifacts:cloud_in_a_bottle",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_dream_totem": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:dream_totem",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_pure_holy_grail": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:pure_holy_grail",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+},
+"metal_obj_sleeping_star_seed": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:sleeping_star_seed",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 5000
+},
+"metal_obj_rare_gold_bracelet": {
+  "type": "item",
+  "rarity": "UNCOMMON",
+  "content": "dream_relics:rare_gold_bracelet",
+  "amount": {
+    "min": 1,
+    "max": 1
+  },
+  "unitWorth": 3000
+}
+
+
+	}
+
+
+}

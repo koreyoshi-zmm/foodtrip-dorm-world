@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "darkerdepths:molten_cavern",
+    "regions_unexplored:scorching_caves"
+  ],
+  "features": [
+    "terramity:profaned_ore",
+    "terramity:profaned_ore"
+  ],
+  "step": "underground_ores"
+}

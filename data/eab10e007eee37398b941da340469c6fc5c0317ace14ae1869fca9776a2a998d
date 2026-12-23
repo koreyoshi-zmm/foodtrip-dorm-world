@@ -1,0 +1,33 @@
+{
+  "type": "touhou_little_maid:altar_crafting",
+  "output": {
+    "type": "minecraft:item",
+    "nbt": {
+      "Item": {
+        "id": "touhou_little_maid_spell:chaos_book",
+        "Count": 1
+      }
+    }
+  },
+  "power": 0.35,
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "terramity:onyx"
+    },
+    {
+      "item": "makit_better:auriferometeorite_ingot"
+    },
+    {
+      "item": "makit_better:auriferometeorite_ingot"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ]
+}

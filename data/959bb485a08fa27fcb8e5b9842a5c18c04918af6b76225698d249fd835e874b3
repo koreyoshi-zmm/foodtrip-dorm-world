@@ -1,0 +1,184 @@
+// 自定义配方（原 mod 自带配方在 remove.js 中按 id 移除）
+// farm_and_charm 炉灶（stove）配方：kubejs/data 的数据包优先级低于 mod jar，无法覆盖，
+// 必须用运行时 custom 注册才生效。
+ServerEvents.recipes(event => {
+    // 烤鸡：意面 + 鸡肉块 + 胡萝卜
+    event.custom({
+        type: 'farm_and_charm:stove',
+        ingredients: [
+            { tag: 'forge:pasta' },
+            { item: 'farmersdelight:chicken_cuts' },
+            { item: 'minecraft:carrot' }
+        ],
+        result: { item: 'farm_and_charm:roasted_chicken', count: 3 },
+        experience: 0.3,
+        requiresLearning: false
+    })
+
+    // 奶油鸡意面：意面 + 鸡肉块 + 任意效果食材
+    event.custom({
+        type: 'farm_and_charm:stove',
+        ingredients: [
+            { tag: 'farm_and_charm:pasta' },
+            { item: 'farmersdelight:chicken_cuts' },
+            { tag: 'candlelight:all_effects' }
+        ],
+        result: { item: 'candlelight:chicken_alfredo', count: 2 },
+        experience: 0.25,
+        requiresLearning: false
+    })
+
+    // 蔬菜鸡：丰收盘 + 鸡肉块 + 白色效果食材
+    event.custom({
+        type: 'farm_and_charm:stove',
+        ingredients: [
+            { item: 'candlelight:harvest_plate' },
+            { item: 'farmersdelight:chicken_cuts' },
+            { tag: 'candlelight:white_effect' }
+        ],
+        result: { item: 'candlelight:chicken_with_vegetables', count: 2 },
+        experience: 0.25,
+        requiresLearning: false
+    })
+
+    // 烤培根三明治：面包 + 生培根 ×2（farmer's delight 没有 bacon 标签，用 forge:raw_bacon）
+    event.custom({
+        type: 'farm_and_charm:stove',
+        ingredients: [
+            { tag: 'bakery:bread' },
+            { tag: 'forge:raw_bacon' },
+            { tag: 'forge:raw_bacon' }
+        ],
+        result: { item: 'bakery:grilled_bacon_sandwich', count: 2 },
+        experience: 0.15,
+        requiresLearning: false
+    })
+
+    // 烤三文鱼三明治：面包 + 三文鱼 + 卷心菜
+    event.custom({
+        type: 'farm_and_charm:stove',
+        ingredients: [
+            { tag: 'bakery:bread' },
+            { item: 'minecraft:salmon' },
+            { tag: 'farm_and_charm:cabbage' }
+        ],
+        result: { item: 'bakery:grilled_salmon_sandwich', count: 2 },
+        experience: 0.2,
+        requiresLearning: false
+    })
+
+    
+    event.custom({
+        type: 'toward_deeper_abyss:fermenting',
+        ingredients: [
+            { tag: 'undergarden:mushrooms', count: 3 },
+            { item: 'composite_material:primitive_tenacity', count: 2 },
+            { item: 'immortalers_delight:enchanted_golden_himekaido', count: 2 },
+            { item: 'vefc:immortal_crystal', count: 1 }
+        ],
+        catalyst: { item: 'delighto_flight:stardrop' },
+        results: [
+            { item: 'composite_material:primitive_nostrum', count: 3, weight: 1 }
+        ],
+        time: 180,
+        fluid: '',
+        fluid_amount: 0
+    })
+
+    event.custom({
+        "type": "toward_deeper_abyss:fermenting",
+        "ingredients": [
+            { "item": "irons_spellbooks:rare_ink", "count": 1 },
+            { "item": "irons_spellbooks:rare_ink", "count": 1 },
+            { "item": "irons_spellbooks:rare_ink", "count": 1 },
+            { "item": "irons_spellbooks:rare_ink", "count": 1 },
+            { "tag": "vefc:advanced_crops", "count": 1 },
+        ],
+        "catalyst": { "item": "minecraft:gold_ingot" },
+        "results": [
+            { "item": "irons_spellbooks:epic_ink", "count": 4, "weight": 1 }
+        ],
+        "time": 120,
+        fluid: '',
+        fluid_amount: 0
+    })
+    event.custom({
+        "type": "toward_deeper_abyss:fermenting",
+        "ingredients": [
+            { "item": "irons_spellbooks:epic_ink", "count": 1 },
+            { "item": "irons_spellbooks:epic_ink", "count": 1 },
+            { "item": "irons_spellbooks:epic_ink", "count": 1 },
+            { "item": "irons_spellbooks:epic_ink", "count": 1 },
+            { "tag": "vefc:ancient_crops", "count": 1 },
+        ],
+        "catalyst": { "item": "minecraft:amethyst_shard" },
+        "results": [
+            { "item": "irons_spellbooks:legendary_ink", "count": 4, "weight": 1 }
+        ],
+        "time": 180,
+        fluid: '',
+        fluid_amount: 0
+    })
+    event.custom({
+        "type": "toward_deeper_abyss:fermenting",
+        "ingredients": [
+            { "item": "irons_spellbooks:legendary_ink", "count": 1 },
+            { "item": "irons_spellbooks:legendary_ink", "count": 1 },
+            { "item": "irons_spellbooks:legendary_ink", "count": 1 },
+            { "item": "irons_spellbooks:legendary_ink", "count": 1 },
+            { "tag": "vefc:vip_crops", "count": 1 },
+        ],
+        "catalyst": { "item": "minecraft:netherite_scrap" },
+        "results": [
+            { "item": "forbidden_tiers:mythic_ink", "count": 4, "weight": 1 }
+        ],
+        "time": 240,
+        fluid: '',
+        fluid_amount: 0
+    })
+    event.custom({
+        "type": "toward_deeper_abyss:fermenting",
+        "ingredients": [
+            { "item": "twilightdelight:witchcraft_bone_meal", "count": 1 },
+            { "item": "twilightforest:steeleaf_ingot", "count": 1 },
+            { "item": "twilightforest:fiery_blood", "count": 1 },
+            { "item": "minecraft:glow_ink_sac", "count": 1 },
+        ],
+        "catalyst": { "item": "enigmaticlegacy:etherium_ore" },
+        "results": [
+            { "item": "forbidden_tiers:ancient_ink", "count": 4, "weight": 1 }
+        ],
+        "time": 240,
+        fluid: '',
+        fluid_amount: 0
+    })
+    event.custom({
+        "type": "youkaisfeasts:simple_fermentation",
+        "ingredients": [
+            {
+                "tag": "ars_nouveau:shady_wizard_fruits"
+            },
+            {
+                "tag": "ars_nouveau:shady_wizard_fruits"
+            },
+            {
+                "tag": "ars_nouveau:shady_wizard_fruits"
+            },
+            {
+                "tag": "ars_nouveau:shady_wizard_fruits"
+            }
+        ],
+        "inputFluid": {
+            "amount": 1000,
+            "fluid": "minecraft:water"
+        },
+        "outputFluid": {
+            "amount": 2000,
+            "fluid": "rs_integration:experience"
+        },
+        "results": [],
+        "defaultContainer": { "item": "minecraft:glass_bottle" },
+        "defaultBottle": { "item": "minecraft:experience_bottle" },
+        "time": 2400
+    })
+})

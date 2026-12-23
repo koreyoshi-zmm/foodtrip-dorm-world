@@ -1,0 +1,1378 @@
+{
+	autofocus_id: "6F8AAF4073082795"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "68ACA6BD7492F66A"
+	group: "35073D240BEA65B2"
+	icon: "minecraft:wither_skeleton_skull"
+	id: "68ACA6BD7492F66A"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"    初次造访下界，这里有着光怪陆离的景色，一望无际的岩浆海，热情洋溢的怪物，当然，还有更多的机遇和奖励！"
+				"    刚刚来到这里，你应该给你的地狱门设置标记点，并挖掘一些石英和萤石，这是在主世界难以见到的重要材料。"
+			]
+			id: "2C78A9311D47D326"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4EDC554719870A1A"
+					table_id: 8281940834631337170L
+					type: "random"
+				}
+				{
+					id: "6C27F91880663809"
+					item: "quark:diamond_heart"
+					type: "item"
+				}
+				{
+					id: "3395AB24E42711BB"
+					item: "terra_curio:compass"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				icon: "minecraft:wither_skeleton_skull"
+				id: "5A67391C44A3A4F7"
+				title: "造访下界"
+				type: "dimension"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			description: ["    浇在玫瑰丛上会发生什么？"]
+			id: "402D2B7443D58FEF"
+			rewards: [{
+				id: "7C22E676F2CFA9BA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "490E11C2AAC898A5"
+				item: "makit_better:unknown_solution"
+				type: "item"
+			}]
+			title: "奇怪的液体"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["402D2B7443D58FEF"]
+			id: "786BBAF4064BFB54"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "32088A59BB215121"
+					table_id: 6490794429142742517L
+					type: "choice"
+				}
+				{
+					count: 8
+					id: "07FF39FBAA29BB98"
+					item: "minecraft:rose_bush"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "2FAC5FA2A005E85C"
+				item: "makit_better:rose_core"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			id: "530C27060EAAB9FE"
+			rewards: [
+				{
+					id: "7AEEDE760D36D494"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3060A1D07BCF3841"
+					item: "smc:fridge"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "4A8B54C66B64829A"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			id: "112F02D05DAACB35"
+			rewards: [
+				{
+					id: "4D7E15D5FEA750AD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "12CA2607E80D8981"
+					item: "cookingforblockheads:oven"
+					type: "item"
+				}
+				{
+					id: "25AC3741C7CE6D57"
+					item: "casualness_delight:deep_frying_pan"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "7D2F7B0FFE6956F3"
+				item: "minecraft:magma_cream"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"35E2B1128F7A91B9"
+				"33F3179B0A39F155"
+			]
+			description: ["    被遗忘在下界遗迹某个角落。"]
+			id: "6F8AAF4073082795"
+			rewards: [
+				{
+					count: 7
+					id: "04007E77BF86C309"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "66BD3F8DF2793641"
+					item: "minecraft:netherrack"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "7DBB3858A46A7A10"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				type: "item"
+			}]
+			title: "升级的开始"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			id: "686E55B3C0D32A96"
+			rewards: [{
+				id: "051B3987D861199F"
+				item: "terra_curio:tabi"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [
+				{
+					id: "3381C917331D00F0"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "1C15E9FC99F106F9"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "0AC2A4D2A610623E"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "深藏不露   二"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7477BB87496F35A9"
+				"5659E381D09C7D05"
+				"786BBAF4064BFB54"
+				"2930BFB1995618B8"
+				"6EE33843D9F335AE"
+				"7CB2D3B196CEFC6C"
+				"1D8A7860D8346774"
+				"71FC6D810E17363A"
+				"2652B58BE13E5934"
+				"17C33FF1EA93B160"
+			]
+			hide_dependency_lines: true
+			id: "569704CFF2844CF6"
+			progression_mode: "linear"
+			rewards: [{
+				id: "7552D6790C670F35"
+				item: "terramity:hellspec_alloy_block"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "完成此章节"
+			tasks: [{
+				id: "522C21672BDCA897"
+				title: "下界基础收集完成"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5A67391C44A3A4F7"
+				"5E9E4C753A5D26B8"
+			]
+			id: "7477BB87496F35A9"
+			rewards: [
+				{
+					id: "1516B88D4B55B49A"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_fire_resistance"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E02A609FBC7F12B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "4019110941F1A05F"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "炼药的开始"
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			description: ["    在下界熔岩海中，有这一些发光的黑曜石柱，往往异同寻常的东西充满这危险，发光点好像有什么东西？"]
+			icon: "minecraft:glowstone"
+			id: "5E9E4C753A5D26B8"
+			rewards: [{
+				id: "2C057EB3696F9235"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "5B5958444489335B"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "耀眼方块"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["686E55B3C0D32A96"]
+			id: "5659E381D09C7D05"
+			rewards: [
+				{
+					id: "037CF406FE0AB01B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "503A5B94C0761693"
+					item: "enigmaticlegacy:enchantment_transposer"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "48FF81953E8A5998"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下界“最强”"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			description: [
+				"     血光蔽日，那是一片阴惨惨的血色修罗世界。全部都沾染着猩红的血水，枯骨山高耸而立，滚滚而流的血河在遗迹、堡垒、灵魂山下呼啸而过……"
+				""
+				""
+				"&c注：找不到群系可以点任务右下角第二页可以看见搜索条件"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "257B2A98553A3AB0"
+			rewards: [
+				{
+					count: 5
+					id: "4497CD90D3B03C2E"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_fire_resistance"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79885DD73E988528"
+					item: "makit_better:unholy_ribbon"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				id: "5A10911F393C50B9"
+				title: "下界群系"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			description: ["     好像很缺水的样子，带回家看看吧！！"]
+			id: "40C08607EE279360"
+			rewards: [
+				{
+					count: 16
+					id: "5C19B433CC561F21"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "77FEC4D7351D353B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "pentagon"
+			subtitle: "┭┮﹏┭┮"
+			tasks: [{
+				icon: "happyghastmod:ghastling_incubator"
+				id: "53431E5620689A20"
+				observe_type: 0
+				timer: 20L
+				title: "干枯的恶魂"
+				to_observe: "happyghastmod:ghastling_incubator"
+				type: "observation"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    主要由下界岩组成。分布着大面积的熔岩海和少量的荧石堆，以及远古残骸、下界石英矿石、下界金矿石和黑石团簇。熔岩海沿岸还分布着一些沙砾、灵魂沙和岩浆块。"
+				"{@pagebreak}"
+				"搜索：下界荒地"
+			]
+			id: "0D6A8BACDB9B876D"
+			rewards: [{
+				id: "20F6F7ACB8D661A2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "minecraft:nether_wastes"
+				icon: "minecraft:netherrack"
+				id: "053EF9BF895EE1EF"
+				title: "下界荒地"
+				type: "biome"
+			}]
+			title: "初见下界"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"     灵魂沙峡谷笼罩着幽静的气氛。贫瘠的灵魂土上偶尔可见几株孤独生存着的绯红菌索，此外就没什么植物了。然而，以前这里肯定有丰富的生态系统——巨大的化石散布在生物群系中，它们一定来自曾经游荡于这片土地的巨大生物…………无论是什么庞然野兽留下了那些骨架，它们早已不复存在，如今取而代之的是骷髅、恶魂和少见的炽足兽。有趣的是，你还能发现旅游的末影人，这表明它们可能在寻找什么东西……"
+				"{@pagebreak}"
+				"搜索：灵魂沙峡谷"
+			]
+			id: "6432FEE00C849AB3"
+			rewards: [{
+				id: "4784FF695064619F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "minecraft:soul_sand_valley"
+				icon: "minecraft:soul_sand"
+				id: "432193A1431853DC"
+				title: "灵魂禁区"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"     森林以一种你可能不习惯的方式展现出下界生机勃勃的一面：这里的地面是有机的菌岩，四处点缀着下界疣块、菌光体和垂泪藤。"
+				"{@pagebreak}"
+				"搜索：绯红森林"
+			]
+			id: "054F3CCF7C8E01E4"
+			rewards: [{
+				id: "344E696C784B9203"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "minecraft:crimson_forest"
+				icon: "minecraft:crimson_roots"
+				id: "39CD93EF1202D400"
+				title: "炼狱树林"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"     森林是一个值得四处游荡的奇怪地方，乍一看可以把它描述为蛮荒的下界生物群系中一片宁静的绿洲。但外表是会骗人的。"
+				"{@pagebreak}"
+				"搜索：诡异森林"
+			]
+			id: "2158E6D497BE6B31"
+			rewards: [{
+				id: "075897F8B092976D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "minecraft:warped_forest"
+				icon: "minecraft:warped_roots"
+				id: "086842C8E48695EF"
+				title: "“绿洲”"
+				type: "biome"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    在三角洲游荡并不容易——锯齿状的景观和隐蔽的熔岩坑对粗心的旅客来说可能很危险。但由于这里是火山的起源，细心的矿工会在此找到大量的矿石。"
+				"{@pagebreak}"
+				"搜索：玄武岩三角洲"
+			]
+			id: "33CB7A74C77E52B9"
+			rewards: [{
+				id: "5D59665B570CDCB7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "minecraft:basalt_deltas"
+				icon: "minecraft:smooth_basalt"
+				id: "6D65EB91400C73B2"
+				title: "三角洲"
+				type: "biome"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    看似已经死亡的植被，充满这你不适的气息，被熔岩流动后留下一片死寂般的大地，无尽灼烧后的灰烬在空气中缭绕。"
+				"{@pagebreak}"
+				"搜索：infernal_holt"
+			]
+			icon: "regions_unexplored:brimsprout"
+			id: "15E4A08E37F0656C"
+			rewards: [{
+				id: "1C1ECCED32ADF11F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "regions_unexplored:infernal_holt"
+				icon: "regions_unexplored:brimsprout"
+				id: "37F25CA651C98045"
+				title: "炼狱之地"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    一片剧毒蘑菇林，闪烁着诡异的光芒，似乎随时可以夺走你的生命。"
+				"{@pagebreak}"
+				"搜索：mycotoxic_undergrowth"
+			]
+			id: "43374142C2E59926"
+			rewards: [{
+				id: "78BE22BD5824E78E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "regions_unexplored:mycotoxic_undergrowth"
+				icon: "regions_unexplored:mycotoxic_grass"
+				id: "33F59F8BB0BA9BF1"
+				title: "蕈毒灌丛带"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    下界最吸引人的群系，在这片不毛之地尽情绽放着盎然的生命之光，奇异美丽的光芒引人浮想联翩，似乎只应存在于梦境深处。"
+				"{@pagebreak}"
+				"搜索：glistering_meadow"
+			]
+			id: "1FBF327902F4D731"
+			rewards: [{
+				id: "62F6B5B34EACC3A2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "regions_unexplored:glistering_meadow"
+				icon: "regions_unexplored:glistering_sprout"
+				id: "280710517A29A398"
+				title: "闪熠草甸"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"     别被它的名字所欺骗，实则是一片蓝色地带，地面铺满了一层层的蓝色钴苔藓，密密麻麻，周边有用之不尽的黑曜石，好像已经完全被蓝色地带所侵染，当你饥饿的时候抬头会看见一些可直接食用的灯果，好像可以做不错的料理。"
+				"{@pagebreak}"
+				"搜索：blackstone_basin"
+			]
+			id: "06DA7A74E22B3478"
+			rewards: [{
+				id: "394C4AACFA6A0EF3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "regions_unexplored:blackstone_basin"
+				icon: "regions_unexplored:cobalt_roots"
+				id: "2636E209CA3D24FF"
+				title: "黑石盆地"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    一片猩红山脉，由猪灵的血液染红。"
+				"{@pagebreak}"
+				"搜索：redstone_abyss"
+			]
+			id: "1BA241C88894EB0E"
+			rewards: [{
+				id: "6F9B74A47E6945AF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "regions_unexplored:redstone_abyss"
+				icon: "regions_unexplored:redstone_bulb"
+				id: "53F58ED835A4A684"
+				title: "红石深渊"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			id: "35E2B1128F7A91B9"
+			rewards: [
+				{
+					count: 3
+					id: "1B061ED5CDBFA9DB"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					id: "301687837985F0E2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "irontier"
+			subtitle: "抵达猪灵堡垒"
+			tasks: [{
+				icon: "minecraft:nether_gold_ore"
+				id: "1FCE6A44F8700621"
+				structure: "minecraft:bastion_remnant"
+				title: "远古堡垒"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			id: "33F3179B0A39F155"
+			rewards: [
+				{
+					count: 2
+					id: "072B01A2A0B85AF2"
+					item: "ltc2:wither_latiao"
+					type: "item"
+				}
+				{
+					id: "26C9195BDCF87268"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				icon: "minecraft:nether_brick_fence"
+				id: "0C7195ED8B18184D"
+				structure: "minecraft:fortress"
+				title: "下界要塞"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["40C08607EE279360"]
+			description: [
+				"     好像对雪球有这不一样的钟爱，可搭载多人。"
+				"    按C下降，空格键爬升。"
+			]
+			id: "6C710E0E2607DC29"
+			rewards: [
+				{
+					id: "0545F207F509D0DF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1515B112CF2F2DFB"
+					item: "happyghastmod:light_blue_harness"
+					type: "item"
+				}
+				{
+					id: "4A6ACEBA607D78A6"
+					item: "happyghastmod:music_disc_tears"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:ghast_spawn_egg"
+				id: "7AF32E43CD2B7A81"
+				observe_type: 5
+				timer: 50L
+				title: "观察乐魂"
+				to_observe: "happyghastmod:happy_ghast"
+				type: "observation"
+			}]
+			title: "穿越而来"
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["257B2A98553A3AB0"]
+			description: [
+				"    凝结大量由黑冰、黑冰薄冰、黑冰冰锥构成的巨型冰刺."
+				"{@pagebreak}"
+				"特殊群系无搜索条件，运气也是一种实力"
+			]
+			id: "5BD4D1AB8CE75B17"
+			rewards: [{
+				id: "68217F22F58D2555"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "irontier"
+			tasks: [{
+				biome: "netherexp:black_ice_glaciers"
+				icon: "netherexp:black_ice"
+				id: "2A209E412724E38C"
+				title: "黑冰川"
+				type: "biome"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0D6A8BACDB9B876D"
+				"6432FEE00C849AB3"
+				"33CB7A74C77E52B9"
+				"2158E6D497BE6B31"
+				"054F3CCF7C8E01E4"
+				"15E4A08E37F0656C"
+				"43374142C2E59926"
+				"1FBF327902F4D731"
+				"06DA7A74E22B3478"
+				"1BA241C88894EB0E"
+				"5BD4D1AB8CE75B17"
+			]
+			description: [
+				"    在古老的传说中，来自Fabric宇宙的邪恶群系撕裂了维度壁垒。它们通过\"信雅互联\"的禁忌mod入侵下界，将这片土地化作腐化炼狱。"
+				""
+				"    曾经荒芜的下界铺满森白骨礁，蘑菇草生长在地表，其中还有岩浆坑。扭曲的骨钟乳石从天花板垂落，与发光的\"流光\"真菌共同照亮这片死域。被污染的蘑菇森林蔓延着紫色菌丝，而\"下界死亡丛林\"中，宝红树的枝干里流淌着毒浆，石柱竹的尖刺上挂着腐肉。"
+				""
+				"    最致命的是那些看似柔弱的植被——下界丛林草的孢子会腐蚀护甲，水母菇的毒雾能让铁傀儡瞬间锈蚀。连经验丰富的冒险者踏入此地，都会被臭蛋花的毒息逼得寸步难行。"
+				"    可这些都已成为了一段尘封的过去。"
+				""
+				"                                                                                                                                                   -----------致已删除的《更好的下界》  "
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "2930BFB1995618B8"
+			rewards: [{
+				id: "753548051EBC00B1"
+				item: "minecraft:netherite_block"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "554708E0D6AA6BA7"
+				title: "下界群系全探索"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"     规模极小，由各种变种下界岩堆积而成，非常杂乱而不起眼，寻找困难，沙子里好像有怪物们留下的什么东西，看起来很可疑，用刷子扫开看看？"
+				"{@pagebreak}"
+				"&cPS:比较难找，没有任何搜索条件，实在找不到可用这条指令"
+				"/locate structure netherexp:devils_bluff"
+			]
+			id: "4AF8E2CF70FAFBB8"
+			rewards: [{
+				count: 5
+				id: "7151E3A874679608"
+				item: "netherexp:wraithing_flesh"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "netherexp:netherrack_tiles"
+				id: "159EC4A48675E62A"
+				structure: "netherexp:devils_bluff"
+				title: "荒地小遗迹"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"      这好像并不是什么小小的遗迹，更像是一座诡异的“菜园”。"
+				"{@pagebreak}"
+				"脑心菜：只能在荒地小遗迹（ Devil's Bluff ）结构中找到的作物种子"
+				"    只能右键种植在骷髅头颅里，种植后，将其破坏会返还骷髅头颅或脑心菜种子。"
+				"    脑心菜作物会随时间推移成长，完全成熟时，玩家可直接右键收获。"
+				"    收获后必定掉落 5 片脑心菜，极低概率掉落 1 颗脑心菜种子。"
+			]
+			icon: "dungeonsdelight:ossobuco_block"
+			id: "36934CD08C3B9570"
+			rewards: [{
+				id: "1FEFA51F05439E03"
+				item: "netherexp:cerebrage_seeds"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6870745068031C6A"
+				item: "minecraft:skeleton_skull"
+				type: "item"
+			}]
+			title: "头好痒，要长脑子了"
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			description: [
+				"    这些可悲的生物抛弃了生前的弓箭，转化名为容器的亡灵生物。"
+				"{@pagebreak}"
+				"PS：没有搜索条件，这个是自然生成巨大骨骸，在下界时不时就会看见"
+			]
+			id: "1A4F7665C5C3B09C"
+			rewards: [
+				{
+					id: "3195CC3A972EBEE5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
+					id: "5F1FF9D3690161E5"
+					item: "netherexp:wraithing_flesh"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				icon: "netherexp:shotgun_core"
+				id: "1FA6194F1BDAD294"
+				structure: "netherexp:mega_fossil_campsite"
+				title: "造访化石营地"
+				type: "structure"
+			}]
+			title: "巨型化石营地"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A4F7665C5C3B09C"]
+			description: ["    用刷子试试？"]
+			id: "1D8A7860D8346774"
+			rewards: [{
+				count: 4
+				id: "1DDABFA5F511B071"
+				item: "netherexp:stridite"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				icon: "netherexp:suspicious_soul_sand"
+				id: "5945B0ACC0BF625F"
+				observe_type: 0
+				timer: 50L
+				title: "可疑的灵魂沙"
+				to_observe: "netherexp:suspicious_soul_sand"
+				type: "observation"
+			}]
+			title: "可疑的灵魂沙"
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A4F7665C5C3B09C"]
+			description: [
+				"     下界幻鬼，史前遗留下的最后直属关系的亡灵，被幻鬼击杀的生物会变成幻鬼的躯壳，转化为新的亡灵生物，幻鬼死亡后，遗留下的亡灵气息无法完全消散，形成小鬼火，小鬼火会寻找周围史前灵魂沙遗留下的东西，藏入其中并将其转化为灵浸灵魂沙。"
+				"     用刷子多刷几下？"
+			]
+			id: "04030DC3C2C1F6D0"
+			rewards: [
+				{
+					id: "4C6047CD861F6F99"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3B0443D9B06FA8CD"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				icon: "netherexp:ecto_soul_sand"
+				id: "0DCF8B92686A175F"
+				observe_type: 0
+				timer: 50L
+				title: "灵浸灵魂沙"
+				to_observe: "netherexp:ecto_soul_sand"
+				type: "observation"
+			}]
+			title: "谁的家？"
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["04030DC3C2C1F6D0"]
+			description: [
+				"    用刷子刷灵浸灵魂沙可刷出小鬼火，可用玻璃瓶装起来（击杀名为容器和幻鬼的怪物也会产生小鬼火）"
+				"    它似乎很害怕下雨，被命名的小鬼火，将失去钻藏灵魂沙的能力。"
+			]
+			id: "7CB2D3B196CEFC6C"
+			rewards: [{
+				id: "7DAFD2ED33793A09"
+				item: "netherexp:music_disc_buckshot_wonderland"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "12EFE8D56D6BCADB"
+				item: "netherexp:wisp_bottle"
+				type: "item"
+			}]
+			title: "带回家"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				" &5   小教堂&r中的奇怪指南针，一旦触碰到缠魂肉（由名为容器的怪物掉落，多见于灵魂沙峡谷）会产生奇怪的反应，将其放入其中，一股强烈而神秘的亡魂气息吸引着这定位指针，嗒——嗒——，仿佛在指引我前往所谓的&5圣所&r一探究竟..."
+				""
+				"主手持圣所定位指针，副手持魂缠肉，右键即可激活指针，在一定时间内指向最近的&5圣所&r"
+			]
+			id: "439D852364BACF8E"
+			rewards: [{
+				count: 10
+				id: "2E2A70BF57C64743"
+				item: "netherexp:wraithing_flesh"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5A1712DBA5228A60"
+					item: "netherexp:sanctum_compass"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "5CB958ED5BFC3B29"
+					item: "netherexp:wraithing_flesh"
+					type: "item"
+				}
+			]
+			title: "小教堂"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17C33FF1EA93B160"]
+			id: "36BE6422A2AB7802"
+			rewards: [{
+				count: 128
+				id: "08674356400E23C4"
+				item: "netherexp:wraithing_flesh"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "以魂缠肉为弹药"
+			tasks: [{
+				id: "05E691D09B819142"
+				item: {
+					Count: 1
+					id: "netherexp:shotgun_fist"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "武装天使"
+			x: 13.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["36BE6422A2AB7802"]
+			description: ["     可以同时在主副手装备一把霰弹手炮或者一把泵能霰弹炮，双持射击。"]
+			id: "71FC6D810E17363A"
+			rewards: [{
+				id: "3377B8FB19D92061"
+				item: "terramity:conductite"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "以魂缠肉为弹药"
+			tasks: [{
+				id: "4BE22508F7D0C0FD"
+				item: {
+					Count: 1
+					id: "netherexp:pump_charge_shotgun"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "武装天使plus"
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6C710E0E2607DC29"]
+			id: "6EE33843D9F335AE"
+			optional: true
+			rewards: [
+				{
+					id: "4873572EA8DF97B6"
+					item: {
+						Count: 1
+						id: "netmusic:music_cd"
+						tag: {
+							NetMusicSongInfo: {
+								artists: ["Jack Black"]
+								name: "Steve's Lava Chicken"
+								read_only: 0b
+								time: 34
+								url: "https://music.163.com/song/media/outer/url?id=2688132661.mp3"
+								vip: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0AF640E4A2BCB848"
+					item: "kaleidoscope_nether:lava_roasted_chicken"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D534BD33AD016CA"
+				title: "I am Steve"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["439D852364BACF8E"]
+			description: [
+				"      规模庞大，贯穿和横跨大半灵魂沙峡谷乃至多个下界群系。"
+				"      其内部主要子结构为多座“高塔”和一座“中心教堂”，地表连通各处的通道上会生成大量假死的残躯。"
+				"     高塔分为多层，除了放有少量补给的最底层外，每层都会生成一块狡诈蜡烛，供点燃挑战，越靠上层的狡诈蜡烛，带来的挑战也会越难。"
+				"     中心教堂上层生成的灵质喷泉前会固定生成一块幽匿碾磨体，其中心有一个灵质喷泉。"
+				" &c    PS：内部地下好像有着隐藏地牢"
+			]
+			id: "5BFFFFEC5D87DF49"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C7C4F2E591E577A"
+				table_id: 2107285713759116670L
+				type: "random"
+			}]
+			shape: "irontier"
+			tasks: [{
+				icon: "netherexp:soul_slate_tiles"
+				id: "06ECBB63D8EC627C"
+				structure: "netherexp:sanctum"
+				title: "前往圣所"
+				type: "structure"
+			}]
+			title: "“圣所”"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C59DDC0BD209B13"]
+			description: [
+				"名为“封存”的雕像位于圣所圆柱形塔的地下"
+				"幻鬼在靠近部分变种的石像鬼雕像后会直接转化为特定生物。"
+				""
+				" &c    PS：石像鬼雕像有很多种类，如“封存”、“食尸”。"
+				" &2   僵化=容器"
+				"&2    步阶=灵阶怪"
+				" &2   食尸=丧魂人"
+				" &2   践踏=重踏兽"
+			]
+			id: "733516E1690D8C72"
+			rewards: [{
+				id: "47AC6AB3584D8C80"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				icon: "netherexp:ossified_gargoyle_statue"
+				id: "6F78827577EB273C"
+				observe_type: 0
+				timer: 50L
+				title: "观察石像鬼雕像“封存”"
+				to_observe: "netherexp:sealed_gargoyle_statue"
+				type: "observation"
+			}]
+			title: "奇怪的雕像"
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0C59DDC0BD209B13"]
+			description: [
+				"     最后一盏蜡烛熄灭。你喘息着，剑尖垂落，血珠渗入焦土。"
+				"     用蜡烛留下的火焰，开启了封存已久的宝藏——指尖触碰到它们的瞬间，疲惫如潮退去。"
+				""
+				"（霰弹炮核心开出几率很低，如果不相信自己的运气的话建议从右侧保底任务兑换）"
+			]
+			id: "17C33FF1EA93B160"
+			rewards: [
+				{
+					id: "631B2ECB4575A77B"
+					item: "enigmaticlegacy:astral_fruit"
+					type: "item"
+				}
+				{
+					id: "01C285C8081094B6"
+					item: "enigmaticaddons:scorched_charm"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [
+				{
+					icon: "netherexp:brazier_chest"
+					id: "12A822CE26182FFC"
+					observe_type: 0
+					timer: 50L
+					title: "战利品"
+					to_observe: "netherexp:brazier_chest"
+					type: "observation"
+				}
+				{
+					id: "561D92AF6C553CD8"
+					item: "netherexp:shotgun_core"
+					optional_task: true
+					title: "找到霰弹炮核心"
+					type: "item"
+				}
+			]
+			title: "结束了吗？"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BFFFFEC5D87DF49"]
+			description: [
+				"     尽管长相渗人，但残躯对人完全被动，在你必要时可用打火石将其复活，一起应对狡诈蜡烛带来的挑战。"
+				" &c    PS:将狡诈烛焰右键给予至一个已复活的残躯或许有意想不到的效果"
+			]
+			id: "21322588A5C3260A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70F1F0813FD52360"
+				table_id: 8281940834631337170L
+				type: "random"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				icon: "netherexp:ancient_skeleton_skull_candle"
+				id: "73777E4241198BDB"
+				observe_type: 5
+				timer: 50L
+				title: "残躯"
+				to_observe: "netherexp:carcass"
+				type: "observation"
+			}]
+			title: "是敌是友   二"
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21322588A5C3260A"]
+			description: [
+				"     高塔中央，一支巨烛静立未燃。烛身蜡油凝结如血晶。唯有触及神域之力者，方能点燃这永恒之火——而那火焰本身，或许就是某种不可名状的存在。"
+				""
+				"      用打火石右键狡诈蜡烛以开启试炼，保护蜡烛不被怪物摧毁，即可获得一个狡诈烛焰 "
+			]
+			id: "0C59DDC0BD209B13"
+			rewards: [
+				{
+					count: 3
+					id: "4B6E25F392F672C9"
+					item: "netherexp:treacherous_flame"
+					type: "item"
+				}
+				{
+					id: "5F576E26A01BC35F"
+					item: "obscure_api:astral_dust"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [
+				{
+					icon: "netherexp:treacherous_candle"
+					id: "6CDB244F7B81A23D"
+					observe_type: 0
+					timer: 50L
+					title: "狡诈蜡烛"
+					to_observe: "netherexp:treacherous_candle"
+					type: "observation"
+				}
+				{
+					id: "4652FC88E5E8D3D0"
+					item: "netherexp:treacherous_flame"
+					title: "获得狡诈烛焰"
+					type: "item"
+				}
+			]
+			title: "烛火"
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C59DDC0BD209B13"]
+			description: ["    来自圣所中心教堂的神秘方块,消耗掉获得的烛焰，可以转化为“战斗力”。"]
+			id: "2652B58BE13E5934"
+			rewards: [
+				{
+					id: "7DBED3782C697FC8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "1AEE3E94AC85865B"
+					item: "dungeonsdelight:sculk_polyp"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				icon: "netherexp:sculk_grinder"
+				id: "66D89F934B0CB548"
+				observe_type: 0
+				timer: 50L
+				title: "幽匿碾磨体"
+				to_observe: "netherexp:sculk_grinder"
+				type: "observation"
+			}]
+			title: "叮..  叮...  叮."
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17C33FF1EA93B160"]
+			description: [
+				"    位于圣所中央教堂的地下，在中央教堂一个大型雕像背后可以找到往下的楼梯，一路向下到达底部，抬头可见诡异疣"
+				"    诡异疣的种植方式与下界疣相反，它需要被种在灵魂沙下侧，朝下生长"
+			]
+			id: "7774ACC8E0398CF4"
+			rewards: [{
+				count: 10
+				id: "017E15FE1E3B30AF"
+				item: "netherexp:warped_wart"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "“反”了你了"
+			tasks: [{
+				id: "1180E41090AAF8E7"
+				item: "netherexp:warped_wart"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["17C33FF1EA93B160"]
+			id: "23F571EBF41CD287"
+			optional: true
+			rewards: [{
+				id: "04441BB3BAE5C672"
+				item: "netherexp:shotgun_core"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "你要是实在开不出来的话..."
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "3256099A294CBC72"
+				item: "netherexp:treacherous_flame"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C78A9311D47D326"]
+			description: [
+				"使用探险者指南针搜索结构：巨型化石营地"
+				"此结构内含有凋零残骸，可使用下界合金镐及以上等级镐子挖掘"
+			]
+			icon: "bygonenether:withered_debris"
+			id: "58AAFA2189D2F306"
+			rewards: [{
+				id: "65A3F49943E89025"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "7531402535BD7261"
+				structure: "bygonenether:catacomb"
+				type: "structure"
+			}]
+			title: "发现结构：巨型化石营地"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "63CDD63B9DDB249D"
+			shape: "irontier"
+			tasks: [{
+				id: "7A93FE4205F4E89E"
+				structure: "irons_spellbooks:ancient_battleground"
+				title: "发现结构：远古战场"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["63CDD63B9DDB249D"]
+			description: [
+				"    远古战场中会生成散落的盔甲堆，可以破坏以复活远古骑士，击败远古骑士可掉落灰烬源质。"
+				"    魔法路线中重要的合成材料，用于合成空白升级法球、炼金锅。"
+				"完成&6熔岩食者、下界铁掌&r任务也可获取"
+				"击败Boss&6云傀&r后可在商店购买"
+			]
+			id: "2D426DF3251E93A4"
+			shape: "goldtier"
+			size: 1.0d
+			tasks: [{
+				id: "255CC6F1EB09FDBC"
+				item: "irons_spellbooks:cinder_essence"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+	]
+	title: "下界探索"
+}

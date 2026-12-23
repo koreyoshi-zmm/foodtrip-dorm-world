@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#irons_spellbooks:school_focus"
+  ],
+  "remove": [
+    "#irons_spellbooks:eldritch_focus",
+    "minecraft:blaze_rod",
+    "#cataclysm_spellbooks:abyssal_focus",
+    "#cataclysm_spellbooks:technomancy_focus",
+    "eeeabsmobs:ancient_drive_crystal",
+    "bielgg_spells:unstable_rune"
+  ]
+}

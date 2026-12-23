@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "undergarden:blood_globule"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:red_dye",
+      "count": 2
+    }
+  ],
+  "sound": "minecraft:block.honey_block.break",
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    }
+  ]
+}

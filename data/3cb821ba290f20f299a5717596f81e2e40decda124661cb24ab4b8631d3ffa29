@@ -1,0 +1,17 @@
+{
+	id: "c2a7b72f-9382-41b4-86a0-ea1e7200345f"
+	type: "player"
+	player_name: "Zzzy_84"
+	ranks: {
+		c2a7b72f-9382-41b4-86a0-ea1e7200345f: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Zzzy_84"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF5994"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

@@ -1,0 +1,17 @@
+{
+	id: "022ac4a7-3883-4f2e-beec-9bb256b0a7c2"
+	type: "player"
+	player_name: "Protein_zmm"
+	ranks: {
+		022ac4a7-3883-4f2e-beec-9bb256b0a7c2: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Protein_zmm"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59F7FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

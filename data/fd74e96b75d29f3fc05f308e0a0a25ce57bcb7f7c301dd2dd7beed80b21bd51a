@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "dungeonsdelight:monster_cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "twilightforest:naga_scale"
+    },
+    {
+      "item": "twilightforest:naga_scale"
+    },
+    {
+      "tag": "forge:crops/fiddleheads"
+    },
+    {
+      "tag": "forge:crops/fiddleheads"
+    },
+    {
+      "item": "farmersdelight:rice"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "dungeonsdelight:scaly_fiddlehead_risotto"
+  }
+}

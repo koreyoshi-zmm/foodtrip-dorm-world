@@ -1,0 +1,218 @@
+
+{
+	"content": {
+
+        "fletcher_rew_arrow": {
+            "type": "item",
+            "content": "minecraft:arrow",
+            "amount": {
+                "min": 8,
+                "max": 48
+            },
+            "unitWorth": 60
+        },
+
+        "fletcher_rew_bow": {
+            "type": "item",
+            "content": "minecraft:bow",
+            "amount": {
+                "min": 1,
+                "max": 2
+            },
+            "unitWorth": 1000,
+            "nbt": "{Damage:0}"
+        },
+
+        "fletcher_rew_crossbow": {
+            "type": "item",
+			
+            "content": "minecraft:crossbow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{Damage:0}"
+        },
+
+        "fletcher_rew_bow_power": {
+            "type": "item",
+            
+            "content": "minecraft:bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{RepairCost:1,Damage:0,Enchantments:[{lvl:1s,id:\"minecraft:power\"}]}"
+        },
+
+        "fletcher_rew_ench_book_flame": {
+            "type": "item",
+            
+            "content": "minecraft:enchanted_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{StoredEnchantments:[{lvl:1s,id:\"minecraft:flame\"}]}"
+        },
+
+        "fletcher_rew_tipped_arrow_heals": {
+            "type": "item",
+			"rarity": "UNCOMMON",
+            "content": "minecraft:tipped_arrow",
+            "amount": {
+                "min": 3,
+                "max": 10
+            },
+            "unitWorth": 400,
+            "nbt": "{Potion:\"minecraft:strong_healing\"}"
+        },
+
+        "fletcher_rew_tipped_arrow_weakness": {
+            "type": "item",
+            "content": "minecraft:tipped_arrow",
+            "amount": {
+                "min": 2,
+                "max": 8
+            },
+            "unitWorth": 400.0,
+            "nbt": "{Potion:\"minecraft:weakness\"}"
+        },
+
+        "fletcher_rew_spectral_arrow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "minecraft:spectral_arrow",
+            "amount": {
+                "min": 3,
+                "max": 10
+            },
+            "unitWorth": 400
+        },
+
+        "fletcher_rew_bow_infinity": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "minecraft:bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500.0,
+            "nbt": "{Damage:0,RepairCost:1,Enchantments:[{lvl:1s,id:\"minecraft:infinity\"}]}"
+        },
+        "fletcher_rew_slingshot": {
+            "type": "item",
+            "content": "smc:slingshot",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 400
+        },
+        "fletcher_rew_banana_bow": {
+            "type": "item",
+            "content": "alexsmobsdelight:banana_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1000
+        },
+        "fletcher_rew_neptunium_bow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "aquaculture:neptunium_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 3000
+        },
+        "fletcher_rew_royal_bow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "royalvariations:royal_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "fletcher_rew_frostium_bow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "smc:frostium_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 4000
+        },
+        "fletcher_rew_ender_bow": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "twilightforest:ender_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6000
+        },
+        "fletcher_rew_ice_bow": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "twilightforest:ice_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6000
+        },
+        "fletcher_rew_triple_bow": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "twilightforest:triple_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6000
+        },
+        "fletcher_rew_seeker_bow": {
+            "type": "item",
+            "rarity": "RARE",
+            "content": "twilightforest:seeker_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 6000
+        },
+        "fletcher_rew_dreadbow": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "alexscaves:dreadbow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 8000
+        },
+        "fletcher_rew_rainbow_bow": {
+            "type": "item",
+            "rarity": "EPIC",
+            "content": "smc:rainbow_bow",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 12000
+        }
+
+    }
+
+}
