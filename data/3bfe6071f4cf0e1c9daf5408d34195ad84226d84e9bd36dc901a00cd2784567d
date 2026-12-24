@@ -1,0 +1,1744 @@
+package dorm;
+import java.io.*;
+import java.util.*;
+import java.util.concurrent.*;
+import java.util.stream.*;
+import java.time.*;
+import java.time.temporal.ChronoUnit;
+import java.nio.file.*;
+import java.nio.charset.StandardCharsets;
+import java.util.function.*;
+import com.mojang.brigadier.arguments.StringArgumentType;
+import com.mojang.brigadier.tree.RootCommandNode;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import com.mojang.brigadier.builder.RequiredArgumentBuilder;
+import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.commands.synchronization.SuggestionProviders;
+import net.minecraftforge.server.command.CommandHelper;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.common.*;
+import net.minecraftforge.common.util.FakePlayer;
+import net.minecraftforge.event.*;
+import net.minecraftforge.event.entity.*;
+import net.minecraftforge.event.entity.item.*;
+import net.minecraftforge.event.entity.player.*;
+import net.minecraftforge.event.entity.living.*;
+import net.minecraftforge.event.level.*;
+import net.minecraftforge.event.server.*;
+import net.minecraftforge.eventbus.api.*;
+import net.minecraft.*;
+import net.minecraft.core.*;
+import net.minecraft.core.registries.*;
+import net.minecraft.resources.*;
+import net.minecraft.server.*;
+import net.minecraft.server.level.*;
+import net.minecraft.network.chat.*;
+import net.minecraft.network.protocol.game.*;
+import net.minecraft.commands.*;
+import net.minecraft.world.*;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.player.*;
+import net.minecraft.world.entity.animal.*;
+import net.minecraft.world.entity.monster.*;
+import net.minecraft.world.entity.npc.*;
+import net.minecraft.world.entity.item.*;
+import net.minecraft.world.inventory.*;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.*;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.storage.*;
+import net.minecraft.tags.*;
+import net.minecraft.stats.Stats;
+import net.minecraft.nbt.*;
+import static net.minecraft.commands.Commands.*;
+import static java.nio.file.StandardCopyOption.*;
+@Mod("dormfood")
+public class Dorm {
+ static final org.slf4j.Logger log=org.slf4j.LoggerFactory.getLogger("DormFood");
+ static final ZoneId Z=ZoneId.of("Asia/Shanghai");
+ static final String[] food={"farmersdelight:fruit_salad","farmersdelight:egg_sandwich","farmersdelight:chicken_soup","minecraft:pumpkin_pie","farmersdelight:beef_stew","farmersdelight:fried_rice","farmersdelight:vegetable_soup"};
+ // Normalize only the broken references seen in this pack. Keep every pack layer in its original order.
+ // Keep all Minecraft/Forge serialization, synchronous close and original tmp -> dat rotation.
+ // Only the 2 temporary files written by player storage and level storage use fast compression.
+ // Drop only the replay of an identical TerraBlender fallback on load, before codec decoding.
+ // Blueprint decodes original_source; runtime registration adds back a fresh outer wrapper.
+ public static final class SurfaceLoad {
+  private static final Set<String> MERGED=Set.of("type","sources","base");
+  private static boolean merged(CompoundTag t){
+   return t.getAllKeys().equals(MERGED)&&"terrablender:merged".equals(t.getString("type"))
+      &&t.contains("sources",10)&&t.contains("base",10);
+  }
+  public static int trim(CompoundTag root){
+   var data=root.getCompound("Data");
+   if(data.getInt("DataVersion")!=3465)return 0;
+   var outer=data.getCompound("WorldGenSettings").getCompound("dimensions").getCompound("minecraft:overworld")
+     .getCompound("generator").getCompound("settings").getCompound("surface_rule");
+   if(!merged(outer)||outer.getCompound("sources").isEmpty())return 0;
+   var bp=outer.getCompound("base");
+   if(!"blueprint:transient_merged".equals(bp.getString("type"))||!bp.getAllKeys().equals(Set.of("type","original_source")))return 0;
+   var cur=bp.getCompound("original_source");
+   int n=0;
+   while(merged(cur)){
+    if(n>=128||!outer.getCompound("sources").equals(cur.getCompound("sources")))return 0;
+    cur=cur.getCompound("base");n++;
+   }
+   if(n==0||!"minecraft:sequence".equals(cur.getString("type"))||!cur.contains("sequence",9)||cur.getList("sequence",10).isEmpty())return 0;
+   // This NBT tree was freshly read by the level reader. Only mutate after the full chain matched.
+   bp.put("original_source",cur);
+   return n;
+  }
+  public static CompoundTag normalize(CompoundTag root){
+   if(Boolean.getBoolean("foodtrip.standardSurface"))return root;
+   int n=trim(root);
+   if(n>0)System.out.println("FoodTrip surface normalized overworld duplicate layers="+n);
+   return root;
+  }
+ }
+
+ public static final class QuickSave {
+  private static final class FastGzip extends java.util.zip.GZIPOutputStream {
+   FastGzip(OutputStream out) throws IOException {
+    super(out, 32768);
+    def.setLevel(java.util.zip.Deflater.BEST_SPEED);
+   }
+  }
+  private static final boolean STOCK=Boolean.getBoolean("foodtrip.standardSave");
+  public static void write(CompoundTag tag,File file) throws IOException {
+   if(STOCK){NbtIo.writeCompressed(tag,file);return;}
+   try(OutputStream raw=new FileOutputStream(file);
+       FastGzip zip=new FastGzip(raw);
+       DataOutputStream out=new DataOutputStream(new BufferedOutputStream(zip,65536))){
+     NbtIo.write(tag,(DataOutput)out);
+   } catch(IOException error){
+     // Re-open (truncate) the unused temp file. Propagate any failed retry to vanilla.
+     try{NbtIo.writeCompressed(tag,file);}
+     catch(IOException retry){retry.addSuppressed(error); throw retry;}
+     log.warn("Fast save I/O retry used standard gzip",error);
+   }
+  }
+ }
+
+ public static final class PackCompat {
+  static final com.google.gson.JsonObject optional=com.google.gson.JsonParser.parseString("{\"touhou_little_maid_spell:yin_yang_altar\": [\"touhou_little_maid_spell:yin_yang_altar\"], \"unusualend:void_tracker_located\": [\"unusualend:gloopy_citadel\"], \"minecraft:void_tracker_located\": [\"minecraft:\"], \"totw_modded:has_structure/aether_tower\": [\"#aether:is_aether\"], \"totw_modded:has_structure/venus_tower\": [\"ad_astra:infernal_venus_barrens\"], \"totw_modded:has_structure/moon_tower\": [\"ad_astra:lunar_wastelands\"], \"totw_modded:has_structure/everbright_tower\": [\"blue_skies:brightlands\", \"blue_skies:brisk_meadow\", \"blue_skies:calming_skies\", \"blue_skies:frostbitten_forest\", \"blue_skies:frostbitten_forest_clearing\", \"blue_skies:polar_highland\", \"blue_skies:slushlands\", \"blue_skies:snow_covered_pines\"], \"totw_modded:has_structure/mars_tower\": [\"ad_astra:martian_canyon_creek\", \"ad_astra:martian_wastelands\"], \"letsdoaddon-structures:has_structure/swamp_well\": [\"#bloomingnature:mangrove_swamp\", \"#bloomingnature:swamp\"], \"letsdoaddon-structures:has_structure/mangrove_outpost\": [\"#bloomingnature:mangrove_swamp\"], \"totw_modded:has_structure/glacio_tower\": [\"ad_astra:glacio_ice_peaks\", \"ad_astra:glacio_snowy_barrens\"], \"letsdoaddon-structures:has_structure/mangrove_hut\": [\"#bloomingnature:mangrove_swamp\"], \"totw_modded:has_structure/everdawn_tower\": [\"blue_skies:crescent_orchard\", \"blue_skies:crystal_dunes\", \"blue_skies:crystal_dunes_spikes\", \"blue_skies:crystal_roughs\", \"blue_skies:rising_creek\", \"blue_skies:searing_grassland\", \"blue_skies:shaded_woodlands\", \"blue_skies:sunset_maple_forest\", \"blue_skies:unorthodox_valley\"], \"letsdoaddon-structures:has_structure/mangrove_pond\": [\"#bloomingnature:mangrove_swamp\"], \"totw_modded:has_structure/ratlantis_tower\": [\"rats:ratlantis\"], \"totw_modded:has_structure/mercury_tower\": [\"ad_astra:mercury_deltas\"], \"alexsmobs:mantis_shrimp_spawns\": [\"#minecraft:gravel\"], \"quark:wooden_vertical_slabs\": [\"habitat:fairy_ring_mushroom_vertical_slab\"], \"minecraft:stairs\": [\"c:salted_caramel_bricks_stairs\", \"etcetera:snail_shell_tile_stairs\"], \"fabric:mineable/needs_tool_level_3\": [\"enlightened_end:adamantite_glass\", \"enlightened_end:adamantite_glass_pane\", \"enlightened_end:adamantite_plate_block\", \"enlightened_end:enduring_waste\", \"enlightened_end:voidsteel_block\"], \"fabric:mineable/needs_tool_level_0\": [\"enlightened_end:chiseled_nullstone\", \"enlightened_end:chiseled_purpur\", \"enlightened_end:congealed_eylium\", \"enlightened_end:cracked_nullstone_bricks\", \"enlightened_end:infested_end_stone\", \"enlightened_end:nullstone\", \"enlightened_end:nullstone_brick_slab\", \"enlightened_end:nullstone_brick_stairs\", \"enlightened_end:nullstone_brick_wall\", \"enlightened_end:nullstone_bricks\", \"enlightened_end:nullstone_lamp\", \"enlightened_end:nullstone_pillar\", \"enlightened_end:nullstone_slab\", \"enlightened_end:nullstone_stairs\", \"enlightened_end:nullstone_wall\", \"enlightened_end:polished_nullstone\", \"enlightened_end:polished_nullstone_slab\", \"enlightened_end:polished_nullstone_stairs\", \"enlightened_end:polished_nullstone_wall\", \"enlightened_end:purpur_lamp\", \"enlightened_end:voikrust_lamp\"], \"fabric:mineable/needs_tool_level_2\": [\"enlightened_end:aquatic_bismuth_sheets\", \"enlightened_end:aquatic_bismuth_slab\", \"enlightened_end:aquatic_bismuth_stairs\", \"enlightened_end:atractonite_block\", \"enlightened_end:atractonite_cluster\", \"enlightened_end:dark_bismuth_sheet_stairs\", \"enlightened_end:dark_bismuth_sheets\", \"enlightened_end:dark_bismuth_slab\", \"enlightened_end:frosty_bismuth_sheets\", \"enlightened_end:frosty_bismuth_slab\", \"enlightened_end:frosty_bismuth_stairs\", \"enlightened_end:infernal_bismuth_sheet_slab\", \"enlightened_end:infernal_bismuth_sheet_stairs\", \"enlightened_end:infernal_bismuth_sheets\", \"enlightened_end:nebulous_bismuth_sheet_slab\", \"enlightened_end:nebulous_bismuth_sheets\", \"enlightened_end:nebulous_bismuth_stairs\", \"enlightened_end:prismatic_bismuth_sheets\", \"enlightened_end:prismatic_bismuth_slab\", \"enlightened_end:prismatic_bismuth_stairs\", \"enlightened_end:repulsium_block\", \"enlightened_end:repulsium_cluster\", \"enlightened_end:temperate_bismuth_sheets\", \"enlightened_end:temperate_bismuth_slab\", \"enlightened_end:temperate_bismuth_stairs\", \"enlightened_end:warm_bismuth_sheets\", \"enlightened_end:warm_bismuth_slab\", \"enlightened_end:warm_bismuth_stairs\", \"enlightened_end:waxed_bismuth_slab\", \"enlightened_end:waxed_bismuth_stairs\"], \"fabric:mineable/needs_tool_level_1\": [\"enlightened_end:biome_replace_block\", \"enlightened_end:biome_replace_chance\", \"enlightened_end:chiseled_voikrust\", \"enlightened_end:cracked_voikrust_bricks\", \"enlightened_end:end_biome_placer\", \"enlightened_end:enderneath_replace\", \"enlightened_end:enderneath_replace_chance\", \"enlightened_end:enderneath_tunnel\", \"enlightened_end:ennegel_hang_generate\", \"enlightened_end:malachite_pillar\", \"enlightened_end:mossy_voikrust\", \"enlightened_end:mossy_voikrust_brick_slab\", \"enlightened_end:mossy_voikrust_brick_stairs\", \"enlightened_end:mossy_voikrust_brick_wall\", \"enlightened_end:mossy_voikrust_bricks\", \"enlightened_end:mossy_voikrust_slab\", \"enlightened_end:mossy_voikrust_stairs\", \"enlightened_end:mossy_voikrust_wall\", \"enlightened_end:polished_voikrust\", \"enlightened_end:polished_voikrust_slab\", \"enlightened_end:polished_voikrust_stairs\", \"enlightened_end:polished_voikrust_wall\", \"enlightened_end:smooth_malachite\", \"enlightened_end:smooth_malachite_slab\", \"enlightened_end:smooth_malachite_stairs\", \"enlightened_end:smooth_malachite_wall\", \"enlightened_end:transitioning_end_portal\", \"enlightened_end:voikrust\", \"enlightened_end:voikrust_brick_slab\", \"enlightened_end:voikrust_brick_stairs\", \"enlightened_end:voikrust_brick_wall\", \"enlightened_end:voikrust_bricks\", \"enlightened_end:voikrust_button\", \"enlightened_end:voikrust_pillar\", \"enlightened_end:voikrust_pressure_plate\", \"enlightened_end:voikrust_slab\", \"enlightened_end:voikrust_stairs\", \"enlightened_end:voikrust_wall\"], \"quark:ladders\": [\"habitat:fairy_ring_mushroom_ladder\"], \"blueprint:generates_overrides\": [\"unusualend:citrine_chunk\", \"unusualend:pearlescent_ingot\", \"unusualend:prismalite_gem\", \"unusualend:shiny_crystal\"], \"forge:crops/corn\": [\"hauntedharvest:corn\"], \"forge:foods/meat/cooked\": [\"kaleidoscope_cookery:cooked_donkey_meat\"], \"compat_farmersdelight:eggs\": [\"naturalist:duck_egg\"], \"ctov:wares/cardboard_box\": [\"wares:cardboard_box\"], \"majospellenchantment:mana_reaper_compatible\": [\"minecraft:swords\"], \"create:blaze_burner_fuel/special\": [\"ltc2:blaze_latiao\", \"ltc2:delicacy_blaze_latiao\", \"ltc2:rare_blaze_latiao\", \"ltc2:superior_blaze_latiao\", \"ltc2:treasure_blaze_latiao\"], \"ctov:wares/sealed_delivery_agreement\": [\"wares:sealed_delivery_agreement\"], \"irons_spellbooks:armors/boots\": [\"alexs_caves_spellbooks:primordial_mage_boots\"], \"minecraft:slabs\": [\"etcetera:snail_shell_tile_slab\"], \"compat_farmersdelight:corn\": [\"hauntedharvest:corn\"], \"quark:boatable_chests\": [\"habitat:fairy_ring_mushroom_chest\"], \"forge:nuts\": [\"minecraft:seanut\"], \"create:upright_on_belt\": [\"crockpot:powcake\"], \"bountifulfares:eatable_on_dish\": [\"natures_spirit:black_olives\", \"natures_spirit:green_olives\"], \"kaleidoscope_nether:mod_items\": [\"kaleidoscope_nether:giant_beast_croissant\", \"kaleidoscope_nether:magma_sweet_and_sour_pork\"], \"forge:protein\": [\"#forge:protein/peanut\"], \"vanillacookbook:easter_egg_items\": [\"create:bar_of_chocolate\"], \"enlightened_end:cerulean_stalk_blocks\": [\"enlightened_end:cerulean_stalk_block\", \"enlightened_end:stripped_cerulean_stalk_block\"]}").getAsJsonObject();
+  static final Set<String> missing=Set.of("miners_delight:scavenging_cooked_bat_wing","miners_delight:scavenging_cooked_squid","miners_delight:scavenging_cooked_tentacles","miners_delight:scavenging_cooked_arthropods","miners_delight:scavenging_arthropods");
+  static final org.slf4j.Logger logger=org.slf4j.LoggerFactory.getLogger("FoodTripData");
+  static net.minecraft.server.packs.resources.Resource convert(net.minecraft.server.packs.resources.Resource r,String id,Map<ResourceLocation,com.google.gson.JsonElement> loaders){
+   try(var reader=r.openAsReader()){
+    var obj=com.google.gson.JsonParser.parseReader(reader);
+    if(obj.isJsonNull()&&id.equals("toward_deeper_abyss:music_discs"))obj=com.google.gson.JsonParser.parseString("{\"values\":[]}");
+    else if(!obj.isJsonObject())return r;
+    else if(loaders!=null){
+     var entries=obj.getAsJsonObject().getAsJsonArray("entries"); if(entries==null)return r;
+     boolean changed=false;
+     for(int j=entries.size()-1;j>=0;j--){
+      String key=entries.get(j).getAsString();
+      if(!missing.contains(key)&&!key.equals("dumplings_delight:add_calamari")&&!key.equals("bielgg_spells:doors_loot"))continue;
+      var data=loaders.get(ResourceLocation.tryParse(key));
+      boolean invalid=data==null||data.isJsonNull();
+      if(data!=null&&data.isJsonObject()){
+       var json=data.getAsJsonObject();
+       invalid=key.equals("dumplings_delight:add_calamari")&&!json.has("type")&&json.has("item")&&json.get("item").getAsString().equals("minecraft:air");
+       if(key.equals("bielgg_spells:doors_loot")&&json.has("type"))invalid=!net.minecraftforge.registries.ForgeRegistries.GLOBAL_LOOT_MODIFIER_SERIALIZERS.get().containsKey(ResourceLocation.tryParse(json.get("type").getAsString()));
+      }
+      if(invalid){entries.remove(j);changed=true;logger.info("Inactive loot reference omitted: {}",key);}
+     }
+     if(!changed)return r;
+    }else{
+     var json=obj.getAsJsonObject();boolean changed=false;
+     if(!json.has("values")&&json.has("value")&&json.get("value").isJsonArray()&&json.get("value").toString().equals("[\"jellyfishingdelight:grill\"]")){
+       json.add("values",json.remove("value"));changed=true;
+     }
+     if(!json.has("values"))return r;
+     var values=json.getAsJsonArray("values"); var absent=optional.getAsJsonArray(id);
+     if(absent!=null)for(int j=0;j<values.size();j++){
+       var el=values.get(j);
+       if(!el.isJsonPrimitive()||!absent.contains(el))continue;
+       String v=el.getAsString();
+       if(id.equals("alexsmobs:mantis_shrimp_spawns")&&v.equals("#minecraft:gravel"))v="minecraft:gravel";
+       if(id.equals("majospellenchantment:mana_reaper_compatible")&&v.equals("minecraft:swords"))v="#minecraft:swords";
+       var entry=new com.google.gson.JsonObject();entry.addProperty("id",v);entry.addProperty("required",false);
+       values.set(j,entry);changed=true;
+     }
+     if(!changed)return r;
+    }
+    byte[] fixed=obj.toString().getBytes(StandardCharsets.UTF_8);
+    return new net.minecraft.server.packs.resources.Resource(r.source(),()->new ByteArrayInputStream(fixed),r::metadata);
+   }catch(Exception ex){logger.warn("Unchanged {} from {}: {}",id,r.sourcePackId(),ex.toString());return r;}
+  }
+  public static Map<ResourceLocation,List<net.minecraft.server.packs.resources.Resource>> tags(Map<ResourceLocation,List<net.minecraft.server.packs.resources.Resource>> input){
+    var out=new LinkedHashMap<>(input);int edits=0;
+    for(var entry:input.entrySet()){
+      var loc=entry.getKey();String path=loc.getPath();
+      if(!path.startsWith("tags/")||!path.endsWith(".json"))continue;
+      int div=path.indexOf('/',5);if(div<0)continue;
+      if(path.startsWith("tags/worldgen/"))div=path.indexOf('/',14);
+      if(div<0)continue;
+      String id=loc.getNamespace()+":"+path.substring(div+1,path.length()-5);
+      if(!optional.has(id)&&!id.equals("toward_deeper_abyss:music_discs")&&!id.equals("minecraft:mineable/pickaxe")&&!id.equals("minecraft:needs_stone_tool"))continue;
+      var list=new ArrayList<>(entry.getValue());
+      for(int j=0;j<list.size();j++){
+       var original=list.get(j);var fixed=convert(original,id,null);
+       if(fixed!=original){list.set(j,fixed);edits++;}
+      }
+      out.put(loc,list);
+    }
+    if(edits>0)logger.info("Corrected {} tag resources",edits);
+    return out;
+  }
+  public static List<net.minecraft.server.packs.resources.Resource> loot(List<net.minecraft.server.packs.resources.Resource> rs,Map<ResourceLocation,com.google.gson.JsonElement> loaders){
+    var out=new ArrayList<>(rs);for(int i=0;i<rs.size();i++)out.set(i,convert(rs.get(i),"global loot",loaders));return out;
+  }
+ }
+ static final String[] tips={"按 E，鼠标指向物品按 R 看做法，按 U 看能做什么。","材料太多记不住？指向成品按 A，之后点左侧图标看配方。再按 A 移除。","先输入 /sethome 湖边 保存位置。下次输入 /homes，点名字就能回去。","找朋友？输入 /tp 回车，点在线玩家名字。按 M 右键也可标记地点。","按 E 搜索右侧物品，点材料追查做法，按退格键回上一个配方。","想钓鱼？打开 /menu 点钓鱼任务领耐久 III 鱼竿，朝水面右键抛竿。","连锁采矿前按住数字 1 左边的键，看清白框再挖。修房子前先松开。","想去暮色森林？先在主世界找块远离木屋的草地，打开世界指南看水池做法。","手里拿着锄头，右键收获成熟作物。按 O 可以打开商店。","委托不用接单。点【提交】查看还缺什么，材料齐了再点【确认交付】。","背包满了？用 /ec 打开自己的末影箱。共享仓库中的物品大家都能拿。","进下界前先穿一件金甲，带上打火石。别在那里点床，会爆炸！","清扫后找不到东西？去菜单里的仓库点清扫回收箱。自然消失的物品无法找回。","按 E 看不到右侧配方栏？试试 Ctrl + O。搜 @farmersdelight 可筛农夫乐事。","换物品先把要交换的物品拿在主手，输入 /trade 对方名字，核对后再确认。","进末地先带弓、水桶和搭路方块。别急着冲，多看脚下有没有虚空。","打算搬家？先用 /homes 查看已存地点，可用 /sethome 新名字 再存一个。","鱼获自己留，记得在北京时间零点前到钓鱼任务点领奖。捡来的鱼不计数。","想去深园？在物品栏搜索深园催化石，鼠标指向它按 R 查看配方。","称号图鉴里，活跃天数和累计成果都达标才解锁。连续站着不动不算整天活跃。","怕在远古城市惊动监守者？先铺羊毛、潜行，留意脚下的幽匿尖啸体。","快捷栏没地方？拿着火把按 F 换到副手，主手就能拿镐。","去蜜蜂领域前带上垫脚方块，先存好家，别急着动蜂蜜。","按 T 输入 /sign 每日签到。输入 /menu 后点称号，可看今天的活跃进度。"};
+ static final String[][] realms={{"下界","minecraft:the_nether","在主世界竖起外宽 4、高 5 的黑曜石框，内空 2×3。","拿打火石右键点燃框内底部，站进紫色门。","穿件金甲，记下门的位置，回程再进紫门。不要点床。"},
+{"末地","minecraft:the_end","在主世界抛末影之眼，沿飞行方向找要塞的传送门房。","给每个空门框补上末影之眼，准备好弓、方块和水桶再跳入。","小心虚空，先破坏水晶。击败龙后从中央返回门离开。不要点床。"},
+{"暮色森林","twilightforest:twilight_forest","远离木屋，在主世界草地挖 2×2、深 1 格的池子，四格灌满水。","沿池边连四角种满 12 朵花，按 Q 扔一颗钻石入水，后退避雷。","按 M 标记回程水池，先挑战娜迦，再去巫妖塔。遇到屏障先看进度。"},
+{"深园","undergarden:undergarden","用石砖竖起外宽 4、高 5 的框，留空 2×3。","按 E 搜深园催化石，指向它按 R 查材料。做好后拿它右键门框。","先标记返回门，带方块和照明，沿路留记号再深入。"},
+{"幽冥","deeperdarker:otherside","准备好装备再挑战监守者，收集深渊之心。","找到远古城市中央大门，清理框内幽匿脉络，拿心右键强化深板岩框。","先记下入口，铺羊毛并潜行，留意附近的尖啸体。"},
+{"蜜蜂领域","the_bumblezone:the_bumblezone","先用 /sethome 蜂巢 保存出发点，再备好垫脚方块。","对准蜂巢或蜂箱投掷末影珍珠，进入后先找落脚处。","取蜜可能激怒蜜蜂。向上到世界顶部可离开，也可以用 /homes 回家。"}};
+ static final String[] categories={"出行","仓库","社交","排行","食旅","帮助","常用按键","称号"};
+ static final String[] boards={"time","deaths","mine","kills","fish","cook","foods"};
+ static final String[] labels={"在线分钟","死亡","挖矿","击杀","钓鱼","料理","尝鲜种类"};
+ final Properties db=new Properties();
+ final Map<UUID,Session> sessions=new HashMap<>();
+ final Map<UUID,Req> requests=new HashMap<>();
+ final Map<UUID,Offer> offers=new HashMap<>();
+ final Map<UUID,UUID> replies=new HashMap<>();
+ final SimpleContainer chest=new SimpleContainer(54);
+ final Map<String,Integer> activity=new HashMap<>();
+ final Set<UUID> felling=new HashSet<>();
+ final Map<UUID,Long> fallGrace=new HashMap<>();
+ final ArrayList<String> audit=new ArrayList<>();
+ final Set<String> first=new HashSet<>();
+ MinecraftServer srv; Path dir; boolean dirty,warehouseDirty,ready; long last,minute,low,onlineStart,emptyAt; int above;
+ static class Session {long announcedUntil,bulletinRound=-1,nextTip,realmDue,quietUntil;Map<String,Long> realmShown=new HashMap<>();Set<UUID> plates=new HashSet<>();long lastAdv,firstInput,loginAction,welcomed,remind; boolean active,late;long since,action,hour,rtp,warn;int afk; boolean full; String tool="";double x,y,z;float yaw,pitch; }
+ record Req(UUID who,boolean here,long until){}
+ record Offer(UUID who,ItemStack a,ItemStack b,long until){}
+ static long now(){return System.currentTimeMillis()/1000;}
+ static String day(){return LocalDate.now(Z).toString();}
+ static String id(ServerPlayer p){return p.getStringUUID();}
+ static String name(ServerPlayer p){return p.getGameProfile().getName();}
+ static String key(ItemStack i){return BuiltInRegistries.ITEM.getKey(i.getItem()).toString();}
+ static MutableComponent text(String s){return Component.literal(s);}
+ static MutableComponent btn(String label,String cmd){
+ boolean ask=cmd.endsWith(" ");
+ return text("§b["+label+"]§r ").withStyle(s->s.withClickEvent(new ClickEvent(ask?ClickEvent.Action.SUGGEST_COMMAND:ClickEvent.Action.RUN_COMMAND,cmd)).withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT,text("§e"+cmd))));
+ }
+ static void tell(ServerPlayer p,String x){p.sendSystemMessage(text(x));}
+ void all(String x){srv.getPlayerList().broadcastSystemMessage(text(x),false);}
+ void all(Component x){srv.getPlayerList().broadcastSystemMessage(x,false);}
+ List<ServerPlayer> players(){return srv.getPlayerList().getPlayers();}
+ static boolean real(ServerPlayer p){return !(p instanceof FakePlayer)&&p.connection!=null;}
+ public Dorm(){MinecraftForge.EVENT_BUS.register(this);}
+ public static boolean damageGuard(boolean immune,ItemEntity it,net.minecraft.world.damagesource.DamageSource d){return immune||((d.is(DamageTypeTags.IS_FIRE)||d.is(net.minecraft.world.damagesource.DamageTypes.CACTUS))&&(valuable(it.getItem())||it.getItem().is(Items.DIAMOND)||it.getItem().is(Items.NETHER_STAR)));}
+ static boolean valuable(ItemStack i){return i.isEnchanted()||i.hasCustomHoverName()||i.isDamageableItem()||i.getRarity()!=Rarity.COMMON||i.getTagElement("BlockEntityTag")!=null||i.getTagElement("Items")!=null||key(i).contains("backpack")||key(i).contains("shulker_box");}
+ public static boolean skipSweep(boolean skip,Entity e){return skip||e instanceof ItemEntity it&&(it.getAge()<1200||valuable(it.getItem()));}
+ String get(String k){return db.getProperty(k,"");}
+ void put(String k,String v){if(!v.equals(get(k))){if(v.isEmpty())db.remove(k);else db.setProperty(k,v);dirty=true;}}
+ long num(String k){try{return Long.parseLong(get(k));}catch(Exception e){return 0;}}
+ long add(String k,long n){long a=num(k)+n;put(k,""+a);return a;}
+ List<String> keys(String prefix){return db.stringPropertyNames().stream().filter(s->s.startsWith(prefix)).sorted().toList();}
+ List<String> users(){return keys("user.").stream().map(x->x.substring(5)).toList();}
+ String find(String n){return users().stream().filter(u->get("user."+u).equalsIgnoreCase(n)).findFirst().orElse("");}
+ record Badge(String name,String stat,int goal,String label,String color) {
+  String display(){return "§"+color+"「"+name+"」§r";}
+  String rule(){return stat.isEmpty()?label:label+" "+goal;}
+ }
+ static final Badge[] badges={
+  new Badge("食旅新人","",0,"首次加入","a"),
+  new Badge("星级大厨","cook",100,"制作料理（份）","6"),
+  new Badge("钓鱼佬","fish",10,"钓到鱼（条）","b"),
+  new Badge("农场主","bred",20,"繁殖动物（次）","a"),
+  new Badge("建筑大师","placed",1000,"放置方块（次）","e"),
+  new Badge("矿洞常客","mine",300,"镐类方块开采（次）","7"),
+  new Badge("探险家","walk",10000,"步行与疾跑（米）","2"),
+  new Badge("干饭之王","foods",50,"品尝食物（种）","6"),
+  new Badge("灶边学徒","cook",1,"制作料理（份）","e"),
+  new Badge("掌勺人","cook",25,"制作料理（份）","e"),
+  new Badge("宴席宗师","cook",500,"制作料理（份）","d"),
+  new Badge("一口春天","foods",5,"品尝食物（种）","a"),
+  new Badge("寻味客","foods",20,"品尝食物（种）","e"),
+  new Badge("百味入心","foods",100,"品尝食物（种）","d"),
+  new Badge("溪畔新手","fish",1,"钓到鱼（条）","3"),
+  new Badge("湖心独钓","fish",100,"钓到鱼（条）","b"),
+  new Badge("愿者上钩","fish",500,"钓到鱼（条）","d"),
+  new Badge("筑巢人","placed",100,"放置方块（次）","e"),
+  new Badge("山河工匠","placed",10000,"放置方块（次）","6"),
+  new Badge("初入矿洞","mine",30,"镐类方块开采（次）","7"),
+  new Badge("地心旅人","mine",3000,"镐类方块开采（次）","b"),
+  new Badge("点石成金","mine",15000,"镐类方块开采（次）","6"),
+  new Badge("初露锋芒","kills",10,"击杀生物（只）","c"),
+  new Badge("百战不殆","kills",100,"击杀生物（只）","c"),
+  new Badge("千刃无双","kills",1000,"击杀生物（只）","d"),
+  new Badge("晨间旅客","time",60,"累计在线（分钟）","e"),
+  new Badge("星夜伴行","time",600,"累计在线（分钟）","b"),
+  new Badge("四季常驻","time",6000,"累计在线（分钟）","d"),
+  new Badge("林间漫步","walk",1000,"步行与疾跑（米）","a"),
+  new Badge("行遍山海","walk",100000,"步行与疾跑（米）","6"),
+  new Badge("乘风破浪","boat",5000,"乘船（米）","b"),
+  new Badge("浪里白条","swim",1000,"游泳（米）","3"),
+  new Badge("云端来客","wing",10000,"鞘翅滑翔（米）","d"),
+  new Badge("牧场新星","bred",1,"繁殖动物（次）","a"),
+  new Badge("花房主人","pot",10,"栽花入盆（次）","d"),
+  new Badge("小本生意","trade",10,"村民交易（次）","a"),
+  new Badge("绿宝石商人","trade",100,"村民交易（次）","2"),
+  new Badge("附魔匠","ench",10,"附魔物品（次）","5"),
+  new Badge("村庄守护者","raid",1,"赢得袭击（次）","6"),
+  new Badge("烈焰行者","nether",1,"进入下界（次）","c"),
+  new Badge("末地访客","end",1,"进入末地（次）","5"),
+  new Badge("屠龙者","dragon",1,"亲手击杀末影龙（次）","d"),
+  new Badge("凋灵猎手","wither",1,"亲手击杀凋灵（次）","5"),
+  new Badge("赴约者","signs",7,"累计签到（天）","b"),
+  new Badge("月下常客","signs",30,"累计签到（天）","6"),
+  new Badge("食材猎人","bounties",5,"交付悬赏（次）","a"),
+  new Badge("御用供货商","bounties",30,"交付悬赏（次）","6"),
+  new Badge("甜点爱好者","cake",7,"享用蛋糕（片）","d"),
+  new Badge("挖三填一","mine",3000,"开采镐类方块","a"),
+  new Badge("镐得我好累","mine",12000,"开采镐类方块","b"),
+  new Badge("地下有我一套房","mine",40000,"开采镐类方块","e"),
+  new Badge("钻石没见镐先走","mine",120000,"开采镐类方块","d"),
+  new Badge("地心钉子户","mine",350000,"开采镐类方块","6"),
+  new Badge("这墙先别拆","placed",4500,"放置方块","a"),
+  new Badge("甲方又改了","placed",15000,"放置方块","b"),
+  new Badge("差一格对称","placed",45000,"放置方块","e"),
+  new Badge("包工头在逃","placed",120000,"放置方块","d"),
+  new Badge("地平线总设计师","placed",300000,"放置方块","6"),
+  new Badge("今天绝不空军","fish",60,"钓获","a"),
+  new Badge("鱼比我先下班","fish",200,"钓获","b"),
+  new Badge("钓鱼顺便救了海","fish",600,"钓获","e"),
+  new Badge("鱼塘话事人","fish",1600,"钓获","d"),
+  new Badge("龙王喊我收竿","fish",4000,"钓获","6"),
+  new Badge("来都来了吃点","cook",200,"制作食物","a"),
+  new Badge("锅铲冒火星","cook",750,"制作食物","b"),
+  new Badge("颠勺有手就行","cook",2200,"制作食物","e"),
+  new Badge("村宴总指挥","cook",6000,"制作食物","d"),
+  new Badge("末影龙等位中","cook",15000,"制作食物","6"),
+  new Badge("吃点好的","foods",35,"尝鲜种数","a"),
+  new Badge("这也能吃","foods",75,"尝鲜种数","b"),
+  new Badge("嘴替试吃员","foods",130,"尝鲜种数","e"),
+  new Badge("行走的菜单","foods",210,"尝鲜种数","d"),
+  new Badge("舌尖上的方块","foods",300,"尝鲜种数","6"),
+  new Badge("这单我接了","bounties",12,"交付订单","a"),
+  new Badge("甲方指定乙方","bounties",40,"交付订单","b"),
+  new Badge("得加钱","bounties",100,"交付订单","e"),
+  new Badge("一人撑起物流村","bounties",240,"交付订单","d"),
+  new Badge("订单追着我跑","bounties",500,"交付订单","6"),
+  new Badge("走两步就到","walk",25000,"步跑米数","a"),
+  new Badge("导航说请掉头","walk",90000,"步跑米数","b"),
+  new Badge("腿比传送快","walk",250000,"步跑米数","e"),
+  new Badge("反向寻路大师","walk",650000,"步跑米数","d"),
+  new Badge("世界边界常客","walk",1500000,"步跑米数","6"),
+  new Badge("桨就一下","boat",8000,"划船米数","a"),
+  new Badge("船到桥头卡住","boat",30000,"划船米数","b"),
+  new Badge("水上漂移王","boat",100000,"划船米数","e"),
+  new Badge("冰道秋名山","boat",300000,"划船米数","d"),
+  new Badge("一叶扁舟过万山","boat",800000,"划船米数","6"),
+  new Badge("摸鱼式自由泳","swim",3000,"游泳米数","a"),
+  new Badge("肺活量告急","swim",10000,"游泳米数","b"),
+  new Badge("上岸再说","swim",35000,"游泳米数","e"),
+  new Badge("海豚编外成员","swim",100000,"游泳米数","d"),
+  new Badge("水里才是主场","swim",250000,"游泳米数","6"),
+  new Badge("起飞靠信仰","wing",30000,"鞘翅飞行米数","a"),
+  new Badge("降落靠脸","wing",150000,"鞘翅飞行米数","b"),
+  new Badge("烟花大客户","wing",500000,"鞘翅飞行米数","e"),
+  new Badge("空中交通管制","wing",1500000,"鞘翅飞行米数","d"),
+  new Badge("云层长期住户","wing",5000000,"鞘翅飞行米数","6"),
+  new Badge("麦子牵红线","bred",80,"繁殖动物","a"),
+  new Badge("今天也在相亲","bred",250,"繁殖动物","b"),
+  new Badge("牛羊看我眼熟","bred",700,"繁殖动物","e"),
+  new Badge("村口月老","bred",1800,"繁殖动物","d"),
+  new Badge("牧场全是亲戚","bred",4000,"繁殖动物","6"),
+  new Badge("再便宜一颗","trade",150,"村民交易","a"),
+  new Badge("村民听我砍价","trade",600,"村民交易","b"),
+  new Badge("绿宝石搬运工","trade",2000,"村民交易","e"),
+  new Badge("全村销冠","trade",6000,"村民交易","d"),
+  new Badge("哼嗯集团股东","trade",18000,"村民交易","6"),
+  new Badge("时运在哪","ench",35,"附魔台附魔","a"),
+  new Badge("又是节肢杀手","ench",100,"附魔台附魔","b"),
+  new Badge("青金石榨汁机","ench",300,"附魔台附魔","e"),
+  new Badge("玄学研究员","ench",750,"附魔台附魔","d"),
+  new Badge("词条听我号令","ench",1800,"附魔台附魔","6"),
+  new Badge("晚上不回家","kills",350,"击杀生物","a"),
+  new Badge("怪物见我绕路","kills",1300,"击杀生物","b"),
+  new Badge("夜班保安","kills",4500,"击杀生物","e"),
+  new Badge("刷怪塔再就业","kills",14000,"击杀生物","d"),
+  new Badge("血条清空术","kills",40000,"击杀生物","6"),
+  new Badge("钟一响就到","raid",3,"赢得袭击","a"),
+  new Badge("村口拦车","raid",8,"赢得袭击","b"),
+  new Badge("村长没我不行","raid",18,"赢得袭击","e"),
+  new Badge("不讲武德小队长","raid",40,"赢得袭击","d"),
+  new Badge("这村我罩的","raid",80,"赢得袭击","6"),
+  new Badge("龙怎么又来了","dragon",2,"击杀末影龙","a"),
+  new Badge("水晶先拆谢谢","dragon",5,"击杀末影龙","b"),
+  new Badge("末地二周目常客","dragon",12,"击杀末影龙","e"),
+  new Badge("龙蛋只有一颗","dragon",25,"击杀末影龙","d"),
+  new Badge("末影龙的闹钟","dragon",50,"击杀末影龙","6"),
+  new Badge("三个头也没用","wither",3,"击杀凋灵","a"),
+  new Badge("头颅收集癖","wither",10,"击杀凋灵","b"),
+  new Badge("信标批发商","wither",25,"击杀凋灵","e"),
+  new Badge("下界之星工厂","wither",60,"击杀凋灵","d"),
+  new Badge("凋灵申请休假","wither",120,"击杀凋灵","6"),
+  new Badge("门口缺盆花","pot",40,"盆中栽花","a"),
+  new Badge("盆友请留步","pot",120,"盆中栽花","b"),
+  new Badge("绿植上门服务","pot",350,"盆中栽花","e"),
+  new Badge("春天常驻","pot",900,"盆中栽花","d"),
+  new Badge("花开满城","pot",2000,"盆中栽花","6"),
+  new Badge("只吃亿口","cake",35,"吃蛋糕片数","a"),
+  new Badge("甜品另有个胃","cake",105,"吃蛋糕片数","b"),
+  new Badge("奶桶不够了","cake",280,"吃蛋糕片数","e"),
+  new Badge("蛋糕切分师","cake",700,"吃蛋糕片数","d"),
+  new Badge("热量自己走","cake",1750,"吃蛋糕片数","6"),
+  new Badge("上线打个卡","signs",7,"签到天数","a"),
+  new Badge("有点班味","signs",21,"签到天数","b"),
+  new Badge("全勤靠自觉","signs",45,"签到天数","e"),
+  new Badge("今天也没鸽","signs",90,"签到天数","d"),
+  new Badge("打卡机成精","signs",180,"签到天数","6"),
+  new Badge("谁还没睡","sleep",20,"上床次数","a"),
+  new Badge("催睡管理员","sleep",60,"上床次数","b"),
+  new Badge("沾床就着","sleep",150,"上床次数","e"),
+  new Badge("幻翼失业推手","sleep",350,"上床次数","d"),
+  new Badge("一觉天就亮","sleep",800,"上床次数","6"),
+  new Badge("空格键受害者","jumps",5000,"跳跃次数","a"),
+  new Badge("走路必须跳","jumps",20000,"跳跃次数","b"),
+  new Badge("原地起飞","jumps",60000,"跳跃次数","e"),
+  new Badge("弹簧腿本腿","jumps",180000,"跳跃次数","d"),
+  new Badge("牛顿已下线","jumps",500000,"跳跃次数","6"),
+  new Badge("我记得放这了","chest",500,"开箱次数","a"),
+  new Badge("翻箱倒柜","chest",2000,"开箱次数","b"),
+  new Badge("箱子里还有箱子","chest",6000,"开箱次数","e"),
+  new Badge("整理完更难找","chest",18000,"开箱次数","d"),
+  new Badge("仓库外接大脑","chest",50000,"开箱次数","6"),
+  new Badge("桥上别松手","sneak",1500,"潜行米数","a"),
+  new Badge("脚趾扣住方块","sneak",6000,"潜行米数","b"),
+  new Badge("此人很有松弛感","sneak",18000,"潜行米数","e"),
+  new Badge("监守者听个寂寞","sneak",55000,"潜行米数","d"),
+  new Badge("无声胜有声","sneak",150000,"潜行米数","6")
+ };
+ static final int FIRST=48;
+ static final String[] tracks={"矿工","营造","垂钓","掌勺","寻味","委托","远足","行舟","潜水","滑翔","牧场","通商","附魔","讨伐","守村","屠龙","凋灵","花艺","甜品","打卡","好梦","弹跳","收纳","潜行"};
+ static final int[] daysNeeded={3,9,21,42,75,4,10,22,43,76,5,11,23,44,77,6,12,24,45,78,7,13,25,46,79,8,14,26,47,80,3,9,21,42,75,4,10,22,43,76,5,11,23,44,77,6,12,24,45,78,7,13,25,46,79,8,14,26,47,80,3,9,21,42,75,4,10,22,43,76,5,11,23,44,77,6,12,24,45,78,7,13,25,46,79,8,14,26,47,80,3,9,21,42,75,4,10,22,43,76,5,11,23,44,77,6,12,24,45,78,7,13,25,46,79,8,14,26,47,80};
+
+ static int parseIdx(String a){
+  if(a==null||!a.matches("[0-9]{1,3}"))return -1;
+  return Integer.parseInt(a);
+ }
+ boolean owns(String u,int i){return i>=0&&i<badges.length&&(i==0||!get(u+".earned."+i).isEmpty());}
+ int worn(String u){
+  String choice=get(u+".title");if(choice.equals("off"))return -1;
+  int i=parseIdx(choice);return owns(u,i)?i:0;
+ }
+ String prefix(ServerPlayer p){int i=worn(id(p));return i<0?"":badges[i].display()+" ";}
+ String title(ServerPlayer p){int i=worn(id(p));return i<0?"未佩戴":badges[i].name;}
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void decorate(PlayerEvent.NameFormat e){
+  if(ready&&e.getEntity() instanceof ServerPlayer p&&!prefix(p).isEmpty())e.setDisplayname(text(prefix(p)).append(e.getDisplayname()));
+ }
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void tab(PlayerEvent.TabListNameFormat e){
+  if(ready&&e.getEntity() instanceof ServerPlayer p&&!prefix(p).isEmpty())e.setDisplayName(text(prefix(p)).append(e.getDisplayName()==null?p.getName():e.getDisplayName()));
+ }
+ // One presentation-only team per player, never overwrite a real server team or change its rules.
+ void plate(ServerPlayer viewer,ServerPlayer p,boolean remove){
+  Session vs=sessions.get(viewer.getUUID());if(vs==null||!real(viewer))return;
+  String code="ft"+id(p).replace("-","").substring(0,12);
+  if(srv.getScoreboard().getPlayerTeam(code)!=null)return;
+  var board=new net.minecraft.world.scores.Scoreboard();var team=board.addPlayerTeam(code);
+  boolean old=vs.plates.contains(p.getUUID());
+  if(remove||p.getTeam()!=null||prefix(p).isEmpty()){
+    if(old){viewer.connection.send(ClientboundSetPlayerTeamPacket.createRemovePacket(team));vs.plates.remove(p.getUUID());}
+    return;
+  }
+  team.setPlayerPrefix(text(prefix(p)));board.addPlayerToTeam(name(p),team);
+  viewer.connection.send(ClientboundSetPlayerTeamPacket.createAddOrModifyPacket(team,!old));
+  vs.plates.add(p.getUUID());
+ }
+ void applyBadge(ServerPlayer p){
+   p.refreshDisplayName();p.refreshTabListName();
+   for(var v:players())plate(v,p,false);
+ }
+ static long metric(ServerPlayer p,ResourceLocation stat){return p.getStats().getValue(Stats.CUSTOM.get(stat));}
+ void progress(ServerPlayer p){
+  stats(p);String k=id(p)+".";
+  put(k+"sleep",""+metric(p,Stats.SLEEP_IN_BED));put(k+"jumps",""+metric(p,Stats.JUMP));
+  put(k+"chest",""+metric(p,Stats.OPEN_CHEST));put(k+"sneak",""+(metric(p,Stats.CROUCH_ONE_CM)/100));
+  put(k+"walk",""+((metric(p,Stats.WALK_ONE_CM)+metric(p,Stats.SPRINT_ONE_CM))/100));
+  put(k+"boat",""+(metric(p,Stats.BOAT_ONE_CM)/100));put(k+"swim",""+(metric(p,Stats.SWIM_ONE_CM)/100));
+  put(k+"wing",""+(metric(p,Stats.AVIATE_ONE_CM)/100));put(k+"bred",""+metric(p,Stats.ANIMALS_BRED));
+  put(k+"trade",""+metric(p,Stats.TRADED_WITH_VILLAGER));put(k+"ench",""+metric(p,Stats.ENCHANT_ITEM));
+  put(k+"raid",""+metric(p,Stats.RAID_WIN));put(k+"cake",""+metric(p,Stats.EAT_CAKE_SLICE));
+  put(k+"pot",""+metric(p,Stats.POT_FLOWER));
+  put(k+"dragon",""+p.getStats().getValue(Stats.ENTITY_KILLED.get(EntityType.ENDER_DRAGON)));
+  put(k+"wither",""+p.getStats().getValue(Stats.ENTITY_KILLED.get(EntityType.WITHER)));
+  if(p.level().dimension().equals(Level.NETHER)||!get("first.nether."+id(p)).isEmpty())put(k+"nether","1");
+  if(p.level().dimension().equals(Level.END))put(k+"end","1");
+ }
+ void activeSecond(String u,String date){
+  String d=u+".playDate",sec=u+".playSec";
+  if(!get(d).equals(date)){put(d,date);put(sec,"0");}
+  long t=num(sec);if(t>=900)return;
+  put(sec,""+(t+1));if(t==899)add(u+".playDays",1);
+ }
+ List<Integer> collect(String u){
+  var found=new ArrayList<Integer>();
+  long days=num(u+".playDays");
+  for(int i=0;i<badges.length;i++){
+    if(i!=0&&(i<FIRST||days<daysNeeded[i-FIRST]))continue;
+    Badge t=badges[i];String k=u+".earned."+i;
+    if(get(k).isEmpty()&&num(u+"."+t.stat)>=t.goal){put(k,day());found.add(i);}
+  }
+  return found;
+ }
+ void award(ServerPlayer p){
+  progress(p);var found=collect(id(p));if(found.isEmpty())return;
+  flush();
+  var line=text("§6✦ §f"+name(p)+" §e解锁称号 ");
+  for(int j=0;j<found.size();j++){
+   int bi=found.get(j);var t=badges[bi];if(j<4)line.append(text(t.display()).withStyle(s->s.withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT,text(t.rule()+(bi>=FIRST?" · 活跃 "+daysNeeded[bi-FIRST]+" 天":""))))));
+  }
+  if(found.size()>4)line.append("§7 共 "+found.size()+" 个 ");
+  all(line.append(btn("我的称号","/menu 称号")));
+ }
+ static final int PAGE=5;
+ Component badgeIndex(String u){
+  var l=text("§6✦ 称号图鉴 §f· 24 类 120 枚 §7· 任选一类\n");
+  for(int i=0;i<tracks.length;i++){
+   l.append(btn(tracks[i],"/style all "+(i+1)));if(i%4==3)l.append("\n");
+  }
+  return l.append("§7每天累计活跃 15 分钟算一天，无需连续。\n").append(btn("我的称号","/menu 称号")).append(btn("返回菜单","/menu"));
+ }
+ Component badgePage(String u,boolean catalogue,int page){
+  List<Integer> ids=new ArrayList<>();int count=0;
+  for(int i=0;i<badges.length;i++){boolean ok=owns(u,i);if(ok&&i>=FIRST)count++;if(catalogue?i>=FIRST:ok)ids.add(i);}
+  int pages=Math.max(1,(ids.size()+PAGE-1)/PAGE);
+  page=Math.max(1,Math.min(pages,page));int chosen=worn(u);
+  long today=get(u+".playDate").equals(day())?num(u+".playSec"):0;
+  var line=text("§6✦ "+(catalogue?tracks[page-1]+" · 图鉴":"我的称号")+" §e"+page+"/"+pages+" §7· 新称号 "+count+"/120 ").append(btn("分类图鉴","/style index"));
+  line.append("\n§a活跃 "+num(u+".playDays")+" 天 §7· 今日 "+(today/60)+"/15 分钟 · 每日最多计 1 天");
+  if(!catalogue)line.append("\n§7佩戴中 "+(chosen<0?"§f无":badges[chosen].display()+" ")).append(btn("卸下","/style off"));
+  for(int j=(page-1)*PAGE;j<Math.min(ids.size(),page*PAGE);j++){
+    int i=ids.get(j);var t=badges[i];line.append("\n"+t.display()+" ");
+    if(!owns(u,i)){
+     int d=daysNeeded[i-FIRST];long v=num(u+"."+t.stat);
+     line.append((num(u+".playDays")>=d?"§a":"§7")+d+"天 §7+ "+t.label+" "+(v>=t.goal?"§a":"§e")+v+"§7/"+t.goal);
+    }else{
+      line.append(i==chosen?text("§a已佩戴 "):btn("佩戴","/style "+i));
+      line.append("§7"+(i==0?"首次加入":i<FIRST?"旧版纪念":t.rule()+" · "+daysNeeded[i-FIRST]+"天"));
+    }
+  }
+  line.append("\n");String dest=catalogue?"/style all ":"/style mine ";
+  if(page>1)line.append(btn("上一页",dest+(page-1)));
+  if(page<pages)line.append(btn("下一页",dest+(page+1)));
+  return line.append(catalogue?btn("我的称号","/menu 称号"):btn("全部称号","/style index")).append(btn("返回菜单","/menu"));
+ }
+ void wardrobe(ServerPlayer p,String arg){
+  String u=id(p);award(p);
+  if(arg.equals("index")){p.sendSystemMessage(badgeIndex(u));return;}
+  if(arg.isEmpty()||arg.startsWith("all")||arg.startsWith("mine")){
+    String[] parts=arg.split(" ",2);
+    p.sendSystemMessage(badgePage(u,arg.startsWith("all"),parts.length>1?parseIdx(parts[1]):1));return;
+  }
+  if(!arg.equals("off")&&!owns(u,parseIdx(arg))){tell(p,"§7尚未解锁，请在「全部称号」查看条件。");return;}
+  put(u+".title",arg.equals("off")?"off":""+parseIdx(arg));flush();applyBadge(p);
+  p.sendSystemMessage(text("§a✓ "+(arg.equals("off")?"已卸下称号":"已佩戴 "+prefix(p))).append(btn("我的称号","/menu 称号")));
+ }
+ @SubscribeEvent public void init(ServerAboutToStartEvent e)throws Exception{
+ srv=e.getServer();dir=srv.getWorldPath(LevelResource.ROOT).resolve("dorm"); Files.createDirectories(dir);
+ if(Files.exists(dir.resolve("state.properties")))try(var r=Files.newBufferedReader(dir.resolve("state.properties"))){db.load(r);}
+ if(Files.exists(dir.resolve("shared.dat"))){var items=slots();ContainerHelper.loadAllItems(NbtIo.readCompressed(dir.resolve("shared.dat").toFile()),items);for(int i=0;i<54;i++)chest.setItem(i,items.get(i));}
+ chest.addListener(c->warehouseDirty=true);
+ if(get("start").isEmpty())put("start",day());ready=true;onlineStart=now();emptyAt=now();
+ }
+ @SubscribeEvent public void start(ServerStartedEvent e){
+ setupQuotes();
+ srv.getGameRules().getRule(GameRules.RULE_DOFIRETICK).set(false,srv);
+ srv.getGameRules().getRule(GameRules.RULE_KEEPINVENTORY).set(true,srv);
+ if(get("warp.出生点").isEmpty())put("warp.出生点",spawn());log.info("Dorm ready • {} • 60s item guard • {} menus",get("start"),categories.length);flush();
+ }
+ NonNullList<ItemStack> slots(){var x=NonNullList.withSize(54,ItemStack.EMPTY);for(int i=0;i<54;i++)x.set(i,chest.getItem(i));return x;}
+ void flush(){
+ if(!ready)return;
+ try{
+ if(dirty){try(var w=Files.newBufferedWriter(dir.resolve("tmp.properties"))){db.store(w,"Food Trip");}Files.move(dir.resolve("tmp.properties"),dir.resolve("state.properties"),ATOMIC_MOVE,REPLACE_EXISTING);dirty=false;}
+ if(warehouseDirty){CompoundTag n=new CompoundTag();ContainerHelper.saveAllItems(n,slots());NbtIo.writeCompressed(n,dir.resolve("shared.tmp").toFile());Files.move(dir.resolve("shared.tmp"),dir.resolve("shared.dat"),ATOMIC_MOVE,REPLACE_EXISTING);warehouseDirty=false;}
+ if(!audit.isEmpty()){Files.write(dir.resolve("history-"+day()+".log"),audit,StandardCharsets.UTF_8,StandardOpenOption.CREATE,StandardOpenOption.APPEND);audit.clear();}
+ }catch(Exception ex){log.error("Dorm save error",ex);}
+ }
+ @SubscribeEvent public void save(net.minecraftforge.event.level.LevelEvent.Save e){if(srv!=null&&e.getLevel()==srv.overworld())flush();}
+ @SubscribeEvent public void stop(ServerStoppingEvent e){flush();}
+ @SubscribeEvent public void closed(ServerStoppedEvent e){flush();ready=false;}
+ static void hint(ServerPlayer p){p.sendSystemMessage(hintLine());p.displayClientMessage(text("§6✦ §f按 §eT §f打开聊天  §b/menu §7· §e任务、称号与世界指南"),true);}
+ static boolean welcomeReady(long age,long quiet,boolean active){return age>=8&&quiet>=5&&(active||age>=40);}
+ void welcome(ServerPlayer p,Session s,long n){
+   if(s.welcomed==0&&welcomeReady(n-s.since,n-s.lastAdv,s.active)){
+     s.welcomed=n;s.hour=n;s.nextTip=n+180;s.realmDue=n+26;s.late=!s.active;
+     award(p);daily(p);
+     tell(p,"§6✦ 香草纪元 §e· §a食旅纪行 §7｜ §f生存服务器\n§a死亡保留背包 §7· §a爆炸保护建筑 §7· §b按 M 右键地图传送\n§7清扫前有倒计时，误收物品可查看公共回收箱。");
+     if(!keys("mail."+id(p)+".").isEmpty())p.sendSystemMessage(btn("有离线留言，点击阅读","/mail"));
+     hint(p);flush();
+   }else if(s.welcomed>0&&s.remind>0&&n>=s.remind&&n-s.lastAdv>=5){
+     hint(p);s.remind=0;s.late=false;
+   }
+ }
+
+ @SubscribeEvent public void join(PlayerEvent.PlayerLoggedInEvent e){
+ if(!(e.getEntity() instanceof ServerPlayer p)||!real(p))return;
+ String u=id(p); boolean fresh=get("user."+u).isEmpty();
+ put("user."+u,name(p));Session s=new Session();s.since=s.action=s.hour=now();sessions.put(p.getUUID(),s);emptyAt=0;
+ s.lastAdv=s.since;s.loginAction=p.getLastActionTime();s.x=p.getX();s.y=p.getY();s.z=p.getZ();s.yaw=p.getYRot();s.pitch=p.getXRot();
+ if(!fresh&&get(u+".badgeMigration").isEmpty()){
+   int old=parseIdx(get(u+".title"));if(old>0&&old<8)put(u+".earned."+old,day());
+ }
+ put(u+".badgeMigration","1");
+ for(var v:players())if(v!=p)plate(p,v,false);applyBadge(p);
+ command(p.createCommandSourceStack(),"@syncTP","");
+ all("§a[+] "+prefix(p)+"§e"+name(p)+(fresh?" §f首次加入了食旅纪行，欢迎！":" §f已加入游戏，欢迎回来！")+" §7("+players().size()+"/6)");
+ flush();
+ }
+ @SubscribeEvent public void dimension(PlayerEvent.PlayerChangedDimensionEvent e){
+   if(!(e.getEntity() instanceof ServerPlayer p)||!real(p))return;
+   var destSession=sessions.get(p.getUUID());if(destSession!=null)destSession.realmDue=now()+6;
+   if(e.getTo().equals(Level.NETHER))put(id(p)+".nether","1");
+   if(e.getTo().equals(Level.END))put(id(p)+".end","1");
+ }
+ @SubscribeEvent public void respawn(PlayerEvent.PlayerRespawnEvent e){if(e.getEntity() instanceof ServerPlayer p&&real(p)){applyBadge(p);command(p.createCommandSourceStack(),"@syncTP","");}}
+ @SubscribeEvent public void leave(PlayerEvent.PlayerLoggedOutEvent e){
+ if(!(e.getEntity() instanceof ServerPlayer p)||!real(p))return;
+ for(var v:players())if(v!=p)plate(v,p,true);
+ UUID u=p.getUUID();shown.remove(u);Session s=sessions.remove(u);requests.entrySet().removeIf(x->x.getKey().equals(u)||x.getValue().who.equals(u));offers.entrySet().removeIf(x->x.getKey().equals(u)||x.getValue().who.equals(u));
+ all("§c[-] "+prefix(p)+"§e"+name(p)+" §7已离开游戏。 §8· §7本次在线 "+((s==null?0:now()-s.since)/60)+" 分钟");flush();
+ }
+ static int afkStep(long seconds){return (int)(seconds/300);}
+ void tickPlayer(ServerPlayer p,long n){
+ Session s=sessions.get(p.getUUID());if(s==null)return;
+ if(!s.active&&(p.getLastActionTime()>s.loginAction+500||s.yaw!=p.getYRot()||s.pitch!=p.getXRot())){
+   s.active=true;s.firstInput=n;
+   if(s.late&&n-s.welcomed>8)s.remind=n+5;
+ }
+ welcome(p,s,n);
+ if(s.welcomed>0&&n%5==0&&n>s.welcomed)award(p);
+ long action=n-Math.max(0,Util.getMillis()-p.getLastActionTime())/1000;
+ if(p.getX()!=s.x||p.getY()!=s.y||p.getZ()!=s.z||s.yaw!=p.getYRot()||s.pitch!=p.getXRot()){action=n;s.x=p.getX();s.y=p.getY();s.z=p.getZ();s.yaw=p.getYRot();s.pitch=p.getXRot();}
+ s.action=Math.max(s.action,action);int step=afkStep(n-s.action);
+ if(s.active&&n-s.action<60&&p.isAlive()&&!p.isSpectator())activeSecond(id(p),day());
+ if(step==0&&s.afk>0)all("§a☀ §e"+name(p)+" §a已结束挂机。");else if(step>s.afk)all("§6☕ §e"+name(p)+" §7已连续挂机 §6"+(step*5)+" 分钟§7。");s.afk=step;
+ if(noticeDue(s,n)){announceOrders(p,s,n);s.quietUntil=n+10;}
+ else if(s.welcomed>0&&step==0&&n>=s.welcomed+12&&n>=s.quietUntil){
+   if(s.realmDue>0&&n>=s.realmDue){s.realmDue=0;arrival(p,s,n);}
+   else if(n-s.hour>=3600){hint(p);s.hour=n;s.quietUntil=n+12;}
+   else if(n>=s.nextTip){
+     String key=id(p)+".tipIndex";int ix=(int)(num(key)%tips.length);
+     p.sendSystemMessage(text("§6✦ 小贴士 §f"+tips[ix]+" ").append(btn("更多提示","/menu 游戏提示")).append(nav("世界指南")));
+     put(key,""+((ix+1)%tips.length));s.nextTip=n+900;
+   }
+ }
+ if(n%5==0){
+ double ms=srv.getAverageTickTime(); double tps=Math.min(20,1000/Math.max(ms,1));
+ p.connection.send(new ClientboundTabListPacket(text("§6✦ 香草纪元 §e· §a食旅纪行 §6✦\n§7在线 §f"+players().size()+" / 6 §7｜ §e"+title(p)+(step>0?" §7挂机 "+step*5+" 分钟":"")),text(String.format(Locale.ROOT,"§b%d ms §7｜ §a%.1f TPS §7｜ §f%.1f ms/tick\n§eT §7→ §f/menu  §7· §bM §7地图",p.latency,tps,ms))));
+ boolean full=p.getInventory().getFreeSlot()<0;if(full&&!s.full&&n-s.warn>60){p.displayClientMessage(text("§6背包满啦，拾取前请先整理 §b/ec"),true);s.warn=n;}s.full=full;
+ String tool="";for(ItemStack i:p.getAllSlots())if(i.isDamageableItem()&&i.getMaxDamage()-i.getDamageValue()<=Math.max(3,i.getMaxDamage()/10)){tool+=key(i);if(!s.tool.contains(key(i)))p.sendSystemMessage(text("§c⚠ 耐久不足  ").append(i.getHoverName()).append(" §e剩余 "+(i.getMaxDamage()-i.getDamageValue())));}
+ s.tool=tool;
+ }
+ }
+ static final String commands="menu sethome delhome home homes listhomes spawn back warp warps setwarp delwarp tpa tpahere tpaccept tpdeny rtp deathback sharepos posgo craft ec trash warehouse trade tradeaccept showitem mail dm r playtime playtop top stats rank nicknamefood style sign dish bounty foods goal birthday anniversary board dormcheck";
+ @SubscribeEvent public void register(RegisterCommandsEvent e){
+ for(String a:commands.split(" ")){
+ var b=literal(a).requires(src->(!Set.of("setwarp","delwarp","dormcheck").contains(a)||src.hasPermission(2)));
+ b.executes(c->command(c.getSource(),a,"")).then(argument("参数",StringArgumentType.greedyString()).executes(c->command(c.getSource(),a,StringArgumentType.getString(c,"参数").trim())));
+ e.getDispatcher().register(b);
+ }}
+ static final String[][] menu={
+ {"回家|home","设家|sethome ","我的家|homes","删除家|delhome ","上次位置|back","出生点|spawn","死亡点|deathback","公共点|warps","申请过去|tpa ","邀请过来|tpahere ","随机探索|rtp","分享位置|sharepos"},
+ {"工作台|craft","末影箱|ec","共享仓库|warehouse","丢弃物品|trash","清扫回收箱|sweepermaid dustbin","展示主手|showitem","交换主手|trade "},
+ {"留言|mail ","收件箱|mail","私聊|dm ","回复|r ","选称号|style","设生日|birthday ","看纪念日|anniversary"},
+ {"个人时长|playtime","全服统计|stats","时长榜|playtop","厨神榜|top cook","钓鱼榜|top fish","死亡榜|top deaths","击杀榜|top kills","挖矿榜|top mine","尝鲜榜|top foods","侧栏开关|board"},
+ {"签到|sign","委托任务|dish","钓鱼任务|menu 钓鱼","美食图鉴|foods","共同目标|goal"},
+ {"回收箱|sweepermaid dustbin","收件箱|mail","我的家|homes"}};
+ static final String[] keyTopics={"常用按键","备料示例","搜索技巧","连锁采集","地图与背包","游戏提示","贴士二","贴士三","贴士四","贴士五","贴士六","世界指南","下界","末地","暮色森林","深园","幽冥","蜜蜂领域"};
+ static final String[] keyNotes={
+   "§7按 §fE §7打开物品栏，鼠标指向物品，无需拿起。\n"+
+   "§eA §f存配方，方便备料 §7· 点左侧图标查材料，再按 A 移除\n"+
+   "§eR §f查怎么做   §7·   §eU §f查能做什么   §7·   §e左 Shift §f看说明\n"+
+   "§eB §f查 MC 百科 §7（会打开浏览器）\n"+
+   "§eBackspace §f返回上个配方   §7·   §eEsc §f退出\n"+
+   "§e~ §f按住连锁挖矿或砍树 §7（数字 1 左边）",
+   "§6想做高级背包，材料还没找齐？\n"+
+   "§f打开背包，鼠标指向想做的物品，按 §eA§f。\n"+
+   "§f左侧会留下图标。§e点图标 §f就能再看需要哪些材料。\n"+
+   "§f缺的材料也要合成？指向它按 §eR§f，按 §e退格键 §f返回。\n"+
+   "§f做好后，指向左侧图标再按 §eA §f移除。\n"+
+   "§7只记住查询入口，不会自动收集或消耗材料。",
+   "§7在背包右侧的 JEI 列表中查物品。\n"+
+   "§eCtrl + F §f定位搜索框   §7·   §e右键 §f清空搜索框\n"+
+   "§f可输入中文或拼音，例 §e番茄 §7或 §efanqie\n"+
+   "§e@farmersdelight §f查农夫乐事   §7·   §e#forge:ores §f查矿石\n"+
+   "§e左键 §f查配方   §7·   §e右键 §f查用途 §7（点右侧列表）\n"+
+   "§eCtrl + O §f显隐物品列表   §7·   §eF3 + H §f高级提示",
+   "§e~ §f是 Esc 下方、数字 1 左边的键，直接按住。\n"+
+   "§f拿镐对准矿石或拿斧对准树干，看到白框再左键。\n"+
+   "§e~ + 左 Shift + 滚轮 §f切换形状，也可用上下方向键。\n"+
+   "§f无定形适合矿脉和原木，挖通道可选隧道模式。\n"+
+   "§6一次最多 64 格，会消耗饥饿值和工具耐久。\n"+
+   "§7在建筑旁先看白框，松开连锁键再单独挖掘。",
+   "§eM §f世界地图，右键选标记或传送   §7·   §eZ §f放大小地图\n"+
+   "§eB §f打开精妙背包 §7（在物品栏指着物品时查百科）\n"+
+   "§eO §f打开商店   §7·   §eCtrl + 滚轮 §f缩放任务书\n"+
+   "§e左 Shift §f看准星所指方块或生物的详细信息\n"+
+   "§e小键盘 3 / 4 §f查目标配方 / 用途 §7（Jade）\n"+
+   "§7以上为原包预设，改键后请看选项中的按键绑定。"
+ };
+ static MutableComponent nav(String name){
+   return btn(name,"/menu "+name);
+ }
+ static MutableComponent hintLine(){
+   return text("§6✦ 食旅手册 §7按 §eT §7打开聊天，鼠标点选或输入 §f/menu\n").append(btn("打开菜单","/menu")).append(btn("任务列表","/menu 任务")).append(btn("我的称号","/menu 称号")).append(nav("常用按键"));
+ }
+ static int topicIndex(String arg){
+   if(arg.equals("任务")||arg.equals("钓鱼"))return 4;
+   if(arg.matches("[1-7]"))return Integer.parseInt(arg)-1;
+   int pos=Arrays.asList(categories).indexOf(arg);
+   if(pos==7||arg.equals("8"))return menu.length+keyTopics.length;
+   if(pos>=0)return pos;
+   int sub=Arrays.asList(keyTopics).indexOf(arg);
+   return sub<0?-1:menu.length+sub;
+ }
+ void arrival(ServerPlayer p,Session session,long n){
+    String dim=p.level().dimension().location().toString();
+    if(dim.equals("minecraft:overworld")||session.realmShown.getOrDefault(dim,0L)>n)return;
+    String dest="世界指南",msg="先按 M 右键标记入口。需要回家时用 /homes 查看已存地点。";
+    for(String[] w:realms)if(w[1].equals(dim)){dest=w[0];msg=w[4];break;}
+    p.sendSystemMessage(text("§6✦ "+(dest.equals("世界指南")?"异界探索":dest)+" §f"+msg+" ").append(btn("查看指南","/menu "+dest)));
+    session.realmShown.put(dim,n+600);session.quietUntil=n+10;
+ }
+ static Component guidePage(int k){
+   if(k<6){
+    var l=text("§6✦ 游戏提示 §7· "+(k+1)+"/6  §f按 T 点击下方按钮\n");
+    for(int j=4*k;j<4*k+4;j++)l.append("§e• §f"+tips[j]+"\n");
+    if(k>0)l.append(btn("上一页","/menu "+keyTopics[keyNotes.length+k-1]));
+    if(k<5)l.append(btn("下一页","/menu "+keyTopics[keyNotes.length+k+1]));
+    return l.append(nav("常用按键")).append(nav("世界指南")).append(btn("返回菜单","/menu"));
+   }
+   var l=text("§6✦ 世界指南 §7· 入口与回程\n");
+   if(k==6){
+    l.append("§f出门前用 /sethome 起点 存好位置，输入 /homes 可查看。\n");
+    for(int i=0;i<realms.length;i++){l.append(nav(realms[i][0]));if(i%3==2)l.append("\n");}
+    l.append(nav("游戏提示"));
+   }else{
+    var w=realms[k-7];l.append("§d"+w[0]+"\n§e准备 §f"+w[2]+"\n§e进门 §f"+w[3]+"\n§a抵达 §f"+w[4]+"\n").append(nav("世界指南"));
+   }
+   return l.append(btn("返回菜单","/menu"));
+ }
+ static Component render(String arg){
+   int i=topicIndex(arg);
+   if(i<0){
+     var m=text("§6✦ 食旅手册 §7· 按 T 点击蓝色按钮\n")
+       .append(btn("任务列表","/menu 任务")).append(btn("钓鱼任务","/menu 钓鱼")).append(nav("称号")).append("\n")
+       .append(nav("游戏提示")).append(nav("世界指南")).append(nav("常用按键")).append("\n");
+     for(int j=0;j<menu.length;j++){m.append(nav(categories[j]));if(j==2)m.append("\n");}
+     return m;
+   }
+   if(i==menu.length+keyTopics.length)return text("§6✦ 我的称号 ").append(btn("全部称号","/style all 1")).append(btn("返回菜单","/menu"));
+   if(i>=menu.length){
+     int sub=i-menu.length;if(sub>=keyNotes.length)return guidePage(sub-keyNotes.length);
+     var m=text("§6✦ §e"+keyTopics[sub]+" §7· 整合包预设\n").append(keyNotes[sub]).append("\n");
+     for(String t:Arrays.copyOf(keyTopics,keyNotes.length))if(!t.equals(keyTopics[sub]))m.append(nav(t));
+     return m.append(btn("返回菜单","/menu"));
+   }
+   var m=text("§6━━ ✦ 食旅手册 §7· §e"+categories[i]+" §6━━\n");
+   int n=0;
+   for(String a:menu[i]){
+     int k=a.indexOf('|');
+     if(n>0&&n%3==0)m.append("\n");
+     m.append(btn(a.substring(0,k),"/"+a.substring(k+1))); n++;
+   }
+   m.append(switch(i){
+   case 0->"\n§7/sethome 名字 存家（最多 5 个）  /home 名字 回家\n§7按 M 右键地图，或输入 /tp 回车点选玩家。";
+   case 1->"\n§7/trade 游戏名 交换手持物，交易终端可访问拍卖行。\n§7公共仓库全员可取。/trash 关闭即销毁。";
+   case 2->"\n§7/mail 游戏名 内容  离线留言  /dm 游戏名 内容  私聊\n§7背包的队伍界面可创建队伍、邀请玩家共享任务。";
+   case 3->"\n§7/top cook 厨神榜   /playtime 个人时长   /stats 全服统计";
+   case 4->"\n§7/sign 每日签到  /dish 查看委托  /foods 尝鲜图鉴";
+   default->"\n§7按 T 输入 /menu，按 M 打开地图。按住 ~ 用斧砍树。\n§7锄头右键收获。清扫每 30 分钟一次，普通掉落会自然消失。\n§7保留物品和经验，禁止互伤，爆炸仍会伤人。";});
+   return m.append("\n").append(nav("常用按键")).append(btn("返回菜单","/menu"));
+ }
+ // Inspect serialized links as received by a client. Parse at player permission level without executing actions.
+ int checkLinks(CommandSourceStack src){
+   Set<String> seen=new HashSet<>();
+   Deque<String> queue=new ArrayDeque<>(); queue.add("hint");int count=0;
+   while(!queue.isEmpty()){
+     String arg=queue.remove();
+     if(!seen.add(arg))continue;
+     Component line=arg.equals("hint")?hintLine():render(arg);
+     var message=Component.Serializer.fromJson(Component.Serializer.toJson(line));
+     if(message==null)return -1;
+     boolean back=false,keys=false;
+     for(Component c:message.getSiblings()){
+       var ev=c.getStyle().getClickEvent();
+       if(ev==null)continue;
+       String command=ev.getValue();
+       if(!command.equals("/menu")&&!command.startsWith("/menu "))continue;
+       if(ev.getAction()!=ClickEvent.Action.RUN_COMMAND)return -2;
+       var parsed=srv.getCommands().getDispatcher().parse(command.substring(1),src.withPermission(0));
+       if(parsed.getReader().canRead()||parsed.getContext().getCommand()==null)return -3;
+       String dst=command.substring(5).trim();
+       if(!dst.isEmpty()&&(topicIndex(dst)<0||dst.matches("[0-9]+")))return -4;
+       back|=dst.isEmpty();keys|=dst.equals("常用按键");queue.add(dst);count++;
+     }
+     if(!arg.isEmpty()&&!back)return -5;
+     if((topicIndex(arg)<menu.length)&&!keys)return -6;
+   }
+   if(!seen.containsAll(Arrays.asList(categories))||!seen.containsAll(Arrays.asList(keyTopics)))return -7;
+   for(int i=0;i<categories.length;i++)if(topicIndex(""+(i+1))!=topicIndex(categories[i]))return -8;
+   return count;
+ }
+ static String loc(ServerPlayer p){return p.level().dimension().location()+" "+p.getX()+" "+p.getY()+" "+p.getZ()+" "+p.getYRot()+" "+p.getXRot();}
+ ServerLevel level(String d){return srv.getLevel(ResourceKey.create(Registries.DIMENSION,new ResourceLocation(d)));}
+ String spawn(){BlockPos b=srv.overworld().getSharedSpawnPos();return "minecraft:overworld "+(b.getX()+.5)+" "+b.getY()+" "+(b.getZ()+.5)+" 0 0";}
+ boolean safe(ServerLevel l,BlockPos b){if(!l.getWorldBorder().isWithinBounds(b)||!l.isInWorldBounds(b.above())||!l.isInWorldBounds(b.below()))return false;
+ var floor=l.getBlockState(b.below());return floor.isFaceSturdy(l,b.below(),Direction.UP)&&!floor.is(Blocks.MAGMA_BLOCK)&&!floor.is(Blocks.CACTUS)&&!floor.is(Blocks.CAMPFIRE)&&l.isEmptyBlock(b)&&l.isEmptyBlock(b.above());}
+ void tp(ServerPlayer p,String target,boolean exact){
+ if(target.isEmpty()){tell(p,"§7还没有记录这个地点。");return;}
+ String[] a=target.split(" ");ServerLevel l=level(a[0]);if(l==null){tell(p,"§c该维度未加载");return;}
+ double x=Double.parseDouble(a[1]),y=Double.parseDouble(a[2]),z=Double.parseDouble(a[3]);BlockPos b=BlockPos.containing(x,y,z);
+ if(!l.getWorldBorder().isWithinBounds(b)){tell(p,"§c超过世界边界");return;}
+ if(!exact||!l.isInWorldBounds(b)||!l.getBlockState(b).getCollisionShape(l,b).isEmpty()||!l.getFluidState(b).isEmpty()||!l.getBlockState(b.above()).getCollisionShape(l,b.above()).isEmpty()){
+ BlockPos ok=null;for(BlockPos test:BlockPos.withinManhattan(b,4,8,4))if(safe(l,test)){ok=test.immutable();break;}
+ if(ok==null){tell(p,"§6附近没有安全落脚点，已取消。");return;}x=ok.getX()+.5;y=ok.getY();z=ok.getZ()+.5;}
+ put(id(p)+".back",loc(p));p.stopRiding();p.fallDistance=0;p.teleportTo(l,x,y,z,Float.parseFloat(a[4]),Float.parseFloat(a[5]));tell(p,"§a已抵达。§7使用 /back 可以返回。");
+ }
+ // Leave recognized commands to Brigadier. A pack listener assumes an unknown root has a first node.
+ @SubscribeEvent(priority=EventPriority.HIGH)
+ public void unknownRoot(CommandEvent e){
+   var r=e.getParseResults();
+   if(!r.getContext().getNodes().isEmpty())return;
+   if(!r.getReader().canRead()){e.setCanceled(true);return;}
+   // Non-OP players have zero root nodes even for a valid Xaero teleport.
+   // Resolve ONLY a complete self teleport before guarding the other pack listeners.
+   var src=r.getContext().getSource();
+   String raw=r.getReader().getString();
+   if(src.getPlayer()!=null&&!src.hasPermission(2)&&r.getReader().getCursor()==0&&raw.stripTrailing().equals("tp")){
+     var me=src.getPlayer();
+     var line=text("§6✦ 传送 §7· 点击名字直接前往，/back 返回\n");
+     int count=0;
+     for(var dest:players())if(real(dest)&&!dest.getUUID().equals(me.getUUID())){
+       String nick=name(dest);
+       if(!nick.matches("[A-Za-z0-9_]{1,16}"))continue;
+       line.append(btn(nick,"/tp "+nick));count++;
+     }
+     if(count==0)line.append(text("§7目前没有其他在线玩家。"));
+     if(real(me))me.sendSystemMessage(line);
+     e.setCanceled(true);return;
+   }
+   if(src.getPlayer()!=null&&!src.hasPermission(2)&&raw.length()<=240&&r.getReader().getCursor()==0
+      &&(raw.startsWith("tp ")||raw.startsWith("teleport ")||raw.startsWith("execute as @s in "))){
+     String coord="(?:~|~?-?[0-9]{1,8}(?:[.][0-9]{1,10})?)";
+     var match=java.util.regex.Pattern.compile("(execute as @s in [a-z0-9_.-]+:[a-z0-9_./-]+ run )?(?:tp|teleport) (?:@s )?([A-Za-z0-9_]{1,16}|"+coord+"(?: "+coord+"){2}(?: "+coord+" "+coord+")?)").matcher(raw);
+     if(match.matches()){
+       String onlySelf=(match.group(1)==null?"":match.group(1))+"teleport @s "+match.group(2);
+       var next=src.getServer().getCommands().getDispatcher().parse(onlySelf,src.withPermission(2));
+       if(!next.getReader().canRead()&&next.getContext().getLastChild().getCommand()!=null){
+         e.setParseResults(next);
+         return;
+       }
+     }
+   }
+   e.setException(com.mojang.brigadier.exceptions.CommandSyntaxException.BUILT_IN_EXCEPTIONS.dispatcherUnknownCommand().createWithContext(r.getReader()));
+   e.setCanceled(true);
+ }
+ @SubscribeEvent(priority=EventPriority.LOWEST)public void before(CommandEvent e){var r=e.getParseResults();String raw=r.getReader().getString();if(r.getContext().getSource().getEntity() instanceof ServerPlayer p &&real(p)&&!r.getReader().canRead()&&raw.matches("(?:execute as @s in [a-z0-9_/.:~-]+ run )?(?:tp|teleport) .*"))put(id(p)+".back",loc(p));}
+ void rtp(ServerPlayer p){
+ Session s=sessions.get(p.getUUID());if(s==null||s.rtp>now()){tell(p,"§7随机传送冷却中，每 3 分钟一次。");return;}
+ s.rtp=now()+180;var l=srv.overworld();var a=l.getSharedSpawnPos();var rand=ThreadLocalRandom.current();
+ for(int i=0;i<12;i++){int x=a.getX()+rand.nextInt(-800,801),z=a.getZ()+rand.nextInt(-800,801);
+ if(i<11&&!l.hasChunk(x>>4,z>>4))continue;
+ int y=l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,x,z);
+ if(safe(l,new BlockPos(x,y,z))){tp(p,"minecraft:overworld "+(x+.5)+" "+y+" "+(z+.5)+" 0 0",true);return;}}
+ s.rtp=now()+10;tell(p,"§7没找到安全地面，10 秒后可重试。");
+ }
+ static boolean named(String v){return v.matches("[a-zA-Z0-9_一-龥-]{1,16}");}
+ static int fail(ServerPlayer p,String s){tell(p,"§6"+s);return 0;}
+ void ask(ServerPlayer p,ServerPlayer q,boolean here){
+ requests.put(q.getUUID(),new Req(p.getUUID(),here,now()+60));q.sendSystemMessage(text("§e"+name(p)+(here?" 邀请你过去":" 想传送到你身边")+" §7（60 秒）").append(btn("同意","/tpaccept "+name(p))).append(btn("拒绝","/tpdeny")));tell(p,"§a已发出邀请。");}
+ static boolean matched(ItemStack a,ItemStack b){return !a.isEmpty()&&a.getCount()==b.getCount()&&ItemStack.isSameItemSameTags(a,b);}
+ void trade(ServerPlayer p,ServerPlayer q){
+ if(p.getMainHandItem().isEmpty()||q.getMainHandItem().isEmpty()){tell(p,"§7双方都要把物品拿在主手。");return;}
+ Offer o=new Offer(p.getUUID(),p.getMainHandItem().copy(),q.getMainHandItem().copy(),now()+45);offers.put(q.getUUID(),o);
+ var line=text("§e"+name(p)+" §f用 ").append(o.a.getDisplayName()).append(" ×"+o.a.getCount()+" 交换 "+name(q)+" 的 ").append(o.b.getDisplayName()).append(" ×"+o.b.getCount());
+ p.sendSystemMessage(line);q.sendSystemMessage(line.copy().append(btn("确认交换","/tradeaccept "+name(p))));}
+ void open(ServerPlayer p,String a){
+ String name=switch(a){case "ec"->"随身末影箱";case "craft"->"随身工作台";case "warehouse"->"公共仓库 · 全员可取";default->"垃圾桶 · 关闭立即销毁";};
+ p.openMenu(new SimpleMenuProvider((n,inv,owner)->switch(a){case "ec"->ChestMenu.threeRows(n,inv,p.getEnderChestInventory());case "craft"->new CraftingMenu(n,inv);case "warehouse"->ChestMenu.sixRows(n,inv,chest);default->ChestMenu.threeRows(n,inv);},text(name)));}
+ @SuppressWarnings("unchecked")
+ int command(CommandSourceStack src,String a,String b){
+ // Only the client gets this extra argument. Actual execution remains in unknownRoot.
+ // Vanilla uses EntityArgument.player() to suggest real names from its live tab list.
+ if(a.equals("@syncTP")){
+   var viewer=src.getPlayer();
+   if(viewer==null||!real(viewer)||src.hasPermission(2))return 0;
+   try{
+     var original=srv.getCommands().getDispatcher().getRoot();
+     if(original.getChild("tp")!=null&&original.getChild("tp").canUse(src))return 0;
+     var shared=(RootCommandNode<SharedSuggestionProvider>)(Object)original;
+     var visible=new RootCommandNode<SharedSuggestionProvider>();
+     Map<com.mojang.brigadier.tree.CommandNode<SharedSuggestionProvider>,com.mojang.brigadier.tree.CommandNode<SharedSuggestionProvider>> nodes=new HashMap<>();
+     nodes.put(shared,visible);
+     // Executable marker for serialization only, never run by the server.
+     com.mojang.brigadier.Command<SharedSuggestionProvider> marker=Objects::hashCode;
+     CommandHelper.mergeCommandNode(shared,visible,nodes,(SharedSuggestionProvider)src,marker,SuggestionProviders::safelySwap);
+     int size=visible.getChildren().size();
+     var prompt=LiteralArgumentBuilder.<SharedSuggestionProvider>literal("tp").executes(marker)
+       .then(RequiredArgumentBuilder.<SharedSuggestionProvider,net.minecraft.commands.arguments.selector.EntitySelector>argument("玩家",EntityArgument.player()).executes(marker)).build();
+     visible.addChild(prompt);
+     if(visible.getChildren().size()!=size+1||visible.getChild("menu")==null||visible.getChild("gamemode")!=null||visible.getChild("give")!=null||visible.getChild("op")!=null)return 0;
+     if(b.equals("verify")||b.equals("push")){
+       // Exercise the same packet encoding and suggestion provider without moving any player.
+       var small=new RootCommandNode<SharedSuggestionProvider>();small.addChild(prompt);
+       var buf=new net.minecraft.network.FriendlyByteBuf(io.netty.buffer.Unpooled.buffer());
+       try{
+         new ClientboundCommandsPacket(small).write(buf);
+         var decoded=new ClientboundCommandsPacket(buf).getRoot(CommandBuildContext.simple(srv.registryAccess(),srv.getWorldData().enabledFeatures()));
+         var cd=new com.mojang.brigadier.CommandDispatcher<SharedSuggestionProvider>(decoded);
+         var expected=new HashSet<>(src.getOnlinePlayerNames());
+         int matched=0;
+         for(String in:List.of("tp ","tp "+name(viewer).substring(0,1).toLowerCase(Locale.ROOT))){
+           var opts=cd.getCompletionSuggestions(cd.parse(in,src)).getNow(null);
+           if(opts==null)return 0;
+           var got=new HashSet<String>();
+           for(var choice:opts.getList())got.add(choice.getText());
+           if(in.equals("tp ")){if(!got.containsAll(expected))return 0;matched=got.size();}
+           else if(!got.contains(name(viewer)))return 0;
+         }
+         if(cd.parse("tp "+name(viewer),src).getContext().getCommand()==null)return 0;
+         log.info("TP chat packet check viewer={} online={} suggestions={} prefix=ok existing={} action={}",name(viewer),expected.size(),matched,size,b);
+       }finally{buf.release();}
+       if(b.equals("verify"))return 1;
+     }
+     viewer.connection.send(new ClientboundCommandsPacket(visible));
+     return 1;
+   }catch(Exception|LinkageError problem){log.warn("TP suggestions unavailable for "+name(viewer),problem);return 0;}
+ }
+ if(a.equals("dormcheck")){
+   if(b.equals("light")&&src.getEntity()==null&&src.hasPermission(4)){
+     int ok=0,live=0,checked=0;
+     var key=io.netty.util.AttributeKey.<Map.Entry<GlobalPos,Integer>>valueOf("dormfood:hand_light");
+     for(var user:players())if(real(user)){
+       var channel=user.connection.connection.channel();
+       if(channel==null||!channel.isActive())continue;
+       checked++;
+       if(channel.hasAttr(key)&&channel.attr(key).get()!=null)live++;
+     }
+     var pos=new BlockPos(-33,64,48);
+     for(int power:new int[]{10,14,15,0}){
+       var expected=power==0?Blocks.AIR.defaultBlockState():Blocks.LIGHT.defaultBlockState().setValue(LightBlock.LEVEL,power);
+       var buf=new net.minecraft.network.FriendlyByteBuf(io.netty.buffer.Unpooled.buffer());
+       try{
+         new ClientboundBlockUpdatePacket(pos,expected).write(buf);
+         var decoded=new ClientboundBlockUpdatePacket(buf);
+         if(pos.equals(decoded.getPos())&&expected==decoded.getBlockState()&&decoded.getBlockState().getLightEmission()==power&&buf.readableBytes()==0)ok++;
+       }finally{buf.release();}
+     }
+     src.sendSystemMessage(text("Hand light packet test "+ok+"/4 online="+checked+" activeLights="+live));return ok;
+   }
+   if((b.equals("verify")||b.equals("push"))&&src.getEntity()==null&&src.hasPermission(4)){
+     int count=0,ok=0;
+     for(var viewer:players())if(real(viewer)&&!viewer.hasPermissions(2)){
+       count++;ok+=command(viewer.createCommandSourceStack(),"@syncTP",b);
+     }
+     src.sendSystemMessage(text("TP chat "+b+" ok="+ok+"/"+count));return ok;
+   }
+   check(src);return 1;
+ }
+ if(!(src.getEntity() instanceof ServerPlayer p)||!real(p))return 0;
+ String u=id(p),home=u+".home.",k=b.isEmpty()?"家":b;UUID uid=p.getUUID();String[] arg=b.split(" ",2);ServerPlayer q=srv.getPlayerList().getPlayerByName(arg[0]);
+ if(!p.isAlive()||p.isSpectator())return fail(p,"请先复活。");
+ if(b.length()>220||b.contains("§"))return fail(p,"请使用不超过 220 个字符的普通文字。");
+ switch(a){
+ case "menu"->{if(b.isEmpty())homeMenu(p);else if(b.equals("任务")||b.equals("任务列表"))orders(p,"");else if(b.equals("钓鱼")||b.equals("钓鱼任务"))angler(p,"");else if(b.equals("称号")||b.equals("8"))wardrobe(p,"");else p.sendSystemMessage(render(b));}
+ case "dish"->orders(p,"");
+ case "bounty"->{if(b.equals("rod")||b.equals("pool"))angler(p,b);else if(b.startsWith("fish "))angler(p,b.substring(5));else orders(p,b);}
+ case "sethome","setwarp"->{String prefix=a.equals("sethome")?home:"warp.";if(!named(k))return fail(p,"名称可用中英文、数字、下划线，最多 16 字。");if(prefix.equals(home)&&keys(home).size()>=5&&get(home+k).isEmpty())return fail(p,"最多设置 5 个家。");put(prefix+k,loc(p));tell(p,"§a已记录 "+k);flush();}
+ case "delhome","delwarp"->{put((a.equals("delhome")?home:"warp.")+k,"");tell(p,"§7已移除 "+k);flush();}
+ case "homes","listhomes","warps"->{boolean w=a.equals("warps");String prefix=w?"warp.":home;var line=text(w?"§6公共地点 ":"§6我的家 ");for(String t:keys(prefix)){String z=t.substring(prefix.length());line.append(btn(z,(w?"/warp ":"/home ")+z));}p.sendSystemMessage(line);}
+ case "spawn"->tp(p,spawn(),false);
+ case "back","deathback","home","warp"->tp(p,get(switch(a){case "home"->home+k;case "warp"->"warp."+k;default->u+"."+a;}),!a.equals("deathback"));
+ case "rtp"->rtp(p);
+ case "sharepos"->{String token=UUID.randomUUID().toString().substring(0,8);put("share."+u,loc(p));put("token."+u,token);all(text("§e"+name(p)+" §f分享了 "+p.level().dimension().location()+" "+p.blockPosition().toShortString()+" ").append(btn("传送","/posgo "+token)));}
+ case "posgo"->{for(String z:users())if(!b.isEmpty()&&get("token."+z).equals(b)){tp(p,get("share."+z),true);return 1;}return fail(p,"分享已过期。");}
+ case "tpahere","tpa","trade"->{if(q==null||p==q)return fail(p,"请填写另一位在线玩家的名字。");if(a.equals("trade"))trade(p,q);else ask(p,q,a.equals("tpahere"));}
+ case "tpdeny"->{requests.remove(uid);tell(p,"§7已拒绝。");}
+ case "tpaccept"->{Req r=requests.get(uid);if(r==null||(q=srv.getPlayerList().getPlayer(r.who))==null||r.until<now()||!b.isEmpty()&&!name(q).equalsIgnoreCase(b))return fail(p,"邀请已过期。");requests.remove(uid);if(r.here)tp(p,loc(q),true);else tp(q,loc(p),true);}
+ case "tradeaccept"->{Offer o=offers.remove(uid);if(o==null||o.until<now()||q==null||!q.getUUID().equals(o.who)||!matched(q.getMainHandItem(),o.a)||!matched(p.getMainHandItem(),o.b)||!q.isAlive()||p.containerMenu!=p.inventoryMenu||q.containerMenu!=q.inventoryMenu)return fail(p,"交易已取消。请关闭其他容器并保持物品不变。");var x=p.getMainHandItem();p.setItemInHand(InteractionHand.MAIN_HAND,q.getMainHandItem());q.setItemInHand(InteractionHand.MAIN_HAND,x);tell(q,"§a交换成功。");tell(p,"§a交换成功。");}
+ case "craft","ec","warehouse","trash"->open(p,a);
+ case "showitem"->all(text("§e"+name(p)+" §f展示了 ").append(p.getMainHandItem().getDisplayName()));
+ case "mail"->{if(b.isEmpty()){var list=keys("mail."+u+".");tell(p,"§6未读留言 "+list.size());for(String m:list){tell(p,get(m));put(m,"");}}else{String z=find(arg[0]);if(z.isEmpty()||arg.length<2||keys("mail."+z+".").size()>=24)return fail(p,"/mail 已来过的游戏名 内容（限 24 封未读）");put("mail."+z+"."+System.currentTimeMillis(),"§e"+name(p)+" §f"+arg[1]);tell(p,"§a已送达。");if(q!=null)q.sendSystemMessage(btn("阅读新留言","/mail"));}flush();}
+ case "dm","r"->{if(a.equals("r"))q=replies.containsKey(uid)?srv.getPlayerList().getPlayer(replies.get(uid)):null;else if(arg.length>1)b=arg[1];else return fail(p,"/dm 玩家 消息");if(q==null||b.isEmpty())return fail(p,"没有在线的回复对象。");replies.put(q.getUUID(),uid);replies.put(uid,q.getUUID());String m="§d"+name(p)+" → "+name(q)+" §f"+b;tell(p,m);tell(q,m);}
+ case "style","nicknamefood"->wardrobe(p,b);
+ default->fun(p,a,b);}
+ return 1;}
+ static ItemStack stack(String item){return new ItemStack(BuiltInRegistries.ITEM.get(new ResourceLocation(item)));}
+ // Personal orders. Claims and progress live in the player's own saved Forge data alongside inventory.
+ static CompoundTag child(CompoundTag n,String k){
+   if(!n.contains(k,10))n.put(k,new CompoundTag());return n.getCompound(k);
+ }
+ static CompoundTag journal(ServerPlayer p){return child(child(p.getPersistentData(),Player.PERSISTED_NBT_TAG),"FoodTripOrders1");}
+ static final int PERIOD=1800;
+ static final String[] ISSUERS={"樱湖商会 · 小满","山间驿站 · 阿岚","湖畔餐馆 · 麦穗","花见集市 · 春枝","码头货栈 · 舟舟","樱林工坊 · 木棉","旅人客栈 · 南风","晨露农庄 · 青禾","溪边茶屋 · 小杏","远行商队 · 阿栗","林间食堂 · 团子"};
+ static long nextRound(long n){return (n/PERIOD+1)*PERIOD;}
+ static String issuer(long n){return ISSUERS[(int)((n/PERIOD)%ISSUERS.length)];}
+ static boolean noticeDue(Session s,long n){
+   if(s.welcomed<=0||n<s.welcomed+12)return false;
+   return s.bulletinRound<n/PERIOD||s.announcedUntil<=n;
+ }
+ static final String COPPER="lightmanscurrency:coin_copper", ROD="starcatcher:starcatcher_rod";
+ static final String[] RANKS={"初行","熟手","行家","名匠"};
+ int orderTier(ServerPlayer p,CompoundTag root){
+  String u=id(p)+".";
+  long work=Math.min(240,num(u+"mine")/5)+Math.min(240,num(u+"placed")/6)+Math.min(240,num(u+"cook")*2)
+    +Math.min(240,Math.max(num(u+"fish"),root.getInt("caught"))*2)+Math.min(180,num(u+"kills")*2)
+    +Math.min(200,num(u+"time")/10)+root.getInt("completed")*4L;
+  int gear=0;
+  for(ItemStack x:p.getInventory().items)if(!x.isEmpty()){
+    String item=key(x);if(item.startsWith("minecraft:netherite_")&&x.isDamageableItem())gear=Math.max(gear,2);
+    if(item.startsWith("minecraft:diamond_")&&x.isDamageableItem())gear=Math.max(gear,1);
+  }
+  int stage=Math.max(gear,work>=360?3:work>=130?2:work>=35?1:0);
+  if(num(u+"nether")>0)stage=Math.max(stage,1);
+  if(num(u+"end")>0)stage=Math.max(stage,2);
+  stage=Math.min(3,Math.max(stage,root.getInt("rank")));root.putInt("rank",stage);return stage;
+ }
+ static boolean plain(ItemStack i){
+  return !i.isEmpty()&&!i.isDamageableItem()&&!i.hasTag()&&!i.hasCustomHoverName()&&!i.isEnchanted()&&i.getMaxStackSize()>1&&i.getRarity()==Rarity.COMMON;
+ }
+ static int held(List<ItemStack> items,String id){
+  int n=0;for(ItemStack x:items)if(plain(x)&&key(x).equals(id))n+=x.getCount();return n;
+ }
+ // Plan the entire exchange before changing slots. Never spill rewards or consume an equipped/named item.
+ static boolean exchange(List<ItemStack> items,Map<String,Integer> needs,List<ItemStack> give){
+  if(give.isEmpty())return false;
+  var planned=new ArrayList<>(items);
+  for(var req:needs.entrySet()){
+  String take=req.getKey();int amount=req.getValue();if(amount<=0)return false;
+  for(int i=0;i<items.size()&&amount>0;i++){
+   var x=items.get(i);if(!plain(x)||!take.equals(key(x)))continue;
+   int n=Math.min(x.getCount(),amount);var copy=x.copy();copy.shrink(n);
+   planned.set(i,copy.isEmpty()?ItemStack.EMPTY:copy);amount-=n;
+  }
+  if(amount!=0)return false;
+  }
+  for(var prize:give){
+   if(prize.isEmpty())return false;
+   int left=prize.getCount();
+   for(int pass=0;pass<2&&left>0;pass++)for(int i=0;i<items.size()&&left>0;i++){
+    var x=planned.get(i);if(pass==0?(x.isEmpty()||!ItemStack.isSameItemSameTags(x,prize)):!x.isEmpty())continue;
+    int n=Math.min(left,Math.min(64,prize.getMaxStackSize())-x.getCount());if(n<=0)continue;
+    var copy=prize.copy();copy.setCount(x.getCount()+n);planned.set(i,copy);left-=n;
+   }
+   if(left>0)return false;
+  }
+  for(int i=0;i<items.size();i++)if(planned.get(i)!=items.get(i))items.set(i,planned.get(i));
+  return true;
+ }
+ static ItemStack prize(String s,int n){var x=stack(s);if(!x.isEmpty())x.setCount(n);return x;}
+ boolean pay(ServerPlayer p,Map<String,Integer> needs,ItemStack...give){
+  if(!p.isAlive()||p.isSpectator()||p.isCreative()||p.containerMenu!=p.inventoryMenu){
+   tell(p,"§e请在生存模式下关掉容器再领取。");return false;}
+  if(!exchange(p.getInventory().items,needs,Arrays.asList(give))){
+   tell(p,"§e请检查材料并留出背包空间。物品未扣除，奖励未领取。");return false;}
+  p.getInventory().setChanged();p.inventoryMenu.broadcastChanges();return true;
+ }
+ static final String[] JOB_COL={"§a","§b","§d"};
+ static String nonce(){return UUID.randomUUID().toString().substring(0,12);}
+ static String itemId(String shortId){return shortId.indexOf(':')<0?"minecraft:"+shortId:shortId;}
+ record Job(String name,String a,int qa,String b,int qb,int effort,int stage,String gates,String hint,int market){}
+ final List<Job> catalog=new ArrayList<>();
+ void order(String name,String a,int qa,String b,int qb,int effort,int stage,String gates,String hint){
+   a=itemId(a);b=qb==0?"":itemId(b);
+   if(!BuiltInRegistries.ITEM.containsKey(new ResourceLocation(a))||qb>0&&!BuiltInRegistries.ITEM.containsKey(new ResourceLocation(b)))return;
+   catalog.add(new Job(name,a,qa,b,qb,effort,stage,gates,hint,0));
+ }
+ void setupQuotes(){
+  catalog.clear();
+  order("湖畔铺路","stone_bricks",20,"stone_brick_slab",12,2,0,"","挖圆石烧成石头，再合成石砖和台阶。");
+  order("炉火工坊","smooth_stone",10,"charcoal",6,2,0,"","圆石烧两次得平滑石，原木烧成木炭。");
+  order("林间营地","campfire",3,"charcoal",6,2,0,"","用原木烧木炭，留一部分原木和木棍做营火。");
+  order("窑炉改造","smoker",2,"smooth_stone",6,2,0,"","熔炉配原木做烟熏炉，再把石头烧成平滑石。");
+  order("码头整修","stone_brick_stairs",12,"barrel",3,2,0,"","用烧好的石头合成石砖，再加工楼梯，木板和台阶做木桶。");
+  order("樱林花圃","pink_petals",16,"stone_brick_wall",12,2,0,"","去樱花林找粉红色花簇，用石砖合成墙。");
+  order("花间小径","pink_petals",12,"campfire",2,1,0,"","樱花林采花簇，原木、木棍和木炭做营火。");
+  order("远足口粮","bread",5,"charcoal",4,2,0,"wheat|wheat_seeds","种下小麦种子，收获后做面包。");
+  order("农庄草垛","hay_block",2,"bread",3,3,0,"wheat|wheat_seeds","种小麦，每捆干草需 9 个小麦，每个面包需 3 个。");
+  order("甜瓜果盘","melon",2,"melon_slice",6,2,0,"melon|melon_slice|melon_seeds","种瓜或摘瓜，瓜片可合成完整西瓜。");
+  order("农场灯会","jack_o_lantern",3,"pumpkin_seeds",8,2,0,"pumpkin|pumpkin_seeds","用剪刀给南瓜雕刻，再用火把合成南瓜灯。");
+  order("夜市摊灯","lantern",5,"campfire",2,2,0,"iron_ingot","铁粒围着火把做灯笼，木炭可用于营火。");
+  order("湖岸温室","glass_pane",32,"glass_bottle",6,2,0,"sand|glass|glass_pane","河滩采砂烧玻璃，分别做玻璃板和玻璃瓶。");
+  order("装帧工坊","paper",18,"book",3,3,0,"sugar_cane leather","甘蔗做纸，再搭配皮革装订。");
+  order("竹楼脚手架","scaffolding",24,"barrel",3,2,0,"bamboo string","收竹子和线，按 R 查看脚手架配方。");
+  order("巡夜补给","arrow",20,"torch",24,3,0,"feather flint","羽毛、燧石与木棍合成箭，也能从骷髅收集。");
+  order("炭火烧烤","cooked_beef",5,"bread",3,3,0,"beef|cooked_beef wheat|wheat_seeds","烹调牛肉，收小麦做面包。");
+  order("果园点心","pumpkin_pie",4,"",0,3,0,"pumpkin egg sugar_cane|sugar","用南瓜、蛋和糖做派。");
+  order("染坊备货","blue_dye",8,"red_dye",8,2,0,"cornflower|lapis_lazuli poppy|rose_bush","用花或青金石制作染料。");
+  order("洞穴工坊","copper_block",2,"lantern",4,3,1,"raw_copper|copper_ingot iron_ingot","烧炼粗铜合成铜块，带上铁粒和火把。");
+  order("精炼车间","blast_furnace",2,"smooth_stone",8,3,1,"iron_ingot","收集铁锭和圆石，提前准备两次烧炼。");
+  order("红石照明","redstone_torch",12,"repeater",3,3,1,"redstone","挖红石并烧制石头，按 R 查看中继器配方。");
+  order("书阁扩建","bookshelf",3,"lantern",4,4,1,"sugar_cane leather iron_ingot","甘蔗做纸，配皮革制书，用木板组装书架。");
+  order("蜂房收成","honey_block",2,"honeycomb",5,4,1,"honey_bottle honeycomb","采集蜂蜜和蜜脾，蜂巢下方放营火。");
+  order("下界灯塔","glowstone",4,"redstone_lamp",2,4,1,"@nether glowstone_dust|glowstone redstone","收下界荧石粉，带红石制作红石灯。");
+  order("狱砖窑场","nether_bricks",10,"nether_brick_fence",6,4,1,"@nether netherrack|nether_brick","下界岩烧成下界砖，再加工成砖块和栅栏。");
+  order("紫珀庭院","purpur_block",12,"end_stone_bricks",16,4,2,"@end chorus_fruit|popped_chorus_fruit end_stone","末地采紫颂果，烧成爆裂紫颂果，再配末地石砖。");
+  for(String f:food)order("主厨点单",f,3,"",0,4,0,"!"+f,"这是你做过的料理，按 R 查看配方，按 A 存配方备料。");
+  try(var r=Files.newBufferedReader(Path.of("config","sellingbin","selling_bin.json"))){
+   for(var el:com.google.gson.JsonParser.parseReader(r).getAsJsonObject().getAsJsonArray("trades")){
+    var row=el.getAsJsonObject();var from=row.getAsJsonObject("input");var to=row.getAsJsonObject("output");
+    if(!COPPER.equals(to.get("item").getAsString())||from.get("count").getAsInt()!=1)continue;
+    String id=from.get("filter").getAsString();int price=to.get("count").getAsInt();
+    if(price<1||price>8||!id.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")||!BuiltInRegistries.ITEM.containsKey(new ResourceLocation(id)))continue;
+    if(id.equals("minecraft:chorus_fruit"))continue;
+    int count=Math.max(4,(18+price-1)/price);
+    String gate=switch(id){case "minecraft:wheat"->"wheat|wheat_seeds";case "minecraft:beetroot"->"beetroot|beetroot_seeds";case "minecraft:pumpkin"->"pumpkin|pumpkin_seeds";default->"+"+id;};
+    catalog.add(new Job("田园收成",id,count,"",0,2,0,gate,"收集或种植你已接触的作物，按 U 查看用途。报酬高于这批货的出售箱标价。",price));
+   }
+  }catch(Exception e){log.warn("Could not read selling bin catalog, omitting unpriced crops",e);}
+  log.info("FoodTrip orders catalog={}",catalog.size());
+ }
+ static boolean familiar(ServerPlayer p,String token,Map<String,Integer> inv){
+  boolean made=token.startsWith("!"),grown=token.startsWith("+");String id=itemId(made||grown?token.substring(1):token);
+  var key=new ResourceLocation(id);if(!BuiltInRegistries.ITEM.containsKey(key))return false;
+  Item i=BuiltInRegistries.ITEM.get(key);
+  if(made)return p.getStats().getValue(Stats.ITEM_CRAFTED.get(i))>0;
+  int have=inv.getOrDefault(id,0);if(have>=(grown?3:1))return true;
+  return p.getStats().getValue(Stats.ITEM_PICKED_UP.get(i))>=(grown?5:1)||(!grown&&p.getStats().getValue(Stats.ITEM_CRAFTED.get(i))>0);
+ }
+ boolean eligible(ServerPlayer p,Job j,int stage,Map<String,Integer> inv,Map<String,Boolean> cache){
+  if(stage<j.stage)return false;
+  if(j.gates.isEmpty())return true;
+  for(String g:j.gates.split(" ")){
+   if(g.startsWith("@")){if(num(id(p)+"."+g.substring(1))==0)return false;continue;}
+   boolean ok=false;
+   for(String t:g.split("[|]"))if(cache.computeIfAbsent(t,x->familiar(p,x,inv))){ok=true;break;}
+   if(!ok)return false;
+  }
+  return true;
+ }
+ static CompoundTag offer(Job d,int stage,int variant){
+  int scale=100+stage*22+variant*10;
+  int a=(d.qa*scale+50)/100,b=(d.qb*scale+50)/100;
+  int market=d.market*a;
+  if(d.name.equals("农庄草垛"))market=9*a+3*b;
+  if(d.name.equals("远足口粮"))market=3*a;
+  if(d.name.equals("甜瓜果盘"))market=9*a+b;
+  int money=market>0?market+(market+3)/4+5+stage*2:8+d.effort*6+stage*(3+d.effort)+variant*2;
+  var j=new CompoundTag();j.putString("item",d.a);j.putString("name",d.name);j.putInt("need",a);
+  j.putString("other",d.b);j.putInt("extra",b);j.putString("hint",d.hint);j.putInt("pay",money);j.putInt("value",market);
+  return j;
+ }
+ static String orderKey(CompoundTag j){return j.getString("item")+"/"+j.getString("other");}
+ static CompoundTag job(CompoundTag board,int i){return board.getCompound("j"+i);}
+ CompoundTag newBoard(ServerPlayer p,CompoundTag root,long n,boolean reroll){
+  var prev=root.getCompound("board");var b=new CompoundTag();var rng=ThreadLocalRandom.current();
+  int rank=orderTier(p,root);b.putInt("rank",rank);b.putLong("until",reroll?prev.getLong("until"):nextRound(n));b.putString("token",nonce());b.putBoolean("swapped",reroll);
+  var old=new HashSet<String>();var block=new HashSet<String>();var groups=new HashSet<String>();
+  for(int i=0;i<3;i++){var j=job(prev,i);old.add(orderKey(j));if(reroll&&j.getBoolean("done")){b.put("j"+i,j);block.add(orderKey(j));groups.add(j.getString("name"));}}
+  var inv=new HashMap<String,Integer>();var cache=new HashMap<String,Boolean>();
+  for(var x:p.getInventory().items)if(!x.isEmpty())inv.merge(key(x),x.getCount(),Integer::sum);
+  var choices=new ArrayList<Job>();
+  for(Job j:catalog)if(eligible(p,j,rank,inv,cache)&&!old.contains(j.a+"/"+j.b))choices.add(j);
+  Collections.shuffle(choices,rng);
+  choices.sort(Comparator.comparingInt(j->j.stage>0?0:j.market>0?1:!j.gates.isEmpty()?2:3));
+  for(int k=0;k<3;k++){
+   if(b.contains("j"+k))continue;
+   if(k==1)Collections.shuffle(choices,rng);
+   Job pick=null;
+   for(Job j:choices)if(!block.contains(j.a+"/"+j.b)&&!groups.contains(j.name)){pick=j;break;}
+   if(pick==null)for(Job j:choices)if(!block.contains(j.a+"/"+j.b)){pick=j;break;}
+   if(pick==null)throw new IllegalStateException("No baseline order available");
+   block.add(pick.a+"/"+pick.b);groups.add(pick.name);b.put("j"+k,offer(pick,rank,rng.nextInt(3)));
+  }
+  root.put("board",b);return b;
+ }
+ static String labelPay(int n){return "§e任务奖励 §6"+n+" 铜币";}
+ static MutableComponent orderRow(CompoundTag b,int i){
+   var j=job(b,i);
+   var row=jobName(j,i).append("  "+labelPay(j.getInt("pay"))+" ");
+   return row.append(j.getBoolean("done")?text("§a✓ 已交付"):btn("提交","/bounty see "+b.getString("token")+" "+i));
+ }
+ static MutableComponent jobName(CompoundTag j,int index){
+   var l=text(JOB_COL[index]+j.getString("name")+" §f").append(stack(j.getString("item")).getHoverName()).append(" ×"+j.getInt("need"));
+   if(j.getInt("extra")>0)l.append(" + ").append(stack(j.getString("other")).getHoverName()).append(" ×"+j.getInt("extra"));
+   return l;
+ }
+ static int mins(CompoundTag b){return (int)Math.max(0,(b.getLong("until")-now()+59)/60);}
+ static Component summaryBoard(CompoundTag b){
+   var l=render("").copy().append("\n§6本轮委托 §7· 还剩 "+mins(b)+" 分钟，点单名查看材料\n");
+   for(int i=0;i<3;i++){
+     var j=job(b,i);
+     if(j.getBoolean("done"))l.append("§a✓ "+j.getString("name")+" ");
+     else l.append(btn(j.getString("name"),"/bounty see "+b.getString("token")+" "+i));
+   }
+   return l;
+ }
+ void homeMenu(ServerPlayer p){
+   var root=journal(p);var b=root.getCompound("board");long n=now();
+   if(b.getLong("until")<=n)b=newBoard(p,root,n,false);
+   p.sendSystemMessage(summaryBoard(b));
+ }
+ void announceOrders(ServerPlayer p,Session s,long n){
+   var root=journal(p);var b=root.getCompound("board");
+   boolean fresh=b.getLong("until")<=n;if(fresh)b=newBoard(p,root,n,false);
+   boolean bulletin=s.bulletinRound<n/PERIOD;
+   s.announcedUntil=b.getLong("until");s.bulletinRound=n/PERIOD;
+   var l=text("§6✦ §d"+issuer(n)+(bulletin?" §e发布了任务委托":" §e更新了你的委托")+" §7· "+mins(b)+" 分钟后换单 ").append(btn("任务列表","/dish"));
+   int open=0;
+   for(int i=0;i<3;i++){
+    var j=job(b,i);if(j.getBoolean("done"))continue;
+    open++;l.append("\n").append(orderRow(b,i));
+   }
+   if(open==0)l.append("\n§a✓ 本轮委托已全部交付");
+
+   p.sendSystemMessage(l.append("\n").append(btn(root.getBoolean("rod")?"钓鱼任务":"领钓竿 · 钓鱼任务","/menu 钓鱼")).append("§7钓鱼另有随机奖励"));
+ }
+ static Map<String,Integer> needs(CompoundTag j){
+   var x=new LinkedHashMap<String,Integer>();x.put(j.getString("item"),j.getInt("need"));
+   if(j.getInt("extra")>0)x.put(j.getString("other"),j.getInt("extra"));return x;
+ }
+ static boolean complete(List<ItemStack> items,CompoundTag j){
+  for(var e:needs(j).entrySet())if(held(items,e.getKey())<e.getValue())return false;return true;
+ }
+ void showBoard(ServerPlayer p,CompoundTag b){
+   var l=text("§6✦ 委托栏 §e· "+RANKS[b.getInt("rank")]+" §7剩余 "+mins(b)+" 分钟，三单都能交");
+   int left=0;
+   for(int i=0;i<3;i++){
+    l.append("\n").append(orderRow(b,i));
+    if(!job(b,i).getBoolean("done"))left++;
+   }
+   l.append("\n§7点【提交】查看缺少的材料，确认交付时才扣除。\n");
+   if(left>0&&!b.getBoolean("swapped"))l.append(btn("换未交订单·限一次","/bounty swap "+b.getString("token")));
+   p.sendSystemMessage(l.append(btn("钓鱼任务","/menu 钓鱼")).append(btn("返回菜单","/menu")));
+ }
+ void orders(ServerPlayer p,String arg){
+   var root=journal(p);var b=root.getCompound("board");long n=now();
+   if(b.getLong("until")<=n)b=newBoard(p,root,n,false);
+   String token=b.getString("token");
+   if(arg.isEmpty()){showBoard(p,b);return;}
+   if(arg.equals("swap "+token)&&!b.getBoolean("swapped")){
+    showBoard(p,newBoard(p,root,n,true));return;
+   }
+   String[] a=arg.split(" ");int k=a.length==3?parseIdx(a[2]):-1;
+   if(k<0||k>2||!token.equals(a[1])||!(a[0].equals("see")||a[0].equals("give"))){
+    tell(p,"§7这张委托单已更新，请看最新内容。");showBoard(p,b);return;
+   }
+   var j=job(b,k);if(j.getBoolean("done")){tell(p,"§7已交付，不能重复领取。");return;}
+   if(a[0].equals("see")||!complete(p.getInventory().items,j)){
+    var l=text("§6✦ ").append(jobName(j,k)).append("\n§7"+j.getString("hint"));
+    boolean readyToPay=true;
+    for(var e:needs(j).entrySet()){
+     int count=held(p.getInventory().items,e.getKey());
+     boolean enough=count>=e.getValue();readyToPay&=enough;
+     l.append("\n§f").append(stack(e.getKey()).getHoverName()).append((enough?" §a":" §e")+count+" / "+e.getValue()+(enough?" §a已齐":" §c还差 "+(e.getValue()-count)));
+    }
+    l.append("\n"+labelPay(j.getInt("pay"))+"\n");
+    if(readyToPay)l.append(btn("确认交付","/bounty give "+token+" "+k));
+    else l.append("§c材料不足 §7· 请放入背包或快捷栏 ").append(btn("重新检查","/bounty see "+token+" "+k));
+    p.sendSystemMessage(l.append(btn("返回委托","/dish")));return;
+   }
+   if(pay(p,needs(j),prize(COPPER,j.getInt("pay")))){
+     j.putBoolean("done",true);root.putInt("completed",root.getInt("completed")+1);add(id(p)+".bounties",1);
+     p.sendSystemMessage(text("§a✓ 已交付 ").append(jobName(j,k)).append("  "+labelPay(j.getInt("pay"))+"  ").append(btn("其他委托","/dish")));
+   }
+ }
+ static boolean hasTackle(ItemStack rod)throws ReflectiveOperationException{
+  var cls=Class.forName("com.wdiscute.starcatcher.registry.SCDataComponents");
+  var meth=cls.getMethod("get",ItemStack.class,Supplier.class);
+  for(String field:List.of("HOOK","BOBBER")){
+   var value=meth.invoke(null,rod,cls.getField(field).get(null));
+   if(value==null)return false;
+   boolean ok=false;
+   for(var x:value.getClass().getMethods())if(x.getParameterCount()==0&&x.getReturnType()==ItemStack.class&&
+       !java.lang.reflect.Modifier.isStatic(x.getModifiers())&&x.invoke(value) instanceof ItemStack s&&key(s).equals(field.equals("HOOK")?"starcatcher:hook":"starcatcher:bobber")){ok=true;break;}
+   if(!ok&&!String.valueOf(rod.save(new CompoundTag())).contains(field.equals("HOOK")?"starcatcher:hook":"starcatcher:bobber"))return false;
+  }
+  return true;
+ }
+ static ItemStack starterRod() throws ReflectiveOperationException{
+   var rod=stack(ROD);var hook=stack("starcatcher:hook");var floatItem=stack("starcatcher:bobber");
+   if(rod.isEmpty()||hook.isEmpty()||floatItem.isEmpty())throw new IllegalStateException("Missing starcatcher attachment");
+   var m=Class.forName("com.wdiscute.starcatcher.recipe.StarcatcherRodCraftingRecipe").getMethod("withAttachments",ItemStack.class,ItemStack.class,ItemStack.class);
+   var result=(ItemStack)m.invoke(null,rod,hook,floatItem);
+   if(result.isEmpty()||!key(result).equals(ROD)||!hasTackle(result))throw new IllegalStateException("Rod assembly failed");
+   result.enchant(net.minecraft.world.item.enchantment.Enchantments.UNBREAKING,3);return result;
+ }
+ static final String[] FISH_COL={"§a","§b","§d","§6"};
+ static final String[] FISH_NAMES={"开竿有喜","鱼篓渐满","满载而归","鱼种图鉴","成双成对","晨光下竿","夜色垂纶","捕星新秀","稀客来访","珍品上钩","今日常客","五湖寻鲜"};
+ static final String[] FISH_COUNTS={"all","all","all","species","same","sun","moon","star","uncommon","rare","same","species"};
+ static final int[] TARGETS={1,3,10,2,2,3,2,2,2,1,4,4};
+ static final String[] FISH_WORDS={"钓起 1 条鱼","钓起 3 条鱼","钓起 10 条鱼","钓到 2 种鱼","同一种鱼 2 条","白天钓 3 条","夜间钓 2 条","捕星者鱼类 2 条","罕见或更高品质 2 条","稀有及以上 1 条","同一种鱼 4 条","钓到 4 种鱼"};
+ static final String[] PRIZES={"vefc:coin_fish","minecraft:experience_bottle","minecraft:iron_ingot","minecraft:gold_ingot","minecraft:emerald","minecraft:golden_carrot","minecraft:lapis_lazuli","minecraft:diamond","minecraft:golden_apple","minecraft:nautilus_shell"};
+ static final int[] NUMS={2,3,3,2,2,4,6,1,1,1};
+ static int luck(int roll){return roll<60?roll%4:roll<90?4+roll%3:roll<94?7:roll<97?8:9;}
+ static int mission(CompoundTag b,int i){return b.getInt("type"+i);}
+ static int fallback(int i){return switch(i){case 1->6;case 2->10;case 3->16;default->0;};}
+ static boolean reached(CompoundTag b,int i){
+   int t=mission(b,i);return b.getInt(FISH_COUNTS[t])>=TARGETS[t]||(fallback(i)>0&&b.getInt("all")>=fallback(i));
+ }
+ // Fishing pays in denominations accepted by the pack. Units are iron coins, ten per gold.
+ static final String FISH_IRON="lightmanscurrency:coin_iron", FISH_GOLD="lightmanscurrency:coin_gold";
+ static final int[][] FISH_BASE={{2,3,5,8},{3,4,7,10},{4,6,10,15},{5,8,12,20}};
+ static void setFishingPay(CompoundTag b,int rank){
+   int r=Math.max(0,Math.min(3,rank));
+   for(int i=0;i<4;i++)b.putInt("pay"+i,FISH_BASE[r][i]);
+   b.putInt("ironPayVersion",1);
+ }
+ static String fishLabel(int amount){
+   int gold=amount/10,iron=amount%10;
+   return (gold>0?"§6"+gold+" 金币":"")+(gold>0&&iron>0?" ":"")+(iron>0?"§f"+iron+" 铁币":"");
+ }
+ static ItemStack[] fishPayout(int amount,ItemStack bonus){
+   int gold=amount/10,iron=amount%10;
+   var batch=new ArrayList<ItemStack>(3);
+   if(gold>0)batch.add(prize(FISH_GOLD,gold));
+   if(iron>0)batch.add(prize(FISH_IRON,iron));
+   batch.add(bonus);
+   return batch.toArray(ItemStack[]::new);
+ }
+ static CompoundTag fishDay(CompoundTag root,String today,int rank){
+  var b=root.getCompound("angler");if(today.equals(b.getString("date"))){
+   if(!b.contains("ironPayVersion"))setFishingPay(b,rank);
+   return b;
+  }
+  b=new CompoundTag();b.putString("date",today);b.putString("token",nonce());
+  var rng=ThreadLocalRandom.current();
+  int[][] list={{root.getBoolean("firstFish")?1:0},{3,4,5},{6,7,8,10},{2,9,11}};
+  for(int i=0;i<4;i++){
+    int[] x=list[i];b.putInt("type"+i,x[rng.nextInt(x.length)]);b.putInt("bonus"+i,luck(rng.nextInt(100)));
+  }
+  setFishingPay(b,rank);
+  root.put("angler",b);return b;
+ }
+ static final List<TagKey<Item>> FISH_TAGS=List.of("common","uncommon","rare","epic","legendary").stream()
+   .map(t->TagKey.create(Registries.ITEM,new ResourceLocation("starcatcher",t+"_fishes"))).toList();
+ static int fishTier(ItemStack x){
+  if(x.isEmpty())return -1;
+  for(int i=FISH_TAGS.size()-1;i>=0;i--)if(x.is(FISH_TAGS.get(i)))return i;
+  return x.is(ItemTags.FISHES)||x.is(Items.COD)||x.is(Items.SALMON)||x.is(Items.PUFFERFISH)||x.is(Items.TROPICAL_FISH)?0:-1;
+ }
+ static void inc(CompoundTag b,String key){b.putInt(key,b.getInt(key)+1);}
+ static int fishResult(CompoundTag root,CompoundTag b,List<ItemStack> drops,boolean day){
+  int flags=0;for(int i=0;i<4;i++)if(reached(b,i))flags|=1<<i;
+  boolean got=false;Set<String> seen=new HashSet<>();
+  for(var x:drops){
+   int tier=fishTier(x);if(tier<0||!seen.add(key(x)))continue;
+   got=true;String fish=key(x);var kinds=child(b,"kinds");if(!kinds.contains(fish))inc(b,"species");
+   inc(kinds,fish);b.putInt("same",Math.max(b.getInt("same"),kinds.getInt(fish)));
+   if(fish.startsWith("starcatcher:"))inc(b,"star");if(tier>=1)inc(b,"uncommon");if(tier>=2)inc(b,"rare");
+  }
+  if(!got)return 0;
+  inc(b,"all");inc(root,"caught");inc(b,day?"sun":"moon");int done=0;
+  for(int i=0;i<4;i++)if((flags&(1<<i))==0&&reached(b,i))done++;
+  return done;
+ }
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void catchOrder(ItemFishedEvent e){
+   if(!ready||e.isCanceled()||!(e.getEntity() instanceof ServerPlayer p)||!real(p)||p.isSpectator()||p.isCreative())return;
+   var root=journal(p);var b=fishDay(root,day(),day().equals(root.getCompound("angler").getString("date"))?root.getInt("rank"):orderTier(p,root));
+   if(fishResult(root,b,e.getDrops(),Math.floorMod(p.level().getDayTime(),24000L)<13000)>0)
+     p.sendSystemMessage(text("§b✦ 渔获达标！§7鱼归你，奖励也备好了。 ").append(btn("点此领奖","/menu 钓鱼")));
+ }
+ void angler(ServerPlayer p,String op){
+  var root=journal(p);var b=fishDay(root,day(),orderTier(p,root));String token=b.getString("token");
+  if(op.equals("rod")){
+   if(root.getBoolean("rod")){tell(p,"§7这份钓具已领取，每位玩家限一次。");return;}
+   try{if(!pay(p,Map.of(),starterRod()))return;root.putBoolean("rod",true);
+    tell(p,"§a✓ 已领捕星者钓竿 §e耐久 III §7· 已装好鱼钩和浮漂。到湖边右键抛竿，按提示完成钓鱼。");
+   }catch(ReflectiveOperationException|RuntimeException|LinkageError ex){log.warn("Starter rod unavailable",ex);tell(p,"§e钓具暂不可领，资格保留。");return;}
+  }else if(op.equals("pool")){
+   var l=text("§b✦ 渔获奖池 §7· 保底铁币或金币，另抽一份\n");
+   for(int i=0;i<PRIZES.length;i++){
+    if(i==0||i==4||i==7)l.append(i==0?"§a日常 60%  ":i==4?"\n§b精选 30%  ":"\n§d珍藏 10%  ");
+    l.append(stack(PRIZES[i]).getHoverName()).append(" ×"+NUMS[i]+"  ");
+   }
+   p.sendSystemMessage(l.append("\n§7珍藏中钻石 4%、金苹果 3%、鹦鹉螺壳 3%。\n").append(btn("返回钓鱼","/menu 钓鱼")));return;
+  }else if(!op.isEmpty()){
+   String[] words=op.split(" ");int i=words.length==2?parseIdx(words[1]):-1;
+   if(i<0||i>=4||!words[0].equals(token)||!reached(b,i)||b.getBoolean("paid"+i)){tell(p,"§7未达标、已领取或已跨日，请刷新钓鱼任务。");return;}
+   int bonus=b.getInt("bonus"+i),cash=b.getInt("pay"+i);
+   ItemStack gift=prize(PRIZES[bonus],NUMS[bonus]);
+   if(!pay(p,Map.of(),fishPayout(cash,gift)))return;
+   b.putBoolean("paid"+i,true);if(i==0)root.putBoolean("firstFish",true);
+   p.sendSystemMessage(text("§a✓ "+FISH_NAMES[mission(b,i)]+" §7获得 "+fishLabel(cash)+" §7+ "+(bonus>=7?"§d珍藏 ":"")).append(gift.getHoverName()).append(" ×"+NUMS[bonus]));
+  }
+  var line=text("§b✦ 湖畔渔会 §7· 北京时间零点刷新，鱼留给你\n");
+  if(!root.getBoolean("rod"))line.append(btn("领捕星者钓竿 · 耐久 III","/bounty rod")).append("§7每人一次\n");
+  line.append("§7今日钓获 §f"+b.getInt("all")+" §7竿 · §f"+b.getInt("species")+" §7种，成功收竿自动累计");
+  for(int i=0;i<4;i++){
+   int t=mission(b,i);line.append("\n"+FISH_COL[i]+FISH_NAMES[t]+" §f"+FISH_WORDS[t]+" §7("+Math.min(TARGETS[t],b.getInt(FISH_COUNTS[t]))+"/"+TARGETS[t]+") ");
+   if(i>0&&t!=2)line.append("§7或累计 "+fallback(i)+" 竿 ");
+   line.append(fishLabel(b.getInt("pay"+i))+" ");
+   if(b.getBoolean("paid"+i))line.append("§8✓ 已领");else if(reached(b,i))line.append(btn("领奖","/bounty fish "+token+" "+i));
+  }
+  p.sendSystemMessage(line.append("\n").append(btn("刷新进度","/menu 钓鱼")).append(btn("随机奖池","/bounty pool")).append(btn("普通委托","/dish")).append(btn("返回","/menu")));
+ }
+ boolean checkFishPay(){
+  if(stack(FISH_IRON).isEmpty()||stack(FISH_GOLD).isEmpty())return false;
+  for(int rank=0;rank<4;rank++){
+   var root=new CompoundTag();var b=fishDay(root,"paytest",rank);int total=0;
+   for(int i=0;i<4;i++){
+    int units=b.getInt("pay"+i);total+=units;
+    if(units<2||units>20||fishLabel(units).contains("铜")||
+       i>0&&units<=b.getInt("pay"+(i-1))||rank>0&&units<=FISH_BASE[rank-1][i])return false;
+    for(int j=0;j<PRIZES.length;j++){
+     var pack=List.of(fishPayout(units,prize(PRIZES[j],NUMS[j])));
+     var slots=new ArrayList<ItemStack>(Collections.nCopies(pack.size()-1,ItemStack.EMPTY));
+     if(exchange(slots,Map.of(),pack)||slots.stream().anyMatch(s->!s.isEmpty()))return false;
+     slots.add(ItemStack.EMPTY);
+     if(!exchange(slots,Map.of(),pack))return false;
+     int actual=0,gift=0;
+     for(ItemStack s:slots){
+      if(key(s).equals(FISH_IRON))actual+=s.getCount();
+      else if(key(s).equals(FISH_GOLD))actual+=10*s.getCount();
+      else if(key(s).equals(PRIZES[j]))gift+=s.getCount();
+      else return false;
+     }
+     if(actual!=units||gift!=NUMS[j])return false;
+    }
+   }
+   if(total!=new int[]{18,24,35,45}[rank])return false;
+   b.putBoolean("paid1",true);b.putInt("all",8);var original=b.copy();
+   b.remove("ironPayVersion");b.putInt("pay0",10);
+   if(!fishDay(root,"paytest",rank).equals(original)||!fishDay(root,"paytest",3).equals(original))return false;
+  }
+  log.info("Fishing payouts OK ranks=4 missions=4 bonus=10 noCopper=true fullBagSafe=true");
+  return true;
+ }
+ boolean orderProof(){
+  try{
+   ItemStack rod=starterRod();var loaded=ItemStack.of(rod.save(new CompoundTag()));
+   String tags=String.valueOf(loaded.getTag());boolean attached=hasTackle(loaded);
+   log.info("FoodTrip rod check {} attachments={} tags={}",key(loaded),attached,tags);
+   if(!attached||net.minecraft.world.item.enchantment.EnchantmentHelper.getItemEnchantmentLevel(net.minecraft.world.item.enchantment.Enchantments.UNBREAKING,loaded)!=3)return false;
+   for(String s:PRIZES)if(stack(s).isEmpty()){log.warn("Unknown bonus {}",s);return false;}
+   if(!checkFishPay())return false;
+   var sample=new CompoundTag();var f=fishDay(sample,"test",1);
+   if(fishResult(sample,f,List.of(stack("minecraft:stick")),true)!=0||f.getInt("all")!=0)return false;
+   for(int i=0;i<16;i++)fishResult(sample,f,List.of(stack(i%2==0?"minecraft:cod":"minecraft:salmon")),i<8);
+   for(int i=0;i<4;i++)if(!reached(f,i))return false;
+   var inv=new ArrayList<>(List.of(prize("minecraft:wheat",10),prize("minecraft:wheat",12),prize("minecraft:apple",3)));
+   var costs=Map.of("minecraft:wheat",19,"minecraft:apple",2);
+   if(exchange(inv,costs,List.of(rod,prize(COPPER,30)))||held(inv,"minecraft:wheat")!=22||held(inv,"minecraft:apple")!=3)return false;
+   inv.add(ItemStack.EMPTY);if(!exchange(inv,costs,List.of(rod,prize(COPPER,30)))||held(inv,"minecraft:wheat")!=3||held(inv,"minecraft:apple")!=1||held(inv,COPPER)!=30)return false;
+   if(exchange(inv,costs,List.of(prize(COPPER,30))))return false;
+   if(fishTier(stack("starcatcher:blossomfish"))<0)return false;
+   int min=999,max=0;for(Job j:catalog)for(int z=0;z<4;z++)for(int v=0;v<3;v++){
+     var row=offer(j,z,v);int value=row.getInt("value"),amount=row.getInt("pay");
+     if(amount<=value||amount>100||amount<14||needs(row).containsKey("minecraft:oak_log"))return false;
+     min=Math.min(min,amount);max=Math.max(max,amount);
+   }
+   var testRoot=new CompoundTag();var samplePlayer=net.minecraftforge.common.util.FakePlayerFactory.getMinecraft(srv.overworld());
+   var timed=new Session();timed.welcomed=1500;timed.afk=1;
+   if(noticeDue(timed,1511)||!noticeDue(timed,1512)||nextRound(1799)!=1800||nextRound(1800)!=3600)return false;
+   timed.bulletinRound=0;timed.announcedUntil=1800;
+   if(noticeDue(timed,1799)||!noticeDue(timed,1801)||issuer(1799).equals(issuer(1800)))return false;
+   var one=newBoard(samplePlayer,testRoot,1000,false);
+   var preview=Component.Serializer.fromJson(Component.Serializer.toJson(summaryBoard(one)));
+   if(preview==null||!preview.getString().contains("任务列表")||preview.getSiblings().stream().filter(c->c.getStyle().getClickEvent()!=null&&c.getStyle().getClickEvent().getValue().startsWith("/bounty see "+one.getString("token")+" ")).count()!=3)return false;
+   var submitted=job(one,0);submitted.putBoolean("done",true);var two=newBoard(samplePlayer,testRoot,1100,true);
+   if(two.getLong("until")!=1800||!job(two,0).getBoolean("done")||!orderKey(job(two,0)).equals(orderKey(submitted))||two.getString("token").equals(one.getString("token")))return false;
+   for(int slot=0;slot<3;slot++){
+     var checkRow=Component.Serializer.fromJson(Component.Serializer.toJson(orderRow(two,slot)));
+     if(checkRow==null||!checkRow.getString().contains(labelPay(job(two,slot).getInt("pay"))))return false;
+     var last=checkRow.getSiblings().get(checkRow.getSiblings().size()-1);
+     var click=last.getStyle().getClickEvent();
+     if(slot==0){if(click!=null||!last.getString().contains("已交付"))return false;}
+     else if(click==null||!last.getString().contains("[提交]")||!click.getValue().equals("/bounty see "+two.getString("token")+" "+slot))return false;
+   }
+   var unique=new HashSet<String>();for(int i=0;i<3;i++)unique.add(orderKey(job(two,i)));
+   if(unique.size()!=3)return false;
+   log.info("FoodTrip order proof catalog={} min={} max={} reroll=true fish=true space=true",catalog.size(),min,max);
+   return catalog.size()>=30&&f.getInt("species")==2&&f.getInt("all")==16&&fishDay(sample,"next",2).getInt("all")==0;
+  }catch(Exception|LinkageError x){log.error("FoodTrip order diagnostic",x);return false;}
+ }
+
+ void reward(ServerPlayer p,int count){var x=stack("lightmanscurrency:coin_copper");x.setCount(count);if(!x.isEmpty())p.getInventory().placeItemBackInInventory(x);}
+ long total(String t){return users().stream().mapToLong(u->num(u+"."+t)).sum();}
+ void daily(ServerPlayer p){
+ String u=id(p);if(get(u+".today").equals(day()))return;put(u+".today",day());
+ p.sendSystemMessage(text("§6✦ 今日食旅  ").append(btn("签到","/sign")).append(btn("委托任务","/dish")).append(btn("湖畔渔会","/menu 钓鱼")));
+ if(get(u+".birthday").equals(day().substring(5)))all("§d✦ 今天是 "+name(p)+" 的生日！餐桌上给寿星留个好位置！");
+ long age=ChronoUnit.DAYS.between(LocalDate.parse(get("start")),LocalDate.now(Z))+1;
+ if((age==7||age==30||age%100==0)&&!day().equals(get("ann"))){put("ann",day());all("§6✦ 今天是食旅纪行第 "+age+" 天，一起来合个影吧！");}}
+ void stats(ServerPlayer p){String u=id(p)+".";
+ put(u+"time",""+(p.getStats().getValue(Stats.CUSTOM.get(Stats.PLAY_TIME))/1200));
+ put(u+"deaths",""+p.getStats().getValue(Stats.CUSTOM.get(Stats.DEATHS)));
+ put(u+"kills",""+p.getStats().getValue(Stats.CUSTOM.get(Stats.MOB_KILLS)));
+ put(u+"fish",""+Math.max(metric(p,Stats.FISH_CAUGHT),journal(p).getInt("caught")));}
+ final net.minecraft.world.scores.Objective bar=new net.minecraft.world.scores.Scoreboard().addObjective("dormfood",net.minecraft.world.scores.criteria.ObjectiveCriteria.DUMMY,text("§6✦ 食旅纪行"),net.minecraft.world.scores.criteria.ObjectiveCriteria.RenderType.INTEGER);
+ final Set<UUID> shown=new HashSet<>();
+ void board(ServerPlayer p){
+ var c=p.connection;if(get(id(p)+".board").equals("off")){if(shown.remove(p.getUUID()))c.send(new ClientboundSetObjectivePacket(bar,1));return;}
+ if(shown.add(p.getUUID())){c.send(new ClientboundSetObjectivePacket(bar,0));c.send(new ClientboundSetDisplayObjectivePacket(1,bar));}
+ for(int j:new int[]{0,1,4,5})c.send(new ClientboundSetScorePacket(ServerScoreboard.Method.CHANGE,bar.getName(),"§e"+labels[j],(int)num(id(p)+"."+boards[j])));
+ c.send(new ClientboundSetScorePacket(ServerScoreboard.Method.CHANGE,bar.getName(),"§a在线人数",players().size()));}
+ void fun(ServerPlayer p,String a,String b){
+ String u=id(p),d=day();for(var v:players())stats(v);
+ switch(a){
+ case "board"->{put(u+".board",get(u+".board").equals("off")?"on":"off");board(p);}
+ case "birthday"->{try{var md=MonthDay.parse("--"+b);put(u+".birthday",md.toString().substring(2));tell(p,"§a生日已设为 "+b);}catch(Exception ignored){tell(p,"§7/birthday 08-16 只填月日，生日当天上线会全服庆祝。");}}
+ case "anniversary"->tell(p,"§6开服日 "+get("start")+" §e· 相伴第 "+(ChronoUnit.DAYS.between(LocalDate.parse(get("start")),LocalDate.now(Z))+1)+" 天");
+ case "playtime"->tell(p,"§6"+name(p)+" §7累计在线 "+num(u+".time")+" 分钟 · 死亡 "+num(u+".deaths")+" · 击杀 "+num(u+".kills")+" · 钓鱼 "+num(u+".fish"));
+ case "top","playtop","rank"->{int ix=Math.max(0,Arrays.asList(boards).indexOf(b));var line=text("§6✦ 全服榜单 · "+labels[ix]);var list=new ArrayList<>(users());list.sort(Comparator.comparingLong((String v)->num(v+"."+boards[ix])).reversed());for(int i=0;i<Math.min(10,list.size());i++){String z=list.get(i);line.append("\n§e"+(i+1)+"  §f"+get("user."+z)+"  §b"+num(z+"."+boards[ix]));}p.sendSystemMessage(line);}
+ case "stats"->tell(p,"§6食旅纪行 §7· "+users().size()+" 位旅人\n§e在线 "+total("time")+" 分钟 · 钓鱼 "+total("fish")+" · 击杀 "+total("kills")+" · 制作料理 "+total("cook")+" 份");
+ case "foods"->{var list=keys("taste."+u+".");var line=text("§6已尝过 "+list.size()+" 种 · 最近收录\n");list.stream().sorted(Comparator.comparingLong(this::num).reversed()).limit(12).forEach(x->line.append(stack(x.substring(43)).getHoverName()).append(" "));p.sendSystemMessage(line);}
+ case "goal"->tell(p,"§6全服料理 "+total("cook")+" / "+((total("cook")/1000+1)*1000)+" 份 §7· 每千份解锁纪念公告与在线奖励");
+ case "sign"->{var r=journal(p);if(d.equals(get(u+".sign"))||d.equals(r.getString("sign"))){tell(p,"§7今天已经领过啦。");return;}
+ int coins=6+orderTier(p,r)*2;if(!pay(p,Map.of(),prize(COPPER,coins)))return;
+ r.putString("sign",d);put(u+".sign",d);add(u+".signs",1);tell(p,"§a签到成功，获得 "+coins+" 枚铜币。");flush();}
+ }}
+ void first(String k,String msg){if(get("first."+k).isEmpty()){put("first."+k,"1");all("§6✦ "+msg);}}
+ @SubscribeEvent public void eat(LivingEntityUseItemEvent.Finish e){if(e.getEntity() instanceof ServerPlayer p&&real(p)&&e.getItem().isEdible()){
+ String z="taste."+id(p)+"."+key(e.getItem());if(get(z).isEmpty()){put(z,""+now());add(id(p)+".foods",1);}}}
+ void cook(ServerPlayer p,ItemStack i){
+ if(!i.isEdible()||!real(p))return;long before=total("cook");add(id(p)+".cook",i.getCount());long after=before+i.getCount();
+ if(before/1000!=after/1000){all("§6✦ 全服已制作 "+after+" 份料理！每位在线旅人获得 5 枚铜币。");for(var v:players())reward(v,5);}
+ if(i.getRarity()!=Rarity.COMMON&&get("special."+key(i)).isEmpty()){put("special."+key(i),"1");all(text("§6✦ "+name(p)+" 首次做出了 ").append(i.getHoverName()));}}
+ @SubscribeEvent public void crafted(PlayerEvent.ItemCraftedEvent e){if(e.getEntity() instanceof ServerPlayer p)cook(p,e.getCrafting());}
+ @SubscribeEvent public void smelt(PlayerEvent.ItemSmeltedEvent e){if(e.getEntity() instanceof ServerPlayer p)cook(p,e.getSmelting());}
+ @SubscribeEvent public void fish(ItemFishedEvent e){if(e.getEntity() instanceof ServerPlayer p&&real(p))first("fish."+id(p),name(p)+" 第一次钓上了东西！");}
+ @SubscribeEvent public void adv(AdvancementEvent.AdvancementEarnEvent e){
+ if(!(e.getEntity() instanceof ServerPlayer p)||!real(p))return;var a=e.getAdvancement();var display=a.getDisplay();if(display==null)return;
+ Session s=sessions.get(p.getUUID());if(s!=null&&now()-s.since<=180){
+  s.lastAdv=now();if(s.welcomed>0&&s.lastAdv-s.welcomed<=60)s.remind=s.lastAdv+5;
+ }
+ if(a.getId().toString().equals("minecraft:nether/root"))first("nether."+id(p),name(p)+" 第一次踏入了下界！");
+ if(display.getFrame().getName().equals("challenge")&&get("adv."+a.getId()).isEmpty()){put("adv."+a.getId(),"1");all(text("§6✦ 全服首个挑战 §e"+name(p)+" §f达成 ").append(display.getTitle()));}}
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void death(LivingDeathEvent e){
+ if(e.getEntity() instanceof ServerPlayer p&&real(p)){put(id(p)+".deathback",loc(p));first("d."+id(p),name(p)+" 交出了食旅生涯的第一次复活。");all(text("§6✦ "+name(p)+" §7在 "+p.blockPosition().toShortString()+" 暂时离桌，背包已保留。"));flush();}
+ else if(e.getSource().getEntity() instanceof ServerPlayer q&&real(q)&&e.getEntity().getMaxHealth()>=100)first("boss."+e.getEntity().getType().getDescriptionId(),name(q)+" 首次击败了 "+e.getEntity().getName().getString()+"！");}
+ @SubscribeEvent public void protect(LivingAttackEvent e){
+ var victim=e.getEntity();if(victim instanceof ServerPlayer p&&e.getSource().is(net.minecraft.world.damagesource.DamageTypes.FELL_OUT_OF_WORLD)){e.setCanceled(true);tp(p,spawn(),false);return;}
+ if(e.getSource().getEntity() instanceof Player&& (victim instanceof AbstractVillager||victim instanceof TamableAnimal t&&t.isTame()||victim instanceof net.minecraft.world.entity.animal.horse.AbstractHorse h&&h.isTamed()))e.setCanceled(true);}
+ @SubscribeEvent public void trample(BlockEvent.FarmlandTrampleEvent e){e.setCanceled(true);}
+ @SubscribeEvent public void ender(EntityMobGriefingEvent e){if(e.getEntity() instanceof EnderMan)e.setResult(Event.Result.DENY);}
+ @SubscribeEvent public void pickup(EntityItemPickupEvent e){var item=e.getItem();String who=item.getPersistentData().getString("dormowner");if(!who.isEmpty()&&item.getAge()<100&&!idOf(e.getEntity()).equals(who))e.setCanceled(true);}
+ String idOf(Player p){return p.getStringUUID();}
+ @SubscribeEvent public void drop(LivingDropsEvent e){if(e.getSource().getEntity() instanceof ServerPlayer p&&real(p))for(var item:e.getDrops())item.getPersistentData().putString("dormowner",id(p));}
+ @SubscribeEvent public void toss(ItemTossEvent e){if(e.getPlayer() instanceof ServerPlayer p&&real(p)){var it=e.getEntity();it.getPersistentData().putString("dormowner",id(p));history(p,"扔出",key(it.getItem())+" ×"+it.getItem().getCount(),it.blockPosition());}}
+ @SubscribeEvent public void took(PlayerEvent.ItemPickupEvent e){if(e.getEntity() instanceof ServerPlayer p&&real(p))history(p,"拾取",key(e.getStack())+" ×"+e.getStack().getCount(),p.blockPosition());}
+ void history(ServerPlayer p,String action,String what,BlockPos pos){
+ if(audit.size()>=3000)return;audit.add(LocalDateTime.now(Z).withNano(0)+" "+name(p)+" "+action+" "+what+" "+p.level().dimension().location()+" "+pos.toShortString());}
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void place(BlockEvent.EntityPlaceEvent e){if(e.getEntity() instanceof ServerPlayer p&&real(p)&&!e.isCanceled()){add(id(p)+".placed",1);history(p,"放置",BuiltInRegistries.BLOCK.getKey(e.getPlacedBlock().getBlock()).toString(),e.getPos());}}
+ @SubscribeEvent(priority=EventPriority.LOWEST) public void broken(BlockEvent.BreakEvent e){
+ if(!(e.getPlayer() instanceof ServerPlayer p)||!real(p))return;
+ history(p,"破坏",BuiltInRegistries.BLOCK.getKey(e.getState().getBlock()).toString(),e.getPos());
+ if(e.getState().is(BlockTags.MINEABLE_WITH_PICKAXE))add(id(p)+".mine",1);
+ }
+ @SubscribeEvent public void clocks(BlockEvent.NeighborNotifyEvent e){
+ if(!ready||e.getLevel().isClientSide())return;
+ var s=e.getState();if(s.is(Blocks.REDSTONE_WIRE)||s.is(Blocks.REPEATER)||s.is(Blocks.OBSERVER)||s.is(Blocks.COMPARATOR)||s.is(Blocks.REDSTONE_TORCH)||s.is(Blocks.PISTON))activity.merge(e.getLevel().toString()+" "+new net.minecraft.world.level.ChunkPos(e.getPos()),1,Integer::sum);}
+ // Forge keeps a rolling tick duration per dimension. This lookup loads no chunks.
+ void reportWorlds(){
+  ResourceKey<Level> hottest=null;
+  double worst=0;int count=0;
+  StringBuilder summary=new StringBuilder();
+  for(ServerLevel level:srv.getAllLevels()){
+   long[] times=srv.getTickTime(level.dimension());
+   if(times==null||times.length==0)continue;
+   long total=0,peak=0;
+   for(long t:times){total+=t;peak=Math.max(peak,t);}
+   double avg=total/1000000.0/times.length;
+   int users=level.players().size();
+   if(users>0)count++;
+   if(avg>worst){worst=avg;hottest=level.dimension();}
+   if(users>0||avg>=2||peak>=100000000L)
+    summary.append(' ').append(level.dimension().location()).append(" p=").append(users)
+     .append(" meanMs=").append(Math.round(avg*10)/10.0).append(" maxMs=").append(peak/1000000);
+  }
+  if(summary.length()>0)log.info("Dimension costs occupied={} busiest={}{}",count,hottest==null?"-":hottest.location(),summary);
+ }
+ int pressureSeconds, spareSeconds, heavySeconds;
+ long nextRangeChange;
+ // One sample per second. Hysteresis avoids oscillation after a single slow save.
+ void adjustDistances(long n){
+ var list=srv.getPlayerList();
+ int sim=list.getSimulationDistance(),view=list.getViewDistance();
+ int online=players().size();
+ if(online==0){
+   pressureSeconds=spareSeconds=heavySeconds=0;
+   if(emptyAt==0)emptyAt=n;
+   if(n-emptyAt>=120){if(sim>3)list.setSimulationDistance(3);pressureSeconds=-1;}
+   return;
+ }
+ emptyAt=0;
+ if(pressureSeconds<0||sim<3){
+   pressureSeconds=0;
+   list.setSimulationDistance(Math.min(6,view));
+   nextRangeChange=n+10;
+   return;
+ }
+ float ms=srv.getAverageTickTime();
+ int worlds=(int)players().stream().map(p->p.level().dimension()).distinct().count();
+ float threshold=online>=5?38:online>=4?40:43;
+ // Share the same CPU budget across dimensions. Keep distances intact while ticks are inexpensive.
+ if(worlds>=3)threshold=34;
+ else if(worlds==2)threshold=online>=5?35:37;
+ pressureSeconds=ms>=threshold?Math.min(30,pressureSeconds+1):Math.max(0,pressureSeconds-2);
+ heavySeconds=ms>=49?Math.min(30,heavySeconds+1):0;
+ spareSeconds=ms<=(worlds>=3?27:worlds==2?29:sim==3?36:online>=4?30:32)?Math.min(90,spareSeconds+1):0;
+ int targetSim=sim,targetView=view;
+ if(n<nextRangeChange&&heavySeconds<12)return;
+ if(heavySeconds>=6||pressureSeconds>=8){
+   // Maintain at least 4/6 in ordinary busy periods; 3/5 only for sustained overload.
+   if(sim>4){targetSim=sim-1;targetView=Math.max(6,view-1);}
+   else if(heavySeconds>=12){targetSim=3;targetView=5;}
+   else return;
+ }else if(spareSeconds>=60){
+   targetSim=Math.min(6,sim+1);
+   targetView=Math.min(8,view+1);
+ }else return;
+ pressureSeconds=spareSeconds=heavySeconds=0;
+ if(targetSim==sim&&targetView==view)return;
+ if(targetView>view)list.setViewDistance(targetView);
+ if(targetSim!=sim)list.setSimulationDistance(targetSim);
+ if(targetView<view)list.setViewDistance(targetView);
+ nextRangeChange=n+(targetSim>sim?45:20);
+ log.info("Load adjustment players={} tick={}ms simulation={} view={} dimensions={} thresholdMs={}",online,ms,targetSim,targetView,worlds,threshold);
+ }
+
+ @SubscribeEvent public void tick(TickEvent.ServerTickEvent e){
+ if(e.phase!=TickEvent.Phase.END||!ready||srv==null||!srv.isRunning())return;
+ // Hand lighting is per connection. Never modify a level, load a chunk or store anything in a save.
+ int lightTick=srv.getTickCount();
+ if(lightTick%4==0){
+   var key=io.netty.util.AttributeKey.<Map.Entry<GlobalPos,Integer>>valueOf("dormfood:hand_light");
+   for(ServerPlayer user:players())if(real(user)){
+     try{
+       var channel=user.connection.connection.channel();
+       if(channel==null||!channel.isActive())continue;
+       int light=0;
+       if(user.isAlive()&&!user.isSpectator()&&!user.isSleeping()&&!user.isChangingDimension()){
+         for(int hand=0;hand<2;hand++){
+           Item item=(hand==0?user.getMainHandItem():user.getOffhandItem()).getItem();
+           int power=item==Items.TORCH?14:item==Items.LANTERN?15:
+                     (item==Items.SOUL_TORCH||item==Items.SOUL_LANTERN)?10:0;
+           light=Math.max(power,light);
+         }
+       }
+       if(light==0&&!channel.hasAttr(key))continue;
+       var attr=channel.attr(key);
+       var old=attr.get();
+       if(old==null&&light==0)continue;
+       var level=user.serverLevel();
+       BlockPos dest=null;
+       if(light!=0){
+         var eye=BlockPos.containing(user.getX(),user.getEyeY(),user.getZ());
+         var chunk=level.getChunkSource().getChunkNow(eye.getX()>>4,eye.getZ()>>4);
+         if(chunk!=null){
+           for(int test=0;test<2;test++){
+             var pos=test==0?eye:user.blockPosition();
+             if(!level.isInWorldBounds(pos))continue;
+             var state=chunk.getBlockState(pos);
+             if(state.is(Blocks.AIR)||state.is(Blocks.CAVE_AIR)){dest=pos;break;}
+           }
+         }
+       }
+       boolean same=old!=null&&old.getKey().dimension()==level.dimension()&&old.getKey().pos().equals(dest);
+       if(same&&old.getValue()==light&&lightTick%60!=0)continue;
+       if(old!=null&&!same){
+         attr.set(null);
+         if(old.getKey().dimension()==level.dimension()){
+           var pos=old.getKey().pos();
+           var chunk=level.getChunkSource().getChunkNow(pos.getX()>>4,pos.getZ()>>4);
+           if(chunk!=null)user.connection.send(new ClientboundBlockUpdatePacket(pos,chunk.getBlockState(pos)));
+         }
+       }
+       if(dest!=null){
+         var state=Blocks.LIGHT.defaultBlockState().setValue(LightBlock.LEVEL,light);
+         user.connection.send(new ClientboundBlockUpdatePacket(dest,state));
+         attr.set(Map.entry(GlobalPos.of(level.dimension(),dest),light));
+       }
+     }catch(RuntimeException|LinkageError err){
+       if(lightTick%200==0)log.warn("Hand light update unavailable",err);
+     }
+   }
+ }
+ long n=now();if(n==last)return;last=n;
+ adjustDistances(n);
+ for(ServerPlayer p:players())if(real(p)){
+ tickPlayer(p,n);if(n%10==0){stats(p);board(p);Session session=sessions.get(p.getUUID());if(session!=null&&session.welcomed>0)daily(p);}
+ if(p.getY()<p.level().getMinBuildHeight()-10&&p.isAlive()&&!p.isSpectator()&&fallGrace.getOrDefault(p.getUUID(),0L)<n){fallGrace.put(p.getUUID(),n+3);tp(p,spawn(),false);}}
+ if(n%10==0){
+ activity.forEach((where,count)->{if(count>1600)log.warn("Redstone activity {} / 10s at {}",count,where);});activity.clear();
+ flush();}
+ if(n/60!=minute){minute=n/60;
+ var rt=Runtime.getRuntime();long mem=(rt.totalMemory()-rt.freeMemory())*100/rt.maxMemory();above=mem>=90?above+1:0;
+ if(above>=3||srv.getAverageTickTime()>50||dir.toFile().getUsableSpace()<10L*1024*1024*1024)log.warn("Health {}% heap, {} ms/tick, {} GiB disk free",mem,srv.getAverageTickTime(),dir.toFile().getUsableSpace()>>30);
+ int entities=0;for(ServerLevel l:srv.getAllLevels()){Map<Long,Integer> counts=new HashMap<>();for(Entity ent:l.getAllEntities()){entities++;counts.merge(ent.chunkPosition().toLong(),1,Integer::sum);}
+ counts.forEach((chunk,count)->{if(count>180)log.warn("Crowded chunk {} {} entities={}",l.dimension().location(),new net.minecraft.world.level.ChunkPos(chunk),count);});}
+ reportWorlds();
+ log.info("Monitor players={} heap={}% tick={}ms entities={}",players().size(),mem,srv.getAverageTickTime(),entities);
+ }
+ }
+ boolean badgeCheck(CommandSourceStack src){
+   String u="check."+UUID.randomUUID();boolean wasDirty=dirty;
+   try{
+     if(badges.length!=168||Arrays.stream(badges).map(Badge::name).distinct().count()!=168||!owns(u,0)||owns(u,-1)||owns(u,168)||owns(u,1))return false;
+     put(u+".title","22");put(u+".earned.22",day());
+     if(!collect(u).equals(List.of(0))||!collect(u).isEmpty()||worn(u)!=22)return false;
+     for(int i=0;i<901;i++)activeSecond(u,"test1");
+     if(num(u+".playDays")!=1)return false;
+     put(u+".mine","3000");if(!collect(u).isEmpty())return false;
+     for(String d:List.of("test2","test3"))for(int i=0;i<900;i++)activeSecond(u,d);
+     if(!collect(u).equals(List.of(FIRST))||!collect(u).isEmpty()||owns(u,5))return false;
+     put(u+".title","48");if(worn(u)!=48)return false;
+     put(u+".title","off");if(worn(u)!=-1)return false;
+     for(int pass=0;pass<2;pass++){
+      for(int page=0;page<=25;page++)for(boolean both:new boolean[]{true,false}){
+       var line=page==0?badgeIndex(u):badgePage(u,both,page);var decoded=Component.Serializer.fromJson(Component.Serializer.toJson(line));
+       if(decoded==null)return false;
+       for(Component c:decoded.getSiblings()){
+         var ev=c.getStyle().getClickEvent();if(ev==null)continue;
+         var cmd=ev.getValue();if(ev.getAction()!=ClickEvent.Action.RUN_COMMAND||!cmd.startsWith("/"))return false;
+         if(cmd.matches("/style [0-9]+")&&!owns(u,parseIdx(cmd.substring(7))))return false;
+         var parsed=srv.getCommands().getDispatcher().parse(cmd.substring(1),src.withPermission(0));
+         if(parsed.getReader().canRead()||parsed.getContext().getCommand()==null)return false;
+       }
+      }
+      if(pass==0){
+        for(var b:badges)if(!b.stat.isEmpty())put(u+"."+b.stat,"10000000");
+        put(u+".playDays","200");if(collect(u).size()!=119||!collect(u).isEmpty())return false;
+      }
+     }
+     return !owns(u,47)&&owns(u,167)&&owns(u,22)&&!welcomeReady(7,7,true)&&!welcomeReady(40,4,true)&&welcomeReady(8,5,true)&&welcomeReady(40,5,false)&&!welcomeReady(39,9,false);
+   }finally{db.keySet().removeIf(k->k.toString().startsWith(u+"."));dirty=wasDirty;}
+ }
+ void check(CommandSourceStack src){
+ boolean ok=afkStep(299)==0&&afkStep(300)==1&&afkStep(600)==2&&afkStep(900)==3;
+ boolean ordersOk=orderProof();log.info("FoodTrip orders diagnostic {}",ordersOk);ok&=ordersOk;
+ int links=checkLinks(src);boolean badgesOk=badgeCheck(src);ok&=links>0&&badgesOk;
+ for(String f:food)ok&=!stack(f).isEmpty();
+ for(String a:commands.split(" "))ok&=srv.getCommands().getDispatcher().getRoot().getChild(a)!=null;
+ ok&=!stack("lightmanscurrency:coin_copper").isEmpty();
+ // Replay actual Forge command events, without dispatching or moving any player.
+ var guest=net.minecraftforge.common.util.FakePlayerFactory.getMinecraft(srv.overworld()).createCommandSourceStack().withPermission(0);
+ var disp=srv.getCommands().getDispatcher();
+ String[] allow={"tp @s -29 141.5 -74","tp @s 5 70.5 22","tp @s -9 141.5 -69","tp @s 10 ~ -20","tp @s 1 2 3 90 ~","tp @s Alex","tp Alex","execute as @s in minecraft:the_nether run tp 1 70 3","teleport 5 70.5 22"};
+ double[][] expect={{-28.5,141.5,-73.5},{5.5,70.5,22.5},{-8.5,141.5,-68.5}};
+ String[] deny={"tp @a 0 80 0","tp Alex 0 80 0","tp @s @e","tp @s Alex @s","execute as @s in minecraft:overworld run gamemode creative","execute as @s in minecraft:overworld run tp @a 0 70 0","gamemode creative","give @s minecraft:diamond","op Alex","stop","tp @s 1 2","tp @s 1 2 3 run stop","dorm_unknown_command"};
+ int pre=0,passed=0,rejected=0,points=0;
+ for(int i=0;i<allow.length;i++){
+   var probe=new CommandEvent(disp.parse(allow[i],guest));
+   if(probe.getParseResults().getContext().getNodes().isEmpty())pre++;
+   if(MinecraftForge.EVENT_BUS.post(probe))continue;
+   var parsed=probe.getParseResults();var end=parsed.getContext().getLastChild();
+   if(parsed.getReader().canRead()||end.getCommand()==null)continue;
+   passed++;
+   if(i<expect.length){
+     var ctx=end.build(parsed.getReader().getString());
+     var self=ctx.getArgument("targets",net.minecraft.commands.arguments.selector.EntitySelector.class);
+     var v=ctx.getArgument("location",net.minecraft.commands.arguments.coordinates.Coordinates.class).getPosition(guest);
+     if(self.isSelfSelector()&&v.x==expect[i][0]&&v.y==expect[i][1]&&v.z==expect[i][2])points++;
+   }
+ }
+ for(String input:deny){
+   var probe=new CommandEvent(disp.parse(input,guest));
+   if(MinecraftForge.EVENT_BUS.post(probe)&&!probe.getParseResults().getContext().getSource().hasPermission(2))rejected++;
+ }
+ ok&=passed==allow.length&&points==expect.length&&rejected==deny.length&&!guest.hasPermission(2);
+ src.sendSystemMessage(text("Dorm TP check: initialEmpty="+pre+" accepted="+passed+"/"+allow.length+" mapSelfXYZ="+points+"/"+expect.length+" denied="+rejected+"/"+deny.length+" permissionUnchanged="+!guest.hasPermission(2)));
+ final boolean good=ok;src.sendSuccess(()->text("Dorm diagnostic "+good+" registered="+commands.split(" ").length+" categories="+categories.length+" keys="+keyTopics.length+" links="+links+" food="+food.length+" grace=60s titles="+badges.length+" badgeCheck="+badgesOk),false);
+ }
+}
+

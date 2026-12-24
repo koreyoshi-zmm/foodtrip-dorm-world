@@ -1,0 +1,1800 @@
+{
+  "enigmaticlegacy:book/accessories/enigmatic_elytra": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_apple_press": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_nether_bag": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "overweight_farming:building_blocks/waxed_seeded_peeled_melon_from_honeycomb": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/ender_slayer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/end_anchor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crested_crimson_planks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/materials/pure_heart": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_grape_seeds": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crested_warped_planks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/food/abyssal_stew": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/violence_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_wine_rack_small": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/decorations/lamp": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/fabulous_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/adventure_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/twisted_mirror": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/mending_mixture": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/chaos_elytra": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/armor/etherium_armor": {
+    "criteria": {
+      "has_the_recipe2": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/forbidden_axe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/night_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_grape_seeds": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/misc/enchantment_duplicator": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_nether_bag": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/ode_to_living": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/totem_of_malice": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/accessories/hungry_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/food/etherium_stove": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:improved_lava_fizz": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/tools/etherium_machete": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/insignia": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_wine_rack_mid": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "moredelight:combat/wooden_knife": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "overweight_farming:building_blocks/waxed_seedless_peeled_melon_from_honeycomb": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/mega_sponge": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/the_bless": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/materials/cosmic_heart": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/disaster_sword": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_grapevine_pot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/thunder_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/false_justice": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/ender_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/animal_guidebook": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/quartz_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/extradimensional_eye": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/bless_amplifier": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/ichor_spear": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/soul_compass": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/food/harmonious_grail": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/lore_inscriber": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "friendsandfoes:misc/yellow_dye_from_buttercup": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/food/astral_tree": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_fermentation_barrel": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/extradimensional_scepter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "overweight_farming:building_blocks/waxed_half_seeded_peeled_melon_from_honeycomb": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "makit_better:recipes/desert/poplar_bark": {
+    "criteria": {
+      "has_the_recipe3": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/decorations/shroomlamp": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/enchanter_pearl": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/the_twist": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_grape_crate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/etherium_scythe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_fermentation_barrel": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethers_exoticism:nethers_exoticism_adv": {
+    "criteria": {
+      "nethers_exoticism_adv": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/the_infinitum": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/eldritch_pan": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/super_magnet_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/arcane_scrolls": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/avarice_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/etherium_shovel": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/monster_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/desolation_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/materials/twisted_heart": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:reinforced_warped_planks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:27 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/stone": {
+    "criteria": {
+      "has_stone": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "minecraft:trailandtales_delightmain/tat_delight": {
+    "criteria": {
+      "trail_and_tales": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/end": {
+    "criteria": {
+      "has_end_brick": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/iron_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_wine_rack_mid": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/food/balanced_stewed_soup": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "biomeswevegone:biomeswevegone/root": {
+    "criteria": {
+      "tick": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/dark_oak": {
+    "criteria": {
+      "has_dark_oak": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/magnet_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:obsidian_stem": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "sniffer:snif": {
+    "criteria": {
+      "snif_0": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/crimson": {
+    "criteria": {
+      "has_crimson": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/prismarine": {
+    "criteria": {
+      "has_qq": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "legendary_monsters:end_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "meadow:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/quartz": {
+    "criteria": {
+      "has_qq": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "undergarden:undergarden/root": {
+    "criteria": {
+      "tick": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_apple_press": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "species:species/v3/v3": {
+    "criteria": {
+      "picked_up_any_item": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "ubesdelight:main/root": {
+    "criteria": {
+      "has_wheat_seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/relics/enigmatic_amulet": {
+    "criteria": {
+      "has_items": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/acacia": {
+    "criteria": {
+      "has_acacia": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_grape_crate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/quartz_scepter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:main/root": {
+    "criteria": {
+      "flower": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/etherium_axe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/jungle": {
+    "criteria": {
+      "has_jungle": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/oak": {
+    "criteria": {
+      "has_oak": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "starcatcher:root": {
+    "criteria": {
+      "guide": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "muffins_thaidelight:root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:improved_nether_fizz": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "beautify:progression/root": {
+    "criteria": {
+      "Install": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "dumplings_delight:root": {
+    "criteria": {
+      "root": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/mud_brick": {
+    "criteria": {
+      "has_qq": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/mangrove": {
+    "criteria": {
+      "has_mangrove": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/warped": {
+    "criteria": {
+      "has_warped": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:reinforced_crimson_planks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/mining_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/blackstone": {
+    "criteria": {
+      "has_blackstone": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "toward_deeper_abyss:root": {
+    "criteria": {
+      "always": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "eeeabsmobs:eeeabsmobs/root": {
+    "criteria": {
+      "requirement": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/hedge": {
+    "criteria": {
+      "has_birch": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "herbalbrews:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/nether": {
+    "criteria": {
+      "has_nether_brick": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/etherium_pickaxe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "vintagedelight:main/root": {
+    "criteria": {
+      "salt": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "custom_test_name": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "youkaisfeasts:main/welcome_to_gensokyo": {
+    "criteria": {
+      "0": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "species:species/v4/v4": {
+    "criteria": {
+      "picked_up_any_item": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/materials/ender_rod": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "vinery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/curse_transposer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/astral_breaker": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/accessories/weapon_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "terramity:terramity_parent_advancement": {
+    "criteria": {
+      "terramity_parent_advancement_0": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/cosmic_cake": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "farmers_spell:root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "moredelight:combat/stone_knife": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/hunter_guidebook": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "delighto_flight:main/root": {
+    "criteria": {
+      "df_root": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/escape_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "more_critters:achivement_root": {
+    "criteria": {
+      "achivement_root_0": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/bamboo": {
+    "criteria": {
+      "has_bamboo": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/enchantment_transposer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "totw_modded:root": {
+    "criteria": {
+      "sample_trigger": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/earth_promise": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/deepslate": {
+    "criteria": {
+      "has_deepslate": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/ichoroot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/astral_spear": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "dungeons_arise:wda_root": {
+    "criteria": {
+      "WDA": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/heaven_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:warped_wine_rack_small": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "silentsdelight:main/root": {
+    "criteria": {
+      "sculk": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "crabbersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/misc/astral_potato": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "legendary_spellbooks:main/root": {
+    "criteria": {
+      "root": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "veggiesdelight:main/root": {
+    "criteria": {
+      "veggies": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/spruce": {
+    "criteria": {
+      "has_spruce": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "species:species/v1/v1": {
+    "criteria": {
+      "picked_up_any_item": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "immortalers_delight:root": {
+    "criteria": {
+      "root": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "the_bumblezone:root": {
+    "criteria": {
+      "instant_granted": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "creaturefeature:root": {
+    "criteria": {
+      "0": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/scorched_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "the_bumblezone:wiki": {
+    "criteria": {
+      "instant_granted": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/xp_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "bakery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "ironfurnaces:coal": {
+    "criteria": {
+      "rainbowcoal": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "brewery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/infernal_shield": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "darkerdepths:story/root": {
+    "criteria": {
+      "auto_grant": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "brewinandchewin:main/root": {
+    "criteria": {
+      "beer": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/golden_ring": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "dungeonsdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/tools/etherium_sword": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticdelicacy:book/accessories/gluttony_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/decorations/redstone_lantern": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "ydtwo:root": {
+    "criteria": {
+      "unlock": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "kitchenkarrot:root": {
+    "criteria": {
+      "root": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "nethervinery:crimson_grapevine_pot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/tools/dragon_bow": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_doll:doll/root": {
+    "criteria": {
+      "tick": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "legendary_monsters:legendary_monsters_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "overweight_farming:building_blocks/vegetable_compost": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "species:species/root": {
+    "criteria": {
+      "picked_up_any_item": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "species:species/v2/v2": {
+    "criteria": {
+      "picked_up_any_item": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "legendary_monsters:nether_root": {
+    "criteria": {
+      "custom_test_name": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/accessories/cursed_xp_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "aquamirae:adventure/root": {
+    "criteria": {
+      "crafting_table": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "candlelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/birch": {
+    "criteria": {
+      "has_birch": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/berserk_charm": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/find_wild_crops": {
+    "criteria": {
+      "oat": "2026-12-23 22:22:28 +0800",
+      "wild_strawberry": "2026-12-23 22:22:28 +0800",
+      "corn": "2026-12-23 22:22:28 +0800",
+      "onion": "2026-12-23 22:22:28 +0800",
+      "wild_corn": "2026-12-23 22:22:28 +0800",
+      "wild_ribwort": "2026-12-23 22:22:28 +0800",
+      "strawberry": "2026-12-23 22:22:28 +0800",
+      "wild_nettle": "2026-12-23 22:22:28 +0800",
+      "barley": "2026-12-23 22:22:28 +0800",
+      "tomato": "2026-12-23 22:22:28 +0800",
+      "lettuce": "2026-12-23 22:22:28 +0800",
+      "wild_lettuce": "2026-12-23 22:22:28 +0800",
+      "wild_tomatoes": "2026-12-23 22:22:28 +0800",
+      "oat_seeds": "2026-12-23 22:22:28 +0800",
+      "tomato_seeds": "2026-12-23 22:22:28 +0800",
+      "barley_seeds": "2026-12-23 22:22:28 +0800",
+      "strawberry_seeds": "2026-12-23 22:22:28 +0800",
+      "lettuce_seeds": "2026-12-23 22:22:28 +0800",
+      "kernels": "2026-12-23 22:22:28 +0800",
+      "wild_barley": "2026-12-23 22:22:28 +0800",
+      "wild_onion": "2026-12-23 22:22:28 +0800",
+      "wild_oat": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/accessories/cursed_scroll": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_doll:doll/credits": {
+    "criteria": {
+      "credits": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticaddons:book/misc/sanguinary_handbook": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "moredelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "bielgg_spells:milestones/root": {
+    "criteria": {
+      "earned": "2026-12-23 22:22:28 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/relics/eldritch_amulet": {
+    "criteria": {
+      "is_the_cursed_one": "2026-12-23 22:22:29 +0800"
+    },
+    "done": false
+  },
+  "enigmaticlegacy:book/brewing/twisted_potion": {
+    "criteria": {
+      "is_cursed_one": "2026-12-23 22:22:29 +0800"
+    },
+    "done": false
+  },
+  "enigmaticlegacy:book/relics/cursed_ring": {
+    "criteria": {
+      "is_cursed_one": "2026-12-23 22:22:29 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:book/soul_loss": {
+    "criteria": {
+      "incompletable": "2026-12-23 22:40:37 +0800",
+      "is_cursed_one": "2026-12-23 22:22:29 +0800"
+    },
+    "done": true
+  },
+  "enigmaticlegacy:main/cursed_ring": {
+    "criteria": {
+      "fruit": "2026-12-23 22:22:29 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:iron_knife": {
+    "criteria": {
+      "has_iron_knife": "2026-12-23 22:22:31 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/craft_knife": {
+    "criteria": {
+      "flint_knife": "2026-12-23 22:22:31 +0800"
+    },
+    "done": true
+  },
+  "adorablehamsterpets:husbandry/root": {
+    "criteria": {
+      "always_unlock": "2026-12-23 22:22:32 +0800"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/root": {
+    "criteria": {
+      "example_criterion": "2026-12-23 22:22:32 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "atmospheric:atmospheric:rainforest_basin": "2026-12-23 22:39:25 +0800",
+      "minecraft:jungle": "2026-12-23 22:39:32 +0800",
+      "minecraft:plains": "2026-12-23 22:27:36 +0800",
+      "autumnity:autumnity:pumpkin_fields": "2026-12-24 21:07:09 +0800",
+      "minecraft:cherry_grove": "2026-12-23 22:22:32 +0800",
+      "minecraft:bamboo_jungle": "2026-12-23 22:40:04 +0800",
+      "minecraft:river": "2026-12-23 22:27:45 +0800",
+      "minecraft:forest": "2026-12-23 22:39:09 +0800",
+      "autumnity:autumnity:maple_forest": "2026-12-24 20:38:56 +0800"
+    },
+    "done": false
+  },
+  "beachparty:main/root": {
+    "criteria": {
+      "example_criterion": "2026-12-23 22:22:32 +0800"
+    },
+    "done": true
+  },
+  "the_bumblezone:biomes/discover_all_biomes": {
+    "criteria": {
+      "bumbling_beepartments": "2026-12-23 22:22:32 +0800"
+    },
+    "done": false
+  },
+  "regions_unexplored:parent": {
+    "criteria": {
+      "load_in_world": "2026-12-23 22:22:32 +0800"
+    },
+    "done": true
+  },
+  "lightmanscurrency:currency/events/christmas": {
+    "criteria": {
+      "event": "2026-12-23 22:22:40 +0800"
+    },
+    "done": true
+  },
+  "vinery:main/fruits_of_the_field": {
+    "criteria": {
+      "fruits_of_the_field": "2026-12-23 22:27:36 +0800"
+    },
+    "done": true
+  },
+  "toward_deeper_abyss:mamba_out": {
+    "criteria": {
+      "death_by_fall": "2026-12-23 22:40:37 +0800"
+    },
+    "done": true
+  },
+  "meetyourfight:main/root": {
+    "criteria": {
+      "killed_by_something": "2026-12-23 22:40:37 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-12-23 22:40:37 +0800"
+    },
+    "done": true
+  },
+  "immersive_aircraft:misc/aircraftery": {
+    "criteria": {
+      "has_item": "2026-12-23 22:41:23 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-12-23 22:41:23 +0800"
+    },
+    "done": true
+  },
+  "beautify:iron_blinds": {
+    "criteria": {
+      "requirement": "2026-12-23 22:41:23 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/baked_potato": {
+    "criteria": {
+      "has_baked_potato": "2026-12-23 22:41:23 +0800"
+    },
+    "done": true
+  },
+  "bielgg_spells:recipes/flower_equipment/aqua_knife": {
+    "criteria": {
+      "material": "2026-12-23 22:41:23 +0800"
+    },
+    "done": true
+  },
+  "toward_deeper_abyss:lidao_weak": {
+    "criteria": {
+      "lidao_weak": "2026-12-23 22:42:43 +0800"
+    },
+    "done": true
+  },
+  "natures_spirit:adventure/collect_all_flowers": {
+    "criteria": {
+      "pink_tulip": "2026-12-23 22:58:22 +0800",
+      "lilac": "2026-12-23 22:58:30 +0800",
+      "rose_bush": "2026-12-23 22:58:22 +0800",
+      "white_tulip": "2026-12-23 22:58:22 +0800",
+      "azure_bluet": "2026-12-23 22:58:22 +0800",
+      "blue_orchid": "2026-12-23 22:58:32 +0800",
+      "allium": "2026-12-23 22:58:30 +0800",
+      "cornflower": "2026-12-23 22:58:22 +0800",
+      "peony": "2026-12-23 22:42:47 +0800",
+      "oxeye_daisy": "2026-12-23 22:58:30 +0800"
+    },
+    "done": false
+  },
+  "vanillacookbook:recipes/rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-23 22:58:22 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/seeds": {
+    "criteria": {
+      "has_seeds": "2026-12-23 22:58:22 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/flowers": {
+    "criteria": {
+      "has_cornflower": "2026-12-23 22:58:22 +0800"
+    },
+    "done": true
+  },
+  "herbalbrews:main/find_tea_blossom": {
+    "criteria": {
+      "tea_blossom": "2026-12-23 22:58:30 +0800"
+    },
+    "done": true
+  },
+  "bountifulfares:bountiful_fares": {
+    "criteria": {
+      "consume_item": "2026-12-23 23:01:15 +0800"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-12-23 23:01:15 +0800"
+    },
+    "done": true
+  },
+  "biomeswevegone:biomeswevegone/husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-12-23 23:01:15 +0800"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "baked_potato": "2026-12-23 23:01:15 +0800",
+      "poisonous_potato": "2026-12-24 21:10:20 +0800",
+      "bread": "2026-12-24 21:11:03 +0800",
+      "golden_apple": "2026-12-24 21:10:14 +0800",
+      "rotten_flesh": "2026-12-24 20:54:28 +0800"
+    },
+    "done": false
+  },
+  "alexscaves:alexscaves/fiddlehead": {
+    "criteria": {
+      "fiddlehead": "2026-12-23 23:02:34 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/moss": {
+    "criteria": {
+      "has_moss": "2026-12-23 23:02:54 +0800"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/cherry": {
+    "criteria": {
+      "has_planks": "2026-12-23 23:16:00 +0800"
+    },
+    "done": true
+  },
+  "cosmopolitan:husbandry/eat_special_wildberry": {
+    "criteria": {
+      "eat_special_wildberry": "2026-12-23 23:21:40 +0800"
+    },
+    "done": true
+  },
+  "spawn:husbandry/discover_stickbug": {
+    "criteria": {
+      "discover_stickbug": "2026-12-23 23:24:12 +0800"
+    },
+    "done": true
+  },
+  "beautify:blinds": {
+    "criteria": {
+      "requirement": "2026-12-23 23:24:13 +0800"
+    },
+    "done": true
+  },
+  "beautify:trellis": {
+    "criteria": {
+      "requirement": "2026-12-23 23:24:13 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-24 00:16:27 +0800"
+    },
+    "done": true
+  },
+  "lootr:1chest": {
+    "criteria": {
+      "opened_chest": "2026-12-24 20:59:26 +0800"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-24 21:08:11 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_leggings": "2026-12-24 20:59:29 +0800"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/andesite": {
+    "criteria": {
+      "has_planks": "2026-12-24 20:42:31 +0800"
+    },
+    "done": true
+  },
+  "dungeonsdelight:main/eat_monster_food": {
+    "criteria": {
+      "eat_monster_food": "2026-12-24 21:10:26 +0800"
+    },
+    "done": true
+  },
+  "dungeonsdelight:main/all_dungeonsdelight_foods": {
+    "criteria": {
+      "rubaboo": "2026-12-24 21:10:26 +0800"
+    },
+    "done": false
+  },
+  "beautify:rope": {
+    "criteria": {
+      "requirement": "2026-12-24 20:43:41 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/cooking/bone": {
+    "criteria": {
+      "has_bone": "2026-12-24 20:55:57 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/iron_tools": {
+    "criteria": {
+      "iron_pickaxe": "2026-12-24 20:55:29 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/cooking/slime": {
+    "criteria": {
+      "has_slime_ball": "2026-12-24 21:00:22 +0800"
+    },
+    "done": true
+  },
+  "immortalers_delight:it_is_more_unusual_than_unusual_food_s_delight": {
+    "criteria": {
+      "g": "2026-12-24 21:09:20 +0800"
+    },
+    "done": false
+  },
+  "dungeonsdelight:main/all_monster_foods": {
+    "criteria": {
+      "rubaboo": "2026-12-24 21:10:26 +0800"
+    },
+    "done": false
+  },
+  "bielgg_spells:recipes/flower_equipment/orange_glove": {
+    "criteria": {
+      "material": "2026-12-24 20:59:49 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/bread": {
+    "criteria": {
+      "has_bread": "2026-12-24 21:10:58 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/bone": {
+    "criteria": {
+      "has_bone": "2026-12-24 20:55:57 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-12-24 20:39:00 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/slime": {
+    "criteria": {
+      "has_slime_ball": "2026-12-24 21:00:22 +0800"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/granite": {
+    "criteria": {
+      "has_planks": "2026-12-24 20:46:56 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/glass_bottle": {
+    "criteria": {
+      "has_bottle": "2026-12-24 21:03:57 +0800"
+    },
+    "done": true
+  },
+  "biomeswevegone:biomeswevegone/adventure/oh_the_biomes_weve_gone": {
+    "criteria": {
+      "biomeswevegone:pumpkin_valley": "2026-12-24 20:40:37 +0800"
+    },
+    "done": false
+  },
+  "dungeonsdelight:main/get_stained_scrap": {
+    "criteria": {
+      "get_stained_scrap": "2026-12-24 21:07:54 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:enderman": "2026-12-24 20:56:41 +0800",
+      "minecraft:skeleton": "2026-12-24 20:55:56 +0800",
+      "minecraft:spider": "2026-12-24 20:43:40 +0800",
+      "minecraft:zombie": "2026-12-24 20:56:42 +0800",
+      "minecraft:zombie_villager": "2026-12-24 20:55:55 +0800"
+    },
+    "done": false
+  },
+  "vanillacookbook:recipes/poisonous_pie": {
+    "criteria": {
+      "has_rotten_flesh": "2026-12-24 20:44:54 +0800"
+    },
+    "done": true
+  },
+  "bielgg_spells:recipes/flower_equipment/green_apron": {
+    "criteria": {
+      "material": "2026-12-24 20:59:49 +0800"
+    },
+    "done": true
+  },
+  "rottencreatures:kill_all_rot": {
+    "criteria": {
+      "rottencreatures:undead_miner": "2026-12-24 20:44:52 +0800"
+    },
+    "done": false
+  },
+  "lightmanscurrency:currency/root": {
+    "criteria": {
+      "coin": "2026-12-24 21:09:41 +0800"
+    },
+    "done": true
+  },
+  "ltc2:root": {
+    "criteria": {
+      "crock_pot_basic": "2026-12-24 21:11:59 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/pumpkin": {
+    "criteria": {
+      "has_pumpkin": "2026-12-24 20:40:47 +0800"
+    },
+    "done": true
+  },
+  "dungeonsdelight:main/obtain_tenacity": {
+    "criteria": {
+      "obtain_tenacity": "2026-12-24 21:10:26 +0800"
+    },
+    "done": true
+  },
+  "lootr:social": {
+    "criteria": {
+      "opened_barrel": "2026-12-24 20:58:38 +0800",
+      "opened_chest": "2026-12-24 20:59:26 +0800"
+    },
+    "done": false
+  },
+  "bielgg_spells:recipes/flower_equipment/yellow_hat": {
+    "criteria": {
+      "material": "2026-12-24 20:59:49 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/gunpowder": {
+    "criteria": {
+      "has_gunpowder": "2026-12-24 21:14:06 +0800"
+    },
+    "done": true
+  },
+  "rottencreatures:root": {
+    "criteria": {
+      "rottencreatures:undead_miner": "2026-12-24 20:44:52 +0800"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/diorite": {
+    "criteria": {
+      "has_planks": "2026-12-24 20:47:30 +0800"
+    },
+    "done": true
+  },
+  "regions_unexplored:spelunker": {
+    "criteria": {
+      "scorching_caves": "2026-12-24 21:01:22 +0800"
+    },
+    "done": false
+  },
+  "regions_unexplored:regions_explored": {
+    "criteria": {
+      "silver_birch_forest": "2026-12-24 20:40:14 +0800",
+      "poppy_fields": "2026-12-24 20:40:20 +0800",
+      "scorching_caves": "2026-12-24 21:01:22 +0800",
+      "rocky_meadow": "2026-12-24 21:01:41 +0800",
+      "flower_fields": "2026-12-24 21:04:08 +0800",
+      "lupine_plains": "2026-12-24 20:38:51 +0800"
+    },
+    "done": false
+  },
+  "lootr:10loot": {
+    "criteria": {
+      "loot_stat": "2026-12-24 21:13:16 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/upgrade_tools": {
+    "criteria": {
+      "stone_pickaxe": "2026-12-24 20:39:59 +0800"
+    },
+    "done": true
+  },
+  "lootr:1barrel": {
+    "criteria": {
+      "opened_barrel": "2026-12-24 20:58:38 +0800"
+    },
+    "done": true
+  },
+  "biomeswevegone:biomeswevegone/husbandry/johnny_appleseed": {
+    "criteria": {
+      "golden_apple": "2026-12-24 21:10:12 +0800"
+    },
+    "done": false
+  },
+  "lightmanscurrency:currency/myfirstpenny": {
+    "criteria": {
+      "coin": "2026-12-24 21:09:41 +0800"
+    },
+    "done": true
+  },
+  "regions_unexplored:pioneer": {
+    "criteria": {
+      "silver_birch_forest": "2026-12-24 20:40:14 +0800",
+      "poppy_fields": "2026-12-24 20:40:20 +0800",
+      "rocky_meadow": "2026-12-24 21:01:41 +0800",
+      "flower_fields": "2026-12-24 21:04:08 +0800",
+      "lupine_plains": "2026-12-24 20:38:51 +0800"
+    },
+    "done": false
+  },
+  "mcwstairs:recipes/stone": {
+    "criteria": {
+      "has_planks": "2026-12-24 20:39:00 +0800"
+    },
+    "done": true
+  },
+  "biomeswevegone:biomeswevegone/adventure/root": {
+    "criteria": {
+      "biomeswevegone:pumpkin_valley": "2026-12-24 20:40:37 +0800"
+    },
+    "done": true
+  },
+  "artifacts:amateur_archaeologist": {
+    "criteria": {
+      "find_artifact": "2026-12-24 21:03:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:spider": "2026-12-24 20:43:40 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:recipes/cooking/pumpkin": {
+    "criteria": {
+      "has_pumpkin": "2026-12-24 20:40:47 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_diamond": {
+    "criteria": {
+      "diamond": "2026-12-24 20:56:23 +0800"
+    },
+    "done": true
+  },
+  "bielgg_spells:recipes/flower_equipment/blue_shoes": {
+    "criteria": {
+      "material": "2026-12-24 20:59:49 +0800"
+    },
+    "done": true
+  },
+  "mcwstairs:recipes/deepslate": {
+    "criteria": {
+      "has_planks": "2026-12-24 20:51:44 +0800"
+    },
+    "done": true
+  },
+  "ltc2:latiao": {
+    "criteria": {
+      "latiao": "2026-12-24 21:12:02 +0800"
+    },
+    "done": true
+  },
+  "vanillacookbook:more_balanced_diet": {
+    "criteria": {
+      "miners_salad": "2026-12-24 21:09:27 +0800"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}

@@ -1,0 +1,9 @@
+world=minecraft:overworld
+cancelled=true
+center-x=1376.0
+center-z=-1554.0
+radius=1000.0
+shape=circle
+pattern=region
+chunks=16126
+time=798822

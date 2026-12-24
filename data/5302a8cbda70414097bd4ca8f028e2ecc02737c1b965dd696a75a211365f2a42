@@ -1,0 +1,80 @@
+function initializeCoreMod() {
+ var O=Java.type('org.objectweb.asm.Opcodes'), V=Java.type('org.objectweb.asm.tree.VarInsnNode'), M=Java.type('org.objectweb.asm.tree.MethodInsnNode'), I=Java.type('org.objectweb.asm.tree.InsnList');
+ function fixData(target,lookup,method,isLoot){
+  return {target:{type:'CLASS',name:target},transformer:function(c){
+   for(var i=0;i<c.methods.size();i++){
+    var m=c.methods.get(i);
+    if(isLoot&&m.desc.indexOf('(Ljava/util/Map;')!=0)continue;
+    for(var n=m.instructions.getFirst();n!=null;n=n.getNext()){
+     if((n.getOpcode()==O.INVOKEVIRTUAL||n.getOpcode()==O.INVOKEINTERFACE)&&n.name==lookup){
+      var l=new I();
+      if(isLoot)l.add(new V(O.ALOAD,1));
+      l.add(new M(O.INVOKESTATIC,'dorm/Dorm$PackCompat',method,isLoot?'(Ljava/util/List;Ljava/util/Map;)Ljava/util/List;':'(Ljava/util/Map;)Ljava/util/Map;',false));
+      m.instructions.insert(n,l);print('FoodTrip validated data adapter '+method);return c;
+     }
+    }
+   }
+   print('FoodTrip unsupported data adapter '+method);return c;
+  }};
+ }
+ function fastDisk(target,method){
+  return {target:{type:'CLASS',name:target},transformer:function(c){
+   var hit=null;
+   for(var i=0;i<c.methods.size();i++){
+    var m=c.methods.get(i); if(m.name!=method)continue;
+    for(var n=m.instructions.getFirst();n!=null;n=n.getNext()){
+     if(n.getOpcode()==O.INVOKESTATIC&&n.owner=='net/minecraft/nbt/NbtIo'&&n.name=='m_128944_'&&n.desc=='(Lnet/minecraft/nbt/CompoundTag;Ljava/io/File;)V'){
+      if(hit!=null){print('FoodTrip ambiguous save call, retaining vanilla '+target);return c;}
+      hit=n;
+     }
+    }
+   }
+   if(hit==null){print('FoodTrip no matching save call, retaining vanilla '+target);return c;}
+   hit.owner='dorm/Dorm$QuickSave';hit.name='write';
+   print('FoodTrip quick save linked '+target);return c;
+  }};
+ }
+ function surfaceLoad(){
+  return {target:{type:'CLASS',name:'net.minecraft.world.level.storage.LevelStorageSource'},transformer:function(c){
+   var hit=null,method=null;
+   for(var i=0;i<c.methods.size();i++){
+    var m=c.methods.get(i);
+    if(m.name!='m_264027_'||m.desc.indexOf(')Lcom/mojang/datafixers/util/Pair;')<0)continue;
+    for(var n=m.instructions.getFirst();n!=null;n=n.getNext()){
+     if(n.getOpcode()==O.INVOKESTATIC&&n.owner=='net/minecraft/nbt/NbtIo'&&n.name=='m_128937_'&&n.desc=='(Ljava/io/File;)Lnet/minecraft/nbt/CompoundTag;'){
+      if(hit!=null){print('FoodTrip ambiguous level read; retaining default');return c;}
+      hit=n;method=m;
+     }
+    }
+   }
+   if(hit==null){print('FoodTrip no matching level read; retaining default');return c;}
+   method.instructions.insert(hit,new M(O.INVOKESTATIC,'dorm/Dorm$SurfaceLoad','normalize','(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/nbt/CompoundTag;',false));
+   print('FoodTrip surface reader linked');return c;
+  }};
+ }
+ return {foodsurface:surfaceLoad(),foodlevel:fastDisk('net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess','m_78290_'),
+ foodplayer:fastDisk('net.minecraft.world.level.storage.PlayerDataStorage','m_78433_'),
+ foodtags:fixData('net.minecraft.tags.TagLoader','m_246760_','tags',false),
+ foodloot:fixData('net.minecraftforge.common.loot.LootModifierManager','m_213829_','loot',true),
+ dormfire:{target:{type:'CLASS',name:'net.minecraft.world.entity.item.ItemEntity'},transformer:function(c){
+ for(var i=0;i<c.methods.size();i++){
+ var m=c.methods.get(i); if(m.name!='m_6469_') continue;
+ for(var n=m.instructions.getFirst();n!=null;n=n.getNext()){
+ if(n.getOpcode()==O.INVOKEVIRTUAL && n.name=='m_6673_'){
+ var l=new I();l.add(new V(O.ALOAD,0));l.add(new V(O.ALOAD,1));l.add(new M(O.INVOKESTATIC,'dorm/Dorm','damageGuard','(ZLnet/minecraft/world/entity/item/ItemEntity;Lnet/minecraft/world/damagesource/DamageSource;)Z',false));m.instructions.insert(n,l);print('Dorm item fire guard ready');return c;
+ }}}
+ return c;
+ }},dormsweep:{target:{type:'CLASS',name:'com.hexagram2021.sweeper_maid.SweeperMaid'},transformer:function(c){
+ var guard=0,click=0;
+ for(var i=0;i<c.methods.size();i++){
+ var m=c.methods.get(i);
+ for(var n=m.instructions.getFirst();n!=null;n=n.getNext()){
+ if(m.name=='checkAndCollectEntity' && guard==0 && n.getOpcode()==O.INVOKEINTERFACE && n.name=='contains' && n.owner=='java/util/List'){
+ var l=new I();l.add(new V(O.ALOAD,2));l.add(new M(O.INVOKESTATIC,'dorm/Dorm','skipSweep','(ZLnet/minecraft/world/entity/Entity;)Z',false));m.instructions.insert(n,l);guard++;
+ }
+ if(n.getOpcode()==O.GETSTATIC && n.name=='SUGGEST_COMMAND' && n.owner=='net/minecraft/network/chat/ClickEvent$Action'){n.name='RUN_COMMAND';click++;}
+ }}
+ print('Dorm sweep filters='+guard+' links='+click);
+ return c;
+ }}};
+}
