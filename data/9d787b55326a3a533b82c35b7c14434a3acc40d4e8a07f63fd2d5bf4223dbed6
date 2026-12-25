@@ -1,0 +1,32 @@
+[
+  {
+    "dimension": {
+      "f_135804_": "minecraft",
+      "f_135805_": "overworld",
+      "cachedString": "minecraft:overworld"
+    },
+    "id": "035f85e8-3cbd-46e0-8607-3e3eabcc617f",
+    "ownerID": "ed98619c-c828-4690-9cdb-f9fa625bf796",
+    "pos": {
+      "f_123285_": 1316,
+      "f_123286_": 71,
+      "f_123289_": -1141
+    },
+    "type": 0
+  },
+  {
+    "dimension": {
+      "f_135804_": "minecraft",
+      "f_135805_": "overworld",
+      "cachedString": "minecraft:overworld"
+    },
+    "id": "2b0e306b-9896-43ec-a69c-c7fb43a66212",
+    "ownerID": "022ac4a7-3883-4f2e-beec-9bb256b0a7c2",
+    "pos": {
+      "f_123285_": 1427,
+      "f_123286_": 72,
+      "f_123289_": -1450
+    },
+    "type": 0
+  }
+]
