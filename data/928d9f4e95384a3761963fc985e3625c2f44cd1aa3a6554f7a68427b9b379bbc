@@ -1,0 +1,57 @@
+[
+  {
+    "name": "house_zmm",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": 1378,
+    "y": 87,
+    "z": -1436,
+    "dimx": 16,
+    "dimy": 10,
+    "dimz": 16
+  },
+  {
+    "name": "house_lake",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": 1428,
+    "y": 86,
+    "z": -1459,
+    "dimx": 16,
+    "dimy": 10,
+    "dimz": 16
+  },
+  {
+    "name": "house_zy",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": 1515,
+    "y": 88,
+    "z": -1375,
+    "dimx": 16,
+    "dimy": 10,
+    "dimz": 16
+  },
+  {
+    "name": "house_czy",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": 1632,
+    "y": 90,
+    "z": -1721,
+    "dimx": 16,
+    "dimy": 10,
+    "dimz": 16
+  },
+  {
+    "name": "house_zby",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": 1432,
+    "y": 88,
+    "z": -1705,
+    "dimx": 16,
+    "dimy": 10,
+    "dimz": 16
+  }
+]

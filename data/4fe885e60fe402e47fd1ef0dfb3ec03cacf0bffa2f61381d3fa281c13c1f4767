@@ -1,0 +1,13 @@
+[Unit]
+Description=FoodTrip smooth high-retransmit mesh game sessions
+After=mc-foodtrip.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I /usr/local/lib/foodtrip/mc-pacing.py
+TimeoutStartSec=8
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_SYS_PTRACE CAP_DAC_READ_SEARCH
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK

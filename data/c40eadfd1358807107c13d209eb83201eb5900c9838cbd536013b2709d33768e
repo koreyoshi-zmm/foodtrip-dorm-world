@@ -1,0 +1,8 @@
+[Unit]
+Description=Check FoodTrip game connections for retransmission
+[Timer]
+OnActiveSec=5s
+OnUnitInactiveSec=30s
+AccuracySec=2s
+[Install]
+WantedBy=timers.target
